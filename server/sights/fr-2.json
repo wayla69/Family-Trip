@@ -3731,6 +3731,46 @@
           "q": "Aquamalo, Avenue Atalante, Saint-Jouan-des-Guérets, Saint-Malo, France",
           "ok": "2026-11",
           "src": "https://www.aquamalo.com/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Alligator Bay",
+            "th": "แอลลิเกเตอร์เบย์"
+          },
+          "kind": "zoo",
+          "area": {
+            "en": "Route du Mont Saint-Michel, Beauvoir",
+            "th": "Route du Mont Saint-Michel เมืองโบวัวร์"
+          },
+          "what": {
+            "en": "A reptile park of over 700 animals, with a tropical alligator greenhouse, a tortoise farm and a dragon maze.",
+            "th": "สวนสัตว์เลื้อยคลานกว่า 700 ตัว มีเรือนกระจกอัลลิเกเตอร์แบบเขตร้อน ฟาร์มเต่า และเขาวงกตมังกร"
+          },
+          "why": {
+            "en": "Alligators, crocodiles and rare white alligators up close in a warm greenhouse, a good rainy-day stop near the Mont.",
+            "th": "ดูอัลลิเกเตอร์ จระเข้ และอัลลิเกเตอร์ขาวหายากใกล้ ๆ ในเรือนกระจกอุ่น ๆ เหมาะวันฝนตกใกล้มงแซ็งมีแชล"
+          },
+          "tip": {
+            "en": "Summer hours 10:00–19:00 every day; hours change out of season, so check before you go.",
+            "th": "หน้าร้อนเปิด 10:00–19:00 ทุกวัน นอกฤดูเวลาเปลี่ยน เช็กก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Alligator Bay, 62 Route du Mont Saint-Michel, 50170 Beauvoir, France",
+          "src": "https://www.alligator-bay.com/"
         }
       ]
     },
@@ -7431,6 +7471,88 @@
           "q": "Ferme du Bruehl, 2 Chem. du Bruehl, 67550 Eckwersheim, France",
           "ok": "2026-11",
           "src": "https://www.citizenkid.com/sortie/ferme-du-bruehl-strasbourg-a1058971"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Ferme Kieffer",
+            "th": "ฟาร์มคีฟเฟอร์"
+          },
+          "local": "La Ferme Kieffer",
+          "kind": "farm",
+          "area": {
+            "en": "Auf Rotzen, Limersheim (about 10 km from Strasbourg)",
+            "th": "Auf Rotzen หมู่บ้านลีแมร์ชายม์ (ห่างสตราสบูร์กราว 10 กม.)"
+          },
+          "what": {
+            "en": "A working teaching farm where parents and children meet the animals and see the crops.",
+            "th": "ฟาร์มการเรียนรู้ที่ยังทำงานจริง พ่อแม่และเด็ก ๆ ได้พบสัตว์และดูพืชผล"
+          },
+          "why": {
+            "en": "Children meet farm animals up close, and under-3s go free.",
+            "th": "เด็ก ๆ ได้เจอสัตว์ในฟาร์มใกล้ ๆ และเด็กต่ำกว่า 3 ขวบเข้าฟรี"
+          },
+          "tip": {
+            "en": "Open Wednesdays and Saturdays 14:00–17:00 from April to October; booking needed.",
+            "th": "เปิดวันพุธและวันเสาร์ 14:00–17:00 ช่วงเม.ย.–ต.ค. ต้องจองก่อน"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "≈ €3 a person · under 3 free",
+            "th": "≈ €3 ต่อคน · ต่ำกว่า 3 ขวบฟรี"
+          },
+          "book": "req",
+          "q": "Ferme Kieffer, Lieu dit Auf Rotzen, 67150 Limersheim, France",
+          "src": "https://onivapp.com/blog/ferme-pedagogique-autour-de-strasbourg"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "La Chèvrerie, Griesheim-près-Molsheim",
+            "th": "ฟาร์มแพะลาแชฟเรอรี กรีสไฮม์-เปรมอลไซม์"
+          },
+          "local": "La Chèvrerie",
+          "kind": "farm",
+          "area": {
+            "en": "Rue des Jardins, Griesheim-près-Molsheim",
+            "th": "Rue des Jardins หมู่บ้านกรีสไฮม์-เปรมอลไซม์"
+          },
+          "what": {
+            "en": "A goat farm that visitors walk round freely during its opening hours.",
+            "th": "ฟาร์มแพะที่เดินชมได้อิสระในช่วงเวลาเปิด"
+          },
+          "why": {
+            "en": "Children can walk in and meet the goats without booking.",
+            "th": "เด็ก ๆ เดินเข้าไปพบแพะได้เลยโดยไม่ต้องจอง"
+          },
+          "tip": {
+            "en": "Open Friday to Sunday 14:30–18:30 (as announced in July 2026).",
+            "th": "เปิดวันศุกร์ถึงอาทิตย์ 14:30–18:30 (ตามที่แจ้งไว้เมื่อก.ค. 2026)"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "La Chèvrerie, 70 Rue des Jardins, 67870 Griesheim-près-Molsheim, France",
+          "src": "https://onivapp.com/blog/ferme-pedagogique-autour-de-strasbourg"
         }
       ]
     },

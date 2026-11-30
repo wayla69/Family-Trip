@@ -976,6 +976,44 @@
           "q": "Zwin Natuur Park, Graaf Leon Lippensdreef 8, 8300 Knokke-Heist, Belgium",
           "ok": "2026-11",
           "src": "https://zwin.be/en/activities/summer-zwin"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Uilenspiegel Museum, Damme",
+            "th": "พิพิธภัณฑ์เอยเลินสปีเคิล ดัมเมอ"
+          },
+          "local": "Uilenspiegelmuseum",
+          "kind": "museum",
+          "area": {
+            "en": "Jacob van Maerlantstraat, Damme (about 7 km from Bruges)",
+            "th": "Jacob van Maerlantstraat เมืองดัมเมอ (ห่างบรูจส์ราว 7 กม.)"
+          },
+          "what": {
+            "en": "A museum about Tijl Uilenspiegel, the folk jester, in Damme, the town that calls itself his home.",
+            "th": "พิพิธภัณฑ์เรื่องทิล เอยเลินสปีเคิล ตัวตลกในนิทานพื้นบ้าน ที่เมืองดัมเมอซึ่งเรียกตัวเองว่าเมืองของเขา"
+          },
+          "why": {
+            "en": "Young and old can follow a search-and-do trail and a Uilenspiegel treasure hunt inside the museum.",
+            "th": "เด็กและผู้ใหญ่เล่นเส้นทางค้นหาและล่าสมบัติเอยเลินสปีเคิลในพิพิธภัณฑ์ได้"
+          },
+          "tip": { "en": "Check the opening days on the museum's own site before you go", "th": "เช็กวันเปิดในเว็บของพิพิธภัณฑ์ก่อนไป" },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Uilenspiegelmuseum, Jacob van Maerlantstraat 3, 8340 Damme, Belgium",
+          "src": "https://www.visitdamme.be/uilenspiegelmuseum"
         }
       ]
     },
@@ -1965,6 +2003,208 @@
           "q": "Kruidtuin, Kapucijnenvoer 30, 3000 Leuven, Belgium",
           "ok": "2026-11",
           "src": "https://www.visitleuven.be/en/kruidtuin"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Wonderloo Playground",
+            "th": "วันเดอร์ลู เพลย์กราวด์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Chaussée de Bruxelles, Waterloo",
+            "th": "Chaussée de Bruxelles เมืองวอเตอร์ลู"
+          },
+          "what": {
+            "en": "An indoor playground for children aged 1 to 10, with slides, safe games, an arcade room and a café corner.",
+            "th": "สนามเด็กเล่นในร่มสำหรับเด็ก 1–10 ขวบ มีสไลเดอร์ เกมที่ปลอดภัย ห้องเกม และมุมคาเฟ่"
+          },
+          "why": {
+            "en": "A baby zone for ages 1 to 3 with supervisors, so small children have their own space.",
+            "th": "มีโซนเด็กเล็ก 1–3 ขวบพร้อมพี่เลี้ยงดูแล เด็กเล็กมีพื้นที่ของตัวเอง"
+          },
+          "tip": {
+            "en": "Closed on Tuesdays outside school holidays; Wednesday and Thursday 10:00–18:00, Saturday 10:00–19:00.",
+            "th": "ปิดวันอังคารนอกช่วงปิดเทอม วันพุธและพฤหัสฯ 10:00–18:00 วันเสาร์ 10:00–19:00"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €10 an hour (ages 1–3) · €12 an hour (ages 4–12)",
+            "th": "≈ €10 ต่อชั่วโมง (1–3 ขวบ) · €12 ต่อชั่วโมง (4–12 ขวบ)"
+          },
+          "book": "rec",
+          "q": "Wonderloo Playground, Chaussée de Bruxelles 195, 1410 Waterloo, Belgium",
+          "src": "https://www.wonderloo.be/en"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "CityKids",
+            "th": "ซิตีคิดส์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Ixelles, Galerie Toison d’Or",
+            "th": "อิกแซล ในกาเลอรีตัวซงดอร์"
+          },
+          "what": {
+            "en": "A big city-centre indoor playground of about 1,700 m², with a baby soft-play zone and a toddler zone with a ball pool.",
+            "th": "สนามเด็กเล่นในร่มใจกลางเมือง กว้างราว 1,700 ตร.ม. มีโซนซอฟต์เพลย์เด็กเล็กและบ่อบอลสำหรับเด็กวัยเตาะแตะ"
+          },
+          "why": {
+            "en": "Soft play for children up to 4 and a ball pool for 2 to 4 year olds, in an air-cooled space on a hot day.",
+            "th": "ซอฟต์เพลย์สำหรับเด็กไม่เกิน 4 ขวบและบ่อบอลสำหรับเด็ก 2–4 ขวบ อากาศเย็นสบายในวันร้อน"
+          },
+          "tip": {
+            "en": "Open 10:00–19:00 Tuesday to Thursday and Sunday, until 20:00 on Friday and Saturday.",
+            "th": "เปิด 10:00–19:00 วันอังคารถึงพฤหัสฯ และวันอาทิตย์ ศุกร์และเสาร์ถึง 20:00"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €9.50 a day up to 2 · €13.50 up to 12",
+            "th": "≈ €9.50 ต่อวัน เด็กไม่เกิน 2 ขวบ · €13.50 เด็กไม่เกิน 12 ขวบ"
+          },
+          "book": "none",
+          "q": "CityKids, Chaussée d'Ixelles 29, 1050 Ixelles, Brussels, Belgium",
+          "src": "https://www.brusselstimes.com/2218481/brussels-for-kids-what-to-do-with-your-family-this-weekend-11-to-12-july"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Pause & Play",
+            "th": "พอส แอนด์ เพลย์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Rue du Magistrat, Ixelles",
+            "th": "Rue du Magistrat ย่านอิกแซล"
+          },
+          "what": {
+            "en": "A small, fairly quiet indoor playground and café built around development, for children up to about 6.",
+            "th": "สนามเด็กเล่นในร่มกับคาเฟ่ขนาดเล็ก ค่อนข้างเงียบ เน้นพัฒนาการ สำหรับเด็กไม่เกินราว 6 ขวบ"
+          },
+          "why": {
+            "en": "Quiet and small, so it suits younger children and anyone who dislikes noisy places.",
+            "th": "เล็กและเงียบ เหมาะกับเด็กเล็กและคนที่ไม่ชอบที่เสียงดัง"
+          },
+          "tip": {
+            "en": "Closed on Tuesdays; book a slot of up to two hours. Weekdays 10:00–18:30, weekends 09:00–18:30.",
+            "th": "ปิดวันอังคาร จองรอบได้ไม่เกิน 2 ชั่วโมง วันธรรมดา 10:00–18:30 เสาร์–อาทิตย์ 09:00–18:30"
+          },
+          "ages": [
+            2,
+            2,
+            1,
+            0
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €6 babies up to 1 · €16 ages 1–6 · €5 adults",
+            "th": "≈ €6 เด็กไม่เกิน 1 ขวบ · €16 อายุ 1–6 ขวบ · €5 ผู้ใหญ่"
+          },
+          "book": "req",
+          "q": "Pause & Play, Rue du Magistrat 2, 1050 Ixelles, Brussels, Belgium",
+          "src": "https://www.brusselstimes.com/2218481/brussels-for-kids-what-to-do-with-your-family-this-weekend-11-to-12-july"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Coudenberg Palace",
+            "th": "พระราชวังคูเดินแบร์ก"
+          },
+          "local": "Palais du Coudenberg",
+          "kind": "museumkid",
+          "area": {
+            "en": "Place des Palais, central Brussels",
+            "th": "Place des Palais ใจกลางบรัสเซลส์"
+          },
+          "what": {
+            "en": "The underground ruins of the old Coudenberg palace, with a treasure hunt for ages 5 to 8: a backpack with a map, dressing up, a puzzle and 4D glasses.",
+            "th": "ซากพระราชวังคูเดินแบร์กใต้ดิน มีเกมล่าสมบัติสำหรับเด็ก 5–8 ขวบ ได้เป้พร้อมแผนที่ ชุดแต่งตัว จิกซอว์ และแว่น 4D"
+          },
+          "why": {
+            "en": "The underground museum stays cool on a hot day, and the treasure hunt is made for 5 to 8 year olds.",
+            "th": "พิพิธภัณฑ์ใต้ดินเย็นสบายในวันร้อน และเกมล่าสมบัติทำมาสำหรับเด็ก 5–8 ขวบ"
+          },
+          "tip": {
+            "en": "Open Tuesday to Sunday 10:00–18:00; book a slot for the treasure hunt.",
+            "th": "เปิดวันอังคารถึงอาทิตย์ 10:00–18:00 จองรอบเกมล่าสมบัติล่วงหน้า"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Children free · ≈ €4 for the treasure hunt",
+            "th": "เด็กเข้าฟรี · ≈ €4 สำหรับเกมล่าสมบัติ"
+          },
+          "book": "req",
+          "q": "Palais du Coudenberg, Place des Palais 7, 1000 Brussels, Belgium",
+          "src": "https://www.brusselstimes.com/2218481/brussels-for-kids-what-to-do-with-your-family-this-weekend-11-to-12-july"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "House of European History",
+            "th": "เฮาส์ออฟยูโรเปียนฮิสทอรี"
+          },
+          "local": "Maison de l'histoire européenne",
+          "kind": "museum",
+          "area": {
+            "en": "Rue Belliard, Parc Léopold (EU quarter)",
+            "th": "Rue Belliard สวนเลโอปอลด์ ย่านสหภาพยุโรป"
+          },
+          "what": {
+            "en": "A museum of European history in Leopold Park, with family trails that tell the story in a fun way.",
+            "th": "พิพิธภัณฑ์ประวัติศาสตร์ยุโรปในสวนเลโอปอลด์ มีเส้นทางสำหรับครอบครัวที่เล่าเรื่องให้สนุก"
+          },
+          "why": {
+            "en": "Family trails for children of 6 and over lead them through the collection, and the building is air-conditioned.",
+            "th": "เส้นทางครอบครัวพาเด็ก 6 ขวบขึ้นไปเดินชมของสะสม และอาคารมีแอร์"
+          },
+          "tip": {
+            "en": "Open Mondays 13:00–18:00, Tuesdays 09:00–18:00 and weekends 10:00–18:00.",
+            "th": "เปิดวันจันทร์ 13:00–18:00 วันอังคาร 09:00–18:00 เสาร์–อาทิตย์ 10:00–18:00"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "House of European History, Rue Belliard 135, 1040 Brussels, Belgium",
+          "src": "https://www.brusselstimes.com/2218481/brussels-for-kids-what-to-do-with-your-family-this-weekend-11-to-12-july"
         }
     ]
     }

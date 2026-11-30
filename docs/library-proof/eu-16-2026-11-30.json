@@ -1,0 +1,259 @@
+{
+  "town": "eu (Europe round 16: places to eat in Cinque Terre, Hamburg, Cologne, Seville, the Lake District, the Alps, Brussels, Rothenburg, Neuschwanstein; things to do in Brussels, Strasbourg, the Cotswolds, Neuschwanstein, Bruges, Mont-Saint-Michel, Amalfi)",
+  "kind": "added",
+  "checked": "2026-11-30",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs (rows the checker could not read — blocked sites, pages without a machine-readable date — checked against the agent's saved copy) -> every place opened on Google Maps on 30 Nov 2026 by checker agents, kept only when open, the same name and in the town -> Thai and English by writer agents to docs/STYLE.md.",
+  "towns": {
+    "be-brussels": {
+      "eat": [
+        {
+          "name": "La maison des gaufres",
+          "src": "https://www.visit.brussels/fr/visiteurs/boire-et-manger/gaufres"
+        }
+      ],
+      "do": [
+        {
+          "name": "Wonderloo Playground",
+          "src": "https://www.wonderloo.be/en"
+        },
+        {
+          "name": "CityKids",
+          "src": "https://www.brusselstimes.com/2218481/brussels-for-kids-what-to-do-with-your-family-this-weekend-11-to-12-july"
+        },
+        {
+          "name": "Pause & Play",
+          "src": "https://www.brusselstimes.com/2218481/brussels-for-kids-what-to-do-with-your-family-this-weekend-11-to-12-july"
+        },
+        {
+          "name": "Coudenberg Palace",
+          "src": "https://www.brusselstimes.com/2218481/brussels-for-kids-what-to-do-with-your-family-this-weekend-11-to-12-july"
+        },
+        {
+          "name": "House of European History",
+          "src": "https://www.brusselstimes.com/2218481/brussels-for-kids-what-to-do-with-your-family-this-weekend-11-to-12-july"
+        }
+      ]
+    },
+    "de-cologne": {
+      "eat": [
+        {
+          "name": "Poller Fischerhaus",
+          "src": "https://koeln.mitvergnuegen.com/2026/essen-im-gruenen"
+        },
+        {
+          "name": "Raph's BBQ Diner",
+          "src": "https://koeln.mitvergnuegen.com/2026/essen-im-gruenen"
+        },
+        {
+          "name": "Restaurant Waldschenke mit Biergarten",
+          "src": "https://koeln.mitvergnuegen.com/2026/essen-im-gruenen"
+        }
+      ]
+    },
+    "de-hamburg": {
+      "eat": [
+        {
+          "name": "Fisch & Co.",
+          "src": "https://www.hamburg-tourism.de/shoppen-geniessen/restaurants-cafes/fisch-co/"
+        },
+        {
+          "name": "UNDERDOCKS",
+          "src": "https://www.hamburg-tourism.de/magazin/hamburgs-beste-fischbroetchen/"
+        },
+        {
+          "name": "Fischbeisl Volkmar Preis",
+          "src": "https://www.hamburg-tourism.de/magazin/hamburgs-beste-fischbroetchen/"
+        },
+        {
+          "name": "Café Luise, kleine Bäckerei",
+          "src": "https://hamburg-tourism.de/magazin/einfach-lecker-adressen-fuer-wirklich-gute-franzbroetchen"
+        },
+        {
+          "name": "Pritsch Bäckerei Konditorei",
+          "src": "https://hamburg-tourism.de/magazin/einfach-lecker-adressen-fuer-wirklich-gute-franzbroetchen"
+        },
+        {
+          "name": "Bäckerei Konditorei L. Daube",
+          "src": "https://hamburg-tourism.de/magazin/einfach-lecker-adressen-fuer-wirklich-gute-franzbroetchen"
+        }
+      ]
+    },
+    "de-rothenburg": {
+      "eat": [
+        {
+          "name": "Trattoria Pane e Vino",
+          "src": "https://paneevinorothenburg.de/"
+        }
+      ]
+    },
+    "es-seville": {
+      "eat": [
+        {
+          "name": "Restaurante Casa Ozama",
+          "src": "https://www.salir.com/restaurantes-con-menus-para-grupos-en-sevilla-art-4071.html"
+        },
+        {
+          "name": "Heladería Miquel",
+          "src": "https://www.planomato.com/es/sevilla/p/gelato-week-2026-sevilla"
+        },
+        {
+          "name": "Lanette Helados Frescos",
+          "src": "https://www.planomato.com/es/sevilla/p/gelato-week-2026-sevilla"
+        }
+      ]
+    },
+    "fr-alps": {
+      "eat": [
+        {
+          "name": "La Crémerie des Aiguilles",
+          "src": "https://en.chamonix.com/usual-information-services/food-and-drink/restaurants/la-cremerie-des-aiguilles"
+        },
+        {
+          "name": "Pebble",
+          "src": "https://lefooding.com/restaurants/pebble"
+        }
+      ]
+    },
+    "gb-lakes": {
+      "eat": [
+        {
+          "name": "Homeground Coffee + Kitchen",
+          "src": "https://www.thegoodfoodguide.co.uk/editorial/features/the-lake-district-where-to-eat-stay-and-visit"
+        },
+        {
+          "name": "The Village Shop and Tea Room",
+          "src": "https://www.thegoodfoodguide.co.uk/editorial/features/the-lake-district-where-to-eat-stay-and-visit"
+        },
+        {
+          "name": "Mathilde’s Café",
+          "src": "https://www.thegoodfoodguide.co.uk/editorial/features/the-lake-district-where-to-eat-stay-and-visit"
+        }
+      ]
+    },
+    "it-cinqueterre": {
+      "eat": [
+        {
+          "name": "Rio Bistro",
+          "src": "https://blog.italotreno.com/italia-da-mangiare/dove-mangiare-alle-5-terre-i-migliori-ristoranti/"
+        },
+        {
+          "name": "Il Buongustaio Cucina Casalinga",
+          "src": "https://blog.italotreno.com/italia-da-mangiare/dove-mangiare-alle-5-terre-i-migliori-ristoranti/"
+        },
+        {
+          "name": "Ristorante Al Carugio",
+          "src": "https://www.dovemangiarelaspezia.it/blog/dove-mangiare-alle-cinque-terre-i-migliori-ristoranti-borgo-per-borgo-nel-2026"
+        },
+        {
+          "name": "Ristorante L'Ancora della Tortuga",
+          "src": "https://www.dovemangiarelaspezia.it/blog/dove-mangiare-alle-cinque-terre-i-migliori-ristoranti-borgo-per-borgo-nel-2026"
+        }
+      ]
+    },
+    "p-neuschwanstein": {
+      "eat": [
+        {
+          "name": "Cafe Bistro Seaside",
+          "src": "https://www.fuessen.de/anderszeit-blog/detail/cafes-in-fuessen/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Gams Steig marble-run trail",
+          "src": "https://www.fuessen.de/en/family"
+        },
+        {
+          "name": "Genusshof Köpf farm playground",
+          "src": "https://www.fuessen.de/en/playing-and-climbing"
+        }
+      ]
+    },
+    "be-bruges": {
+      "do": [
+        {
+          "name": "Uilenspiegel Museum, Damme",
+          "src": "https://www.visitdamme.be/uilenspiegelmuseum"
+        }
+      ]
+    },
+    "fr-montstmichel": {
+      "do": [
+        {
+          "name": "Alligator Bay",
+          "src": "https://www.alligator-bay.com/"
+        }
+      ]
+    },
+    "fr-strasbourg": {
+      "do": [
+        {
+          "name": "Ferme Kieffer",
+          "src": "https://onivapp.com/blog/ferme-pedagogique-autour-de-strasbourg"
+        },
+        {
+          "name": "La Chèvrerie, Griesheim-près-Molsheim",
+          "src": "https://onivapp.com/blog/ferme-pedagogique-autour-de-strasbourg"
+        }
+      ]
+    },
+    "gb-cotswolds": {
+      "do": [
+        {
+          "name": "Fairytale Farm",
+          "src": "https://www.fairytalefarm.co.uk/"
+        },
+        {
+          "name": "Crocodiles of the World",
+          "src": "https://www.crocodilesoftheworld.co.uk/"
+        }
+      ]
+    },
+    "it-amalfi": {
+      "do": [
+        {
+          "name": "Museo Bottega della Tarsia Lignea",
+          "src": "https://www.museomuta.it/"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "refused by the rules or by the checks": [
+      "Herbrand's (beer garden, nothing about children)",
+      "Rhein-Sommergarten am Schwimmbad (beer garden)",
+      "Lauti's city puzzle (a puzzle trail (programme), not a place)",
+      "The Drunken Duck Inn (inn with rooms, nothing about children)",
+      "Gulli Parc de Meaux (indoor play chain (Gulli Parc))",
+      "All Things Wild (source cotswoldstourism.org (tourism.org network))",
+      "Cattle Country Adventure Park (source cotswoldstourism.org (tourism.org network))",
+      "Go Bananas (source cotswoldstourism.org (tourism.org network))",
+      "Rugrats and Halfpints (source cotswoldstourism.org (tourism.org network))",
+      "Belforte (upscale splurge)",
+      "Cappun Magru (upscale)",
+      "Nessun Dorma (aperitivo bar)",
+      "Trattoria Volare (quote not on page)",
+      "Alter Keller (quote not on page)",
+      "Unter den Linden (quote not on page)",
+      "Fischbrötchen König (already in library)",
+      "Small's & Talk's (Maps: permanently closed)",
+      "Goedekens Kombüse (Maps: permanently closed)",
+      "Restaurant Maucher’s (Maps: temporarily closed)",
+      "Parc Friedel (anigaido carries a temporary-closure notice, undated)",
+      "Le Repère (Maps: temporarily closed)",
+      "Restaurant Le Binôme – Healthy cooking (Maps: permanently closed)",
+      "Main Amalfi Beach (no single Maps place)",
+      "Musée Maritime (no Maps listing of its own)",
+      "The Yan Fun (Maps: The Yan @ Broadrayne, a bistro with rooms)",
+      "Röfleuten Sonnenlifte (Maps: temporarily closed (ski lift))",
+      "Helados Rayas (Maps: temporarily closed)",
+      "Heladería Verdú (Maps: temporarily closed)",
+      "Frío Fino (Maps: no place by that name; the address is closed)",
+      "natural toboggan run on the Breitenberg (Maps has only the run's end point; snow-dependent)",
+      "Ferme du Chaudron (Maps lists the farm and its shop, not a restaurant)",
+      "Gasthof Rödertor (a hotel-gasthof)",
+      "Riomaggiore-Montenero-Riomaggiore (already in the library)",
+      "Château de Champs-sur-Marne (already in the library)",
+      "Louis Braille Museum (already in the library)"
+    ]
+  }
+}
