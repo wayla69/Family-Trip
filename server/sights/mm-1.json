@@ -435,7 +435,6 @@
     },
     {
       "place": "mm-yangon",
-      "thin": true,
       "sights": [
         {
           "name": { "en": "Yangon Zoological Gardens", "th": "สวนสัตว์ย่างกุ้ง" },
@@ -848,6 +847,88 @@
           },
           "book": "none",
           "q": "Midstream Kyauktan Pagoda",
+          "src": "https://myanmar-travels.com/things-to-do-in-yangon/"
+        },
+        {
+          "local": "National Races Village",
+          "ok": "2026-11",
+          "name": {
+            "th": "หมู่บ้านชาติพันธุ์",
+            "en": "National Races Village"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "ทางตะวันออกเฉียงใต้ของใจกลาง ริมแม่น้ำพะโค",
+            "en": "South-east of the centre, on the Bago River"
+          },
+          "what": {
+            "th": "แหล่งวัฒนธรรมและชาติพันธุ์ริมแม่น้ำพะโค จัดแสดงเรื่องผู้คนกลุ่มต่าง ๆ ของเมียนมา",
+            "en": "A cultural and ethnographic site on the banks of the Bago River, showing Myanmar's peoples"
+          },
+          "why": {
+            "th": "บ้านของผู้คนหลายชาติพันธุ์ในที่เดียว",
+            "en": "Houses of Myanmar's many peoples in one place"
+          },
+          "tip": {
+            "th": "เปิด 08:00–17:00",
+            "en": "Open 08:00–17:00"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "≈ 5,000 จั๊ต",
+            "en": "≈ MMK 5,000"
+          },
+          "book": "none",
+          "q": "National Races Village, Yangon",
+          "src": "https://myanmar-travels.com/things-to-do-in-yangon/"
+        },
+        {
+          "local": "Space Museum Yangon",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์อวกาศย่างกุ้ง",
+            "en": "Space Museum Yangon"
+          },
+          "kind": "museumkid",
+          "area": {
+            "th": "ย่างกุ้ง",
+            "en": "Yangon"
+          },
+          "what": {
+            "th": "พิพิธภัณฑ์อวกาศ เที่ยวจบในราวหนึ่งชั่วโมง",
+            "en": "A space museum; the whole visit takes about an hour"
+          },
+          "why": {
+            "th": "จรวดกับดาวเคราะห์ในวันฝนตก",
+            "en": "Rockets and planets on a rainy day"
+          },
+          "tip": {
+            "th": "ใช้เวลาราวหนึ่งชั่วโมง",
+            "en": "About an hour"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "≈ 5,000 จั๊ต",
+            "en": "≈ MMK 5,000"
+          },
+          "book": "none",
+          "q": "Space Museum Yangon",
           "src": "https://myanmar-travels.com/things-to-do-in-yangon/"
         }
       ]

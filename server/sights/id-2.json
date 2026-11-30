@@ -3,7 +3,6 @@
   "towns": [
     {
       "place": "id-komodo",
-      "thin": true,
       "sights": [
         {
           "name": { "en": "Rinca Island, Komodo National Park", "th": "เกาะรินจา อุทยานแห่งชาติโคโมโด" },
@@ -416,6 +415,47 @@
           "book": "rec",
           "q": "Melo Village, Labuan Bajo",
           "src": "https://www.indonesia.travel/us-en/travel-ideas/culture/dekat-labuan-bajo-eksplorasi-kampung-budaya-compang-toe-melo-yuk"
+        },
+        {
+          "local": "Liang Bua",
+          "ok": "2026-11",
+          "name": {
+            "th": "ถ้ำเลียงบัว ใกล้รูเต็ง",
+            "en": "Liang Bua cave, near Ruteng"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "มังการัย ใกล้รูเต็ง ไปกลับจากลาบวนบาโจทั้งวัน",
+            "en": "Manggarai, near Ruteng — a long day from Labuan Bajo"
+          },
+          "what": {
+            "th": "ถ้ำในเนินหินปูน ยาวราว 50 ม. กว้าง 40 ม. สูง 25 ม.",
+            "en": "A cave in a limestone hill, about 50 m long, 40 m wide and 25 m high"
+          },
+          "why": {
+            "th": "เดินเข้าถ้ำใหญ่",
+            "en": "Walk into a huge cave"
+          },
+          "tip": {
+            "th": "ไกลจากลาบวนบาโจ วางแผนไปตอนเดินทางผ่านรูเต็ง",
+            "en": "Far from Labuan Bajo: plan it on the way to Ruteng"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Liang Bua Cave, Ruteng",
+          "src": "https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/east-nusa-tenggara/flores---liang-bua"
         }
       ]
     },
