@@ -4157,6 +4157,375 @@
           "book": "none",
           "q": "Sai Kung Country Park Visitor Centre, Pak Tam Chung, Sai Kung",
           "src": "https://www.afcd.gov.hk/english/country/cou_lea/cou_lea_ven/saikung.html"
+        },
+        {
+          "local": "啟德郵輪碼頭公園",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนบนอาคารท่าเรือสำราญไคตั๊ก",
+            "en": "Kai Tak Cruise Terminal Park"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ไคตั๊ก",
+            "en": "Kai Tak"
+          },
+          "what": {
+            "th": "สวน 23,000 ตร.ม. บนหลังคาอาคารท่าเรือสำราญ มีสนามหญ้ากลาง จุดชมวิว สวนน้ำ และลานน้ำพุ",
+            "en": "A 23,000 m² park on the roof of the cruise terminal, with a central lawn, a viewing platform, a water garden and a fountain plaza"
+          },
+          "why": {
+            "th": "สนามหญ้าบนดาดฟ้าขนาดใหญ่ มีจุดชมวิวและน้ำพุ",
+            "en": "A big rooftop lawn with a viewing platform and fountains"
+          },
+          "tip": {
+            "th": "อยู่ที่ 33 ถนนชิงฟง ไคตั๊ก",
+            "en": "At 33 Shing Fung Road, Kai Tak"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Kai Tak Cruise Terminal Park, 33 Shing Fung Road, Kai Tak",
+          "src": "https://www.lcsd.gov.hk/en/parks/ktctp/index.html"
+        },
+        {
+          "local": "園圃街雀鳥花園",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนนกถนนหยวนโป",
+            "en": "Yuen Po Street Bird Garden"
+          },
+          "kind": "market",
+          "area": {
+            "th": "พรินซ์เอ็ดเวิร์ด มงก๊ก",
+            "en": "Prince Edward, Mong Kok"
+          },
+          "what": {
+            "th": "สวนธีมแบบจีนขนาดเล็กราว 3,000 ตร.ม. สร้างเสร็จปี 1997",
+            "en": "A small Chinese-style theme garden of about 3,000 m², finished in 1997"
+          },
+          "why": {
+            "th": "แวะสั้น ๆ เงียบ ๆ ในสวนนก",
+            "en": "A short, quiet stop in a garden of birds"
+          },
+          "tip": {
+            "th": "ทางเข้าอยู่ที่ถนนบาวน์ดารีและถนนหยวนโป",
+            "en": "Entrances on Boundary Street and Yuen Po Street"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Yuen Po Street Bird Garden, Prince Edward, Kowloon",
+          "src": "https://www.lcsd.gov.hk/en/parks/ypsbg/index.html"
+        },
+        {
+          "local": "觀塘海濱花園",
+          "ok": "2026-11",
+          "name": {
+            "th": "ทางเดินริมน้ำกวนตง",
+            "en": "Kwun Tong Promenade"
+          },
+          "kind": "park",
+          "area": {
+            "th": "กวนตง",
+            "en": "Kwun Tong"
+          },
+          "what": {
+            "th": "ทางเดินไม้ริมน้ำยาว 1 กม. บนพื้นที่ท่าขนสินค้าเก่า มองข้ามไปเห็นท่าเรือสำราญไคตั๊กและรันเวย์พาร์ก",
+            "en": "A 1 km waterfront boardwalk on the old cargo area, looking across at the Kai Tak Cruise Terminal and Runway Park"
+          },
+          "why": {
+            "th": "ทางเดินราบโล่งริมน้ำ เห็นรันเวย์เก่า",
+            "en": "A flat, open walk by the water with the old runway in view"
+          },
+          "tip": {
+            "th": "สวยมากตอนพระอาทิตย์ตก",
+            "en": "Lovely at sunset"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Kwun Tong Promenade, Kwun Tong, Kowloon",
+          "src": "https://www.lcsd.gov.hk/en/parks/ktp/index.html"
+        },
+        {
+          "local": "中西區海濱長廊（中環段）",
+          "ok": "2026-11",
+          "name": {
+            "th": "ทางเดินริมน้ำเซ็นทรัลแอนด์เวสเทิร์น",
+            "en": "Central and Western District Promenade (Central)"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ถนนหลุงวอ เซ็นทรัล",
+            "en": "Lung Wo Road, Central"
+          },
+          "what": {
+            "th": "ทางเดินริมอ่าวเชื่อมสวนทามาร์กับท่าเรือเซ็นทรัล มีลานกว้าง สวนสัตว์เลี้ยง และม้านั่ง",
+            "en": "A harbourfront promenade linking Tamar Park and the Central Piers, with a plaza, a pet garden and benches"
+          },
+          "why": {
+            "th": "เข็นรถเข็นเดินง่าย ๆ จากสวนทามาร์ไปท่าเรือ",
+            "en": "An easy pram walk from Tamar Park to the ferries"
+          },
+          "tip": {
+            "th": "เชื่อมสวนทามาร์กับท่าเรือเซ็นทรัล",
+            "en": "Links Tamar Park and the Central Piers"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Central and Western District Promenade Central Section, Lung Wo Road, Central",
+          "src": "https://www.lcsd.gov.hk/en/parks/cwdpc/index.html"
+        },
+        {
+          "local": "龍津石橋公園",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนสะพานหินหลุงซุน",
+            "en": "Lung Tsun Stone Bridge Park"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "ไคตั๊ก",
+            "en": "Kai Tak"
+          },
+          "what": {
+            "th": "สวนใหม่รอบซากสะพานหินหลุงซุนเก่าที่อนุรักษ์ไว้ มีนิทรรศการประวัติและของที่ขุดพบในที่นี่",
+            "en": "A new park around the preserved remains of the old Lung Tsun Stone Bridge, with exhibits of the history and finds dug up on the site"
+          },
+          "why": {
+            "th": "สะพานเก่าที่ขุดขึ้นมาจากดิน มีบ่อน้ำรอบ ๆ",
+            "en": "An old bridge dug out of the ground, with water features around it"
+          },
+          "tip": {
+            "th": "ชั้นล่างเปิดเดือนตุลาคม 2026 ส่วนของสะพานและนิทรรศการยังทยอยเปิดอยู่",
+            "en": "The ground floor opened in October 2026; more of the bridge and the exhibits are still to come"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Lung Tsun Stone Bridge Park, Kai Tak, Kowloon",
+          "src": "https://www.lcsd.gov.hk/en/parks/ltsbp/index.html"
+        },
+        {
+          "local": "香港單車館公園",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนเวโลโดรมฮ่องกง",
+            "en": "Hong Kong Velodrome Park"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ถนนโปหง จวงกวนโอ",
+            "en": "Po Hong Road, Tseung Kwan O"
+          },
+          "what": {
+            "th": "สวน 5.3 เฮกตาร์ มีสนามหญ้ากว้างและทะเลสาบ ลานสเกต กำแพงปีนผา สนามเด็กเล่น และสระเรือจำลอง",
+            "en": "A 5.3-hectare park with a big lawn and lakes, a skatepark, a climbing wall, children’s play areas and a model boat pool"
+          },
+          "why": {
+            "th": "มีทั้งสนามหญ้า ทะเลสาบ และที่เล่นในที่เดียว",
+            "en": "Lawns, lakes and play areas all in one place"
+          },
+          "tip": {
+            "th": "อยู่ที่ 105–107 ถนนโปหง",
+            "en": "At 105–107 Po Hong Road"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Hong Kong Velodrome Park, Tseung Kwan O",
+          "src": "https://www.lcsd.gov.hk/en/parks/vdp/intro.html"
+        },
+        {
+          "local": "沙田公園",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนชาทิน",
+            "en": "Sha Tin Park"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ใจกลางเมืองชาทิน",
+            "en": "Sha Tin town centre"
+          },
+          "what": {
+            "th": "สวน 8 เฮกตาร์ริมแม่น้ำชิงมุน มีสวนธีมพืชราว 110,000 ต้น",
+            "en": "An 8-hectare park along the Shing Mun River with theme gardens of some 110,000 plants"
+          },
+          "why": {
+            "th": "สวนธีมริมแม่น้ำให้เดินเล่น",
+            "en": "Riverside theme gardens to stroll"
+          },
+          "tip": {
+            "th": "อยู่ใจกลางเมือง ริมแม่น้ำชิงมุน",
+            "en": "In the town centre, by the Shing Mun River"
+          },
+          "ages": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Sha Tin Park, Sha Tin, New Territories",
+          "src": "https://www.lcsd.gov.hk/en/parks/stp/intro.html"
+        },
+        {
+          "local": "元朗公園",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนหยวนหลง",
+            "en": "Yuen Long Park"
+          },
+          "kind": "park",
+          "area": {
+            "th": "หยวนหลง",
+            "en": "Yuen Long"
+          },
+          "what": {
+            "th": "สวน 7.5 เฮกตาร์บนเนินป่า มีต้นไม้กว่า 1,000 ต้น และเจดีย์บนยอดเนิน",
+            "en": "A 7.5-hectare park on a wooded hill with over 1,000 trees and a pagoda at the top"
+          },
+          "why": {
+            "th": "เดินขึ้นไปเจดีย์ท่ามกลางต้นไม้",
+            "en": "A walk up to a pagoda among the trees"
+          },
+          "tip": {
+            "th": "ใกล้สนามกีฬาหยวนหลง",
+            "en": "Near Yuen Long Stadium"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Yuen Long Park, Yuen Long, New Territories",
+          "src": "https://www.lcsd.gov.hk/en/parks/ylp/intro.html"
+        },
+        {
+          "local": "天水圍公園",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนทินซุยไหว",
+            "en": "Tin Shui Wai Park"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ทินซุยไหว",
+            "en": "Tin Shui Wai"
+          },
+          "what": {
+            "th": "สวน 15 เฮกตาร์ใจกลางเมืองใหม่ทินซุยไหว",
+            "en": "A 15-hectare park at the heart of Tin Shui Wai new town"
+          },
+          "why": {
+            "th": "มีพื้นที่โล่งเยอะกลางเมือง",
+            "en": "Plenty of open space in the middle of town"
+          },
+          "tip": {
+            "th": "เปิดเต็มรูปแบบตั้งแต่ปี 1997",
+            "en": "Fully open since 1997"
+          },
+          "ages": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Tin Shui Wai Park, Tin Shui Wai, New Territories",
+          "src": "https://www.lcsd.gov.hk/en/parks/tswp/intro.html"
         }
     ]
     }
