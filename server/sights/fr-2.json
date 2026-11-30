@@ -1769,6 +1769,369 @@
           "q": "Pool Vaise, 50 Av. Sidoine Apollinaire, 69009 Lyon, France",
           "ok": "2026-11",
           "src": "https://www.lyon.fr/lieu/piscines-ete/piscine-de-vaise"
+        },
+        {
+          "name": {
+            "en": "Jardin de la Visitation",
+            "th": "สวนดูลาวิซีตาซียง"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Fourvière, Lyon 5",
+            "th": "ฟูร์วีแยร์ ลียงเขต 5"
+          },
+          "what": {
+            "en": "A shaded garden in Fourvière with a play area of slides, roundabouts, climbing frames and a boat.",
+            "th": "สวนร่มรื่นในฟูร์วีแยร์ มีลานเล่นที่มีสไลเดอร์ ม้าหมุน โครงปีนป่าย และเรือ"
+          },
+          "why": {
+            "en": "A boat to play pirates on, and it is less busy than the places near the funicular.",
+            "th": "มีเรือให้เล่นเป็นโจรสลัด และคนน้อยกว่าจุดใกล้รถกระเช้า"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราวชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Jardin de la Visitation, Fourvière, 69005 Lyon, France",
+          "ok": "2026-11",
+          "src": "https://en.visiterlyon.com/discover/lyon-the-way-you-like-it/as-a-family/lyon-parks-squares-and-play-areas-for-happy-children"
+        },
+        {
+          "name": {
+            "en": "Jardin des tout-petits Adolphe Lafont",
+            "th": "สวนเด็กเล็กอาดอล์ฟ ลาฟงต์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Villeurbanne",
+            "th": "วีเลอบาน"
+          },
+          "what": {
+            "en": "A 2,900 m² wooded garden for under-6s with slides, a roundabout, a wooden house, sand pits and a small maze.",
+            "th": "สวนร่มไม้ 2,900 ตร.ม. สำหรับเด็กต่ำกว่า 6 ขวบ มีสไลเดอร์ ม้าหมุน บ้านไม้ หลุมทราย และเขาวงกตเล็ก"
+          },
+          "why": {
+            "en": "Made for under-6s, with a covered playground and a colourful maze.",
+            "th": "ออกแบบมาสำหรับเด็กต่ำกว่า 6 ขวบ มีลานเล่นมีหลังคาและเขาวงกตหลากสี"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราวชั่วโมงครึ่ง"
+          },
+          "ages": [
+            2,
+            2,
+            1,
+            0
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Jardin des tout-petits Adolphe Lafont, Villeurbanne, France",
+          "ok": "2026-11",
+          "src": "https://en.visiterlyon.com/discover/lyon-the-way-you-like-it/as-a-family/lyon-parks-squares-and-play-areas-for-happy-children"
+        },
+        {
+          "name": {
+            "en": "LOU Piscine – UCPA Aqua Stadium",
+            "th": "สระน้ำหน้าร้อนลู"
+          },
+          "local": "LOU Piscine – UCPA Aqua Stadium de Lyon",
+          "kind": "play",
+          "area": {
+            "en": "347 Avenue Jean Jaurès, Lyon 7",
+            "th": "347 Avenue Jean Jaurès ลียงเขต 7"
+          },
+          "what": {
+            "en": "A municipal summer swimming pool with a 50 x 18 m outdoor pool, a paddling pool and a water-drop area for children.",
+            "th": "สระว่ายน้ำเทศบาลหน้าร้อน มีสระกลางแจ้ง 50 x 18 ม. สระน้ำตื้น และโซนน้ำหยดสำหรับเด็ก"
+          },
+          "why": {
+            "en": "A paddling pool and a water-drop area for little ones; free entry for children under 6.",
+            "th": "มีสระน้ำตื้นและโซนน้ำหยดสำหรับเด็กเล็ก เด็กต่ำกว่า 6 ขวบเข้าฟรี"
+          },
+          "tip": {
+            "en": "Summer pool only.",
+            "th": "เปิดเฉพาะหน้าร้อน"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Children under 6 free",
+            "th": "เด็กต่ำกว่า 6 ขวบเข้าฟรี"
+          },
+          "book": "none",
+          "q": "LOU Piscine, 347 Avenue Jean Jaurès, 69007 Lyon, France",
+          "ok": "2026-11",
+          "src": "https://en.visiterlyon.com/out-and-about/culture-and-leisure/activities-and-relaxation/swimming-and-pools/lou-swimming-pool"
+        },
+        {
+          "name": {
+            "en": "Centre Nautique Tony Bertrand",
+            "th": "ศูนย์ว่ายน้ำโทนี แบร์ตร็อง"
+          },
+          "kind": "play",
+          "area": {
+            "en": "8 Quai Claude Bernard, Lyon 7",
+            "th": "8 Quai Claude Bernard ลียงเขต 7"
+          },
+          "what": {
+            "en": "A leisure pool with a paddling pool and a splash pad, open in the summer season.",
+            "th": "สระพักผ่อนที่มีสระน้ำตื้นและลานน้ำพุ เปิดในหน้าร้อน"
+          },
+          "why": {
+            "en": "A paddling pool and a splash pad for small children; under-4s enter free on proof.",
+            "th": "มีสระน้ำตื้นและลานน้ำพุสำหรับเด็กเล็ก เด็กต่ำกว่า 4 ขวบเข้าฟรีเมื่อแสดงหลักฐาน"
+          },
+          "tip": {
+            "en": "The leisure pool opens in summer only.",
+            "th": "สระพักผ่อนเปิดเฉพาะหน้าร้อน"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Centre Nautique Tony Bertrand, 8 Quai Claude Bernard, 69007 Lyon, France",
+          "ok": "2026-11",
+          "src": "https://www.lyon.fr/lieu/piscines-ete/centre-nautique-tony-bertrand-ex-piscine-du-rhone"
+        },
+        {
+          "name": {
+            "en": "Eau de Soie baby swimming",
+            "th": "ว่ายน้ำเด็กทารก โอเดอซัว"
+          },
+          "local": "Eau de Soie",
+          "kind": "play",
+          "area": {
+            "en": "6 Passage du Béal, Lyon 9",
+            "th": "6 Passage du Béal ลียงเขต 9"
+          },
+          "what": {
+            "en": "Baby swimming sessions in water heated to 34°C, from 4 months old.",
+            "th": "คลาสว่ายน้ำสำหรับทารกในน้ำอุ่น 34°C ตั้งแต่อายุ 4 เดือน"
+          },
+          "why": {
+            "en": "40-minute introductory sessions for babies from four months.",
+            "th": "คลาสทดลอง 40 นาทีสำหรับทารกตั้งแต่ 4 เดือน"
+          },
+          "tip": {
+            "en": "Allow about 40 minutes",
+            "th": "เผื่อเวลาราว 40 นาที"
+          },
+          "ages": [
+            2,
+            1,
+            0,
+            0
+          ],
+          "hrs": 0.7,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Eau de Soie, 6 Passage du Béal, 69009 Lyon, France",
+          "ok": "2026-11",
+          "src": "https://en.visiterlyon.com/discover/lyon-the-way-you-like-it/as-a-family/enjoying-lyon-with-a-baby-our-favourite-spots"
+        },
+        {
+          "name": {
+            "en": "Île Barbe",
+            "th": "เกาะบาร์บ"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Île Barbe, Lyon 9",
+            "th": "อีลบาร์บ ลียงเขต 9"
+          },
+          "what": {
+            "en": "A small island on the Saône with pétanque and a play area for children.",
+            "th": "เกาะเล็กบนแม่น้ำโซน มีสนามเปตองและลานเล่นสำหรับเด็ก"
+          },
+          "why": {
+            "en": "A place for pirate and knight stories, then a play area to run around in.",
+            "th": "เหมาะกับเรื่องเล่าโจรสลัดและอัศวิน แล้วไปวิ่งเล่นที่ลานเล่น"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราวชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Île Barbe, 69009 Lyon, France",
+          "ok": "2026-11",
+          "src": "https://en.visiterlyon.com/discover/lyon-the-way-you-like-it/as-a-family/lyon-parks-squares-and-play-areas-for-happy-children"
+        },
+        {
+          "name": {
+            "en": "Aire de jeux de la Passerelle du Collège",
+            "th": "ลานเล่นปัสเซแรลดูโกแลฌ"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Quai du Général Sarrail, Lyon 6",
+            "th": "Quai du Général Sarrail ลียงเขต 6"
+          },
+          "what": {
+            "en": "A play area on the banks of the Rhône with games for river pirates and water games for little ones.",
+            "th": "ลานเล่นริมแม่น้ำโรน มีเกมโจรสลัดริมน้ำและเกมน้ำสำหรับเด็กเล็ก"
+          },
+          "why": {
+            "en": "Water games for the little ones and pirate games by the river.",
+            "th": "เด็กเล็กเล่นเกมน้ำ และเล่นเกมโจรสลัดริมแม่น้ำ"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราวชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Aire de jeux de la Passerelle du Collège, 11 Quai du Général Sarrail, 69006 Lyon, France",
+          "ok": "2026-11",
+          "src": "https://en.visiterlyon.com/discover/lyon-the-way-you-like-it/as-a-family/lyon-parks-squares-and-play-areas-for-happy-children"
+        },
+        {
+          "name": {
+            "en": "Le Petit Musée de Guignol",
+            "th": "พิพิธภัณฑ์เล็กกีญอล"
+          },
+          "kind": "museumkid",
+          "area": {
+            "en": "6 Rue Saint-Jean, Vieux Lyon",
+            "th": "6 Rue Saint-Jean วีเยอลียง"
+          },
+          "what": {
+            "en": "A small puppet museum about Guignol; book a puppet show, then see the behind the scenes.",
+            "th": "พิพิธภัณฑ์หุ่นกระบอกเล็กๆ เกี่ยวกับกีญอล จองดูการแสดงหุ่นก่อน แล้วไปดูเบื้องหลัง"
+          },
+          "why": {
+            "en": "Children get to know the characters Guignol, Gnafron and Madelon; for 3 to 6 year olds.",
+            "th": "เด็กๆ ได้รู้จักตัวละครกีญอล กนาฟรง และมาเดอลง สำหรับเด็ก 3-6 ขวบ"
+          },
+          "tip": {
+            "en": "Book a puppet show first.",
+            "th": "จองรอบการแสดงหุ่นก่อน"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Le Petit Musée de Guignol, 6 Rue Saint-Jean, 69005 Lyon, France",
+          "ok": "2026-11",
+          "src": "https://en.lyon-france.com/discover-lyon/as-a-family/10-must-do-activities-with-kids-in-lyon"
+        },
+        {
+          "name": {
+            "en": "City Adventure Lyon Sainte-Foy",
+            "th": "ซิตี้แอดเวนเจอร์ ลียง แซ็งต์-ฟัว"
+          },
+          "local": "City Adventure – Lyon Sainte Foy",
+          "kind": "play",
+          "area": {
+            "en": "Chemin de la Croix Berthet, Sainte-Foy-lès-Lyon",
+            "th": "Chemin de la Croix Berthet แซ็งต์-ฟัว-เล-ลียง"
+          },
+          "what": {
+            "en": "A tree-climbing adventure in the forest of Sainte-Foy-lès-Lyon.",
+            "th": "ผจญภัยปีนต้นไม้ในป่าของแซ็งต์-ฟัว-เล-ลียง"
+          },
+          "why": {
+            "en": "From age 3, ground-based balance courses; older children take on the tree courses.",
+            "th": "ตั้งแต่ 3 ขวบมีเส้นทางทรงตัวบนพื้น เด็กโตลองเส้นทางบนต้นไม้"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "City Adventure Lyon Sainte-Foy, Chemin de la Croix Berthet, 69110 Sainte-Foy-lès-Lyon, France",
+          "ok": "2026-11",
+          "src": "https://en.lyon-france.com/discover-lyon/as-a-family/10-must-do-activities-with-kids-in-lyon"
         }
       ]
     },
@@ -3594,6 +3957,210 @@
           "q": "Antibes Land Park, 301 Rte de Biot, 06600 Antibes, France",
           "ok": "2026-11",
           "src": "https://www.antibesjuanlespins.com/en/discover/visit-antibes-in/visit-antibes-juan-les-pins-with-family"
+        },
+        {
+          "name": {
+            "en": "Ferry to Sainte-Marguerite island",
+            "th": "เรือไปเกาะแซ็งต์-มาร์เกอริต"
+          },
+          "local": "HORIZON, transports maritimes",
+          "kind": "nature",
+          "area": {
+            "en": "2 Quai Max Laubeuf, Cannes",
+            "th": "2 Quai Max Laubeuf คานส์"
+          },
+          "what": {
+            "en": "A boat trip from Cannes to Sainte-Marguerite, the largest of the Lérins islands, with a fort, a sea museum and a forest reserve.",
+            "th": "นั่งเรือจากคานส์ไปเกาะแซ็งต์-มาร์เกอริต เกาะใหญ่สุดของหมู่เกาะเลแรงส์ มีป้อม พิพิธภัณฑ์ทะเล และป่าอนุรักษ์"
+          },
+          "why": {
+            "en": "A short boat ride, then forest, a small lake, coves and beaches to explore.",
+            "th": "นั่งเรือสั้นๆ แล้วเดินสำรวจป่า ทะเลสาบเล็ก อ่าว และชายหาด"
+          },
+          "tip": {
+            "en": "Check exact ferry departure and return times before you go.",
+            "th": "เช็กเวลาเรือออกและเรือกลับให้แน่ชัดก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 4,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "≈ €19 adult · ≈ €13.50 child",
+            "th": "≈ €19 ผู้ใหญ่ · ≈ €13.50 เด็ก"
+          },
+          "book": "rec",
+          "q": "HORIZON ferry, 2 Quai Max Laubeuf, 06400 Cannes, France",
+          "ok": "2026-11",
+          "src": "https://en.cannes-france.com/offers/horizon-ferry-to-sainte-marguerite-island-from-cannes-cannes-en-3605903/"
+        },
+        {
+          "name": {
+            "en": "Parc Municipal Carol de Roumanie",
+            "th": "สวนเทศบาลคารอล เดอ รูมานี"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Avenue de Fabron, Nice",
+            "th": "Avenue de Fabron นีซ"
+          },
+          "what": {
+            "en": "A 1.8-hectare green park with playground equipment, a fitness trail and a water spray area in summer.",
+            "th": "สวน 1.8 เฮกตาร์ มีเครื่องเล่นสนาม เส้นทางออกกำลังกาย และลานน้ำพุในหน้าร้อน"
+          },
+          "why": {
+            "en": "Playground equipment and a water spray area (July to August) for small children.",
+            "th": "มีเครื่องเล่นและลานน้ำพุ (กรกฎาคม-สิงหาคม) สำหรับเด็กเล็ก"
+          },
+          "tip": {
+            "en": "Open daily all year round.",
+            "th": "เปิดทุกวันตลอดปี"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parc Carol de Roumanie, 23 Avenue de Fabron, 06200 Nice, France",
+          "ok": "2026-11",
+          "src": "https://www.explorenicecotedazur.com/app/uploads/2026/03/guide-famille-nice-gb-web-comp2.pdf"
+        },
+        {
+          "name": {
+            "en": "Sentier du Vinaigrier",
+            "th": "เส้นทางเดินวีแนเกรีเย"
+          },
+          "local": "Parc du Vinaigrier",
+          "kind": "nature",
+          "area": {
+            "en": "Parc du Vinaigrier, Nice",
+            "th": "ปาร์กดูวีแนเกรีเย นีซ"
+          },
+          "what": {
+            "en": "A flat 2-kilometre green path through the Vinaigrier nature park with views over the Baie des Anges.",
+            "th": "ทางเดินเขียวราบ 2 กม. ผ่านสวนธรรมชาติวีแนเกรีเย เห็นวิวอ่าวเทวดา (Baie des Anges)"
+          },
+          "why": {
+            "en": "Flat and easy for strollers, with a scavenger-hunt booklet to explore the park as a family.",
+            "th": "ราบและเหมาะกับรถเข็น มีสมุดล่าขุมทรัพย์ให้สำรวจสวนด้วยกันทั้งครอบครัว"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parc du Vinaigrier, Nice, France",
+          "ok": "2026-11",
+          "src": "https://www.explorenicecotedazur.com/app/uploads/2026/03/guide-famille-nice-gb-web-comp2.pdf"
+        },
+        {
+          "name": {
+            "en": "Piscine Jean Bouin",
+            "th": "สระว่ายน้ำฌอง บูแอง"
+          },
+          "local": "Complexe sportif Jean Bouin",
+          "kind": "play",
+          "area": {
+            "en": "Jean Bouin sports complex, Nice",
+            "th": "ศูนย์กีฬาฌอง บูแอง นีซ"
+          },
+          "what": {
+            "en": "An indoor swimming pool with a water garden for young children and supervised sessions.",
+            "th": "สระในร่มที่มีสวนน้ำสำหรับเด็กเล็กและรอบที่มีผู้ดูแล"
+          },
+          "why": {
+            "en": "A water garden for children aged 2 to 5 with an adult, with educational play equipment.",
+            "th": "สวนน้ำสำหรับเด็ก 2-5 ขวบที่มาพร้อมผู้ใหญ่ มีอุปกรณ์เล่นเสริมการเรียนรู้"
+          },
+          "tip": {
+            "en": "Open daily all year round; see the schedules on Nice.fr.",
+            "th": "เปิดทุกวันตลอดปี ดูตารางเวลาที่ Nice.fr"
+          },
+          "ages": [
+            0,
+            2,
+            1,
+            0
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Piscine Jean Bouin, Complexe sportif Jean Bouin, Nice, France",
+          "ok": "2026-11",
+          "src": "https://www.explorenicecotedazur.com/app/uploads/2026/03/guide-famille-nice-gb-web-comp2.pdf"
+        },
+        {
+          "name": {
+            "en": "Parsec-Astrorama",
+            "th": "พาร์เซค-แอสโทรรามา"
+          },
+          "local": "Astrorama",
+          "kind": "museum",
+          "area": {
+            "en": "Èze, by La Trinité",
+            "th": "เอซ ใกล้ลา-ทรินิเต"
+          },
+          "what": {
+            "en": "A stargazing venue with observation evenings, water rocket launches and planetarium shows.",
+            "th": "สถานที่ดูดาวที่มีค่ำคืนส่องดาว ยิงจรวดน้ำ และโรงฉายดาว"
+          },
+          "why": {
+            "en": "Planetarium shows for the whole family, and telescopes and binoculars on observation evenings.",
+            "th": "มีโรงฉายดาวสำหรับทั้งครอบครัว และกล้องโทรทรรศน์กับกล้องส่องทางไกลในค่ำคืนส่องดาว"
+          },
+          "tip": {
+            "en": "Three-day workshops for children aged 8 to 14 in school breaks; reservation required.",
+            "th": "เวิร์กช็อป 3 วันสำหรับเด็ก 8-14 ปีช่วงปิดเทอม ต้องจองล่วงหน้า"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Parsec-Astrorama, Èze, France",
+          "ok": "2026-11",
+          "src": "https://www.explorenicecotedazur.com/app/uploads/2026/03/guide-famille-nice-gb-web-comp2.pdf"
         }
       ]
     },
@@ -4516,6 +5083,167 @@
           "q": "Musée Lapidaire, 27 Rue de la République, Avignon, France",
           "ok": "2026-11",
           "src": "https://www.provenceguide.com/fetes-et-manifestations/avignon/visite-atelier-en-famille-au-musee-lapidaire-objets-d-hier-a-aujourd-hui/provence-8053384-1.html"
+        },
+        {
+          "name": {
+            "en": "Le Totem, theatre for children and young people",
+            "th": "เลอ โทเทม โรงละครเด็กและเยาวชน"
+          },
+          "local": "Le Totem, un théâtre pour l’enfance et la jeunesse",
+          "kind": "show",
+          "area": {
+            "en": "20 Avenue Monclar, Avignon",
+            "th": "20 Avenue Monclar อาวีญง"
+          },
+          "what": {
+            "en": "A theatre for young audiences with a regular programme of shows for children and families.",
+            "th": "โรงละครสำหรับผู้ชมรุ่นเยาว์ มีรายการการแสดงสำหรับเด็กและครอบครัวเป็นประจำ"
+          },
+          "why": {
+            "en": "Shows for young audiences and families all year round.",
+            "th": "การแสดงสำหรับเด็กและครอบครัวตลอดทั้งปี"
+          },
+          "tip": {
+            "en": "Book ahead and check the show dates before you go.",
+            "th": "จองล่วงหน้าและเช็กวันแสดงก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "From ≈ €10 adult",
+            "th": "เริ่มต้น ≈ €10 ผู้ใหญ่"
+          },
+          "book": "rec",
+          "q": "Le Totem, 20 Avenue Monclar, 84000 Avignon, France",
+          "ok": "2026-11",
+          "src": "https://avignon-tourisme.com/en/offres/le-totem-scene-conventionnee-dinteret-national-art-enfance-jeunesse-avignon-en-4143134/"
+        },
+        {
+          "name": {
+            "en": "Musée Requien",
+            "th": "พิพิธภัณฑ์เรกีเอ็ง"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "67 Rue Joseph Vernet, Avignon",
+            "th": "67 Rue Joseph Vernet อาวีญง"
+          },
+          "what": {
+            "en": "The Avignon natural history museum, with a permanent exhibition on the geological history of the Vaucluse and temporary exhibitions.",
+            "th": "พิพิธภัณฑ์ประวัติศาสตร์ธรรมชาติอาวีญง มีนิทรรศการถาวรเรื่องประวัติทางธรณีวิทยาของโวกลูซ และนิทรรศการหมุนเวียน"
+          },
+          "why": {
+            "en": "Specimens from several billion years old to the present day are on display.",
+            "th": "จัดแสดงตัวอย่างตั้งแต่อายุหลายพันล้านปีมาจนถึงปัจจุบัน"
+          },
+          "tip": {
+            "en": "Per the page, open Tuesday–Saturday 10:00–18:00 in November 2026; closed 1 December–1 January.",
+            "th": "ตามหน้าเว็บ เปิดอังคาร-เสาร์ 10:00–18:00 ในพฤศจิกายน 2026 ปิด 1 ธันวาคม-1 มกราคม"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Musée Requien, 67 Rue Joseph Vernet, 84000 Avignon, France",
+          "ok": "2026-11",
+          "src": "https://avignon-tourisme.com/en/offres/requien-museum-natural-history-museum-avignon-en-4143616/"
+        },
+        {
+          "name": {
+            "en": "Parc Génicoud",
+            "th": "สวนเจนิกู"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Avenue Eisenhower, Avignon",
+            "th": "Avenue Eisenhower อาวีญง"
+          },
+          "what": {
+            "en": "A large Avignon park with a play area and new leisure and recreation facilities.",
+            "th": "สวนใหญ่ในอาวีญง มีลานเล่นและสิ่งอำนวยความสะดวกพักผ่อนใหม่"
+          },
+          "why": {
+            "en": "A universal playground, adapted for children with disabilities, was created as part of the Participatory Budget.",
+            "th": "มีสนามเด็กเล่นสำหรับทุกคน ปรับให้เด็กพิการเล่นได้ สร้างขึ้นจากงบประมาณแบบมีส่วนร่วม"
+          },
+          "tip": {
+            "en": "Hours change with the season: check the page before you go.",
+            "th": "เวลาเปิดเปลี่ยนตามฤดูกาล เช็กหน้าเว็บก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parc Génicoud, Avenue Eisenhower, 84000 Avignon, France",
+          "ok": "2026-11",
+          "src": "https://avignon-tourisme.com/en/offres/genicoud-park-avignon-en-5024664/"
+        },
+        {
+          "name": {
+            "en": "Parc Jourdan",
+            "th": "สวนจูร์ดอง"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Avenue Jules Ferry, Aix-en-Provence",
+            "th": "Avenue Jules Ferry แอ็กซ์-อ็อง-โพรวองซ์"
+          },
+          "what": {
+            "en": "One of Aix’s largest and most emblematic public gardens, close to the city centre.",
+            "th": "หนึ่งในสวนสาธารณะที่ใหญ่และเป็นสัญลักษณ์ที่สุดของแอ็กซ์ ใกล้ใจกลางเมือง"
+          },
+          "why": {
+            "en": "A children’s play area in a French-style garden, open every day of the year.",
+            "th": "มีลานเล่นสำหรับเด็กในสวนแบบฝรั่งเศส เปิดทุกวันตลอดปี"
+          },
+          "tip": {
+            "en": "Hours vary by month (for example 09:00–17:00 in January, 09:00–20:30 in June).",
+            "th": "เวลาเปิดต่างกันตามเดือน (เช่น 09:00–17:00 เดือนมกราคม 09:00–20:30 เดือนมิถุนายน)"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Parc Jourdan, Avenue Jules Ferry, 13100 Aix-en-Provence, France",
+          "ok": "2026-11",
+          "src": "https://www.aixenprovencetourism.com/en/fiche/parc-jourdan-5539421"
         }
       ]
     },

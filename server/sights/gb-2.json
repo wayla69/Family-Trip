@@ -943,6 +943,46 @@
           },
           "q": "Avon Valley Railway, Bitton Station, Bath Rd",
           "ok": "2026-11"
+        },
+        {
+          "name": {
+            "en": "Chedworth Roman Villa (National Trust)",
+            "th": "วิลลาโรมันเชดเวิร์ธ (เนชั่นแนล ทรัสต์)"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Chedworth, near Cheltenham",
+            "th": "เชดเวิร์ธ ใกล้เชลต์นัม"
+          },
+          "what": {
+            "en": "Roman mosaics, hypocausts and bath houses, with dressing-up, games, crafts and storytelling.",
+            "th": "โมเสกโรมัน ระบบทำความร้อนใต้พื้น และห้องอาบน้ำ มีแต่งตัว เกม งานฝีมือ และเล่านิทาน"
+          },
+          "why": {
+            "en": "Dressing up, games and puzzles, plus giant building blocks, skipping ropes, hoops and hopscotch.",
+            "th": "มีแต่งตัว เกมและปริศนา กับตัวต่อยักษ์ เชือกกระโดด ห่วง และกระโดดขาเดียว"
+          },
+          "tip": {
+            "en": "Buggies are welcome but some surfaces are uneven; younger children may like the audio guide with Pom the Roman snail.",
+            "th": "รถเข็นเด็กเข้าได้แต่พื้นบางจุดไม่เรียบ เด็กเล็กอาจชอบไกด์เสียงที่มีปอมหอยทากโรมัน"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Chedworth Roman Villa, Chedworth, Cheltenham GL54, UK",
+          "ok": "2026-11",
+          "src": "https://www.nationaltrust.org.uk/visit/gloucestershire-cotswolds/chedworth-roman-villa/family-friendly-things-to-do-at-chedworth-roman-villa"
         }
       ]
     },
@@ -2952,6 +2992,166 @@
           },
           "q": "Threlkeld Quarry & Mining Museum, Keswick",
           "ok": "2026-11"
+        },
+        {
+          "name": {
+            "en": "Hope Park",
+            "th": "ฮอปพาร์ก"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Lake Road, Keswick",
+            "th": "Lake Road เคสวิก"
+          },
+          "what": {
+            "en": "A riverside park in Keswick with gardens, a café and a play area.",
+            "th": "สวนริมน้ำในเคสวิก มีสวนดอกไม้ คาเฟ่ และลานเล่น"
+          },
+          "why": {
+            "en": "Play, putting and boats in a green space a few minutes from the town centre.",
+            "th": "มีลานเล่น พัตต์ติ้ง และเรือ ในพื้นที่สีเขียวห่างจากใจกลางเมืองไม่กี่นาที"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราวชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Hope Park, 30A Lake Road, Keswick CA12 5DG, UK",
+          "ok": "2026-11",
+          "src": "https://www.keswick.org/what-to-do/attractions/hope-park"
+        },
+        {
+          "name": {
+            "en": "Grizedale Forest",
+            "th": "ป่ากริซเดล"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Grizedale, near Ambleside",
+            "th": "กริซเดล ใกล้แอมเบิลไซด์"
+          },
+          "what": {
+            "en": "A Forestry Commission forest with art sculptures along its trails, walking routes and cycle trails.",
+            "th": "ป่าของ Forestry Commission มีประติมากรรมศิลปะตามเส้นทาง เส้นทางเดินป่า และทางจักรยาน"
+          },
+          "why": {
+            "en": "Art sculptures to find along the forest walks, and a plain walk through woodland.",
+            "th": "มีประติมากรรมให้ตามหาระหว่างเดินป่า หรือจะเดินเล่นในป่าเฉยๆ ก็ได้"
+          },
+          "tip": {
+            "en": "Toilet and baby-change locations are listed on the park’s public toilets page.",
+            "th": "จุดห้องน้ำและที่เปลี่ยนผ้าอ้อมอยู่ในหน้าห้องน้ำสาธารณะของป่า"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Grizedale Forest, Grizedale, Ambleside, UK",
+          "ok": "2026-11",
+          "src": "https://lakedistrict.gov.uk/explore/things-to-do/families-and-children/"
+        },
+        {
+          "name": {
+            "en": "Coniston Boating Centre",
+            "th": "ศูนย์เรือโคนิสตัน"
+          },
+          "kind": "ride",
+          "area": {
+            "en": "Lake Road, Coniston",
+            "th": "Lake Road โคนิสตัน"
+          },
+          "what": {
+            "en": "Electric motor boats and traditional wooden rowing boats to hire on Coniston Water.",
+            "th": "เช่าเรือเครื่องไฟฟ้าและเรือพายไม้แบบดั้งเดิมบนทะเลสาบโคนิสตัน"
+          },
+          "why": {
+            "en": "Electric hire boats have covered cabins, so the family can stay dry if it rains.",
+            "th": "เรือเช่าไฟฟ้ามีห้องโดยสารมีหลังคา ครอบครัวจึงไม่เปียกฝน"
+          },
+          "tip": {
+            "en": "Covered cabins on the electric boats keep out the rain.",
+            "th": "ห้องโดยสารมีหลังคาบนเรือไฟฟ้ากันฝนได้"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Coniston Boating Centre, Lake Road, Coniston, UK",
+          "ok": "2026-11",
+          "src": "https://lakedistrict.gov.uk/explore/things-to-do/families-and-children/"
+        },
+        {
+          "name": {
+            "en": "Fell Foot (National Trust)",
+            "th": "เฟลฟุต (เนชั่นแนล ทรัสต์)"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Newby Bridge, south end of Windermere",
+            "th": "นิวบีบริดจ์ ปลายด้านใต้ทะเลสาบวินเดอร์เมียร์"
+          },
+          "what": {
+            "en": "A lakeside park at the south end of Windermere with orienteering courses, a play area and open lawns.",
+            "th": "สวนริมทะเลสาบปลายด้านใต้ของวินเดอร์เมียร์ มีเส้นทางโอเรียนเทียริง ลานเล่น และสนามหญ้ากว้าง"
+          },
+          "why": {
+            "en": "Highchairs and pick-and-mix lunch boxes in the café, a play area with swings and climbing frames, and balance bikes to borrow.",
+            "th": "คาเฟ่มีเก้าอี้เด็กและกล่องอาหารกลางวันให้เลือก ลานเล่นมีชิงช้าและโครงปีนป่าย และยืมจักรยานทรงตัวได้"
+          },
+          "tip": {
+            "en": "Balance bike and wellies can be borrowed from the welcome hut when it is open.",
+            "th": "ยืมจักรยานทรงตัวและรองเท้าบูตได้จากกระท่อมต้อนรับเมื่อเปิด"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Fell Foot, Newby Bridge, Ulverston LA12 8NN, UK",
+          "ok": "2026-11",
+          "src": "https://www.nationaltrust.org.uk/visit/lake-district/fell-foot/visiting-fell-foot-with-family"
         }
       ]
     },
