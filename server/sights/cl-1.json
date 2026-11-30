@@ -286,6 +286,47 @@
           },
           "q": "Lagunas Escondidas de Baltinache",
           "ok": "2026-11"
+        },
+        {
+          "local": "Museo del Meteorito",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์อุกกาบาต",
+            "en": "Meteorite Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ถนนโตโกปิยา 201 ห่างลานกลางเมืองไปทางเหนือสามช่วงตึก",
+            "en": "Tocopilla 201, three blocks north of the plaza"
+          },
+          "what": {
+            "th": "อุกกาบาตกว่า 6,700 ก้อน จัดแสดง 77 ก้อน ได้จับหินและสัมผัสแรงแม่เหล็ก มีออดิโอไกด์ห้าภาษาและโซนสัมผัส",
+            "en": "Over 6,700 meteorites, 77 on show; you touch the rocks and feel their magnetism, with an audio guide in five languages and a sensory area"
+          },
+          "why": {
+            "th": "ได้จับหินที่ตกมาจากอวกาศ",
+            "en": "Touch a rock that fell from space"
+          },
+          "tip": {
+            "th": "จองไม่ได้ มาก่อนได้ก่อน ปิดวันจันทร์",
+            "en": "No bookings, first come first served; closed on Mondays"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "ผู้ใหญ่ 7,000 เปโซชิลี · เด็กและนักเรียน 5,000 เปโซชิลี · ต่ำกว่า 4 ขวบฟรี",
+            "en": "Adults CLP 7,000 · children and students CLP 5,000 · under 4 free"
+          },
+          "book": "none",
+          "q": "Museo del Meteorito, Tocopilla 201, San Pedro de Atacama",
+          "src": "https://www.museodelmeteorito.cl/"
         }
       ]
     },

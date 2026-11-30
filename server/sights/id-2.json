@@ -211,6 +211,129 @@
           "q": "Pink Beach, Komodo National Park",
           "src": "https://www.komodoluxury.com/blog/things-to-do-in-komodo-with-kids/",
           "ok": "2026-11"
+        },
+        {
+          "local": "Pulau Kalong",
+          "ok": "2026-11",
+          "name": {
+            "th": "ค้างคาวแม่ไก่ยามเย็น เกาะกาลง",
+            "en": "Flying foxes at sunset, Kalong Island"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "อุทยานแห่งชาติโคโมโด นั่งเรือไป",
+            "en": "Komodo National Park, by boat"
+          },
+          "what": {
+            "th": "ตอนพระอาทิตย์ตก ค้างคาวแม่ไก่นับพันบินออกจากป่าโกงกางของเกาะกาลงเป็นสายข้ามฟ้า ดูจากบนเรือ",
+            "en": "At sunset thousands of flying foxes stream out of the mangroves of Kalong Island across the sky, watched from the boat"
+          },
+          "why": {
+            "th": "ฟ้าเต็มไปด้วยค้างคาว ปลอดภัยทุกวัย",
+            "en": "A sky full of bats, safe for any age"
+          },
+          "tip": {
+            "th": "อยู่บนเรือตลอด ไม่ต้องขึ้นฝั่ง",
+            "en": "You stay on the boat the whole time"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "Pulau Kalong, Komodo",
+          "src": "https://www.komodoresort.com/blog/komodo-island-with-kids-family-guide/"
+        },
+        {
+          "local": "Taka Makassar",
+          "ok": "2026-11",
+          "name": {
+            "th": "สันทรายตากามากัสซาร์",
+            "en": "Taka Makassar sandbank"
+          },
+          "kind": "beach",
+          "area": {
+            "th": "อุทยานแห่งชาติโคโมโด ข้างเกาะมากัสซาร์",
+            "en": "Komodo National Park, by Makasar Island"
+          },
+          "what": {
+            "th": "สันทรายที่โผล่ขึ้นมาตอนน้ำลง กลายเป็นสระตื้น ๆ ตามธรรมชาติ",
+            "en": "A sandbar that appears at low tide, making a shallow natural paddling pool"
+          },
+          "why": {
+            "th": "เด็กเล็กเล่นน้ำตื้น ๆ กลางทะเล",
+            "en": "Paddling in the middle of the sea for small children"
+          },
+          "tip": {
+            "th": "เห็นเฉพาะตอนน้ำลง",
+            "en": "Only at low tide"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "Pulau Makasar, Komodo",
+          "src": "https://www.komodoresort.com/blog/komodo-island-with-kids-family-guide/"
+        },
+        {
+          "local": "Pulau Siaba Besar",
+          "ok": "2026-11",
+          "name": {
+            "th": "ดำน้ำตื้นเซียบาเบซาร์ (เมืองเต่า)",
+            "en": "Siaba Besar (Turtle City) snorkelling"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "อุทยานแห่งชาติโคโมโด นั่งเรือไป",
+            "en": "Komodo National Park, by boat"
+          },
+          "what": {
+            "th": "แนวปะการังตื้น กระแสน้ำเบา มีโอกาสเห็นเต่าทะเลสูง",
+            "en": "A shallow reef with a gentle current and a high chance of seeing sea turtles"
+          },
+          "why": {
+            "th": "ว่ายน้ำกับเต่าทะเล",
+            "en": "Swim with sea turtles"
+          },
+          "tip": {
+            "th": "ทัวร์มีเสื้อชูชีพเด็กให้ เอาหน้ากากดำน้ำขนาดเด็กไปเอง",
+            "en": "Life jackets for children come with the tour; bring a mask that fits"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "Pulau Siaba Besar, Komodo",
+          "src": "https://www.komodoresort.com/blog/komodo-island-with-kids-family-guide/"
         }
       ]
     },
