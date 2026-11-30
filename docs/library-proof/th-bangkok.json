@@ -1,100 +1,237 @@
 {
   "town": "th-bangkok",
-  "kind": "eats + sights",
-  "checked": "2026-11-23",
-  "rule": "library-check.cjs, then the Google Maps Reviews tab sorted by newest: ok only when not marked closed, with a review from the last six months, and the map's name matching the page's.",
-  "agents": "one Haiku agent; 13 rows from Grab (Aug 2025), Edarabia (Nov 2026) and Boy Eats World (Oct 2026) passed library-check.cjs, 8 went in",
-  "added": [
+  "rounds": [
     {
-      "name": "Krua Dok Mai Khao",
-      "page_name": "ครัวดอกไม้ขาว",
-      "src": "https://www.grab.com/th/food-blog/%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%9A%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7/",
-      "date": "2025-07",
-      "map": "Google Maps 678 ถ. บำรุงเมือง, 4,732 reviews (search card, open)"
+      "town": "th-bangkok",
+      "kind": "eats + sights",
+      "checked": "2026-11-23",
+      "rule": "library-check.cjs, then the Google Maps Reviews tab sorted by newest: ok only when not marked closed, with a review from the last six months, and the map's name matching the page's.",
+      "agents": "one Haiku agent; 13 rows from Grab (Aug 2025), Edarabia (Nov 2026) and Boy Eats World (Oct 2026) passed library-check.cjs, 8 went in",
+      "added": [
+        {
+          "name": "Krua Dok Mai Khao",
+          "page_name": "ครัวดอกไม้ขาว",
+          "src": "https://www.grab.com/th/food-blog/%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%9A%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7/",
+          "date": "2025-07",
+          "map": "Google Maps 678 ถ. บำรุงเมือง, 4,732 reviews (search card, open)"
+        },
+        {
+          "name": "Kin Lom Chom Saphan",
+          "page_name": "กินลมชมสะพาน",
+          "src": "https://www.grab.com/th/food-blog/%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%9A%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7/",
+          "date": "2025-07",
+          "map": "Google Maps 9,052 reviews, newest shown '1 day ago'"
+        },
+        {
+          "name": "Krua Krung Thep",
+          "page_name": "ครัวกรุงเทพ",
+          "src": "https://www.grab.com/th/food-blog/%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%9A%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7/",
+          "date": "2025-07",
+          "map": "Google Maps 1,615 reviews, newest shown '29 days ago'"
+        },
+        {
+          "name": "Krua Nai Baan",
+          "page_name": "ครัวในบ้าน",
+          "src": "https://www.grab.com/th/food-blog/%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%9A%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7/",
+          "date": "2025-07",
+          "map": "Google Maps ซ.หลังสวน, 1,095 reviews (search card, open)"
+        },
+        {
+          "name": "Rong Si Phochana (Lang Suan)",
+          "page_name": "โรงสีโภชนา หลังสวน",
+          "src": "https://www.grab.com/th/food-blog/%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%9A%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7/",
+          "date": "2025-07",
+          "map": "Google Maps 1,913 reviews, newest shown '2 days ago'"
+        },
+        {
+          "name": "Tooney Museum",
+          "page_name": "Tooney Museum",
+          "src": "https://www.edarabia.com/?p=261102",
+          "date": "2026-11",
+          "map": "Google Maps 'พิพิธภัณฑ์ของเล่น ตูนนี่ ประเทศไทย', 416 reviews, newest shown '5 months ago'"
+        },
+        {
+          "name": "Madame Tussauds Bangkok",
+          "page_name": "Madame Tussauds Wax Museum",
+          "src": "https://www.edarabia.com/?p=261102",
+          "date": "2026-11",
+          "map": "Google Maps 9,392 reviews, newest shown '2 days ago'"
+        },
+        {
+          "name": "Fantasia Lagoon",
+          "page_name": "Fantasia Lagoon Water Park",
+          "src": "https://www.edarabia.com/?p=261102",
+          "date": "2026-11",
+          "map": "Google Maps 'Fantasia Lagoon', 275 ถ. เพชรเกษม, 962 reviews (search card, open)"
+        },
+        {
+          "name": "Ohkajhu (Siam Square One)",
+          "page_name": "โอ้กะจู๋ สาขาสยามสแควร์วัน",
+          "src": "https://www.grab.com/th/food-blog/%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3%e0%b8%84%e0%b8%a3%e0%b8%ad%e0%b8%9a%e0%b8%84%e0%b8%a3%e0%b8%b1%e0%b8%a7/",
+          "date": "2025-07",
+          "map": "Google Maps 'Ohkajhu Siam Square One', 1,750 reviews, newest shown 3 days ago"
+        }
+      ],
+      "left_out": [
+        {
+          "name": "KidZania Bangkok",
+          "why": "closed since 2021, though a 2026 guide still lists it"
+        },
+        {
+          "name": "Alpaca View",
+          "why": "permanently closed on the map"
+        },
+        {
+          "name": "Kalpapruek, Luk Kai Thong, On the Table",
+          "why": "chains with several branches; the page names none"
+        },
+        {
+          "name": "กัลปพฤกษ์, สตีฟ คาเฟ่ แอนด์ ครุยซีน, ลูกไก่ทอง",
+          "why": "the page names no branch or district"
+        },
+        {
+          "name": "ตี๋โภชนา (ราชปรารภ)",
+          "why": "newest Google Maps review 7 months old"
+        }
+      ],
+      "estimates": "Ages and visit hours are placeholders; prices and opening notes are the pages' own.",
+      "round3": {
+        "checked": "2026-11-24",
+        "agents": "one Haiku agent; 5 rows from a Grab family-restaurant list (Jul 2025), all passed library-check.cjs, 1 went in",
+        "rule": "library-check.cjs, then the Google Maps Reviews tab sorted by newest: ok only when not marked closed, with a review from the last six months, and the map's name matching the page's."
+      }
     },
     {
-      "name": "Kin Lom Chom Saphan",
-      "page_name": "กินลมชมสะพาน",
-      "src": "https://www.grab.com/th/food-blog/%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%9A%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7/",
-      "date": "2025-07",
-      "map": "Google Maps 9,052 reviews, newest shown '1 day ago'"
-    },
-    {
-      "name": "Krua Krung Thep",
-      "page_name": "ครัวกรุงเทพ",
-      "src": "https://www.grab.com/th/food-blog/%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%9A%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7/",
-      "date": "2025-07",
-      "map": "Google Maps 1,615 reviews, newest shown '29 days ago'"
-    },
-    {
-      "name": "Krua Nai Baan",
-      "page_name": "ครัวในบ้าน",
-      "src": "https://www.grab.com/th/food-blog/%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%9A%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7/",
-      "date": "2025-07",
-      "map": "Google Maps ซ.หลังสวน, 1,095 reviews (search card, open)"
-    },
-    {
-      "name": "Rong Si Phochana (Lang Suan)",
-      "page_name": "โรงสีโภชนา หลังสวน",
-      "src": "https://www.grab.com/th/food-blog/%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%9A%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7/",
-      "date": "2025-07",
-      "map": "Google Maps 1,913 reviews, newest shown '2 days ago'"
-    },
-    {
-      "name": "Tooney Museum",
-      "page_name": "Tooney Museum",
-      "src": "https://www.edarabia.com/?p=261102",
-      "date": "2026-11",
-      "map": "Google Maps 'พิพิธภัณฑ์ของเล่น ตูนนี่ ประเทศไทย', 416 reviews, newest shown '5 months ago'"
-    },
-    {
-      "name": "Madame Tussauds Bangkok",
-      "page_name": "Madame Tussauds Wax Museum",
-      "src": "https://www.edarabia.com/?p=261102",
-      "date": "2026-11",
-      "map": "Google Maps 9,392 reviews, newest shown '2 days ago'"
-    },
-    {
-      "name": "Fantasia Lagoon",
-      "page_name": "Fantasia Lagoon Water Park",
-      "src": "https://www.edarabia.com/?p=261102",
-      "date": "2026-11",
-      "map": "Google Maps 'Fantasia Lagoon', 275 ถ. เพชรเกษม, 962 reviews (search card, open)"
-    },
-    {
-      "name": "Ohkajhu (Siam Square One)",
-      "page_name": "โอ้กะจู๋ สาขาสยามสแควร์วัน",
-      "src": "https://www.grab.com/th/food-blog/%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b8%ad%e0%b8%b2%e0%b8%ab%e0%b8%b2%e0%b8%a3%e0%b8%84%e0%b8%a3%e0%b8%ad%e0%b8%9a%e0%b8%84%e0%b8%a3%e0%b8%b1%e0%b8%a7/",
-      "date": "2025-07",
-      "map": "Google Maps 'Ohkajhu Siam Square One', 1,750 reviews, newest shown 3 days ago"
+      "town": "th-bangkok",
+      "kind": "sights",
+      "title": "Things to do — the Tourism Authority of Thailand's own attraction pages (Bangkok), Google Maps only",
+      "checked": "2026-11-30",
+      "rule": "An official page (tourismthailand.org), then Google Maps in the owner's Chrome, reviews sorted by newest: kept only when not marked closed with a review from the last six months.",
+      "added": [
+        {
+          "name": "Wat Arun (Temple of Dawn)",
+          "src": "https://www.tourismthailand.org/Attraction/phraprang-wat-arun-ratchawararam-ratchawora-mahawi",
+          "map": "Google Maps: a week ago"
+        },
+        {
+          "name": "Wat Saket and the Golden Mount",
+          "src": "https://www.tourismthailand.org/Attraction/wat-saket-and-the-golden-mount",
+          "map": "Google Maps: a review an hour ago"
+        },
+        {
+          "name": "Suan Luang Rama IX",
+          "src": "https://www.tourismthailand.org/Attraction/suan-luang-rama-ix",
+          "map": "Google Maps: a review 13 hours ago"
+        },
+        {
+          "name": "Queen Sirikit Park",
+          "src": "https://www.tourismthailand.org/Attraction/queen-sirikit-park",
+          "map": "Google Maps: a review 2 days ago"
+        },
+        {
+          "name": "Santi Chai Prakan Park",
+          "src": "https://www.tourismthailand.org/Attraction/santi-chai-prakan-royal-pavilion",
+          "map": "Google Maps: a review 16 hours ago"
+        },
+        {
+          "name": "The Giant Swing (Sao Chingcha)",
+          "src": "https://www.tourismthailand.org/Attraction/sao-chingcha",
+          "map": "Google Maps: a review a month ago"
+        },
+        {
+          "name": "Uncle Ree Farm",
+          "src": "https://www.tourismthailand.org/Attraction/uncle-ree-farm",
+          "map": "Google Maps: a review 4 weeks ago"
+        },
+        {
+          "name": "Khlong Lat Mayom Floating Market",
+          "src": "https://www.tourismthailand.org/Attraction/khlong-lat-mayom-floating-market",
+          "map": "Google Maps: a review 7 hours ago"
+        },
+        {
+          "name": "Baiyoke Sky observation deck",
+          "src": "https://www.tourismthailand.org/Attraction/baiyoke-sky-tower",
+          "map": "Google Maps: Baiyoke Observation Deck, a review 5 days ago"
+        },
+        {
+          "name": "Aksra Theatre puppet show",
+          "src": "https://www.tourismthailand.org/Attraction/aksra-theatre-king-power",
+          "map": "Google Maps: a review an hour ago"
+        },
+        {
+          "name": "Batcat Museum & Toys",
+          "src": "https://www.tourismthailand.org/Attraction/batcat-muserum-and-toys-thailand",
+          "map": "Google Maps: a review a day ago"
+        },
+        {
+          "name": "Royal Thai Air Force Museum",
+          "src": "https://www.tourismthailand.org/Attraction/royal-thai-air-force-museum",
+          "map": "Google Maps: Royal Thai Air Force and National Aviation Museum, a review 23 hours ago"
+        },
+        {
+          "name": "Snake Farm, Queen Saovabha Memorial Institute",
+          "src": "https://www.tourismthailand.org/Attraction/snake-farm-queen-saovabha-memorial-institute",
+          "map": "Google Maps: a review 2 days ago"
+        },
+        {
+          "name": "TK Park",
+          "src": "https://www.tourismthailand.org/Attraction/tk-park",
+          "map": "Google Maps: a review a day ago"
+        },
+        {
+          "name": "Jim Thompson House",
+          "src": "https://www.tourismthailand.org/Attraction/jim-thomson-house",
+          "map": "Google Maps: a review 2 hours ago"
+        },
+        {
+          "name": "Chulalongkorn University Museum of Natural History",
+          "src": "https://www.tourismthailand.org/Attraction/chulalongkorn-university-museum-of-natural-history",
+          "map": "Google Maps: a review 2 days ago"
+        },
+        {
+          "name": "Seri Thai Park",
+          "src": "https://www.tourismthailand.org/Attraction/seri-thai-garden",
+          "map": "Google Maps: a review a week ago"
+        },
+        {
+          "name": "Bangkok National Museum",
+          "src": "https://www.tourismthailand.org/Attraction/national-museum",
+          "map": "Google Maps: a review 14 hours ago"
+        },
+        {
+          "name": "Pak Khlong Talat flower market",
+          "src": "https://www.tourismthailand.org/Attraction/pak-khlong-talat-night-market",
+          "map": "Google Maps: a review 25 minutes ago"
+        },
+        {
+          "name": "Wat Traimit",
+          "src": "https://www.tourismthailand.org/Attraction/wat-traimit-withayaram",
+          "map": "Google Maps: a review 3 hours ago"
+        },
+        {
+          "name": "Sanam Luang",
+          "src": "https://www.tourismthailand.org/Attraction/sanam-luang",
+          "map": "Google Maps: a review a minute ago"
+        }
+      ],
+      "left_out": [
+        {
+          "name": "Children Museum Thailand",
+          "why": "the Children's Discovery Museum, already in the library"
+        },
+        {
+          "name": "Romaneenart Park",
+          "why": "its museum is about punishment; little for visiting children"
+        },
+        {
+          "name": "Jodd Fairs",
+          "why": "the page does not say which branch"
+        },
+        {
+          "name": "Yodpiman River Walk",
+          "why": "a shopping building; Pak Khlong Talat beside it is in"
+        }
+      ]
     }
-  ],
-  "left_out": [
-    {
-      "name": "KidZania Bangkok",
-      "why": "closed since 2021, though a 2026 guide still lists it"
-    },
-    {
-      "name": "Alpaca View",
-      "why": "permanently closed on the map"
-    },
-    {
-      "name": "Kalpapruek, Luk Kai Thong, On the Table",
-      "why": "chains with several branches; the page names none"
-    },
-    {
-      "name": "กัลปพฤกษ์, สตีฟ คาเฟ่ แอนด์ ครุยซีน, ลูกไก่ทอง",
-      "why": "the page names no branch or district"
-    },
-    {
-      "name": "ตี๋โภชนา (ราชปรารภ)",
-      "why": "newest Google Maps review 7 months old"
-    }
-  ],
-  "estimates": "Ages and visit hours are placeholders; prices and opening notes are the pages' own.",
-  "round3": {
-    "checked": "2026-11-24",
-    "agents": "one Haiku agent; 5 rows from a Grab family-restaurant list (Jul 2025), all passed library-check.cjs, 1 went in",
-    "rule": "library-check.cjs, then the Google Maps Reviews tab sorted by newest: ok only when not marked closed, with a review from the last six months, and the map's name matching the page's."
-  }
+  ]
 }
