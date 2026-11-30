@@ -4243,6 +4243,86 @@
           "q": "Hagg Wood, Dunnington, York, UK",
           "ok": "2026-11",
           "src": "https://little-vikings.co.uk/best-parks-york/"
+        },
+        {
+          "name": {
+            "en": "West Bank Park play area",
+            "th": "สนามเด็กเล่นเวสต์แบงก์พาร์ก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Acomb Road and Hamilton Drive entrances, Holgate, York",
+            "th": "ทางเข้า Acomb Road และ Hamilton Drive โฮลเกต ยอร์ก"
+          },
+          "what": {
+            "en": "Two council play areas in a 20-acre urban park: a basketball court for older children at Acomb Road, and equipment for younger children at Hamilton Drive.",
+            "th": "สนามเด็กเล่นของเทศบาล 2 แห่งในสวนในเมือง 20 เอเคอร์ สนามบาสสำหรับเด็กโตที่ Acomb Road และเครื่องเล่นเด็กเล็กที่ Hamilton Drive"
+          },
+          "why": {
+            "en": "The Hamilton Drive side has a wide range of equipment for younger children; the park is open every day of the year.",
+            "th": "ฝั่ง Hamilton Drive มีเครื่องเล่นหลากหลายสำหรับเด็กเล็ก สวนเปิดทุกวันตลอดปี"
+          },
+          "tip": {
+            "en": "Both play areas are locked at night; buses run from the city centre to Acomb Road.",
+            "th": "สนามเด็กเล่นทั้งสองแห่งล็อกตอนกลางคืน มีรถบัสจากใจกลางเมืองไป Acomb Road"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "West Bank Park, Acomb Road, York, UK",
+          "ok": "2026-11",
+          "src": "https://www.york.gov.uk/directory-record/2840/west-bank-park-play-area"
+        },
+        {
+          "name": {
+            "en": "Yearsley Swimming Pool",
+            "th": "สระว่ายน้ำเยียร์สลีย์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Haley's Terrace, York",
+            "th": "Haley's Terrace ยอร์ก"
+          },
+          "what": {
+            "en": "A 50-yard Edwardian pool with lessons for all ages and aqua aerobics; the pool welcomes families.",
+            "th": "สระว่ายน้ำสไตล์เอดเวิร์ดยาว 50 หลา มีคอร์สสอนทุกวัยและแอโรบิกในน้ำ ต้อนรับครอบครัว"
+          },
+          "why": {
+            "en": "Aqua Splash is the programme for the youngest swimmers to build confidence in the water.",
+            "th": "Aqua Splash เป็นโปรแกรมสำหรับนักว่ายน้ำตัวน้อยให้มั่นใจในน้ำ"
+          },
+          "tip": {
+            "en": "Book a swim or a lesson on the website or the Better App; check the timetable for family sessions.",
+            "th": "จองรอบว่ายหรือคอร์สบนเว็บหรือแอป Better เช็กตารางรอบครอบครัว"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Yearsley Swimming Pool, Haley's Terrace, York, UK",
+          "ok": "2026-11",
+          "src": "https://www.better.org.uk/leisure-centre/york/yearsley-pool"
         }
       ]
     }

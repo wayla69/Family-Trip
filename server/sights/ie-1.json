@@ -1188,6 +1188,326 @@
           "q": "The Ark, 11A Eustace St, Temple Bar, Dublin 2, Ireland",
           "ok": "2026-11",
           "src": "https://www.lonelyplanet.com/articles/dublin-with-kids"
+        },
+        {
+          "name": {
+            "en": "Fota Wildlife Park",
+            "th": "ฟอตา ไวลด์ไลฟ์ พาร์ก"
+          },
+          "kind": "zoo",
+          "area": {
+            "en": "Fota Island, Carrigtwohill, County Cork",
+            "th": "เกาะฟอตา คาร์ริกทูฮิลล์ เคาน์ตีคอร์ก"
+          },
+          "what": {
+            "en": "A 100-acre wildlife park where animals from around the world roam free, including cheetahs and kangaroos, with an open-air train that circles the park",
+            "th": "อุทยานสัตว์ป่า 100 เอเคอร์ที่สัตว์จากทั่วโลกเดินเล่นอิสระ เช่น เสือชีตาห์และจิงโจ้ มีรถไฟเปิดโล่งวนรอบสวน"
+          },
+          "why": {
+            "en": "Children under 3 go free, and the park has a playground and picnic areas",
+            "th": "เด็กต่ำกว่า 3 ปีเข้าฟรี มีสนามเด็กเล่นและลานปิกนิก"
+          },
+          "tip": {
+            "en": "Adults €21.70 and children €15.00 on the listing; family tickets available",
+            "th": "ผู้ใหญ่ €21.70 และเด็ก €15.00 ตามรายการ มีตั๋วครอบครัว"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "≈ €21.70 adults · €15.00 children (family tickets available)",
+            "th": "≈ €21.70 ผู้ใหญ่ · €15.00 เด็ก (มีตั๋วครอบครัว)"
+          },
+          "book": "none",
+          "q": "Fota Wildlife Park, Fota, Carrigtohill, Co. Cork, Ireland",
+          "ok": "2026-11",
+          "src": "https://trips.ie/articles/cork-with-kids/"
+        },
+        {
+          "name": {
+            "en": "Ballinadee Bus Coffee Shop & Animal Sanctuary",
+            "th": "บัลลินาดี บัส คอฟฟี่ช็อป แอนด์ แอนิมอล แซงก์ชัวรี"
+          },
+          "kind": "farm",
+          "area": {
+            "en": "Ballinadee, County Cork",
+            "th": "บัลลินาดี เคาน์ตีคอร์ก"
+          },
+          "what": {
+            "en": "A rescue farm with alpacas, pigs, goats, chickens and ducks",
+            "th": "ฟาร์มช่วยเหลือสัตว์ มีอัลปากา หมู แพะ ไก่ และเป็ด"
+          },
+          "why": {
+            "en": "It has a playground and a café, so a little visit suits small children",
+            "th": "มีสนามเด็กเล่นและคาเฟ่ เหมาะกับการแวะสั้นๆ ของเด็กเล็ก"
+          },
+          "tip": {
+            "en": "Overnight stays in converted double-decker buses are also offered",
+            "th": "มีที่พักค้างคืนในรถบัสสองชั้นที่ดัดแปลงด้วย"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free entry (donations welcome)",
+            "th": "เข้าฟรี (รับบริจาค)"
+          },
+          "book": "none",
+          "q": "Ballinadee Bus Coffee Shop & Animal Sanctuary, Ballinadee, Co. Cork, Ireland",
+          "ok": "2026-11",
+          "src": "https://trips.ie/articles/cork-with-kids/"
+        },
+        {
+          "name": {
+            "en": "Fitzgerald Park",
+            "th": "ฟิตซ์เจอรัลด์ พาร์ก"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Mardyke, Cork City",
+            "th": "มาร์ไดก์ เมืองคอร์ก"
+          },
+          "what": {
+            "en": "An 18-acre riverside park with gardens, sculptures, a playground, the Shakey Bridge and a café",
+            "th": "สวนริมแม่น้ำ 18 เอเคอร์ มีสวน ประติมากรรม สนามเด็กเล่น สะพานเชคกี้ และคาเฟ่"
+          },
+          "why": {
+            "en": "A playground and open lawns, with the Cork Public Museum inside the park",
+            "th": "มีสนามเด็กเล่นและสนามหญ้าโล่ง และพิพิธภัณฑ์สาธารณะคอร์กอยู่ในสวน"
+          },
+          "tip": {
+            "en": "Free to enter; the park is a short walk from the city centre",
+            "th": "เข้าฟรี เดินจากใจกลางเมืองไม่ไกล"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Fitzgerald Park, Mardyke, Cork, Ireland",
+          "ok": "2026-11",
+          "src": "https://trips.ie/articles/cork-with-kids/"
+        },
+        {
+          "name": {
+            "en": "Cork Public Museum",
+            "th": "พิพิธภัณฑ์สาธารณะคอร์ก"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Fitzgerald Park, Mardyke, Cork City",
+            "th": "ฟิตซ์เจอรัลด์ พาร์ก มาร์ไดก์ เมืองคอร์ก"
+          },
+          "what": {
+            "en": "A museum in Fitzgerald Park covering Cork's history, with archaeological and social history exhibits",
+            "th": "พิพิธภัณฑ์ในฟิตซ์เจอรัลด์ พาร์ก เล่าประวัติศาสตร์คอร์ก มีนิทรรศการโบราณคดีและประวัติศาสตร์สังคม"
+          },
+          "why": {
+            "en": "Indoors and free, so it works on a wet day beside the park's playground",
+            "th": "อยู่ในร่มและฟรี เหมาะวันฝนตก อยู่ข้างสนามเด็กเล่นของสวน"
+          },
+          "tip": {
+            "en": "Part of the Playful Culture Trail",
+            "th": "เป็นส่วนหนึ่งของ Playful Culture Trail"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Cork Public Museum, Fitzgerald Park, Cork, Ireland",
+          "ok": "2026-11",
+          "src": "https://trips.ie/articles/cork-with-kids/"
+        },
+        {
+          "name": {
+            "en": "Farran Woods",
+            "th": "ฟาร์แรนวูดส์"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Farran Woods, County Cork",
+            "th": "ฟาร์แรนวูดส์ เคาน์ตีคอร์ก"
+          },
+          "what": {
+            "en": "Woodland walks where deer can be seen, with a playground and picnic tables",
+            "th": "ทางเดินในป่าที่เห็นกวางได้ มีสนามเด็กเล่นและโต๊ะปิกนิก"
+          },
+          "why": {
+            "en": "The deer are a big attraction, and the playground has a nice mix of equipment for younger and older children",
+            "th": "กวางคือจุดเด่น และสนามเด็กเล่นมีเครื่องเล่นผสมทั้งเด็กเล็กและเด็กโต"
+          },
+          "tip": {
+            "en": "Toilets are on site and there is a good number of picnic tables",
+            "th": "มีห้องน้ำในพื้นที่และโต๊ะปิกนิกจำนวนมาก"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Farran Wood, Farran, Co. Cork, Ireland",
+          "ok": "2026-11",
+          "src": "https://www.echolive.ie/corkviews/arid-41817425.html"
+        },
+        {
+          "name": {
+            "en": "St Anne's Park",
+            "th": "เซนต์แอนส์ พาร์ก"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Clontarf, North Dublin",
+            "th": "คลอนทาร์ฟ ดับลินเหนือ"
+          },
+          "what": {
+            "en": "A 112-hectare park with pitches, tennis courts, walking trails, a dog-friendly area and a playground",
+            "th": "สวน 112 เฮกตาร์ มีสนามกีฬา สนามเทนนิส ทางเดิน พื้นที่เป็นมิตรกับสุนัข และสนามเด็กเล่น"
+          },
+          "why": {
+            "en": "A playground and a scenic 5.8 km loop walk through St Anne's Woods, good for a long run-around with the children",
+            "th": "มีสนามเด็กเล่นและทางเดินวน 5.8 กม. ผ่านป่าเซนต์แอนส์ เหมาะวิ่งเล่นยาวๆ กับเด็ก"
+          },
+          "tip": {
+            "en": "Walk the loop from the Clontarf side",
+            "th": "เดินทางวนเริ่มจากฝั่งคลอนทาร์ฟ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "St. Anne's Park, Clontarf East, Dublin, Ireland",
+          "ok": "2026-11",
+          "src": "https://www.visitdublin.com/guides/dublin-walks-and-cycles"
+        },
+        {
+          "name": {
+            "en": "Marlay Park",
+            "th": "มาร์เลย์ พาร์ก"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Rathfarnham, Dublin",
+            "th": "แรธฟาร์นัม ดับลิน"
+          },
+          "what": {
+            "en": "121 hectares of green space with natural ponds, woodland walkways and an enclosed dog park",
+            "th": "พื้นที่สีเขียว 121 เฮกตาร์ มีบ่อธรรมชาติ ทางเดินในป่า และสวนสุนัขแบบมีรั้ว"
+          },
+          "why": {
+            "en": "A miniature train ride runs at the weekend, which the page recommends for families",
+            "th": "มีรถไฟจิ๋วให้นั่งช่วงสุดสัปดาห์ ซึ่งหน้าเว็บแนะนำสำหรับครอบครัว"
+          },
+          "tip": {
+            "en": "Visit at the weekend, when the Farmers Market and the miniature train are on",
+            "th": "ไปช่วงสุดสัปดาห์ เมื่อมีตลาดเกษตรกรและรถไฟจิ๋ว"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Marlay Park, Grange Rd, Rathfarnham, Dublin 16, Ireland",
+          "ok": "2026-11",
+          "src": "https://www.visitdublin.com/guides/dublin-walks-and-cycles"
+        },
+        {
+          "name": {
+            "en": "Eyre Square Playground",
+            "th": "สนามเด็กเล่นเอียร์สแควร์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Eyre Square, Galway City",
+            "th": "เอียร์สแควร์ เมืองกัลเวย์"
+          },
+          "what": {
+            "en": "A central city park with modern play equipment and open green space",
+            "th": "สวนกลางเมืองที่มีเครื่องเล่นทันสมัยและพื้นที่สีเขียวโล่ง"
+          },
+          "why": {
+            "en": "Close to the city centre, so a short play stop between the sights",
+            "th": "อยู่ใกล้ใจกลางเมือง แวะเล่นสั้นๆ ระหว่างเที่ยวได้"
+          },
+          "tip": {
+            "en": "Free entry; Google Maps calls it Kennedy Park Playground",
+            "th": "เข้าฟรี ใน Google Maps ชื่อ Kennedy Park Playground"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Kennedy Park Playground, Eyre Square, Galway, Ireland",
+          "ok": "2026-11",
+          "src": "https://trips.ie/articles/galway-with-kids/"
         }
       ]
     }

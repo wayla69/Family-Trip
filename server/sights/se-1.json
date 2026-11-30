@@ -548,6 +548,86 @@
           },
           "q": "Akalla 4H-gård, Kista, Stockholm",
           "ok": "2026-11"
+        },
+        {
+          "name": {
+            "en": "Rum för barn, Kulturhuset",
+            "th": "ห้องสำหรับเด็ก คุลตูร์ฮูเซต"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Kulturhuset, Sergels torg, floor 4",
+            "th": "คุลตูร์ฮูเซต เซอร์เกลสทอร์ก ชั้น 4"
+          },
+          "what": {
+            "en": "The children's library of Stockholm City Library on the fourth floor of Kulturhuset, with books in over 50 languages and cosy reading corners.",
+            "th": "ห้องสมุดเด็กของห้องสมุดเมืองสตอกโฮล์ม ชั้น 4 ของคุลตูร์ฮูเซต มีหนังสือกว่า 50 ภาษาและมุมอ่านสบายๆ"
+          },
+          "why": {
+            "en": "Made for children aged 0–9 and their grown-ups; a story time (sångsaga) and reading together in its own room.",
+            "th": "ทำมาสำหรับเด็ก 0–9 ปีและผู้ใหญ่ มีช่วงนิทานร้องเพลงและอ่านด้วยกันในห้องของตัวเอง"
+          },
+          "tip": {
+            "en": "Someone in the group must be under 10 to enter. Buggies are not allowed on the floor; buggy parking is on level E. Open Mon–Wed and Fri–Sun 11–17, Thu 14–18.",
+            "th": "ต้องมีเด็กอายุต่ำกว่า 10 ปีในกลุ่มจึงเข้าได้ ห้ามรถเข็นบนชั้นนี้ ที่จอดรถเข็นอยู่ชั้น E เปิดจันทร์–พุธและศุกร์–อาทิตย์ 11:00–17:00 พฤหัสฯ 14:00–18:00"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            0
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Rum för barn, Kulturhuset, Sergels torg, Stockholm, Sweden",
+          "ok": "2026-11",
+          "src": "https://biblioteket.stockholm.se/bibliotek/rum-for-barn"
+        },
+        {
+          "name": {
+            "en": "Medelhavsmuseet",
+            "th": "พิพิธภัณฑ์เมดิเตอร์เรเนียน (เมเดลฮาฟสมูเซต)"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Fredsgatan 2, Stockholm",
+            "th": "Fredsgatan 2 สตอกโฮล์ม"
+          },
+          "what": {
+            "en": "The Museum of Mediterranean and Near Eastern Antiquities, a meeting place reflecting the Mediterranean region, where cultures from all ages have met and mixed.",
+            "th": "พิพิธภัณฑ์โบราณวัตถุแถบเมดิเตอร์เรเนียนและตะวันออกใกล้ สะท้อนภูมิภาคที่วัฒนธรรมทุกยุคมาพบและผสมกัน"
+          },
+          "why": {
+            "en": "Free entry for everyone under 19, so the children's visit costs nothing.",
+            "th": "เด็กอายุต่ำกว่า 19 ปีเข้าฟรี ค่าเข้าของเด็กจึงไม่เสียเงิน"
+          },
+          "tip": {
+            "en": "The museum's page shows an exhibition tour of about 30 minutes. The opening-hours page showed Monday as closed.",
+            "th": "เว็บพิพิธภัณฑ์ระบุทัวร์นิทรรศการราว 30 นาที หน้าเวลาเปิดระบุว่าวันจันทร์ปิด"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Free under 19 · adult day ticket ≈ SEK 160",
+            "th": "ต่ำกว่า 19 ปีฟรี · ผู้ใหญ่รายวัน ≈ SEK 160"
+          },
+          "book": "none",
+          "q": "Medelhavsmuseet, Fredsgatan 2, Stockholm, Sweden",
+          "ok": "2026-11",
+          "src": "https://www.varldskulturmuseerna.se/medelhavsmuseet/"
         }
     ]
     }

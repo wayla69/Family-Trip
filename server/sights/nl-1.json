@@ -1050,6 +1050,326 @@
           "q": "Sloterparkbad, President Allendelaan 3, 1064 GW Amsterdam, Netherlands",
           "ok": "2026-11",
           "src": "https://www.kidsproof.nl/amsterdam/eropuit/sloterparkbad/zwemmen-sloterpark-recreatie-zwemles-uitje"
+        },
+        {
+          "name": {
+            "en": "De Natureluur",
+            "th": "เดอ นาทูร์ลูร์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Sloterpark, President Allendelaan 4",
+            "th": "สโลเทอร์ปาร์ก, President Allendelaan 4"
+          },
+          "what": {
+            "en": "A free natural playground against Sloterpark where children play in and with the water and learn about the plants and animals there",
+            "th": "สนามเด็กเล่นธรรมชาติฟรีติดสโลเทอร์ปาร์ก เด็กเล่นกับน้ำและเรียนรู้เรื่องพืชและสัตว์"
+          },
+          "why": {
+            "en": "Hammocks, climbing trees, a water course and a treasure hunt about early humans",
+            "th": "มีเปลญวน ต้นไม้ให้ปีน ทางน้ำ และเกมล่าสมบัติเรื่องมนุษย์ยุคแรก"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Nature playground the Natureluur Sloterpark, President Allendelaan 4, Amsterdam, Netherlands",
+          "ok": "2026-11",
+          "src": "https://www.iamsterdam.com/ontdek/voor-familie-en-kinderen/speeltuinen"
+        },
+        {
+          "name": {
+            "en": "Speeltuin UJ Klaren",
+            "th": "สเปลทุยน์ อูเย คลาเรน"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Tweede Weteringplantsoen 10",
+            "th": "Tweede Weteringplantsoen 10 อัมสเตอร์ดัม"
+          },
+          "what": {
+            "en": "Said to be the oldest playground in the Netherlands, opened in 1880 as the first public playground, with a pancake house next door",
+            "th": "เล่ากันว่าเป็นสนามเด็กเล่นเก่าแก่ที่สุดในเนเธอร์แลนด์ เปิดปี 1880 มีร้านแพนเค้กอยู่ข้างๆ"
+          },
+          "why": {
+            "en": "Children aged 2 to 12 can run wild here, and the pancake house is the treat after playing",
+            "th": "เด็กอายุ 2–12 ปีวิ่งเล่นได้เต็มที่ และมีร้านแพนเค้กให้แวะหลังเล่น"
+          },
+          "tip": {
+            "en": "The pancake house next door, after the playground",
+            "th": "แวะร้านแพนเค้กข้างๆ หลังเล่นเสร็จ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Speeltuin UJ Klaren, Tweede Weteringplantsoen 10, Amsterdam, Netherlands",
+          "ok": "2026-11",
+          "src": "https://www.iamsterdam.com/ontdek/voor-familie-en-kinderen/speeltuinen"
+        },
+        {
+          "name": {
+            "en": "Rembrandtpark",
+            "th": "เรมบรานต์ปาร์ก"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Rembrandtpark, Amsterdam West",
+            "th": "เรมบรานต์ปาร์ก อัมสเตอร์ดัมตะวันตก"
+          },
+          "what": {
+            "en": "A park with a climbing pyramid, play equipment and a football pitch, plus 't Landje, a building playground for children aged 6 to 14",
+            "th": "สวนสาธารณะที่มีพีระมิดปีน เครื่องเล่น และสนามฟุตบอล รวมถึง 't Landje สนามเด็กเล่นสร้างของสำหรับเด็ก 6–14 ปี"
+          },
+          "why": {
+            "en": "A climbing pyramid and play equipment for little ones, and the Uylenburg farm with donkeys, cows, goats, sheep and pigs in the park",
+            "th": "มีพีระมิดปีนและเครื่องเล่นสำหรับเด็กเล็ก และฟาร์ม Uylenburg ในสวนที่มีลา วัว แพะ แกะ และหมู"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Rembrandtpark, Amsterdam West, Netherlands",
+          "ok": "2026-11",
+          "src": "https://www.iamsterdam.com/ontdek/voor-familie-en-kinderen/speeltuinen"
+        },
+        {
+          "name": {
+            "en": "Speeltuin Mariotteplein",
+            "th": "สเปลทุยน์ มาริออตเตอพลีน"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Mariotteplein 70",
+            "th": "Mariotteplein 70 อัมสเตอร์ดัม"
+          },
+          "what": {
+            "en": "A playground on the Mariotteplein, rebuilt the year before with more play equipment, more green and more trees",
+            "th": "สนามเด็กเล่นที่ Mariotteplein สร้างใหม่ปีก่อน มีเครื่องเล่นมากขึ้น เขียวขึ้น และต้นไม้มากขึ้น"
+          },
+          "why": {
+            "en": "Play equipment for every age, a football pitch with a basket, a toilet, and coffee to get nearby",
+            "th": "มีเครื่องเล่นทุกวัย สนามฟุตบอลพร้อมห่วง ห้องน้ำ และกาแฟซื้อได้ใกล้ๆ"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Speeltuin Mariotteplein, Mariotteplein 70, Amsterdam, Netherlands",
+          "ok": "2026-11",
+          "src": "https://www.iamsterdam.com/ontdek/voor-familie-en-kinderen/speeltuinen"
+        },
+        {
+          "name": {
+            "en": "Natuurspeeltuin NoordOogst",
+            "th": "นาทูร์สเปลทุยน์ นูร์ด์โอกสต์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Meteorenweg 272, Amsterdam Noord",
+            "th": "Meteorenweg 272 อัมสเตอร์ดัมเหนือ"
+          },
+          "what": {
+            "en": "A large nature playground at the NoordOogst urban garden, with trees, shrubs, water, sand and hills",
+            "th": "สนามเด็กเล่นธรรมชาติขนาดใหญ่ที่สวนเมือง NoordOogst มีต้นไม้ พุ่มไม้ น้ำ ทราย และเนินเขา"
+          },
+          "why": {
+            "en": "A water course, a splash pond with little waterfalls, stepping stones, a lookout tower, and a shaded sandpit for the little ones",
+            "th": "มีทางน้ำ บ่อน้ำกระเซ็นพร้อมน้ำตกเล็ก หินก้าวข้าม หอชมวิว และบ่อทรายร่มสำหรับเด็กเล็ก"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Natuurspeeltuin Amsterdam Noord, Meteorenweg 272, Amsterdam, Netherlands",
+          "ok": "2026-11",
+          "src": "https://www.iamsterdam.com/ontdek/voor-familie-en-kinderen/speeltuinen"
+        },
+        {
+          "name": {
+            "en": "Speeltuin in Het Brasapark",
+            "th": "สเปลทุยน์ อิน เฮต บราซาปาร์ก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Brasapark",
+            "th": "บราซาปาร์ก อัมสเตอร์ดัม"
+          },
+          "what": {
+            "en": "A playground with slides, swings, climbing frames and sandpits, built to be open to as many children as possible, including children with a disability",
+            "th": "สนามเด็กเล่นมีสไลเดอร์ ชิงช้า โครงปีน และบ่อทราย สร้างให้เด็กเล่นได้มากที่สุด รวมถึงเด็กพิการ"
+          },
+          "why": {
+            "en": "Made from sustainable materials instead of plastic, so the playground is kept to a standard the page calls state of the art",
+            "th": "ทำจากวัสดุยั่งยืนแทนพลาสติก ซึ่งหน้าเว็บเรียกว่ามาตรฐานทันสมัยที่สุด"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Speeltuin Brasapark, Brasapark, Amsterdam, Netherlands",
+          "ok": "2026-11",
+          "src": "https://www.iamsterdam.com/ontdek/voor-familie-en-kinderen/speeltuinen"
+        },
+        {
+          "name": {
+            "en": "Het Zuiderbad",
+            "th": "เฮต เซาเดอร์บัด"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Hobbemastraat 26, Oud-Zuid",
+            "th": "Hobbemastraat 26 อาวต์-เซาด์"
+          },
+          "what": {
+            "en": "A public swimming pool for free swimming and splashing, with play equipment to borrow and lap lanes",
+            "th": "สระว่ายน้ำสาธารณะสำหรับว่ายและเล่นน้ำอิสระ มีอุปกรณ์เล่นให้ยืมและเลนว่ายระยะ"
+          },
+          "why": {
+            "en": "Baby, toddler and kleuter swimming lessons with parents in extra-warm water; free swimming from age 3",
+            "th": "มีคลาสว่ายน้ำเด็กทารก เด็กเตาะแตะ และวัยอนุบาลพร้อมพ่อแม่ในน้ำอุ่นพิเศษ ว่ายอิสระได้ตั้งแต่อายุ 3 ปี"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €5.55 free swimming from age 3 · ≈ €8.60 baby, toddler and kleuter swimming",
+            "th": "≈ €5.55 ว่ายอิสระตั้งแต่อายุ 3 ปี · ≈ €8.60 ว่ายน้ำเด็กทารก เด็กเตาะแตะ และวัยอนุบาล"
+          },
+          "book": "none",
+          "q": "Zuiderbad, Hobbemastraat 26, 1071 XK Amsterdam, Netherlands",
+          "ok": "2026-11",
+          "src": "https://www.kidsproof.nl/amsterdam/uitje/Zuiderbad-zwemmen-baby-kleuter-zwembad-waterpret/"
+        },
+        {
+          "name": {
+            "en": "Nieuwe Meer beach play area",
+            "th": "ชายหาดและลานเล่นนีวเวอเมร์"
+          },
+          "kind": "beach",
+          "area": {
+            "en": "Nieuwe Meer, near Amsterdamse Bos",
+            "th": "นีวเวอเมร์ ใกล้อัมสเตอร์ดัมเซอโบส"
+          },
+          "what": {
+            "en": "A sandy beach at Nieuwe Meer, near the Amsterdamse Bos, with a play area",
+            "th": "หาดทรายที่นีวเวอเมร์ ใกล้อัมสเตอร์ดัมเซอโบส มีลานเด็กเล่น"
+          },
+          "why": {
+            "en": "Shallow water that is good for warm days",
+            "th": "น้ำตื้น เหมาะกับวันอากาศอุ่น"
+          },
+          "tip": {
+            "en": "It is a bit of a ride, but worth it with older kids",
+            "th": "ต้องเดินทางพอสมควร แต่คุ้มถ้าไปกับเด็กโต"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Speeltuineiland Nieuwe Meer, 1066 BV Amsterdam, Netherlands",
+          "ok": "2026-11",
+          "src": "https://www.yellowbike.nl/en/cycling-to-amsterdams-best-playgrounds-with-kids/"
         }
     ]
     }
