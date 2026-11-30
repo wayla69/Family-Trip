@@ -5111,6 +5111,126 @@
           "book": "none",
           "q": "Museo del Baile Flamenco, Calle Manuel Rojas Marcos 3, Seville, Spain",
           "src": "https://museodelbaileflamenco.com/en/"
+        },
+        {
+          "name": {
+            "en": "El Recreo",
+            "th": "เอลเรกเรโอ"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Avenida de las Razas",
+            "th": "Avenida de las Razas เซบียา"
+          },
+          "what": {
+            "en": "A children's play park with ball pools, slides, a mini football pitch and a mini disco",
+            "th": "สวนเล่นของเด็ก มีบ่อบอล สไลเดอร์ สนามฟุตบอลจิ๋ว และดิสโก้จิ๋ว"
+          },
+          "why": {
+            "en": "Ball pools, slides and workshops for children, and a terrace where parents can watch",
+            "th": "มีบ่อบอล สไลเดอร์ และเวิร์กช็อปสำหรับเด็ก พ่อแม่นั่งดูจากระเบียงได้"
+          },
+          "tip": {
+            "en": "Check the opening days on its own site before you go",
+            "th": "เช็กวันเปิดในเว็บของที่นั่นก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "≈ €5",
+            "th": "≈ €5"
+          },
+          "book": "none",
+          "q": "El Recreo, Avenida de las Razas, 41012 Sevilla, Spain",
+          "ok": "2026-11",
+          "src": "https://www.salir.com/parques-infantiles-en-sevilla-441.html"
+        },
+        {
+          "name": {
+            "en": "Parque de los Descubrimientos",
+            "th": "ปาร์เกเดลอสเดสกูบรีมิเอนโตส"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Calle Torneo, Casco Antiguo",
+            "th": "Calle Torneo ย่านเมืองเก่า เซบียา"
+          },
+          "what": {
+            "en": "A public park with a big pirate ship, slides, ropes and hidden corners, and water games in summer",
+            "th": "สวนสาธารณะที่มีเรือโจรสลัดลำใหญ่ สไลเดอร์ เชือก และมุมลับ ฤดูร้อนมีเครื่องเล่นน้ำ"
+          },
+          "why": {
+            "en": "A big pirate ship to climb, with slides, ropes and swings",
+            "th": "มีเรือโจรสลัดลำใหญ่ให้ปีนป่าย พร้อมสไลเดอร์ เชือก และชิงช้า"
+          },
+          "tip": {
+            "en": "Best in autumn and spring, the page says; water games in summer",
+            "th": "ตามเว็บ ไปช่วงใบไม้ร่วงและใบไม้ผลิดีที่สุด ฤดูร้อนมีเครื่องเล่นน้ำ"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parque de los Descubrimientos, Calle Torneo 17, 41002 Sevilla, Spain",
+          "ok": "2026-11",
+          "src": "https://www.salir.com/parques-infantiles-en-sevilla-441.html"
+        },
+        {
+          "name": {
+            "en": "Parque de Ocio Pionino",
+            "th": "ปาร์เกเดโอซิโอ ปิโอนีโน"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Calle Nivel, Norte",
+            "th": "Calle Nivel ย่านนอร์เต เซบียา"
+          },
+          "what": {
+            "en": "An indoor play park with a ball pool and trampolines",
+            "th": "สวนเล่นในร่ม มีบ่อบอลและแทรมโพลีน"
+          },
+          "why": {
+            "en": "Staff look after each activity while the children play",
+            "th": "มีพนักงานดูแลเครื่องเล่นแต่ละอย่างระหว่างเด็กเล่น"
+          },
+          "tip": {
+            "en": "Check the opening days on its own site before you go",
+            "th": "เช็กวันเปิดในเว็บของที่นั่นก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parque de Ocio Pionino, Calle Nivel 11, 41008 Sevilla, Spain",
+          "ok": "2026-11",
+          "src": "https://www.salir.com/parques-infantiles-en-sevilla-441.html"
         }
       ]
     }

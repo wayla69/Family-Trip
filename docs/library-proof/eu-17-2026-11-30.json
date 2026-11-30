@@ -1,0 +1,193 @@
+{
+  "town": "eu (Europe round 17: places to eat in Bruges, the Cotswolds, Heidelberg, Copenhagen, Dublin; things to do in Seville, the Alps, Nice, Venice, Strasbourg, Edinburgh, York, the Dolomites)",
+  "kind": "added",
+  "checked": "2026-11-30",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs (rows the checker could not read checked against the agent's saved copy) -> every place opened on Google Maps on 30 Nov 2026 by checker agents, kept only when open, the same name and in the town -> Thai and English by writer agents to docs/STYLE.md.",
+  "towns": {
+    "be-bruges": {
+      "eat": [
+        {
+          "name": "House of Waffles",
+          "src": "https://www.abroadwithash.com/best-waffles-in-bruges-belgium/"
+        },
+        {
+          "name": "Chez Hari",
+          "src": "https://www.abroadwithash.com/best-waffles-in-bruges-belgium/"
+        },
+        {
+          "name": "Laurence Take Away",
+          "src": "https://www.abroadwithash.com/best-waffles-in-bruges-belgium/"
+        }
+      ]
+    },
+    "de-heidelberg": {
+      "eat": [
+        {
+          "name": "Café licht.",
+          "src": "https://www.heidelberg.de/HD/Leben/cafe+licht_+einblicke+ins+eltern-baby-cafe.html"
+        }
+      ]
+    },
+    "dk-copenhagen": {
+      "eat": [
+        {
+          "name": "Hallernes Smørrebrød",
+          "src": "https://www.hallernes.dk/"
+        }
+      ]
+    },
+    "gb-cotswolds": {
+      "eat": [
+        {
+          "name": "The Bantam Tea Rooms",
+          "src": "https://www.bantamtea-rooms.co.uk/"
+        },
+        {
+          "name": "Bromley's of Cotswolds",
+          "src": "https://www.bromleysofcotswolds.co.uk/"
+        }
+      ]
+    },
+    "ie-ireland": {
+      "eat": [
+        {
+          "name": "Thunder Road Cafe",
+          "src": "https://www.visitdublin.com/thunderroad-cafe"
+        }
+      ]
+    },
+    "es-seville": {
+      "do": [
+        {
+          "name": "El Recreo",
+          "src": "https://www.salir.com/parques-infantiles-en-sevilla-441.html"
+        },
+        {
+          "name": "Parque de los Descubrimientos",
+          "src": "https://www.salir.com/parques-infantiles-en-sevilla-441.html"
+        },
+        {
+          "name": "Parque de Ocio Pionino",
+          "src": "https://www.salir.com/parques-infantiles-en-sevilla-441.html"
+        }
+      ]
+    },
+    "fr-alps": {
+      "do": [
+        {
+          "name": "Megève Olympic ice rink, Le Palais",
+          "src": "https://www.megeve-tourisme.fr/en/equipements/patinoire-olympique/"
+        },
+        {
+          "name": "La Livraz sledging area",
+          "src": "https://www.megeve-tourisme.fr/en/equipements/espace-luge-la-livraz/"
+        },
+        {
+          "name": "Pattes sledging area",
+          "src": "https://www.montsdugenevois.com/en/offers/sledging-areas-pattes-megeve-en-5312664"
+        }
+      ]
+    },
+    "fr-nice": {
+      "do": [
+        {
+          "name": "Château-musée Grimaldi",
+          "src": "https://www.explorenicecotedazur.com/fiche/chateau-musee-grimaldi/"
+        },
+        {
+          "name": "Fernand Léger National Museum",
+          "src": "https://cotedazurfrance.fr/offres/musee-national-fernand-leger-biot-fr-3001585/"
+        }
+      ]
+    },
+    "fr-strasbourg": {
+      "do": [
+        {
+          "name": "Plumy Park",
+          "src": "https://www.citizenkid.com/sortie/plumy-park-strasbourg-a105761"
+        }
+      ]
+    },
+    "gb-edinburgh": {
+      "do": [
+        {
+          "name": "Midlothian Snowsports Centre, Hillend",
+          "src": "https://www.midlothian.gov.uk/info/200281/snowsports_centre/915/tubing"
+        }
+      ]
+    },
+    "gb-york": {
+      "do": [
+        {
+          "name": "Piglets Adventure Farm",
+          "src": "https://pigletsadventurefarm.com/"
+        }
+      ]
+    },
+    "it-dolomites": {
+      "do": [
+        {
+          "name": "La Villa indoor swimming pool",
+          "src": "https://www.altabadia.org/en/poi/what-to-do-in-alta-badia/detail/poi/swimming-pool-la-villa"
+        }
+      ]
+    },
+    "it-venice": {
+      "do": [
+        {
+          "name": "Sant'Erasmo",
+          "src": "https://www.islands.com/1927086/sant-erasmo-venice-italy-least-visited-islands-uncrowded-lagoon-views"
+        },
+        {
+          "name": "Spiaggia del Bacan",
+          "src": "https://www.islands.com/1927086/sant-erasmo-venice-italy-least-visited-islands-uncrowded-lagoon-views"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "refused by the rules or by the checks": [
+      "Buerehiesel (upscale (€55–135))",
+      "VizioVirtù (a shop)",
+      "Kilkenny Cafe (café in a store chain (Kilkenny Shop))",
+      "Alter Wirt (undated directory page (date taken from a review))",
+      "Go Ape Dalkeith (chain (Go Ape))",
+      "Bread Street Kitchen Edinburgh (chain (Gordon Ramsay))",
+      "Duck & Waffle Edinburgh (chain)",
+      "Cold Town House (brewery bar)",
+      "Canopy Kitchen & Courtyard (hotel restaurant (Canopy by Hilton))",
+      "Museum 3. Dimension (Dinkelsbühl, more than 30 km from Rothenburg)",
+      "Haus der Geschichte Dinkelsbühl (Dinkelsbühl, more than 30 km)",
+      "Papilonia Dinkelsbühl (Dinkelsbühl, more than 30 km)",
+      "Hallenbad am Kinderloreweg (Dinkelsbühl, more than 30 km)",
+      "Bleiche (Dinkelsbühl, more than 30 km)",
+      "Block'Out Strasbourg (chain (Block'Out))",
+      "Hapik Strasbourg (chain (Hapik))",
+      "You Jump (chain (You Jump))",
+      "Lasermaxx Strasbourg (chain (Lasermaxx))",
+      "Bibibam (indoor-play chain (Bibibam))",
+      "Miraflores Coconut Park (quote not on page)",
+      "Espace luge du Tourchet (quote not on page)",
+      "Drago Park 5 (quote not on page)",
+      "Kilkenny Café (café in a store chain (Kilkenny Shop))",
+      "Museo Etnografico Regole d'Ampezzo (Maps: temporarily closed)",
+      "Kletterwald Rothenburg (Maps: temporarily closed)",
+      "Das Dschungel-Café im Feierwerk (Maps lists no café of its own)",
+      "Kingfisher Restaurant (restaurant of a townhouse hotel)",
+      "Restaurant SULT (Maps: permanently closed)",
+      "Kinderplanet indoor play area (Maps: temporarily closed)",
+      "Prarion sledging area (no Maps page of its own; the cable car is closed)",
+      "Oyya Waffles and Ice Cream (two branches)",
+      "Flavourrs (two branches, one closed)",
+      "Alpine Cafe (Maps: permanently closed)",
+      "The Old York Tea Room (Maps: permanently closed)",
+      "Askham Bryan Wildlife and Conservation Park (Maps: temporarily closed)",
+      "Bakehouse (Maps shows another bakery at the address)",
+      "Plush Cafe (not on Maps in York)",
+      "Huckleberry’s Diner (not on Maps in York)",
+      "Lucia York (the page calls it a flagship venue of several)",
+      "Lake District Wildlife Park (already in the library)",
+      "Tarn Hows (already in the library)"
+    ]
+  }
+}

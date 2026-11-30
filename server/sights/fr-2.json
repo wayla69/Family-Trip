@@ -1081,6 +1081,129 @@
           "ok": "2026-11",
           "src": "https://en.chamonix.com/en-cas-de-mauvais-temps/le-cinema-vox",
           "local": "Cinéma Vox"
+        },
+        {
+          "name": {
+            "en": "Megève Olympic ice rink, Le Palais",
+            "th": "ลานสเกตน้ำแข็งโอลิมปิก เลอปาเล เมแฌฟ"
+          },
+          "local": "Patinoire olympique, Le Palais Megève",
+          "kind": "play",
+          "area": {
+            "en": "Route du Palais des Sports, Megève",
+            "th": "Route du Palais des Sports เมแฌฟ"
+          },
+          "what": {
+            "en": "Public skating sessions on the Olympic ice rink of the Palais sports centre, open to all",
+            "th": "รอบสเกตสำหรับทุกคนบนลานน้ำแข็งขนาดโอลิมปิกในศูนย์กีฬาเลอปาเล"
+          },
+          "why": {
+            "en": "Sessions are open to everyone, children included, and it is a good choice on a wet day in the village",
+            "th": "ทุกคนเข้าเล่นได้รวมทั้งเด็ก และเป็นที่เที่ยวที่ดีในวันฝนตก"
+          },
+          "tip": {
+            "en": "Gloves and a helmet are recommended",
+            "th": "ควรใส่ถุงมือและหมวกกันน็อก"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "≈ €6 adults · €4.60 children",
+            "th": "≈ €6 ผู้ใหญ่ · €4.60 เด็ก"
+          },
+          "book": "none",
+          "q": "Le Palais Megève, 247 Route du Palais des Sports, 74120 Megève, France",
+          "ok": "2026-11",
+          "src": "https://www.megeve-tourisme.fr/en/equipements/patinoire-olympique/"
+        },
+        {
+          "name": {
+            "en": "La Livraz sledging area",
+            "th": "ลานเลื่อนหิมะลาลีฟรา"
+          },
+          "local": "Espace luge - La Livraz",
+          "kind": "play",
+          "area": {
+            "en": "Route de la Côte 2000, Megève",
+            "th": "Route de la Côte 2000 เมแฌฟ"
+          },
+          "what": {
+            "en": "A sledging slope at La Livraz, where the footpaths and Nordic ski trails start",
+            "th": "ลานเลื่อนหิมะที่ลาลีฟรา ตรงจุดเริ่มทางเดินและเส้นทางสกีนอร์ดิก"
+          },
+          "why": {
+            "en": "The slope is kept for children aged 2 to 6, so the little ones have it to themselves",
+            "th": "ลานนี้สำหรับเด็ก 2–6 ขวบเท่านั้น เด็กเล็กได้เล่นกันเอง"
+          },
+          "tip": {
+            "en": "Needs snow; bring your own sledge, as none is provided; the free Meg bus comes from Mont d'Arbois and Côte 2000",
+            "th": "ต้องมีหิมะ พกเลื่อนไปเองเพราะที่นั่นไม่มีให้ มีรถเมล์ Meg ฟรีจากมงดาร์บัวและโกต 2000"
+          },
+          "ages": [
+            1,
+            2,
+            0,
+            0
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Espace luge La Livraz, 1250 Route de la Côte 2000, 74120 Megève, France",
+          "ok": "2026-11",
+          "src": "https://www.megeve-tourisme.fr/en/equipements/espace-luge-la-livraz/"
+        },
+        {
+          "name": {
+            "en": "Pattes sledging area",
+            "th": "ลานเลื่อนหิมะปัตต์"
+          },
+          "local": "Espace luge Pattes",
+          "kind": "play",
+          "area": {
+            "en": "Route du Jaillet, Megève",
+            "th": "Route du Jaillet เมแฌฟ"
+          },
+          "what": {
+            "en": "A safe sledging slope in the Portes du Mont-Blanc ski area, near the Jaillet gondola, with a picnic room close by",
+            "th": "ลานเลื่อนหิมะที่ปลอดภัยในเขตสกีปอร์ตดูมงบล็อง ใกล้กระเช้าฌาแย และมีห้องปิกนิกอยู่ใกล้ๆ"
+          },
+          "why": {
+            "en": "The slope is kept for children aged 2 to 6, and the picnic room is handy for a snack break",
+            "th": "ลานนี้สำหรับเด็ก 2–6 ขวบ และพักกินขนมที่ห้องปิกนิกได้สะดวก"
+          },
+          "tip": {
+            "en": "Needs snow; children sledge under an adult's eye",
+            "th": "ต้องมีหิมะ เด็กต้องเล่นโดยมีผู้ใหญ่ดูแล"
+          },
+          "ages": [
+            1,
+            2,
+            0,
+            0
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Espace luge Pattes, 918 Route du Jaillet, 74120 Megève, France",
+          "ok": "2026-11",
+          "src": "https://www.montsdugenevois.com/en/offers/sledging-areas-pattes-megeve-en-5312664"
         }
       ]
     },
@@ -5093,6 +5216,88 @@
           "q": "Musée d'Art Naïf Anatole Jakovsky, 23 Av. de Fabron, 06200 Nice, France",
           "ok": "2026-11",
           "src": "https://www.nice.fr/fr/culture/musees-et-galeries/musee-d-art-naif"
+        },
+        {
+          "name": {
+            "en": "Château-musée Grimaldi",
+            "th": "ปราสาทพิพิธภัณฑ์กรีมัลดี"
+          },
+          "local": "Château-musée Grimaldi",
+          "kind": "museum",
+          "area": {
+            "en": "Place du Château, Cagnes-sur-Mer",
+            "th": "Place du Château กาญ-ซูร์-แมร์"
+          },
+          "what": {
+            "en": "A castle built in 1309, later a residence, now an art museum run by the town",
+            "th": "ปราสาทที่สร้างเมื่อปี 1309 ต่อมาเป็นที่พัก ปัจจุบันเป็นพิพิธภัณฑ์ศิลปะของเมือง"
+          },
+          "why": {
+            "en": "Listed as special for families with children, with a guided visit for families",
+            "th": "ระบุว่าเหมาะกับครอบครัวที่มีเด็ก และมีรอบนำชมสำหรับครอบครัว"
+          },
+          "tip": {
+            "en": "Open all year; check the day's hours before you go",
+            "th": "เปิดทั้งปี เช็กเวลาเปิดของวันนั้นก่อนไป"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €4 · guided visit + €3 · €8 with a second museum",
+            "th": "≈ €4 · รอบนำชม + €3 · €8 รวมอีกพิพิธภัณฑ์หนึ่ง"
+          },
+          "book": "none",
+          "q": "Château-musée Grimaldi, Place du Château, 06800 Cagnes-sur-Mer, France",
+          "ok": "2026-11",
+          "src": "https://www.explorenicecotedazur.com/fiche/chateau-musee-grimaldi/"
+        },
+        {
+          "name": {
+            "en": "Fernand Léger National Museum",
+            "th": "พิพิธภัณฑ์แห่งชาติแฟร์นอง เลเฌ"
+          },
+          "local": "Musée national Fernand Léger",
+          "kind": "museumkid",
+          "area": {
+            "en": "Chemin du Val de Pôme, Biot",
+            "th": "Chemin du Val de Pôme บิออต"
+          },
+          "what": {
+            "en": "The only museum in the world given to Fernand Léger, who lived and worked in Biot, with a park outside",
+            "th": "พิพิธภัณฑ์แห่งเดียวในโลกของแฟร์นอง เลเฌ ศิลปินที่เคยอยู่และทำงานในบิออต มีสวนอยู่ด้านนอก"
+          },
+          "why": {
+            "en": "A room of materials to touch (the Matériauthèque) and craft workshops for children",
+            "th": "มีห้องให้จับวัสดุต่างๆ (มาเตรีโยเต็ก) และเวิร์กช็อปงานประดิษฐ์สำหรับเด็ก"
+          },
+          "tip": {
+            "en": "Check the children's workshop dates before you go",
+            "th": "เช็กวันเวิร์กช็อปเด็กก่อนไป"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "≈ €8 · €6 reduced (outside exhibitions)",
+            "th": "≈ €8 · €6 ราคาลด (ช่วงไม่มีนิทรรศการ)"
+          },
+          "book": "none",
+          "q": "Musée national Fernand Léger, 255 Chemin du Val de Pôme, 06410 Biot, France",
+          "ok": "2026-11",
+          "src": "https://cotedazurfrance.fr/offres/musee-national-fernand-leger-biot-fr-3001585/"
         }
       ]
     },
@@ -7553,6 +7758,46 @@
           "book": "none",
           "q": "La Chèvrerie, 70 Rue des Jardins, 67870 Griesheim-près-Molsheim, France",
           "src": "https://onivapp.com/blog/ferme-pedagogique-autour-de-strasbourg"
+        },
+        {
+          "name": {
+            "en": "Plumy Park",
+            "th": "พลูมีพาร์ก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Rue Alexandre Dumas, Strasbourg",
+            "th": "Rue Alexandre Dumas สตราสบูร์ก"
+          },
+          "what": {
+            "en": "An indoor play park for ages 0 to 13 over more than 2,000 m², with inflatables, a three-level maze and a ball pool",
+            "th": "สวนเล่นในร่มสำหรับเด็ก 0–13 ปี กว่า 2,000 ตร.ม. มีเครื่องเล่นเป่าลม เขาวงกตสามชั้น และบ่อบอล"
+          },
+          "why": {
+            "en": "An area for under-3s with soft play, and another for ages 2 to 5 with a climbing wall and slide",
+            "th": "มีโซนเด็กต่ำกว่า 3 ขวบแบบนุ่มๆ และโซน 2–5 ขวบที่มีผนังปีนและสไลเดอร์"
+          },
+          "tip": {
+            "en": "Open Tue, Thu, Fri 16:00–19:00 and Wed, Sat, Sun 10:00–19:00; school-holiday hours differ",
+            "th": "เปิดอังคาร พฤหัสฯ ศุกร์ 16:00–19:00 และพุธ เสาร์ อาทิตย์ 10:00–19:00 ช่วงปิดเทอมเวลาต่างไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €11 an hour from age 3 · ≈ €8 an hour under 3",
+            "th": "≈ €11 ต่อชั่วโมง ตั้งแต่ 3 ขวบ · ≈ €8 ต่อชั่วโมง ต่ำกว่า 3 ขวบ"
+          },
+          "book": "none",
+          "q": "PlumyPark, 2 Rue Alexandre Dumas, 67200 Strasbourg, France",
+          "ok": "2026-11",
+          "src": "https://www.citizenkid.com/sortie/plumy-park-strasbourg-a105761"
         }
       ]
     },

@@ -3304,6 +3304,47 @@
           "book": "none",
           "q": "Skilift Furdenan, Überwasser, Ortisei, South Tyrol, Italy",
           "src": "https://www.valgardena.it/en/addresses/detail/base/poi/st-ulrich-groeden/furdenan-ski-fun/BCE7C1FC3D7DF2A79CFF782F471E6C4D/"
+        },
+        {
+          "name": {
+            "en": "La Villa indoor swimming pool",
+            "th": "สระว่ายน้ำในร่มลาวิลลา"
+          },
+          "local": "Hallenschwimmbad (Piscina Comunale)",
+          "kind": "play",
+          "area": {
+            "en": "Strada Ninz, La Villa, Alta Badia",
+            "th": "Strada Ninz ลาวิลลา อัลตาบาเดีย"
+          },
+          "what": {
+            "en": "A public indoor pool, 20 metres long, in the centre of La Villa",
+            "th": "สระว่ายน้ำในร่มของชุมชน ยาว 20 เมตร กลางหมู่บ้านลาวิลลา"
+          },
+          "why": {
+            "en": "A small pool for the family, and children up to 14 pay the lower price",
+            "th": "สระเล็กสำหรับครอบครัว เด็กอายุไม่เกิน 14 ปีจ่ายราคาเด็ก"
+          },
+          "tip": {
+            "en": "Listed open 1 Oct–18 Dec 2026; closed on public holidays",
+            "th": "เปิด 1 ต.ค.–18 ธ.ค. 2026 ตามที่ระบุ ปิดวันหยุดนักขัตฤกษ์"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €3 children up to 14",
+            "th": "≈ €3 เด็กไม่เกิน 14 ปี"
+          },
+          "book": "none",
+          "q": "Hallenschwimmbad Piscina Comunale, Strada Ninz 9, 39030 La Villa, Italy",
+          "ok": "2026-11",
+          "src": "https://www.altabadia.org/en/poi/what-to-do-in-alta-badia/detail/poi/swimming-pool-la-villa"
         }
       ]
     },
@@ -10292,6 +10333,87 @@
           "book": "rec",
           "q": "Parco Internazionale di Scultura Villa Furstenberg, Via Gatta 11, Mestre, Venice, Italy",
           "src": "https://www.ilnordest.it/italia-ed-esteri/il-parco-internazionale-di-scultura-di-villa-furstenberg-a-mestre-apre-a-nuovi-percorsi-tra-arte-e-natura-og3pc396"
+        },
+        {
+          "name": {
+            "en": "Sant'Erasmo",
+            "th": "ซานเตราสโม"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Venetian lagoon",
+            "th": "ลากูนเวนิส"
+          },
+          "what": {
+            "en": "The largest island of the lagoon, Venice's market garden, with fields, orchards and sandbanks to walk and cycle round",
+            "th": "เกาะที่ใหญ่ที่สุดในลากูน แหล่งปลูกผักของเวนิส มีทุ่ง สวนผลไม้ และสันทราย เดินหรือปั่นจักรยานรอบได้"
+          },
+          "why": {
+            "en": "A quiet day out with room to walk and picnic, away from the city's crowds",
+            "th": "วันสบายๆ มีที่ให้เดินและปิกนิก ห่างจากคนแน่นในเมือง"
+          },
+          "tip": {
+            "en": "Reached by vaporetto waterbus from Venice; bring a picnic",
+            "th": "ไปด้วยเรือวาโปเรตโตจากเวนิส พกอาหารไปปิกนิก"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 4,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Sant'Erasmo, Venice, Italy",
+          "ok": "2026-11",
+          "src": "https://www.islands.com/1927086/sant-erasmo-venice-italy-least-visited-islands-uncrowded-lagoon-views"
+        },
+        {
+          "name": {
+            "en": "Spiaggia del Bacan",
+            "th": "ชายหาดบากัน"
+          },
+          "local": "Spiaggia del Bacan",
+          "kind": "beach",
+          "area": {
+            "en": "Via dei Forti, Sant'Erasmo",
+            "th": "Via dei Forti เกาะซานเตราสโม"
+          },
+          "what": {
+            "en": "A beach on Sant'Erasmo loved by Venetians, just south of the Massimiliana tower fort",
+            "th": "ชายหาดบนเกาะซานเตราสโมที่คนเวนิสชอบ อยู่ทางใต้ของป้อมหอคอยมัสซีมีเลียนาเล็กน้อย"
+          },
+          "why": {
+            "en": "A quiet spot for a dip, away from the tourist crowds",
+            "th": "ที่เงียบๆ สำหรับลงเล่นน้ำ ห่างจากนักท่องเที่ยว"
+          },
+          "tip": {
+            "en": "Check the boat times to the island before you go",
+            "th": "เช็กเวลาเรือไปเกาะก่อนไป"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 4,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Spiaggia del Bacan, Via dei Forti 26, 30141 Venezia, Italy",
+          "ok": "2026-11",
+          "src": "https://www.islands.com/1927086/sant-erasmo-venice-italy-least-visited-islands-uncrowded-lagoon-views"
         }
     ]
     }
