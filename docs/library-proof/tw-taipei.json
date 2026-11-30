@@ -300,6 +300,86 @@
           "why": "creative business and industrial heritage pages, little for children"
         }
       ]
+    },
+    {
+      "town": "tw-taipei",
+      "kind": "sights",
+      "title": "Things to do — New Taipei City's own attraction pages (newtaipei.travel), Google Maps only",
+      "checked": "2026-11-30",
+      "rule": "An official page (New Taipei City's tourism site), then Google Maps in the owner's Chrome, reviews sorted by newest: kept only when not marked closed with a review from the last six months.",
+      "added": [
+        {
+          "name": "Jiufen Old Street",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/112939",
+          "map": "Google Maps: a review 6 days ago"
+        },
+        {
+          "name": "Tamsui Old Street",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111451",
+          "map": "Google Maps: a review 2 weeks ago"
+        },
+        {
+          "name": "Tamsui Fisherman's Wharf",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111429",
+          "map": "Google Maps: Lover's Bridge at the wharf, a review 2 hours ago"
+        },
+        {
+          "name": "Shifen Waterfall",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111592",
+          "map": "Google Maps: a review a week ago"
+        },
+        {
+          "name": "Shifen Old Street",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111989",
+          "map": "Google Maps: a review 8 minutes ago"
+        },
+        {
+          "name": "Yingge Ceramics Museum",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111459",
+          "map": "Google Maps: a review 14 hours ago"
+        },
+        {
+          "name": "Gold Museum",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111626",
+          "map": "Google Maps: a review 21 hours ago"
+        },
+        {
+          "name": "Ju Ming Museum",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111608",
+          "map": "Google Maps: a review 19 hours ago"
+        },
+        {
+          "name": "Shihsanhang Museum of Archaeology",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111463",
+          "map": "Google Maps: a review a month ago"
+        },
+        {
+          "name": "Wulai Tour Minitrain",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111949",
+          "map": "Google Maps: Wulai Scenic Train, a review 3 months ago"
+        },
+        {
+          "name": "Yehliu Geopark",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111495",
+          "map": "Google Maps: a review 42 minutes ago"
+        },
+        {
+          "name": "Houtong Cat Village",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111588",
+          "map": "Google Maps: a review 5 hours ago"
+        },
+        {
+          "name": "Taishan Doll Industry Museum",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/112356",
+          "map": "Google Maps: a review 22 hours ago"
+        },
+        {
+          "name": "Tamsui mangrove trail",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111426",
+          "map": "Google Maps: Mangrove Ecology Trail, a review a week ago"
+        }
+      ],
+      "left_out": []
     }
   ]
 }
