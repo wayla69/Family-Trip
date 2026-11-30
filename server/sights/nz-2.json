@@ -1261,7 +1261,6 @@
     },
     {
       "place": "nz-christchurch",
-      "thin": true,
       "sights": [
         {
           "local": "",
@@ -1529,6 +1528,375 @@
           },
           "q": "Margaret Mahy Family Playground, Armagh Street, Christchurch",
           "ok": "2026-11"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "สนามเด็กเล่นและสระเด็ก สวนพฤกษศาสตร์ไครสต์เชิร์ช",
+            "en": "Christchurch Botanic Gardens playground and paddling pool"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ใจกลางเมือง ข้างสวนแฮกลีย์",
+            "en": "Central city, by Hagley Park"
+          },
+          "what": {
+            "th": "สนามเด็กเล่นและสระเด็กในสวนพฤกษศาสตร์ ให้เด็กเล็กเล่นน้ำและวิ่งเล่น เข้าฟรี",
+            "en": "A playground and paddling pool in the Botanic Gardens where younger children can splash and play; free"
+          },
+          "why": {
+            "th": "เล่นน้ำกลางสวน แล้วปิกนิกใต้ต้นไม้",
+            "en": "Splashing among the gardens, then a picnic under the trees"
+          },
+          "tip": {
+            "th": "พกอาหารไปปิกนิก หน้าเว็บแนะนำที่นี่",
+            "en": "Bring a picnic; the page suggests one here"
+          },
+          "ages": [
+            2,
+            2,
+            1,
+            0
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Christchurch Botanic Gardens, Rolleston Avenue, Christchurch",
+          "src": "https://www.christchurchnz.com/visit/things-to-do/get-inspired/3-day-summer-family-christchurch-itinerary"
+        },
+        {
+          "local": "Parakiore",
+          "ok": "2026-11",
+          "name": {
+            "th": "ศูนย์กีฬาและนันทนาการปาราคิโอเร",
+            "en": "Parakiore Recreation and Sport Centre"
+          },
+          "kind": "play",
+          "area": {
+            "th": "ใจกลางเมือง",
+            "en": "Central city"
+          },
+          "what": {
+            "th": "ศูนย์กีฬาทางน้ำและในร่มที่ใหญ่ที่สุดของนิวซีแลนด์ มีสไลเดอร์น้ำ สระเล่นน้ำ และโซนเล่นน้ำ",
+            "en": "New Zealand's largest aquatic and indoor recreation centre, with hydroslides, leisure pools and splash play areas"
+          },
+          "why": {
+            "th": "สไลเดอร์และสระน้ำในวันฝนตก",
+            "en": "Slides and pools on a rainy day"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Parakiore Recreation and Sport Centre, Christchurch",
+          "src": "https://www.christchurchnz.com/visit/things-to-do/get-inspired/3-day-summer-family-christchurch-itinerary"
+        },
+        {
+          "local": "Canterbury Museum",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์แคนเทอร์เบอรี ที่โคคา",
+            "en": "Canterbury Museum at CoCA"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ถนนกลอสเตอร์ ใจกลางเมือง",
+            "en": "Gloucester Street, central city"
+          },
+          "what": {
+            "th": "นิทรรศการสำหรับครอบครัว ระหว่างที่อาคารหลักของพิพิธภัณฑ์แคนเทอร์เบอรีปรับปรุง",
+            "en": "Family-friendly exhibitions while the main Canterbury Museum is being redeveloped"
+          },
+          "why": {
+            "th": "แวะพิพิธภัณฑ์กลางเมือง",
+            "en": "A museum stop in the middle of town"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Canterbury Museum, 66 Gloucester Street, Christchurch",
+          "src": "https://www.christchurchnz.com/visit/things-to-do/get-inspired/3-day-summer-family-christchurch-itinerary"
+        },
+        {
+          "local": "Tūranga",
+          "ok": "2026-11",
+          "name": {
+            "th": "ห้องสมุดกลางตูรางา",
+            "en": "Tūranga central library"
+          },
+          "kind": "play",
+          "area": {
+            "th": "จัตุรัสมหาวิหาร ใจกลางเมือง",
+            "en": "Cathedral Square, central city"
+          },
+          "what": {
+            "th": "ห้องสมุดกลางของไครสต์เชิร์ช มีพื้นที่สร้างสรรค์ กิจกรรมให้ลองทำ และเวิร์กช็อปสำหรับเด็ก",
+            "en": "Christchurch's central library, with creative spaces, interactive activities and children's workshops"
+          },
+          "why": {
+            "th": "หนังสือและกิจกรรมให้ลอง เข้าฟรี",
+            "en": "Books and things to try, free"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Tūranga, 60 Cathedral Square, Christchurch",
+          "src": "https://www.christchurchnz.com/visit/things-to-do/get-inspired/3-day-summer-family-christchurch-itinerary"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "ริเวอร์ไซด์มาร์เก็ต",
+            "en": "Riverside Market"
+          },
+          "kind": "market",
+          "area": {
+            "th": "ใจกลางเมือง",
+            "en": "Central city"
+          },
+          "what": {
+            "th": "ตลาดในร่มที่มีอาหารหลากหลายอยู่ใต้หลังคาเดียว",
+            "en": "An indoor market with many food choices under one roof"
+          },
+          "why": {
+            "th": "ทุกคนเลือกกินได้ตามใจ",
+            "en": "Everyone can pick what they like"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Riverside Market, 96 Oxford Terrace, Christchurch",
+          "src": "https://www.christchurchnz.com/visit/things-to-do/get-inspired/3-day-summer-family-christchurch-itinerary"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "ล่องเรือแบล็กแคต อ่าวอาคาโรอา",
+            "en": "Black Cat Cruises, Akaroa Harbour"
+          },
+          "kind": "ride",
+          "area": {
+            "th": "อาคาโรอา คาบสมุทรแบงก์ส",
+            "en": "Akaroa, Banks Peninsula"
+          },
+          "what": {
+            "th": "ล่องเรือในอ่าวตามหาโลมาเฮกเตอร์ แมวน้ำขนยาว เพนกวิน และนกทะเล พร้อมเล่าเรื่องภูมิประเทศภูเขาไฟ",
+            "en": "Harbour cruises looking for Hector's dolphins, fur seals, penguins and seabirds, with the volcanic landscape explained"
+          },
+          "why": {
+            "th": "ดูโลมาและแมวน้ำจากเรือ",
+            "en": "Dolphins and seals from the boat"
+          },
+          "tip": {
+            "th": "อาคาโรอาขับรถ 90 นาที ออกเดินทางแต่เช้า",
+            "en": "Akaroa is a 90-minute drive; set off early"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "Black Cat Cruises, Akaroa",
+          "src": "https://www.christchurchnz.com/visit/things-to-do/get-inspired/3-day-summer-family-christchurch-itinerary"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "เส้นทางเดินไรโน อ่าวชิลเดรนส์เบย์ อาคาโรอา",
+            "en": "Children's Bay Rhino Walk, Akaroa"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "อาคาโรอา คาบสมุทรแบงก์ส",
+            "en": "Akaroa, Banks Peninsula"
+          },
+          "what": {
+            "th": "เส้นทางเดินสำหรับครอบครัว ชมวิวอ่าวอาคาโรอา",
+            "en": "A family-friendly walk with views over Akaroa Harbour"
+          },
+          "why": {
+            "th": "เดินขึ้นเนินสั้น ๆ ชมวิวอ่าว",
+            "en": "A short hill walk with a harbour view"
+          },
+          "tip": {
+            "th": "ทางขึ้นเนิน ใช้เป้อุ้มดีกว่ารถเข็น",
+            "en": "Hill paths; a carrier beats a pram"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Childrens Bay Farm Walkway, Akaroa",
+          "src": "https://www.christchurchnz.com/visit/things-to-do/get-inspired/3-day-summer-family-christchurch-itinerary"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "หาดซัมเนอร์",
+            "en": "Sumner Beach"
+          },
+          "kind": "beach",
+          "area": {
+            "th": "ซัมเนอร์",
+            "en": "Sumner"
+          },
+          "what": {
+            "th": "ชายหาดที่มีสนามเด็กเล่นและเครื่องเล่นน้ำ มีลานพ่นน้ำและสระเด็กสำหรับเด็กเล็ก",
+            "en": "A beach with playgrounds and water play, splash pads and paddling pools for younger children"
+          },
+          "why": {
+            "th": "ทราย เครื่องเล่น และน้ำในบ่ายเดียว",
+            "en": "Sand, play and water in one afternoon"
+          },
+          "tip": {
+            "th": "หมวกและครีมกันแดด",
+            "en": "Sun hats and sunscreen"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Sumner Beach, Christchurch",
+          "src": "https://www.christchurchnz.com/visit/things-to-do/get-inspired/3-day-summer-family-christchurch-itinerary"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "หาดและสะพานท่าเรือนิวไบรตัน",
+            "en": "New Brighton beach and pier"
+          },
+          "kind": "beach",
+          "area": {
+            "th": "นิวไบรตัน",
+            "en": "New Brighton"
+          },
+          "what": {
+            "th": "ชายหาดที่มีสนามเด็กเล่นและเครื่องเล่นน้ำ มีลานพ่นน้ำและสระเด็กสำหรับเด็กเล็ก",
+            "en": "A beach with playgrounds and water play, splash pads and paddling pools for younger children"
+          },
+          "why": {
+            "th": "สะพานท่าเรือยาวและวันชายหาด",
+            "en": "A long pier and a beach day"
+          },
+          "tip": {
+            "th": "หมวกและครีมกันแดด",
+            "en": "Sun hats and sunscreen"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "New Brighton Pier, Christchurch",
+          "src": "https://www.christchurchnz.com/visit/things-to-do/get-inspired/3-day-summer-family-christchurch-itinerary"
         }
       ]
     }
