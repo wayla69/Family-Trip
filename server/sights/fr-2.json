@@ -4810,6 +4810,88 @@
           "ok": "2026-11",
           "src": "https://www.explorenicecotedazur.com/culture/citadelle-saint-elme/",
           "local": "Citadelle Saint-Elme"
+        },
+        {
+          "name": {
+            "en": "National Sports Museum",
+            "th": "พิพิธภัณฑ์กีฬาแห่งชาติ นีซ"
+          },
+          "local": "Musée National du Sport",
+          "kind": "museumkid",
+          "area": {
+            "en": "Allianz Riviera stadium, Nice",
+            "th": "สนามอลิอันซ์ ริวิเอรา นีซ"
+          },
+          "what": {
+            "en": "France's national sports museum inside the Allianz Riviera stadium, with an interactive route through great sporting moments.",
+            "th": "พิพิธภัณฑ์กีฬาแห่งชาติของฝรั่งเศสในสนามอลิอันซ์ ริวิเอรา เดินชมช่วงเวลาสำคัญของกีฬาแบบมีส่วนร่วม"
+          },
+          "why": {
+            "en": "Activities all year round, with family programmes and visits for nursery and primary children.",
+            "th": "มีกิจกรรมตลอดปี มีโปรแกรมครอบครัวและรอบชมสำหรับเด็กอนุบาลและประถม"
+          },
+          "tip": {
+            "en": "Tram line 3 to the Stade stop, or the free car park; book online to skip the queue.",
+            "th": "นั่งแทรมสาย 3 ลงป้าย Stade หรือจอดที่ลานจอดฟรี จองออนไลน์เพื่อเลี่ยงคิว"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Musée National du Sport, Stade Allianz Riviera, 6 allée Camille Muffat, 06200 Nice, France",
+          "ok": "2026-11",
+          "src": "https://www.museedusport.fr/"
+        },
+        {
+          "name": {
+            "en": "Anatole Jakovsky Museum of Naive Art",
+            "th": "พิพิธภัณฑ์ศิลปะนาอีฟ อานาโตล ยาคอฟสกี"
+          },
+          "local": "Musée d'Art Naïf Anatole Jakovsky",
+          "kind": "museum",
+          "area": {
+            "en": "Avenue de Fabron, Nice",
+            "th": "Avenue de Fabron นีซ"
+          },
+          "what": {
+            "en": "Naive and outsider art from the 18th century to today, in the former home of the perfumer François Coty.",
+            "th": "ศิลปะนาอีฟและศิลปะนอกกระแสตั้งแต่ศตวรรษที่ 18 ถึงปัจจุบัน ในบ้านเก่าของฟร็องซัว โกตี นักทำน้ำหอม"
+          },
+          "why": {
+            "en": "A park of rare trees around the museum to run about in after the paintings.",
+            "th": "มีสวนต้นไม้หายากรอบพิพิธภัณฑ์ให้เดินเล่นหลังดูภาพ"
+          },
+          "tip": {
+            "en": "Closed on 1 January, Easter Sunday, 1 May and 25 December.",
+            "th": "ปิด 1 มกราคม วันอาทิตย์อีสเตอร์ 1 พฤษภาคม และ 25 ธันวาคม"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Musée d'Art Naïf Anatole Jakovsky, 23 Av. de Fabron, 06200 Nice, France",
+          "ok": "2026-11",
+          "src": "https://www.nice.fr/fr/culture/musees-et-galeries/musee-d-art-naif"
         }
       ]
     },
@@ -6904,6 +6986,129 @@
           "q": "Plan d'Eau de la Hardt, 67170 Brumath, France",
           "ok": "2026-11",
           "src": "https://en.lebonbon.fr/strasbourg/tops-spots/spots-to-swim-in/"
+        },
+        {
+          "name": {
+            "en": "University of Strasbourg Planetarium",
+            "th": "ท้องฟ้าจำลองมหาวิทยาลัยสตราสบูร์ก"
+          },
+          "local": "Planétarium du Jardin des sciences",
+          "kind": "museumkid",
+          "area": {
+            "en": "Boulevard de la Victoire, Strasbourg",
+            "th": "Boulevard de la Victoire สตราสบูร์ก"
+          },
+          "what": {
+            "en": "A planetarium dome with a 30-minute film followed by a talk about the night sky.",
+            "th": "โดมท้องฟ้าจำลอง ฉายภาพยนตร์ 30 นาที ตามด้วยการเล่าเรื่องท้องฟ้ายามค่ำคืน"
+          },
+          "why": {
+            "en": "The shows visit planets, constellations and galaxies, in simple French the team adapts for learners.",
+            "th": "รอบฉายพาไปดูดาวเคราะห์ กลุ่มดาว และกาแล็กซี ใช้ภาษาฝรั่งเศสง่าย ๆ ที่ทีมปรับให้ผู้เริ่มเรียนฟังได้"
+          },
+          "tip": {
+            "en": "Shows are on Wednesday, Saturday and Sunday in term time and change in school holidays; see the programme.",
+            "th": "รอบฉายวันพุธ เสาร์ และอาทิตย์ช่วงเปิดเทอม เปลี่ยนช่วงปิดเทอม ดูตารางก่อนไป"
+          },
+          "ages": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Planétarium, Jardin des sciences, 27 Bd de la Victoire, 67000 Strasbourg, France",
+          "ok": "2026-11",
+          "src": "https://jardin-sciences.unistra.fr/le-planetarium/les-spectacles/"
+        },
+        {
+          "name": {
+            "en": "Museum of Seismology",
+            "th": "พิพิธภัณฑ์แผ่นดินไหว สตราสบูร์ก"
+          },
+          "local": "Musée de sismologie et magnétisme terrestre",
+          "kind": "museum",
+          "area": {
+            "en": "Rue de l'Université, Strasbourg",
+            "th": "Rue de l'Université สตราสบูร์ก"
+          },
+          "what": {
+            "en": "A former seismic station with its old instruments, where you learn how earthquakes are recorded.",
+            "th": "สถานีวัดแผ่นดินไหวเก่าพร้อมเครื่องมือดั้งเดิม ได้รู้ว่าแผ่นดินไหวถูกบันทึกอย่างไร"
+          },
+          "why": {
+            "en": "Family workshops to explore on your own, and a science guide on site answers children's questions.",
+            "th": "มีกิจกรรมครอบครัวให้สำรวจเอง และมีผู้อธิบายวิทยาศาสตร์คอยตอบคำถามเด็ก"
+          },
+          "tip": {
+            "en": "At 12 rue de l'Université; open only on Wednesday afternoons, 14:00–17:30, 7 October–16 December, closed 11 November.",
+            "th": "อยู่ที่ 12 rue de l'Université เปิดเฉพาะบ่ายวันพุธ 14:00–17:30 ช่วง 7 ตุลาคม–16 ธันวาคม ปิด 11 พฤศจิกายน"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Musée de sismologie, 12 Rue de l'Université, 67000 Strasbourg, France",
+          "ok": "2026-11",
+          "src": "https://jardin-sciences.unistra.fr/musees-et-jardins/musee-de-sismologie/"
+        },
+        {
+          "name": {
+            "en": "Ferme du Bruehl dairy farm",
+            "th": "ฟาร์มโคนมแฟร์มดูบรูล"
+          },
+          "local": "Ferme du Bruehl",
+          "kind": "farm",
+          "area": {
+            "en": "Eckwersheim, about 20 km from Strasbourg",
+            "th": "เอ็คแวร์สไฮม์ ห่างสตราสบูร์กราว 20 กม."
+          },
+          "what": {
+            "en": "A working dairy farm that welcomes families for a personal visit of the milking herd, all year.",
+            "th": "ฟาร์มโคนมที่ยังเลี้ยงวัวจริง ต้อนรับครอบครัวมาชมฝูงวัวนมแบบส่วนตัวตลอดปี"
+          },
+          "why": {
+            "en": "The visit is hands-on and playful, so children get close to the cows.",
+            "th": "การชมเน้นลงมือและสนุก เด็กได้เข้าใกล้วัว"
+          },
+          "tip": {
+            "en": "Visits on Wednesday mornings, 10:00–11:30; closed on Sundays and public holidays.",
+            "th": "รอบชมเช้าวันพุธ 10:00–11:30 ปิดวันอาทิตย์และวันหยุดนักขัตฤกษ์"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Ferme du Bruehl, 2 Chem. du Bruehl, 67550 Eckwersheim, France",
+          "ok": "2026-11",
+          "src": "https://www.citizenkid.com/sortie/ferme-du-bruehl-strasbourg-a1058971"
         }
       ]
     },
@@ -7853,6 +8058,47 @@
           "q": "La Ferme du Buisson, Allée de la Ferme, Noisiel, France",
           "ok": "2026-11",
           "src": "https://www.visitparisregion.com/en/la-ferme-du-buisson"
+        },
+        {
+          "name": {
+            "en": "Parc Hi Han animal farm",
+            "th": "ฟาร์มสัตว์ปาร์กฮีฮาน"
+          },
+          "local": "Parc Hi Han",
+          "kind": "farm",
+          "area": {
+            "en": "Roissy-en-Brie, Seine-et-Marne",
+            "th": "รัวซี-อ็อง-บรี แซน-เอ-มาร์น"
+          },
+          "what": {
+            "en": "A small animal park on a farm, home all year to donkeys, ponies, sheep, goats, pigs, ducks, geese and hens.",
+            "th": "สวนสัตว์เล็กในฟาร์ม มีลา ม้าแคระ แกะ แพะ หมู เป็ด ห่าน และไก่ อยู่ตลอดปี"
+          },
+          "why": {
+            "en": "Children of any age can meet the animals and help care for them.",
+            "th": "เด็กทุกวัยได้รู้จักสัตว์และช่วยดูแลพวกมัน"
+          },
+          "tip": {
+            "en": "Open Tuesday to Sunday, 14:00–18:00, so plan it for an afternoon.",
+            "th": "เปิดวันอังคาร–อาทิตย์ 14:00–18:00 จัดไว้ช่วงบ่าย"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "≈ €4 adults and children",
+            "th": "≈ €4 ทั้งผู้ใหญ่และเด็ก"
+          },
+          "book": "none",
+          "q": "Parc Hi Han, 34 Av. Joseph Bodin de Boismortier, 77680 Roissy-en-Brie, France",
+          "ok": "2026-11",
+          "src": "https://www.sortiraparis.com/en/what-to-visit-in-paris/walks/articles/291715-bon-plan-families-hi-han-le-parc-animalier-a-tout-petit-prix-de-roissy-en-brie-77"
         }
       ]
     }

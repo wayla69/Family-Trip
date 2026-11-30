@@ -1,0 +1,236 @@
+{
+  "town": "eu (Europe round 14: places to eat in Ghent, Brussels, Cologne, Munich, Copenhagen, Rothenburg; things to do in Strasbourg, Nice, Brussels and around, Bruges and the coast, the Cinque Terre, around Disneyland Paris, Neuschwanstein)",
+  "kind": "added",
+  "checked": "2026-11-30",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs (rows that failed only because the site refused the checker or the page's own date sat outside its reach checked against the agent's saved copy) -> every place opened on Google Maps on 30 Nov 2026 by checker agents, kept only when open, the same name and in the town -> Thai and English by writer agents to docs/STYLE.md.",
+  "towns": {
+    "be-bruges": {
+      "eat": [
+        {
+          "name": "Uilenspiegel",
+          "src": "https://visit.gent.be/en/eat-drink/uilenspiegel"
+        },
+        {
+          "name": "Multatuli",
+          "src": "https://visit.gent.be/en/eat-drink/multatuli"
+        },
+        {
+          "name": "Du Progrès",
+          "src": "https://visit.gent.be/en/eat-drink/du-progres"
+        },
+        {
+          "name": "Keizershof",
+          "src": "https://visit.gent.be/en/eat-drink/keizershof"
+        },
+        {
+          "name": "Carlos Quinto",
+          "src": "https://visit.gent.be/en/eat-drink/carlos-quinto"
+        },
+        {
+          "name": "Spoorloos Perron",
+          "src": "https://visit.gent.be/en/eat-drink/spoorloos-perron"
+        },
+        {
+          "name": "BOON",
+          "src": "https://visit.gent.be/en/eat-drink/boon"
+        },
+        {
+          "name": "Lekker GEC",
+          "src": "https://visit.gent.be/en/eat-drink/lekker-gec"
+        },
+        {
+          "name": "De Grill",
+          "src": "https://visit.gent.be/en/eat-drink/de-grill"
+        }
+      ],
+      "do": [
+        {
+          "name": "Zwin Nature Park",
+          "src": "https://zwin.be/en/activities/summer-zwin"
+        }
+      ]
+    },
+    "be-brussels": {
+      "eat": [
+        {
+          "name": "Brasserie du Prince d’Orange",
+          "src": "https://www.visit.brussels/en/visitors/where-to-eat/a-nice-brunch-with-the-kids"
+        },
+        {
+          "name": "La Fabrique en Ville",
+          "src": "https://www.visit.brussels/en/visitors/where-to-eat/a-nice-brunch-with-the-kids"
+        },
+        {
+          "name": "Brasserie de la Patinoire",
+          "src": "https://www.visit.brussels/en/visitors/what-to-do/8-terraces-to-try-out-in-brussels"
+        },
+        {
+          "name": "Chalet Robinson",
+          "src": "https://visit.brussels/site/en/article/brunchs-in-brussels"
+        },
+        {
+          "name": "Pardon",
+          "src": "https://www.visit.brussels/en/visitors/where-to-eat/brunch-in-brussels/brunch-en-famille"
+        }
+      ],
+      "do": [
+        {
+          "name": "Mechelen Toy Museum",
+          "src": "https://www.speelgoedmuseum.be/en"
+        },
+        {
+          "name": "Leuven Botanical Garden",
+          "src": "https://www.visitleuven.be/en/kruidtuin"
+        }
+      ]
+    },
+    "de-cologne": {
+      "eat": [
+        {
+          "name": "Virtuous Pie",
+          "src": "https://mitkind.koeln/lokale/virtuous-pie/"
+        },
+        {
+          "name": "Café Herzhäuschen",
+          "src": "https://mitkind.koeln/lokale/cafe-herzhaeuschen/"
+        },
+        {
+          "name": "Café Culture",
+          "src": "https://mitkind.koeln/lokale/cafe-culture/"
+        },
+        {
+          "name": "Café Kor",
+          "src": "https://mitkind.koeln/lokale/cafe-kor/"
+        },
+        {
+          "name": "eatDOORI",
+          "src": "https://mitkind.koeln/lokale/eatdoori/"
+        },
+        {
+          "name": "Lalibee Café",
+          "src": "https://mitkind.koeln/lokale/lalibee/"
+        }
+      ]
+    },
+    "de-munich": {
+      "eat": [
+        {
+          "name": "Café Miki",
+          "src": "https://www.kindaling.de/magazin/top-5-kinder-und-familien-cafes-in-muenchen/"
+        },
+        {
+          "name": "Waldheim",
+          "src": "https://www.in-muenchen.de/?p=1068237"
+        },
+        {
+          "name": "Schlosswirtschaft Schwaige",
+          "src": "https://www.in-muenchen.de/?p=1068237"
+        }
+      ]
+    },
+    "de-rothenburg": {
+      "eat": [
+        {
+          "name": "Restaurant Don Gallo",
+          "src": "https://www.rothenburg.de/erleben/kulinarik/gastgeber-stellen-sich-vor/gastgeber"
+        }
+      ]
+    },
+    "dk-copenhagen": {
+      "eat": [
+        {
+          "name": "Vespa",
+          "src": "https://cofoco.dk/en/restaurants/family-friendly"
+        },
+        {
+          "name": "Corsa Pizza Vesterbro",
+          "src": "https://cofoco.dk/en/restaurants/family-friendly"
+        }
+      ]
+    },
+    "fr-nice": {
+      "do": [
+        {
+          "name": "National Sports Museum",
+          "src": "https://www.museedusport.fr/"
+        },
+        {
+          "name": "Anatole Jakovsky Museum of Naive Art",
+          "src": "https://www.nice.fr/fr/culture/musees-et-galeries/musee-d-art-naif"
+        }
+      ]
+    },
+    "fr-strasbourg": {
+      "do": [
+        {
+          "name": "Museum of Seismology",
+          "src": "https://jardin-sciences.unistra.fr/musees-et-jardins/musee-de-sismologie/"
+        },
+        {
+          "name": "Ferme du Bruehl dairy farm",
+          "src": "https://www.citizenkid.com/sortie/ferme-du-bruehl-strasbourg-a1058971"
+        },
+        {
+          "name": "University of Strasbourg Planetarium",
+          "src": "https://jardin-sciences.unistra.fr/le-planetarium/les-spectacles/"
+        }
+      ]
+    },
+    "it-cinqueterre": {
+      "do": [
+        {
+          "name": "Montenero loop walk from Riomaggiore",
+          "src": "https://www.familygo.eu/vacanze-con-bambini/viaggi/liguria/visitare-cinque-terre-con-bambini-sentieri-spiagge"
+        }
+      ]
+    },
+    "p-disney-paris": {
+      "do": [
+        {
+          "name": "Parc Hi Han animal farm",
+          "src": "https://www.sortiraparis.com/en/what-to-visit-in-paris/walks/articles/291715-bon-plan-families-hi-han-le-parc-animalier-a-tout-petit-prix-de-roissy-en-brie-77"
+        }
+      ]
+    },
+    "p-neuschwanstein": {
+      "do": [
+        {
+          "name": "Hohenfreyberg Castle ruin",
+          "src": "https://www.fuessen.de/en/culture/castles-museums/castle-region-allgaeu/"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "closed on Google Maps (30 Nov 2026)": [
+      "Restaurant SULT (permanently)",
+      "Kindercafé KIKAKU (permanently)",
+      "Musée Montagnard des Houches",
+      "Restaurant Maucher's",
+      "FREIDAY",
+      "Zum Flaucher",
+      "Chichoune Accroforest",
+      "Biergarten Michaeligarten"
+    ],
+    "not confirmed on Google Maps": [
+      "Orangerie (Füssen)",
+      "Café Mini and Me",
+      "Manarola Vineyard Trail",
+      "Dschungel-Café im Feierwerk"
+    ],
+    "refused source": [
+      "joinpearl.co (machine-written descriptions; six Cinque Terre places to eat)",
+      "familyfriendlyuk.co.uk (an undated directory; six Lake District places to eat)",
+      "planetoutdoor.de page from 2022 (Burgruine Falkenstein)"
+    ],
+    "other": [
+      "over the 30 km rule: four Antwerp rows (Antwerp Zoo, Het Steen, MAS, Middelheim Park)",
+      "guided tours, not places: four Granville and Saint-Malo tours",
+      "chains or several sites: Arkose, Pflanzen Kölle, The Laundromat Café, Freddy Schilling",
+      "a hotel's restaurant: InselMühle",
+      "closed for the winter: Accrocamp Jablines",
+      "already in the library: seven Amalfi rows, Mer de Glace, Aiguille du Midi, the Alatsee",
+      "a feeding station with no name Maps can find"
+    ]
+  }
+}

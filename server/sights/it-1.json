@@ -1987,6 +1987,47 @@
           "q": "Spiaggia Punta Secco, Isola Palmaria, Portovenere, Italy",
           "ok": "2026-11",
           "src": "https://discoverportovenere.com/best-beaches-in-portovenere/"
+        },
+        {
+          "name": {
+            "en": "Montenero loop walk from Riomaggiore",
+            "th": "เส้นทางเดินวงรอบมอนเตเนโร จากริโอมัจโจเร"
+          },
+          "local": "Anello di Montenero",
+          "kind": "nature",
+          "area": {
+            "en": "Riomaggiore, up to the Montenero sanctuary",
+            "th": "ริโอมัจโจเร ขึ้นไปถึงโบสถ์มอนเตเนโร"
+          },
+          "what": {
+            "en": "A loop of about 3 km and 340 m of climbing up to the church of Montenero and back, with a terrace over the Cinque Terre.",
+            "th": "เส้นทางวงรอบราว 3 กม. ขึ้นเขา 340 ม. ไปโบสถ์มอนเตเนโรแล้ววนกลับ มีลานชมวิวเหนือชิงเกว แตร์เร"
+          },
+          "why": {
+            "en": "At the top little ones can run about freely, with a terrace and picnic tables to rest.",
+            "th": "บนยอดเด็กเล็กวิ่งเล่นได้อิสระ มีลานและโต๊ะปิกนิกให้พัก"
+          },
+          "tip": {
+            "en": "The stone stairs down are hard on the knees; the way up is longer but gentler. Check the park's trail status first.",
+            "th": "บันไดหินขาลงหนักเข่า ทางขึ้นยาวกว่าแต่ชันน้อยกว่า เช็กสถานะเส้นทางของอุทยานก่อนไป"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Santuario di Nostra Signora di Montenero, 19017 Riomaggiore, La Spezia, Italy",
+          "ok": "2026-11",
+          "src": "https://www.familygo.eu/vacanze-con-bambini/viaggi/liguria/visitare-cinque-terre-con-bambini-sentieri-spiagge"
         }
       ]
     },
