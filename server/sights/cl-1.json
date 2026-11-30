@@ -3,7 +3,6 @@
   "towns": [
     {
       "place": "cl-atacama",
-      "thin": true,
       "sights": [
         {
           "name": { "en": "Valle de la Luna (Moon Valley)", "th": "หุบเขาแห่งดวงจันทร์ วัลเยเดลาลูนา" },
@@ -368,6 +367,47 @@
           "book": "none",
           "q": "Aldea de Tulor, San Pedro de Atacama",
           "src": "https://chile.travel/en/blog/tulor-village-the-atacama-village-hidden-for-1700-years-under-the-sand/"
+        },
+        {
+          "local": "Museo de Historia Natural y Cultural del Desierto de Atacama",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์ประวัติศาสตร์ธรรมชาติและวัฒนธรรมทะเลทรายอาตากามา คาลามา",
+            "en": "Atacama Desert natural and cultural history museum, Calama"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "สวนเอลโลอา คาลามา",
+            "en": "Parque El Loa, Calama"
+          },
+          "what": {
+            "th": "ประวัติศาสตร์ธรรมชาติและวัฒนธรรมของทะเลทรายอาตากามา อยู่ในสวนเอลโลอา มีเวิร์กช็อปให้เด็กทำฟอสซิลจำลอง",
+            "en": "The natural and cultural history of the Atacama Desert, inside Parque El Loa, with workshops for children making fossil replicas"
+          },
+          "why": {
+            "th": "ฟอสซิลของทะเลทราย",
+            "en": "Fossils of the desert"
+          },
+          "tip": {
+            "th": "เปิดจันทร์–ศุกร์ 10:00–13:00 และ 15:00–18:30",
+            "en": "Open Monday to Friday 10:00–13:00 and 15:00–18:30"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Museo de Historia Natural y Cultural del Desierto de Atacama, Calama",
+          "src": "https://www.muhncal.cl/"
         }
       ]
     },

@@ -125,6 +125,45 @@
         }
       ],
       "estimates": "Ages and visit hours are placeholders; prices and opening notes are the pages' own."
+    },
+    {
+      "town": "mm-bagan",
+      "kind": "sights",
+      "title": "Things to do — travel guides dated September and November 2026, Google Maps only",
+      "checked": "2026-11-30",
+      "rule": "An official page (a tourism board, park or the place's own site) or a page dated 2025–2026, then Google Maps in the owner's Chrome, reviews sorted by newest: kept only when not marked closed with a review from the last six months.",
+      "added": [
+        {
+          "name": "Ananda Temple",
+          "src": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-bagan/",
+          "map": "Google Maps: Ananda Temple, a review 7 hours ago"
+        },
+        {
+          "name": "Dhammayangyi Temple",
+          "src": "https://riderchris.com/bagan-temples-travel-guide-e-bikes-sunrise-tips/",
+          "map": "Google Maps: Dhammayangyi Temple, a review 2 days ago"
+        },
+        {
+          "name": "Mount Popa (Taung Kalat)",
+          "src": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-bagan/",
+          "map": "Google Maps: Taung Kalat, a review a week ago"
+        },
+        {
+          "name": "Indein pagodas, Inle Lake",
+          "src": "https://halfhalftravel.com/travel-guides/inle-lake-travel-tips.html",
+          "map": "Google Maps: Shwe Indein Pagoda, a review 3 days ago"
+        }
+      ],
+      "left_out": [
+        {
+          "name": "Nyaung U (Mani Sithu) market",
+          "why": "newest Google Maps review eight months old"
+        },
+        {
+          "name": "Red Mountain winery; Nyaungshwe night market",
+          "why": "a winery; the market has no place of its own to check"
+        }
+      ]
     }
   ]
 }
