@@ -3651,7 +3651,6 @@
     },
     {
       "place": "kr-daegu",
-      "thin": true,
       "sights": [
         {
           "local": "대구어린이세상 꿈누리관",
@@ -4214,6 +4213,416 @@
           },
           "q": "Cheongna Hill, 달구벌대로 2029, 대구",
           "ok": "2026-11"
+        },
+        {
+          "local": "대구미술관",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์ศิลปะแทกู",
+            "en": "Daegu Art Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ซูซองกู",
+            "en": "Suseong-gu"
+          },
+          "what": {
+            "th": "พิพิธภัณฑ์ศิลปะหลักของเมือง เปิดปี 2011 มีห้องนิทรรศการและพื้นที่การเรียนรู้",
+            "en": "The city's main art museum, opened in 2011, with exhibition rooms and an education area"
+          },
+          "why": {
+            "th": "ห้องใหญ่ ๆ เต็มไปด้วยงานศิลปะสมัยใหม่",
+            "en": "Big rooms of modern art"
+          },
+          "tip": {
+            "th": "ปิดวันจันทร์ อยู่ในร่มเหมาะวันฝนตก",
+            "en": "Closed on Mondays; indoors when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Daegu Art Museum, 40 Misulgwan-ro, Suseong-gu, Daegu",
+          "src": "https://tour.daegu.go.kr/eng/index.do?menu_id=00003078&menu_link=/front/tour/tourMapsView.do&tourId=ENGATTR_124"
+        },
+        {
+          "local": "팔공산 케이블카",
+          "ok": "2026-11",
+          "name": {
+            "th": "กระเช้าภูเขาพัลกงซาน",
+            "en": "Palgongsan Cable Car"
+          },
+          "kind": "ride",
+          "area": {
+            "th": "ภูเขาพัลกงซาน ทงกู",
+            "en": "Palgongsan, Dong-gu"
+          },
+          "what": {
+            "th": "กระเช้ายาว 1.2 กม. จากย่านทงฮวาขึ้นยอดเขาสูง 820 เมตร บนยอดมีจุดพักขายอาหารและเครื่องดื่ม",
+            "en": "A 1.2 km cable car from the Donghwa area up to an 820-metre peak, with a rest area selling food and drinks at the top"
+          },
+          "why": {
+            "th": "นั่งกระเช้าขึ้นเขาชมวิว",
+            "en": "A ride up the mountain with a view"
+          },
+          "tip": {
+            "th": "ไปต่อวัดทงฮวาซาที่อยู่ใกล้ ๆ",
+            "en": "Pair with Donghwasa Temple nearby"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Palgongsan Cable Car, Dong-gu, Daegu",
+          "src": "https://tour.daegu.go.kr/eng/index.do?menu_id=00003078&menu_link=/front/tour/tourMapsView.do&tourId=ENGATTR_247"
+        },
+        {
+          "local": "동화사",
+          "ok": "2026-11",
+          "name": {
+            "th": "วัดทงฮวาซา",
+            "en": "Donghwasa Temple"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "ภูเขาพัลกงซาน ทงกู",
+            "en": "Palgongsan, Dong-gu"
+          },
+          "what": {
+            "th": "วัดทางใต้ของภูเขาพัลกงซาน ได้ชื่อจากต้นไม้ที่ออกดอกในฤดูหนาว ส่วนใหญ่สร้างใหม่ในสมัยโชซอน",
+            "en": "A temple on the south side of Palgongsan, named for the paulownia trees that bloom there in winter; most of it rebuilt in the Joseon period"
+          },
+          "why": {
+            "th": "วัดบนภูเขาและลานให้เดินชม",
+            "en": "A mountain temple and its grounds to walk"
+          },
+          "tip": {
+            "th": "ในวัดพูดเบา ๆ",
+            "en": "Keep voices low in the temple"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Donghwasa Temple, Dong-gu, Daegu",
+          "src": "https://tour.daegu.go.kr/eng/index.do?menu_id=00003078&menu_link=/front/tour/tourMapsView.do&tourId=ENGATTR_161"
+        },
+        {
+          "local": "스파밸리",
+          "ok": "2026-11",
+          "name": {
+            "th": "สปาแวลลีย์",
+            "en": "Spavalley"
+          },
+          "kind": "themepark",
+          "area": {
+            "th": "คาชังมยอน ทัลซองกุน",
+            "en": "Gachang-myeon, Dalseong-gun"
+          },
+          "what": {
+            "th": "เปิดปี 2003 มีสระว่ายน้ำ ซาวน่า และน้ำพุร้อน",
+            "en": "Opened in 2003, with pools, saunas and hot springs"
+          },
+          "why": {
+            "th": "เล่นน้ำทั้งวัน",
+            "en": "A day in the pools"
+          },
+          "tip": {
+            "th": "เช็กเวลาเปิดในเว็บไซต์",
+            "en": "Check the opening hours on its website"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Spavalley, Gachang-myeon, Dalseong-gun, Daegu",
+          "src": "https://tour.daegu.go.kr/eng/index.do?menu_id=00003078&menu_link=/front/tour/tourMapsView.do&tourId=ENGATTR_239"
+        },
+        {
+          "local": "마비정 벽화마을",
+          "ok": "2026-11",
+          "name": {
+            "th": "หมู่บ้านภาพวาดฝาผนังมาบีจอง",
+            "en": "Mabijeong Mural Village"
+          },
+          "kind": "oldtown",
+          "area": {
+            "th": "ฮวาวอนอึบ ทัลซองกุน",
+            "en": "Hwawon-eup, Dalseong-gun"
+          },
+          "what": {
+            "th": "หมู่บ้านภาพวาดฝาผนังสีสันท้องถิ่น มีกิจกรรมลองทำนาและเส้นทางเดินพร้อมตำนานมาบีจอง",
+            "en": "A village of murals in local colours, with farming to try and walking trails with the Mabijeong legend"
+          },
+          "why": {
+            "th": "ภาพวาดบนผนังให้เดินหาตามตรอก",
+            "en": "Painted walls to spot along the lanes"
+          },
+          "tip": {
+            "th": "ตรอกเป็นเนิน ใช้เป้อุ้มสะดวกกว่า",
+            "en": "Hilly lanes; a carrier helps"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Mabijeong Mural Village, Hwawon-eup, Dalseong-gun, Daegu",
+          "src": "https://tour.daegu.go.kr/eng/index.do?menu_id=00003078&menu_link=/front/tour/tourMapsView.do&tourId=ENGATTR_243"
+        },
+        {
+          "local": "디아크",
+          "ok": "2026-11",
+          "name": {
+            "th": "ดิอาร์ก ฝายคังจองโคร์ยอง",
+            "en": "The ARC, Gangjeong Goryeong Weir"
+          },
+          "kind": "views",
+          "area": {
+            "th": "ทาซาอึบ ทัลซองกุน",
+            "en": "Dasa-eup, Dalseong-gun"
+          },
+          "what": {
+            "th": "ศูนย์วัฒนธรรมสายน้ำข้างฝายคังจองโคร์ยองบนแม่น้ำนักดง",
+            "en": "A water culture centre by the Gangjeong Goryeong weir on the Nakdong River"
+          },
+          "why": {
+            "th": "อาคารรูปทรงแปลกตาริมแม่น้ำกว้าง",
+            "en": "A striking building by a wide river"
+          },
+          "tip": {
+            "th": "ริมน้ำโล่ง หน้าร้อนพกหมวกไป",
+            "en": "Open riverside; bring hats in summer"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "both",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "The ARC, Gangjeong Goryeong Weir, Dalseong-gun, Daegu",
+          "src": "https://tour.daegu.go.kr/eng/index.do?menu_id=00003078&menu_link=/front/tour/tourMapsView.do&tourId=ENGATTR_121"
+        },
+        {
+          "local": "서문시장",
+          "ok": "2026-11",
+          "name": {
+            "th": "ตลาดซอมุน",
+            "en": "Seomun Market"
+          },
+          "kind": "market",
+          "area": {
+            "th": "จุงกู",
+            "en": "Jung-gu"
+          },
+          "what": {
+            "th": "ตลาดที่ตั้งอยู่ที่นี่ตั้งแต่ปี 1920 ได้ชื่อจากประตูตะวันตกของป้อมเก่าแทกู ขายแทบทุกอย่าง",
+            "en": "A market on its current site since 1920, named for the west gate of Daegu's old castle, selling almost anything"
+          },
+          "why": {
+            "th": "ตลาดคึกคักเป็นกันเองให้เดินเล่น",
+            "en": "A busy, friendly market to wander"
+          },
+          "tip": {
+            "th": "คนเยอะ ใช้เป้อุ้มดีกว่ารถเข็น",
+            "en": "Crowded; a carrier beats a pram"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Seomun Market, Jung-gu, Daegu",
+          "src": "https://tour.daegu.go.kr/eng/index.do?menu_id=00003078&menu_link=/front/tour/tourMapsView.do&tourId=ENGATTR_125"
+        },
+        {
+          "local": "방짜유기박물관",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์เครื่องทองเหลืองบังจา แทกู",
+            "en": "Daegu Bangjja Brassware Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ทงกู",
+            "en": "Dong-gu"
+          },
+          "what": {
+            "th": "พิพิธภัณฑ์เครื่องสำริดแห่งแรกของเกาหลี อนุรักษ์งานฝีมือบังจายูกิแบบดั้งเดิม",
+            "en": "Korea's first museum of bronzeware, keeping the traditional Bangjja Yugi craft"
+          },
+          "why": {
+            "th": "ถ้วยและระฆังเงาวับที่ทำด้วยมือ",
+            "en": "Shiny bowls and bells made by hand"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Daegu Bangjja Yugi Museum, Dong-gu, Daegu",
+          "src": "https://tour.daegu.go.kr/eng/index.do?menu_id=00003078&menu_link=/front/tour/tourMapsView.do&tourId=ENGATTR_56"
+        },
+        {
+          "local": "대구수목원",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนรุกขชาติแทกู",
+            "en": "Daegu Arboretum"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ทัลซอกู",
+            "en": "Dalseo-gu"
+          },
+          "what": {
+            "th": "ที่ทิ้งขยะเก่าที่กลายเป็นสวนรุกขชาติ มีต้นไม้กว่า 60,000 ต้น 400 ชนิด ดอกไม้ และกระบองเพชร",
+            "en": "A former landfill turned into an arboretum, with over 60,000 trees of 400 kinds, flowers and cacti"
+          },
+          "why": {
+            "th": "ทางเดินในสวนและคอลเลกชันกระบองเพชร",
+            "en": "Garden paths and a cactus collection"
+          },
+          "tip": {
+            "th": "ทางเรียบ เข็นรถเข็นสะดวก",
+            "en": "Flat paths; good with a pram"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Daegu Arboretum, 342 Hwaam-ro, Dalseo-gu, Daegu",
+          "src": "https://tour.daegu.go.kr/eng/index.do?menu_id=00003078&menu_link=/front/tour/tourMapsView.do&tourId=ENGATTR_69"
+        },
+        {
+          "local": "국립대구박물관",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์แห่งชาติแทกู",
+            "en": "Daegu National Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ซูซองกู",
+            "en": "Suseong-gu"
+          },
+          "what": {
+            "th": "โบราณคดี ประวัติศาสตร์ศิลปะ และวิถีชีวิตพื้นบ้าน มีมุมให้ลองสัมผัสวัฒนธรรมเกาหลีโบราณ",
+            "en": "Archaeology, art history and traditional folk life, with hands-on corners for trying old Korean culture"
+          },
+          "why": {
+            "th": "มีมุมให้ลองทำ ไม่ใช่แค่ดู",
+            "en": "Corners to try things, not just look"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Daegu National Museum, 321 Cheongho-ro, Suseong-gu, Daegu",
+          "src": "https://tour.daegu.go.kr/eng/index.do?menu_id=00003078&menu_link=/front/tour/tourMapsView.do&tourId=ENGATTR_218"
         }
       ]
     }
