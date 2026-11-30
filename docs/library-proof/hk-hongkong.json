@@ -3575,6 +3575,83 @@
           "why": "their LCSD pages gave no description to write from"
         }
       ]
+    },
+    {
+      "town": "hk-hongkong",
+      "kind": "sights",
+      "title": "Things to do round 14 — the LCSD's own beach pages, Google Maps only",
+      "checked": "2026-11-30",
+      "rule": "An official page (the LCSD's own beach pages by district: name, address, facilities), then Google Maps in the owner's Chrome, reviews sorted by newest: kept only when not marked closed with a review from the last six months.",
+      "added": [
+        {
+          "name": "Repulse Bay Beach",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-hk/beach-address-south.html",
+          "map": "Google Maps: a review 2 hours ago"
+        },
+        {
+          "name": "Deep Water Bay Beach",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-hk/beach-address-south.html",
+          "map": "Google Maps: a review 2 weeks ago"
+        },
+        {
+          "name": "St. Stephen's Beach",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-hk/beach-address-south.html",
+          "map": "Google Maps: a review 3 weeks ago"
+        },
+        {
+          "name": "Hung Shing Yeh Beach",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-nt/beach-address-is.html",
+          "map": "Google Maps: a review a week ago"
+        },
+        {
+          "name": "Cheung Chau Tung Wan Beach",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-nt/beach-address-is.html",
+          "map": "Google Maps: Tung Wan Beach, a review a week ago"
+        },
+        {
+          "name": "Tong Fuk Beach",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-nt/beach-address-is.html",
+          "map": "Google Maps: a review a week ago"
+        },
+        {
+          "name": "Trio Beach",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-nt/beach-address-sk.html",
+          "map": "Google Maps: a review a month ago"
+        },
+        {
+          "name": "Silverstrand Beach",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-nt/beach-address-sk.html",
+          "map": "Google Maps: a review a day ago"
+        },
+        {
+          "name": "Clear Water Bay First Beach",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-nt/beach-address-sk.html",
+          "map": "Google Maps: a review 3 weeks ago"
+        },
+        {
+          "name": "Lung Mei Beach",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-nt/beach-address-tp.html",
+          "map": "Google Maps: Long Mei Beach, a review a week ago"
+        },
+        {
+          "name": "Ma Wan Tung Wan Beach",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-nt/beach-address-tw.html",
+          "map": "Google Maps: a review a day ago"
+        }
+      ],
+      "also": [
+        "https://www.lcsd.gov.hk/en/beach/index/beach-location.html"
+      ],
+      "left_out": [
+        {
+          "name": "Kwun Yam Beach (Cheung Chau)",
+          "why": "newest Google Maps review nine months old"
+        },
+        {
+          "name": "Stanley Main Beach",
+          "why": "still marked closed on Google Maps"
+        }
+      ]
     }
   ]
 }
