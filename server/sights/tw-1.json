@@ -964,6 +964,539 @@
           "book": "none",
           "q": "Baishihu Suspension Bridge, Neihu, Taipei",
           "src": "https://www.travel.taipei/en/attraction/details/2478"
+        },
+        {
+          "local": "建國假日花市",
+          "ok": "2026-11",
+          "name": {
+            "th": "ตลาดดอกไม้วันหยุดเจี้ยนกั๋ว",
+            "en": "Jianguo Holiday Flower Market"
+          },
+          "kind": "market",
+          "area": {
+            "th": "ถนนเจี้ยนกั๋วใต้ ต้าอัน",
+            "en": "Jianguo South Road, Daan"
+          },
+          "what": {
+            "th": "ลานจอดรถใต้ทางยกระดับที่กลายเป็นตลาดดอกไม้ทุกสุดสัปดาห์และวันหยุด",
+            "en": "A car park under the viaduct that turns into a garden market of flowers every weekend and holiday"
+          },
+          "why": {
+            "th": "มีดอกไม้และต้นไม้เรียงรายให้เดินชม",
+            "en": "Rows of flowers and plants to wander"
+          },
+          "tip": {
+            "th": "เปิดเฉพาะสุดสัปดาห์และวันหยุด",
+            "en": "Weekends and holidays only"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 1,
+          "io": "both",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Jianguo Holiday Flower Market, Taipei",
+          "src": "https://www.travel.taipei/en/attraction/details/2159"
+        },
+        {
+          "local": "臺北戲棚",
+          "ok": "2026-11",
+          "name": {
+            "th": "ไทเปอาย",
+            "en": "TaipeiEYE"
+          },
+          "kind": "show",
+          "area": {
+            "th": "เขตจงซาน",
+            "en": "Zhongshan District"
+          },
+          "what": {
+            "th": "โรงละครการแสดงดั้งเดิมของไต้หวัน มีทั้งงิ้วปักกิ่งและหุ่นมือ",
+            "en": "A theatre of traditional Taiwanese performances, including Peking opera and glove puppet shows"
+          },
+          "why": {
+            "th": "หุ่นมือและเครื่องแต่งกายสีสันบนเวที",
+            "en": "Glove puppets and colourful costumes on stage"
+          },
+          "tip": {
+            "th": "เช็กตารางการแสดงและจองล่วงหน้า",
+            "en": "Check the show schedule and book ahead"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "TaipeiEYE, Zhongshan District, Taipei",
+          "src": "https://www.travel.taipei/en/attraction/details/469"
+        },
+        {
+          "local": "原住民族主題公園",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนชนพื้นเมือง",
+            "en": "Indigenous People's Park"
+          },
+          "kind": "park",
+          "area": {
+            "th": "เขตซื่อหลิน",
+            "en": "Shilin District"
+          },
+          "what": {
+            "th": "สวนธีมวัฒนธรรมชนพื้นเมืองของไต้หวัน ได้เรียนรู้วิถีชีวิตโดยไม่ต้องออกจากไทเป",
+            "en": "A park themed on the cultures of Taiwan’s indigenous peoples, to learn about their lives without leaving Taipei"
+          },
+          "why": {
+            "th": "ได้ทั้งพื้นที่โล่งและวัฒนธรรม",
+            "en": "Open space and culture together"
+          },
+          "tip": {
+            "th": "เดินเล่นได้ฟรี",
+            "en": "Free to wander"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Indigenous People's Park, Shilin, Taipei",
+          "src": "https://www.travel.taipei/en/attraction/details/2005"
+        },
+        {
+          "local": "冷水坑",
+          "ok": "2026-11",
+          "name": {
+            "th": "เหลิงสุ่ยเคิง หยางหมิงซาน",
+            "en": "Lengshuikeng, Yangmingshan"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "อุทยานแห่งชาติหยางหมิงซาน",
+            "en": "Yangmingshan National Park"
+          },
+          "what": {
+            "th": "บ่อน้ำพุร้อนที่อุ่นกว่าที่อื่นราว 40 °C ในแอ่งปากปล่องภูเขาไฟเก่าบนหยางหมิงซาน มีศูนย์บริการนักท่องเที่ยว",
+            "en": "A cooler hot spring of about 40 °C in an old crater bowl on Yangmingshan, with a visitor centre"
+          },
+          "why": {
+            "th": "ภูมิประเทศภูเขาไฟและน้ำอุ่นให้ดู",
+            "en": "A volcanic landscape and warm water to see"
+          },
+          "tip": {
+            "th": "บนเขาอากาศเย็นกว่า พกเสื้อแจ็กเก็ต",
+            "en": "Cooler up the mountain; bring a jacket"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Lengshuikeng Visitor Center, Yangmingshan, Taipei",
+          "src": "https://www.travel.taipei/en/attraction/details/434"
+        },
+        {
+          "local": "松山文創園區",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนวัฒนธรรมสร้างสรรค์ซงซาน",
+            "en": "Songshan Cultural and Creative Park"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "เขตซินอี้",
+            "en": "Xinyi District"
+          },
+          "what": {
+            "th": "โรงงานยาสูบสมัยใหม่แห่งแรกของไต้หวัน สร้างปี 1940 เปิดใหม่ปี 2011 เป็นพื้นที่นิทรรศการและงานออกแบบ",
+            "en": "Taiwan's first modern tobacco factory, built in 1940 and reopened in 2011 as a park of exhibitions and design"
+          },
+          "why": {
+            "th": "อาคารโรงงานเก่าและนิทรรศการหมุนเวียน",
+            "en": "Old factory buildings and changing exhibitions"
+          },
+          "tip": {
+            "th": "นิทรรศการเปลี่ยนตลอดปี",
+            "en": "Exhibitions change through the year"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Songshan Cultural and Creative Park, Taipei",
+          "src": "https://www.travel.taipei/en/must-visit/attractions"
+        },
+        {
+          "local": "西門紅樓",
+          "ok": "2026-11",
+          "name": {
+            "th": "เรดเฮาส์ ซีเหมิน",
+            "en": "The Red House (Ximen)"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "ซีเหมินติง",
+            "en": "Ximending"
+          },
+          "what": {
+            "th": "ตลาดสาธารณะแห่งแรกที่รัฐบาลสร้างในไต้หวัน อาคารอิฐแดงจากปี 1908 ในซีเหมินติง",
+            "en": "Taiwan's first government-built public market, a red-brick building from 1908 in Ximending"
+          },
+          "why": {
+            "th": "อาคารสีแดงเด่นให้ดูระหว่างเดินเล่นซีเหมินติง",
+            "en": "A striking red building to see on a Ximending walk"
+          },
+          "tip": {
+            "th": "อยู่กลางย่านซีเหมินติงที่คึกคัก",
+            "en": "In the middle of the busy Ximending streets"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "both",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "The Red House, Ximending, Taipei",
+          "src": "https://www.travel.taipei/en/must-visit/attractions"
+        },
+        {
+          "local": "國立臺灣博物館",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์แห่งชาติไต้หวัน",
+            "en": "National Taiwan Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "สวนอนุสรณ์สันติภาพ 228",
+            "en": "228 Peace Memorial Park"
+          },
+          "what": {
+            "th": "อาคารพิพิธภัณฑ์ประวัติศาสตร์ โถงกลางมีเสาประดับ 32 ต้นใต้ช่องแสงกระจกสี",
+            "en": "A historic museum building whose central hall has 32 decorated columns under a stained-glass skylight"
+          },
+          "why": {
+            "th": "โถงโอ่อ่าให้แหงนมอง และมีสวนอยู่ข้างนอก",
+            "en": "A grand hall to look up in, and a park outside"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "National Taiwan Museum, Taipei",
+          "src": "https://www.travel.taipei/en/must-visit/attractions"
+        },
+        {
+          "local": "臺北市孔廟",
+          "ok": "2026-11",
+          "name": {
+            "th": "ศาลเจ้าขงจื๊อไทเป",
+            "en": "Taipei Confucius Temple"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "เขตต้าถง",
+            "en": "Datong District"
+          },
+          "what": {
+            "th": "ศาลเจ้าขงจื๊อที่มีการแสดงดนตรีและระบำหยาแบบดั้งเดิม",
+            "en": "A temple to Confucius where traditional Ya music and dance recitals are held"
+          },
+          "why": {
+            "th": "ศาลเจ้าสงบ มีดนตรีและระบำให้ชม",
+            "en": "A calm temple with music and dance to watch"
+          },
+          "tip": {
+            "th": "คอยดูการแสดงดนตรีและระบำหยา",
+            "en": "Look out for the Ya music and dance recitals"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "hrs": 1,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Taipei Confucius Temple, Datong, Taipei",
+          "src": "https://www.travel.taipei/en/must-visit/attractions"
+        },
+        {
+          "local": "凱達格蘭文化館",
+          "ok": "2026-11",
+          "name": {
+            "th": "ศูนย์วัฒนธรรมเคตากาลัน",
+            "en": "Ketagalan Culture Center"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "เป่ยโถว",
+            "en": "Beitou"
+          },
+          "what": {
+            "th": "ศูนย์วัฒนธรรมชนพื้นเมืองของไต้หวัน มีการจัดแสดงสิ่งของและการเรียนรู้วัฒนธรรม",
+            "en": "A centre for Taiwan's indigenous cultures, with artefact displays and cultural education"
+          },
+          "why": {
+            "th": "แวะในร่มสั้น ๆ ระหว่างเที่ยวเป่ยโถว",
+            "en": "A short indoor stop on a Beitou day"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Ketagalan Culture Center, Beitou, Taipei",
+          "src": "https://www.travel.taipei/en/must-visit/attractions"
+        },
+        {
+          "local": "陽明山花鐘",
+          "ok": "2026-11",
+          "name": {
+            "th": "นาฬิกาดอกไม้หยางหมิงซาน",
+            "en": "Yangmingshan Flower Clock"
+          },
+          "kind": "park",
+          "area": {
+            "th": "สวนหยางหมิง หยางหมิงซาน",
+            "en": "Yangming Park, Yangmingshan"
+          },
+          "what": {
+            "th": "นาฬิกาดอกไม้ขนาดใหญ่มีเสียงดนตรี หน้าปัดเป็นสนามหญ้าที่ปลูกดอกไม้",
+            "en": "A big musical flower clock whose face is a lawn planted with blooming flowers"
+          },
+          "why": {
+            "th": "นาฬิกายักษ์ที่ทำจากดอกไม้",
+            "en": "A giant clock made of flowers"
+          },
+          "tip": {
+            "th": "อยู่ในสวนหยางหมิงบนหยางหมิงซาน",
+            "en": "In Yangming Park on Yangmingshan"
+          },
+          "ages": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Yangmingshan Flower Clock, Taipei",
+          "src": "https://www.travel.taipei/en/must-visit/attractions"
+        },
+        {
+          "local": "臺北植物園",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนพฤกษศาสตร์ไทเป",
+            "en": "Taipei Botanical Garden"
+          },
+          "kind": "park",
+          "area": {
+            "th": "เขตจงเจิ้ง",
+            "en": "Zhongzheng District"
+          },
+          "what": {
+            "th": "สวนพฤกษศาสตร์กลางเมือง มีน่านเหมินติง 323 หอพักป่าไม้เก่าที่บูรณะพร้อมสวนหินแบบญี่ปุ่น",
+            "en": "A city garden of plants, with Nanmon-cho 323, an old forestry dormitory restored with a Japanese rock garden"
+          },
+          "why": {
+            "th": "เดินเล่นในสวนเขียว ๆ กลางเมือง",
+            "en": "A green garden walk in the city"
+          },
+          "tip": {
+            "th": "พิพิธภัณฑ์ประวัติศาสตร์แห่งชาติอยู่ในสวนนี้",
+            "en": "The National Museum of History is inside the garden"
+          },
+          "ages": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Taipei Botanical Garden, Taipei",
+          "src": "https://www.travel.taipei/en/must-visit/attractions"
+        },
+        {
+          "local": "國民革命忠烈祠",
+          "ok": "2026-11",
+          "name": {
+            "th": "ศาลวีรชนปฏิวัติแห่งชาติ",
+            "en": "National Revolutionary Martyrs' Shrine"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "เขตจงซาน",
+            "en": "Zhongshan District"
+          },
+          "what": {
+            "th": "ศาลเจ้าที่มีทหารพิธีการจากกองทัพบก เรือ และอากาศคอยเฝ้า",
+            "en": "A shrine guarded by ceremonial troops of the army, navy and air force"
+          },
+          "why": {
+            "th": "มีทหารพิธีการให้ชม",
+            "en": "Ceremonial guards to watch"
+          },
+          "tip": {
+            "th": "อยู่ใกล้ทหารยามให้เงียบ",
+            "en": "Keep quiet near the guards"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "National Revolutionary Martyrs' Shrine, Taipei",
+          "src": "https://www.travel.taipei/en/must-visit/attractions"
+        },
+        {
+          "local": "士林官邸公園",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนบ้านพักซื่อหลิน",
+            "en": "Shilin Residence Park"
+          },
+          "kind": "park",
+          "area": {
+            "th": "เขตซื่อหลิน",
+            "en": "Shilin District"
+          },
+          "what": {
+            "th": "สวนที่นักจัดสวนจัดดอกไม้เป็นงานศิลปะ ให้มีดอกไม้บานทุกฤดู",
+            "en": "A park of flower art arranged by horticulturists so that something blooms in every season"
+          },
+          "why": {
+            "th": "มีดอกไม้ให้ดูทุกฤดู",
+            "en": "Flowers to see whatever the season"
+          },
+          "tip": {
+            "th": "มีดอกไม้บานทุกฤดู",
+            "en": "Something is in bloom in every season"
+          },
+          "ages": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Shilin Residence Park, Shilin, Taipei",
+          "src": "https://www.travel.taipei/en/must-visit/attractions"
         }
       ]
     }

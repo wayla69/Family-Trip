@@ -204,6 +204,102 @@
           "why": "a neighbourhood fitness park, little for visiting children"
         }
       ]
+    },
+    {
+      "town": "tw-taipei",
+      "kind": "sights",
+      "title": "Things to do round 2 — Taipei Travel's own pages (25 must-see highlights, themed shopping areas, cycling routes, hot springs, art centres), Google Maps only",
+      "checked": "2026-11-30",
+      "rule": "An official page (Taipei Travel, the Taipei City Government's tourism site), then Google Maps in the owner's Chrome, reviews sorted by newest: kept only when not marked closed with a review from the last six months.",
+      "added": [
+        {
+          "name": "Jianguo Holiday Flower Market",
+          "src": "https://www.travel.taipei/en/attraction/details/2159",
+          "map": "Google Maps: a review 17 hours ago"
+        },
+        {
+          "name": "TaipeiEYE",
+          "src": "https://www.travel.taipei/en/attraction/details/469",
+          "map": "Google Maps: 臺北戲棚 TaipeiEYE, a review 4 days ago"
+        },
+        {
+          "name": "Indigenous People's Park",
+          "src": "https://www.travel.taipei/en/attraction/details/2005",
+          "map": "Google Maps: a review 2 days ago"
+        },
+        {
+          "name": "Lengshuikeng, Yangmingshan",
+          "src": "https://www.travel.taipei/en/attraction/details/434",
+          "map": "Google Maps: Lengshuikeng Visitor Center, a review an hour ago"
+        },
+        {
+          "name": "Songshan Cultural and Creative Park",
+          "src": "https://www.travel.taipei/en/must-visit/attractions",
+          "map": "Google Maps: a review 3 hours ago"
+        },
+        {
+          "name": "The Red House (Ximen)",
+          "src": "https://www.travel.taipei/en/must-visit/attractions",
+          "map": "Google Maps: The Red House, a review 42 minutes ago"
+        },
+        {
+          "name": "National Taiwan Museum",
+          "src": "https://www.travel.taipei/en/must-visit/attractions",
+          "map": "Google Maps: a review an hour ago"
+        },
+        {
+          "name": "Taipei Confucius Temple",
+          "src": "https://www.travel.taipei/en/must-visit/attractions",
+          "map": "Google Maps: a review 20 hours ago"
+        },
+        {
+          "name": "Ketagalan Culture Center",
+          "src": "https://www.travel.taipei/en/must-visit/attractions",
+          "map": "Google Maps: a review 17 hours ago"
+        },
+        {
+          "name": "Yangmingshan Flower Clock",
+          "src": "https://www.travel.taipei/en/must-visit/attractions",
+          "map": "Google Maps: a review 19 hours ago"
+        },
+        {
+          "name": "Taipei Botanical Garden",
+          "src": "https://www.travel.taipei/en/must-visit/attractions",
+          "map": "Google Maps: a review 4 hours ago"
+        },
+        {
+          "name": "National Revolutionary Martyrs' Shrine",
+          "src": "https://www.travel.taipei/en/must-visit/attractions",
+          "map": "Google Maps: a review 22 hours ago"
+        },
+        {
+          "name": "Shilin Residence Park",
+          "src": "https://www.travel.taipei/en/must-visit/attractions",
+          "map": "Google Maps: a review 2 weeks ago"
+        }
+      ],
+      "left_out": [
+        {
+          "name": "National Dr. Sun Yat-sen Memorial Hall",
+          "why": "Google Maps marks it closed"
+        },
+        {
+          "name": "Dajia Riverside Park",
+          "why": "Google Maps marks it closed"
+        },
+        {
+          "name": "Dihua Street",
+          "why": "only a street address on Google Maps, no reviews"
+        },
+        {
+          "name": "Guandu Riverside Park",
+          "why": "no listing of its own; Google Maps leads to Guandu Nature Park"
+        },
+        {
+          "name": "Songyan Style Gallery, Sugar Refinery Cultural Park",
+          "why": "creative business and industrial heritage pages, little for children"
+        }
+      ]
     }
   ]
 }
