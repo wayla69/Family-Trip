@@ -1497,6 +1497,580 @@
           "book": "none",
           "q": "Shilin Residence Park, Shilin, Taipei",
           "src": "https://www.travel.taipei/en/must-visit/attractions"
+        },
+        {
+          "local": "九份老街",
+          "ok": "2026-11",
+          "name": {
+            "th": "ถนนเก่าจิ่วเฟิ่น",
+            "en": "Jiufen Old Street"
+          },
+          "kind": "oldtown",
+          "area": {
+            "th": "จิ่วเฟิ่น รุ่ยฟาง (นิวไทเป)",
+            "en": "Jiufen, Ruifang (New Taipei)"
+          },
+          "what": {
+            "th": "ถนนเก่าของจิ่วเฟิ่น เมืองเหมืองทองที่เคยได้ชื่อว่า \"เมืองภูเขาทอง\"",
+            "en": "The old street of Jiufen, a gold-mining town once called the \"Golden Mountain City\""
+          },
+          "why": {
+            "th": "ตรอกเก่าบนเนินเขาให้เดินเล่น",
+            "en": "Old lanes on a hillside to wander"
+          },
+          "tip": {
+            "th": "มีบันไดและตรอกแคบ ใช้เป้อุ้มดีกว่ารถเข็น",
+            "en": "Steps and narrow lanes; a carrier beats a pram"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Jiufen Old Street, Ruifang, New Taipei",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/112939"
+        },
+        {
+          "local": "淡水老街",
+          "ok": "2026-11",
+          "name": {
+            "th": "ถนนเก่าตั้นสุ่ย",
+            "en": "Tamsui Old Street"
+          },
+          "kind": "oldtown",
+          "area": {
+            "th": "ตั้นสุ่ย (นิวไทเป)",
+            "en": "Tamsui (New Taipei)"
+          },
+          "what": {
+            "th": "ถนนเก่าในตั้นสุ่ย มีทางเดินริมน้ำอยู่ข้าง ๆ",
+            "en": "An old street in Tamsui with a riverside walkway beside it"
+          },
+          "why": {
+            "th": "เดินเล่นริมแม่น้ำ มีของกินระหว่างทาง",
+            "en": "A walk by the river with snacks on the way"
+          },
+          "tip": {
+            "th": "ทางเดินริมน้ำเป็นทางราบ",
+            "en": "The riverside walkway is flat"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Tamsui Old Street, Tamsui, New Taipei",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111451"
+        },
+        {
+          "local": "淡水漁人碼頭",
+          "ok": "2026-11",
+          "name": {
+            "th": "ท่าเรือประมงตั้นสุ่ย",
+            "en": "Tamsui Fisherman's Wharf"
+          },
+          "kind": "views",
+          "area": {
+            "th": "ตั้นสุ่ย (นิวไทเป)",
+            "en": "Tamsui (New Taipei)"
+          },
+          "what": {
+            "th": "อดีตท่าเรือประมงแห่งที่สองของตั้นสุ่ย ขึ้นชื่อเรื่องพระอาทิตย์ตก",
+            "en": "Tamsui's former Second Fishing Port, known for its sunsets"
+          },
+          "why": {
+            "th": "ชมพระอาทิตย์ตกริมน้ำ",
+            "en": "Sunset by the water"
+          },
+          "tip": {
+            "th": "มาช่วงบ่ายแก่ ๆ",
+            "en": "Come for the late afternoon"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Lover's Bridge, Fisherman's Wharf, Tamsui, New Taipei",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111429"
+        },
+        {
+          "local": "十分瀑布",
+          "ok": "2026-11",
+          "name": {
+            "th": "น้ำตกสือเฟิ่น",
+            "en": "Shifen Waterfall"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "สือเฟิ่น ผิงซี (นิวไทเป)",
+            "en": "Shifen, Pingxi (New Taipei)"
+          },
+          "what": {
+            "th": "สวนน้ำตกบนแม่น้ำจีหลง ใกล้ถนนเก่าสือเฟิ่น",
+            "en": "A waterfall park on the Keelung River, near Shifen Old Street"
+          },
+          "why": {
+            "th": "ได้ดูน้ำตกใหญ่ใกล้ ๆ",
+            "en": "A big waterfall to see up close"
+          },
+          "tip": {
+            "th": "ทางเดินอาจเปียก จูงมือเด็กเล็กไว้",
+            "en": "Paths can be wet; hold little hands"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Shifen Waterfall, Pingxi, New Taipei",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111592"
+        },
+        {
+          "local": "十分老街",
+          "ok": "2026-11",
+          "name": {
+            "th": "ถนนเก่าสือเฟิ่น",
+            "en": "Shifen Old Street"
+          },
+          "kind": "oldtown",
+          "area": {
+            "th": "สือเฟิ่น ผิงซี (นิวไทเป)",
+            "en": "Shifen, Pingxi (New Taipei)"
+          },
+          "what": {
+            "th": "ถนนเก่าที่รถไฟแล่นผ่านหน้าประตูร้าน",
+            "en": "An old street where the train passes right by the shop doors"
+          },
+          "why": {
+            "th": "เด็ก ๆ ชอบดูรถไฟแล่นผ่าน",
+            "en": "Children love the train going by"
+          },
+          "tip": {
+            "th": "หลบออกจากรางเมื่อรถไฟมา จูงมือไว้",
+            "en": "Step off the track when a train comes; hold hands"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Shifen Old Street, Pingxi, New Taipei",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111989"
+        },
+        {
+          "local": "新北市立鶯歌陶瓷博物館",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์เซรามิกอิงเกอ",
+            "en": "Yingge Ceramics Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "อิงเกอ (นิวไทเป)",
+            "en": "Yingge (New Taipei)"
+          },
+          "what": {
+            "th": "พิพิธภัณฑ์เซรามิกแห่งแรกของไต้หวัน เปิดในปี 2000",
+            "en": "Taiwan's first ceramics museum, opened in 2000"
+          },
+          "why": {
+            "th": "มีเครื่องปั้นดินเผาให้ดู",
+            "en": "Pots and pottery to look at"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "New Taipei City Yingge Ceramics Museum",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111459"
+        },
+        {
+          "local": "新北市立黃金博物館",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์ทองคำ",
+            "en": "Gold Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "จินกวาสือ รุ่ยฟาง (นิวไทเป)",
+            "en": "Jinguashi, Ruifang (New Taipei)"
+          },
+          "what": {
+            "th": "พิพิธภัณฑ์เหมืองทอง มีอุโมงค์ให้เดิน บ้านพักญี่ปุ่นเก่า และเรือนรับรองมกุฎราชกุมาร",
+            "en": "A gold-mining museum with a tunnel to walk through, old Japanese dormitories and the Crown Prince Chalet"
+          },
+          "why": {
+            "th": "ได้เดินเข้าอุโมงค์เหมืองจริง",
+            "en": "A real mine tunnel to walk into"
+          },
+          "tip": {
+            "th": "กระจายอยู่บนเนินเขา ใช้เป้อุ้มสะดวกกว่า",
+            "en": "Spread over a hillside; a carrier helps"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Gold Museum, Jinguashi, Ruifang, New Taipei",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111626"
+        },
+        {
+          "local": "朱銘美術館",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์จูหมิง",
+            "en": "Ju Ming Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "จินซาน (นิวไทเป)",
+            "en": "Jinshan (New Taipei)"
+          },
+          "what": {
+            "th": "สวนศิลปะ 11 เฮกตาร์ในจินซาน",
+            "en": "An 11-hectare art park in Jinshan"
+          },
+          "why": {
+            "th": "มีประติมากรรมใหญ่ตั้งอยู่บนสนามหญ้า",
+            "en": "Big sculptures out on the lawns"
+          },
+          "tip": {
+            "th": "ส่วนใหญ่อยู่กลางแจ้ง เช็กอากาศก่อนไป",
+            "en": "Mostly outdoors; check the weather"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Ju Ming Museum, Jinshan, New Taipei",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111608"
+        },
+        {
+          "local": "十三行博物館",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์โบราณคดีสือซานหัง",
+            "en": "Shihsanhang Museum of Archaeology"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ปาหลี่ (นิวไทเป)",
+            "en": "Bali (New Taipei)"
+          },
+          "what": {
+            "th": "พิพิธภัณฑ์ที่แหล่งโบราณคดีก่อนประวัติศาสตร์อายุ 500–1,800 ปี ในปาหลี่",
+            "en": "A museum at a prehistoric site from 500 to 1,800 years ago, in Bali"
+          },
+          "why": {
+            "th": "เรื่องชีวิตคนโบราณผ่านของที่ขุดพบ",
+            "en": "Life long ago, told through finds"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Shihsanhang Museum of Archaeology, Bali, New Taipei",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111463"
+        },
+        {
+          "local": "烏來台車",
+          "ok": "2026-11",
+          "name": {
+            "th": "รถไฟเล็กอูไหล",
+            "en": "Wulai Tour Minitrain"
+          },
+          "kind": "ride",
+          "area": {
+            "th": "อูไหล (นิวไทเป)",
+            "en": "Wulai (New Taipei)"
+          },
+          "what": {
+            "th": "รถไฟเล็กบนเส้นทางรถลากไม้เก่าในอูไหล",
+            "en": "A small train on the line of an old timber trolley in Wulai"
+          },
+          "why": {
+            "th": "นั่งรถไฟเล็กในหุบเขา",
+            "en": "A little train ride in the hills"
+          },
+          "tip": {
+            "th": "ให้เด็กเล็กนั่งตัก",
+            "en": "Hold little ones on your lap"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Wulai Scenic Train, Wulai, New Taipei",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111949"
+        },
+        {
+          "local": "野柳地質公園",
+          "ok": "2026-11",
+          "name": {
+            "th": "อุทยานธรณีเย่หลิ่ว",
+            "en": "Yehliu Geopark"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "ว่านหลี่ (นิวไทเป)",
+            "en": "Wanli (New Taipei)"
+          },
+          "what": {
+            "th": "แหลมที่มีหินรูปร่างแปลกตา ตรงที่ภูเขาต้าถุนจรดทะเล",
+            "en": "A cape of strange rock shapes where Datun Mountain meets the sea"
+          },
+          "why": {
+            "th": "ได้ดูหินรูปร่างแปลก ๆ",
+            "en": "Rocks shaped like things to spot"
+          },
+          "tip": {
+            "th": "เดินในเส้นทางที่กำหนดริมทะเล",
+            "en": "Keep to the marked paths by the sea"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Yehliu Geopark, Wanli, New Taipei",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111495"
+        },
+        {
+          "local": "猴硐貓村",
+          "ok": "2026-11",
+          "name": {
+            "th": "หมู่บ้านแมวโหวท่ง",
+            "en": "Houtong Cat Village"
+          },
+          "kind": "oldtown",
+          "area": {
+            "th": "โหวท่ง รุ่ยฟาง (นิวไทเป)",
+            "en": "Houtong, Ruifang (New Taipei)"
+          },
+          "what": {
+            "th": "เมืองเหมืองถ่านหินเก่าที่ขึ้นชื่อเรื่องแมว",
+            "en": "An old coal-mining town known for its cats"
+          },
+          "why": {
+            "th": "มีแมวให้ดูเต็มไปหมด",
+            "en": "Cats everywhere to look at"
+          },
+          "tip": {
+            "th": "ดูได้ แต่ให้แมวเข้ามาหาเอง",
+            "en": "Look, but let the cats come to you"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Houtong Cat Village, Ruifang, New Taipei",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111588"
+        },
+        {
+          "local": "泰山區娃娃產業文化館",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์อุตสาหกรรมตุ๊กตาไท่ซาน",
+            "en": "Taishan Doll Industry Museum"
+          },
+          "kind": "museumkid",
+          "area": {
+            "th": "ไท่ซาน (นิวไทเป)",
+            "en": "Taishan (New Taipei)"
+          },
+          "what": {
+            "th": "พิพิธภัณฑ์อุตสาหกรรมตุ๊กตาในไท่ซาน ที่ได้ชื่อว่าบ้านเกิดของบาร์บี้",
+            "en": "A museum of the doll industry in Taishan, known as the hometown of Barbie"
+          },
+          "why": {
+            "th": "มีตุ๊กตาให้ดู",
+            "en": "Dolls to look at"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "泰山區娃娃產業文化館, Taishan, New Taipei",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/112356"
+        },
+        {
+          "local": "淡水紅樹林生態步道",
+          "ok": "2026-11",
+          "name": {
+            "th": "เส้นทางป่าโกงกางตั้นสุ่ย",
+            "en": "Tamsui mangrove trail"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "หงซู่หลิน ตั้นสุ่ย (นิวไทเป)",
+            "en": "Hongshulin, Tamsui (New Taipei)"
+          },
+          "what": {
+            "th": "เส้นทางธรรมชาติป่าโกงกาง ใกล้สถานีรถไฟฟ้าหงซู่หลิน",
+            "en": "A mangrove nature trail near Hongshulin MRT station"
+          },
+          "why": {
+            "th": "เดินเล่นท่ามกลางป่าโกงกาง",
+            "en": "A walk among the mangroves"
+          },
+          "tip": {
+            "th": "อยู่ใกล้รถไฟฟ้า",
+            "en": "Close to the MRT"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Mangrove Ecology Trail, Tamsui, New Taipei",
+          "src": "https://newtaipei.travel/en/Attractions/Detail/111426"
         }
       ]
     }
