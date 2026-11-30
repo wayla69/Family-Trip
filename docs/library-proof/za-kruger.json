@@ -119,6 +119,75 @@
         }
       ],
       "estimates": "Ages and visit hours are placeholders; prices and opening notes are the pages' own."
+    },
+    {
+      "town": "za-kruger",
+      "kind": "sights",
+      "title": "Things to do — SANParks' own Kruger pages, Google Maps only",
+      "checked": "2026-11-30",
+      "rule": "An official page (sanparks.org, South African National Parks), then Google Maps in the owner's Chrome, reviews sorted by newest: kept only when not marked closed with a review from the last six months.",
+      "added": [
+        {
+          "name": "Masorini Ruins",
+          "src": "https://www.sanparks.org/parks/kruger/explore/cultural-heritage/masorini-ruins",
+          "map": "Google Maps: Masorini Archaeological Site, a review a month ago"
+        },
+        {
+          "name": "Albasini Ruins",
+          "src": "https://www.sanparks.org/parks/kruger/explore/cultural-heritage/albasini-ruins",
+          "map": "Google Maps: Albasini Ruins @ Kruger National Park, a review 6 days ago"
+        },
+        {
+          "name": "Nkuhlu Picnic Site",
+          "src": "https://www.sanparks.org/parks/kruger/what-to-do/facilities/picnic-sites",
+          "map": "Google Maps: Nkuhlu Picnic Site, a review 3 weeks ago"
+        },
+        {
+          "name": "Tshokwane Picnic Site",
+          "src": "https://www.sanparks.org/parks/kruger/what-to-do/facilities/picnic-sites",
+          "map": "Google Maps: Tshokwane Trading Post & Picnic Site, a review 5 days ago"
+        },
+        {
+          "name": "N'wanetsi Picnic Site",
+          "src": "https://www.sanparks.org/parks/kruger/what-to-do/facilities/picnic-sites",
+          "map": "Google Maps: N' wanetsi Picnic Spot, a review a month ago"
+        },
+        {
+          "name": "Mlondozi Picnic Site",
+          "src": "https://www.sanparks.org/parks/kruger/what-to-do/facilities/picnic-sites",
+          "map": "Google Maps: Mlondozi Picnic Site, a review 4 days ago"
+        },
+        {
+          "name": "Timbavati Picnic Site",
+          "src": "https://www.sanparks.org/parks/kruger/what-to-do/facilities/picnic-sites",
+          "map": "Google Maps: Timbavati Picnic Site, a review a month ago"
+        },
+        {
+          "name": "Afsaal Picnic Site",
+          "src": "https://www.sanparks.org/parks/kruger/what-to-do/facilities/picnic-sites",
+          "map": "Google Maps: Tindlovu Bush Cafe @ Afsaal Picnic Site, a review 16 hours ago"
+        },
+        {
+          "name": "Skukuza Day Visitor Area",
+          "src": "https://www.sanparks.org/parks/kruger/what-to-do/activities/swimming",
+          "map": "Google Maps: Day Visitor Picnic Area @ Skukuza Rest Camp, a review 4 weeks ago"
+        },
+        {
+          "name": "Sable Dam Hide",
+          "src": "https://www.sanparks.org/parks/kruger/what-to-do/activities/sable-dam-hide",
+          "map": "Google Maps: Sable Sleepover Hide, a review a week ago"
+        }
+      ],
+      "left_out": [
+        {
+          "name": "Pafuri Picnic Site",
+          "why": "newest Google Maps review six months old"
+        },
+        {
+          "name": "Thulamela",
+          "why": "the park's page gives its history but nothing on visiting"
+        }
+      ]
     }
   ]
 }
