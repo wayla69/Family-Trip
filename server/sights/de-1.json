@@ -3304,6 +3304,247 @@
           "q": "Freilichtmuseum am Kiekeberg, Am Kiekeberg 1, Rosengarten, Germany",
           "ok": "2026-11",
           "src": "https://www.hamburg.de/freizeit/kinder/geheimtipps-314580"
+        },
+        {
+          "name": {
+            "en": "Stadtpark paddling pool (Planschbecken)",
+            "th": "สระน้ำตื้นเด็กเล่น ชตัทท์พาร์ก"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Stadtpark, Hamburg-Nord",
+            "th": "ชตัทท์พาร์ก ฮัมบวร์ก-นอร์ด"
+          },
+          "what": {
+            "en": "The paddling pool in Hamburg's Stadtpark, one of the city's well-known classic play spots.",
+            "th": "สระน้ำตื้นสำหรับเด็กใน ชตัทท์พาร์ก ของฮัมบวร์ก หนึ่งในที่เล่นคลาสสิกที่คนรู้จัก"
+          },
+          "why": {
+            "en": "A paddling pool for small children, named by the city among its 100 popular playgrounds.",
+            "th": "สระน้ำตื้นสำหรับเด็กเล็ก ทางเมืองจัดเป็นหนึ่งใน 100 สนามเด็กเล่นยอดนิยม"
+          },
+          "tip": {
+            "en": "Best on warm days; the city's flyer lists it among the 100 popular playgrounds.",
+            "th": "เหมาะกับวันที่อากาศอุ่น ใบปลิวของเมืองจัดไว้ใน 100 สนามเด็กเล่นยอดนิยม"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            0
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Planschbecken, Stadtpark, Hamburg-Nord, Hamburg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bukea/aktuelles/pressemeldungen/umweltbehoerde-stellt-mit-einem-flyer-und-online-100-beliebte-spielplaetze-in-hamburg-vor-1049846"
+        },
+        {
+          "name": {
+            "en": "Spielplatz Biedermannplatz",
+            "th": "สนามเด็กเล่นบีเดอร์มันน์พลัทซ์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Barmbek, Hamburg-Nord",
+            "th": "บาร์มเบ็ค ฮัมบวร์ก-นอร์ด"
+          },
+          "what": {
+            "en": "A playground renewed in June 2025 with a newly built paddling pool that uses an experimental biological-mechanical water treatment.",
+            "th": "สนามเด็กเล่นที่ปรับปรุงใหม่เมื่อมิถุนายน 2025 มีสระน้ำตื้นสร้างใหม่ที่ใช้ระบบบำบัดน้ำแบบชีวภาพ-กลไกทดลอง"
+          },
+          "why": {
+            "en": "The paddling pool is the centre of the playground; the city calls it an inclusive space for all generations.",
+            "th": "สระน้ำตื้นคือหัวใจของสนาม ทางเมืองเรียกว่าพื้นที่เล่นและพักผ่อนสำหรับทุกวัย"
+          },
+          "tip": {
+            "en": "The page names no opening hours; check before you go.",
+            "th": "ในหน้าเว็บไม่ระบุเวลาเปิด เช็กก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Spielplatz Biedermannplatz, 22083 Hamburg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bukea/aktuelles/pressemeldungen/einweihung-des-neuen-spielplatzes-barmbeker-strand-am-biedermannplatz-1072950"
+        },
+        {
+          "name": {
+            "en": "Playground at Walter-Möller-Park",
+            "th": "สนามเด็กเล่นวอลเทอร์-เมิลเลอร์พาร์ก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Schomburgstraße 6, Altona",
+            "th": "Schomburgstraße 6 อัลโทนา"
+          },
+          "what": {
+            "en": "A 10,000 m² play area with a climbing course, a rope slide, a giant slide, a water play area and a basketball court.",
+            "th": "พื้นที่เล่น 10,000 ตร.ม. มีเส้นทางปีนป่าย สไลเดอร์เชือก สไลเดอร์ยักษ์ ลานเล่นน้ำ และสนามบาสเกตบอล"
+          },
+          "why": {
+            "en": "Little ones can climb and ride the giant slide, while bigger children use the skate ramp, boulder wall and calisthenics area.",
+            "th": "เด็กเล็กปีนและลื่นสไลเดอร์ยักษ์ได้ ส่วนเด็กโตมีลานสเกต ผนังปีนก้อนหิน และลานออกกำลังกาย"
+          },
+          "tip": {
+            "en": "Check opening hours on the city's playground page before you go.",
+            "th": "เช็กเวลาเปิดจากหน้าสนามเด็กเล่นของเมืองก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Walter-Möller-Park, Schomburgstraße 6, Altona, Hamburg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bukea/themen/hamburgs-gruen/spielplaetze/spielplatz-unzerstrasse-1045824"
+        },
+        {
+          "name": {
+            "en": "ARRIBA Erlebnisbad",
+            "th": "อาร์รีบา สระว่ายน้ำสนุก"
+          },
+          "local": "ARRIBA Erlebnisbad & Sauna",
+          "kind": "play",
+          "area": {
+            "en": "Am Hallenbad 14, Norderstedt",
+            "th": "Am Hallenbad 14 นอร์เดอร์ชเตดท์"
+          },
+          "what": {
+            "en": "A family fun pool with a warm baby pool, a wave pool and a slide tower with six slides.",
+            "th": "สระว่ายน้ำสนุกสำหรับครอบครัว มีสระน้ำอุ่นสำหรับเด็กเล็ก สระคลื่น และหอสไลเดอร์ 6 ราง"
+          },
+          "why": {
+            "en": "A water carousel in the baby and toddler area; the wave pool and slides suit older children.",
+            "th": "มีม้าหมุนน้ำในโซนเด็กเล็ก ส่วนสระคลื่นและสไลเดอร์เหมาะกับเด็กโต"
+          },
+          "tip": {
+            "en": "The ShowTime fun on Sundays runs from October to May, per the page.",
+            "th": "กิจกรรม ShowTime วันอาทิตย์จัดตั้งแต่ตุลาคมถึงพฤษภาคม ตามหน้าเว็บ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "ARRIBA Erlebnisbad, Am Hallenbad 14, 22850 Norderstedt, Germany",
+          "ok": "2026-11",
+          "src": "https://www.hamburg-magazin.de/artikel/arriba-erlebnisbad-norderstedt"
+        },
+        {
+          "name": {
+            "en": "Hubertus Wald Kinderreich",
+            "th": "ฮูแบร์ทุส วัลด์ คินเดอร์ไรช์"
+          },
+          "kind": "museumkid",
+          "area": {
+            "en": "Museum für Kunst und Gewerbe, Steintorplatz",
+            "th": "พิพิธภัณฑ์ Museum für Kunst und Gewerbe สไตน์ทอร์พลัทซ์"
+          },
+          "what": {
+            "en": "A 250 m² children’s world in the Museum für Kunst und Gewerbe where children act as architects, designers and artists.",
+            "th": "โลกของเด็กขนาด 250 ตร.ม. ในพิพิธภัณฑ์ Museum für Kunst und Gewerbe ให้เด็กเป็นสถาปนิก นักออกแบบ และศิลปิน"
+          },
+          "why": {
+            "en": "Children can shape, invent and make their own stop-motion films there, according to the page.",
+            "th": "เด็กๆ ได้ปั้น คิดค้น และทำหนังสต็อปโมชันของตัวเอง ตามหน้าเว็บ"
+          },
+          "tip": {
+            "en": "Open every Saturday and Sunday.",
+            "th": "เปิดทุกวันเสาร์และวันอาทิตย์"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Hubertus Wald Kinderreich, Museum für Kunst und Gewerbe, Steintorplatz, Hamburg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.hamburg.de/freizeit/kinder/museen-fuer-kinder-309098"
+        },
+        {
+          "name": {
+            "en": "Bäderland Kaifubad",
+            "th": "ไคฟูบาด เบเดอร์ลันด์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Hohe Weide 15, Eimsbüttel",
+            "th": "Hohe Weide 15 อายม์สบึทเทิล"
+          },
+          "what": {
+            "en": "A historic indoor pool in Eimsbüttel with an outdoor pool, a teaching pool and a sauna, run by Bäderland Hamburg.",
+            "th": "สระในร่มเก่าแก่ในอายม์สบึทเทิล มีสระกลางแจ้ง สระสอนว่ายน้ำ และซาวนา ดำเนินการโดย Bäderland ฮัมบวร์ก"
+          },
+          "why": {
+            "en": "A teaching pool and a historic indoor pool, plus an outdoor pool in summer, per the operator’s page.",
+            "th": "มีสระสอนว่ายน้ำและสระในร่มเก่าแก่ กับสระกลางแจ้งในหน้าร้อน ตามหน้าเว็บของผู้ดำเนินการ"
+          },
+          "tip": {
+            "en": "The price list applies from 1 January 2026; check the operator’s page for opening hours.",
+            "th": "ตารางราคามีผลตั้งแต่ 1 มกราคม 2026 เช็กเวลาเปิดจากหน้าเว็บของผู้ดำเนินการ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "≈ €2 children under 12 (day ticket)",
+            "th": "≈ €2 เด็กต่ำกว่า 12 ปี (บัตรทั้งวัน)"
+          },
+          "book": "none",
+          "q": "Bäderland Kaifubad, Hohe Weide 15, 20259 Hamburg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.baederland.de/baeder/standorte/kaifu-bad/"
         }
       ]
     },
@@ -4316,6 +4557,166 @@
           "q": "Schwetzingen Palace, Schwetzingen, Germany",
           "ok": "2026-11",
           "src": "https://www.schloesser-und-gaerten.de/fileadmin/Presse/pressemeldungen/37_schwetzingen_2026/ssg_schloss-schwetzingen_pm_sommer-kinder-und-familienfuehrungen_260805-0909.pdf"
+        },
+        {
+          "name": {
+            "en": "Happy Kids",
+            "th": "แฮปปี้คิดส์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Wasserturmstraße 52, Eppelheim",
+            "th": "Wasserturmstraße 52 เอ็พเพิลไฮม์"
+          },
+          "what": {
+            "en": "Indoor playground in a covered hall with climbing courses, bouncy castles and trampolines.",
+            "th": "สนามเด็กเล่นในร่ม มีเส้นทางปีนป่าย บ้านลมและแทรมโพลีน"
+          },
+          "why": {
+            "en": "Children can burn off energy in a covered hall, per the listing.",
+            "th": "เด็กๆ ได้วิ่งเล่นระบายพลังในห้องโถงมีหลังคา ตามรายการที่อ้างถึง"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Happy Kids, Wasserturmstraße 52, 69214 Eppelheim, Germany",
+          "ok": "2026-11",
+          "src": "https://freizeitmonster.de/blog/indoor-spielplaetze-schwetzingen"
+        },
+        {
+          "name": {
+            "en": "Mannkidu Kinderwelt",
+            "th": "มันน์คิดู คินเดอร์เวลท์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Neckarau, Mannheim",
+            "th": "เนคคาเราว์ มันน์ไฮม์"
+          },
+          "what": {
+            "en": "Indoor playground in a covered hall with climbing courses, bouncy castles and trampolines.",
+            "th": "สนามเด็กเล่นในร่ม มีเส้นทางปีนป่าย บ้านลมและแทรมโพลีน"
+          },
+          "why": {
+            "en": "Children can burn off energy in a covered hall, per the listing.",
+            "th": "เด็กๆ ได้วิ่งเล่นระบายพลังในห้องโถงมีหลังคา ตามรายการที่อ้างถึง"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Mannkidu Kinderwelt, Rheingoldstraße 211, 68199 Mannheim, Germany",
+          "ok": "2026-11",
+          "src": "https://freizeitmonster.de/blog/indoor-spielplaetze-schwetzingen"
+        },
+        {
+          "name": {
+            "en": "Ole!Ole! Kinderspielplanet",
+            "th": "โอเล! โอเล! คินเดอร์ชปีลพลาเนท"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Neckarstadt-Ost, Mannheim",
+            "th": "เนคคาร์ชตัดท์-ออสต์ มันน์ไฮม์"
+          },
+          "what": {
+            "en": "Indoor playground in a covered hall with climbing courses, bouncy castles and trampolines.",
+            "th": "สนามเด็กเล่นในร่ม มีเส้นทางปีนป่าย บ้านลมและแทรมโพลีน"
+          },
+          "why": {
+            "en": "Children can burn off energy in a covered hall, per the listing.",
+            "th": "เด็กๆ ได้วิ่งเล่นระบายพลังในห้องโถงมีหลังคา ตามรายการที่อ้างถึง"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Ole!Ole! Kinderspielplanet, Gutenbergstraße 41-43, 68167 Mannheim, Germany",
+          "ok": "2026-11",
+          "src": "https://freizeitmonster.de/blog/indoor-spielplaetze-schwetzingen"
+        },
+        {
+          "name": {
+            "en": "Kinderpark Pinocchio",
+            "th": "คินเดอร์พาร์ก พิน็อกกีโอ"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Waldhof, Mannheim",
+            "th": "วัลด์โฮฟ มันน์ไฮม์"
+          },
+          "what": {
+            "en": "Indoor adventure park in a covered hall with climbing courses, bouncy castles and trampolines.",
+            "th": "สวนสนุกผจญภัยในร่ม มีเส้นทางปีนป่าย บ้านลมและแทรมโพลีน"
+          },
+          "why": {
+            "en": "Children can burn off energy in a covered hall, per the listing.",
+            "th": "เด็กๆ ได้วิ่งเล่นระบายพลังในห้องโถงมีหลังคา ตามรายการที่อ้างถึง"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Kinderpark Pinocchio, Obere Riedstraße 84, 68309 Mannheim, Germany",
+          "ok": "2026-11",
+          "src": "https://freizeitmonster.de/blog/indoor-spielplaetze-schwetzingen"
         }
       ]
     },
@@ -5043,6 +5444,168 @@
           "q": "Lußsee, Aubing-Lochhausen-Langwied, 81249 München, Germany",
           "ok": "2026-11",
           "src": "https://www.muenchen.de/freizeit/badeseen-muenchen-und-umgebung"
+        },
+        {
+          "name": {
+            "en": "Toy Museum Munich",
+            "th": "พิพิธภัณฑ์ของเล่นมิวนิก"
+          },
+          "local": "Spielzeugmuseum",
+          "kind": "museumkid",
+          "area": {
+            "en": "Marienplatz 15, Old town",
+            "th": "Marienplatz 15 เมืองเก่า"
+          },
+          "what": {
+            "en": "A toy museum over four floors with toys from Europe and America, from wooden toys to tin toys and dolls.",
+            "th": "พิพิธภัณฑ์ของเล่น 4 ชั้น มีของเล่นจากยุโรปและอเมริกา ตั้งแต่ของเล่นไม้ ของเล่นสังกะสี ไปจนถึงตุ๊กตา"
+          },
+          "why": {
+            "en": "Old model trains, plush animals, dolls and tin toys to look at, right in the centre.",
+            "th": "มีรถไฟจำลองเก่า ตุ๊กตาสัตว์ ตุ๊กตา และของเล่นสังกะสีให้ดู กลางเมืองเลย"
+          },
+          "tip": {
+            "en": "Open daily 10:00–17:30. The stairs are narrow.",
+            "th": "เปิดทุกวัน 10:00–17:30 บันไดแคบ"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Spielzeugmuseum, Marienplatz 15, 80331 München, Germany",
+          "ok": "2026-11",
+          "src": "https://www.muenchen.de/sehenswuerdigkeiten/museen/spielzeugmuseum"
+        },
+        {
+          "name": {
+            "en": "Michaelibad",
+            "th": "มิชาเอลีบาด"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Ostpark, Heinrich-Wieland-Straße 24",
+            "th": "ออสท์พาร์ก Heinrich-Wieland-Straße 24"
+          },
+          "what": {
+            "en": "An indoor pool at the Ostpark with the longest indoor-pool slide of the city pools, 84 metres.",
+            "th": "สระในร่มที่ออสท์พาร์ก มีสไลเดอร์ยาว 84 เมตร ยาวที่สุดในบรรดาสระในร่มของเมือง"
+          },
+          "why": {
+            "en": "The longest slide of the city indoor pools, for children who like to slide.",
+            "th": "สไลเดอร์ที่ยาวที่สุดของสระในร่มเมือง สำหรับเด็กที่ชอบลื่น"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Michaelibad, Heinrich-Wieland-Straße 24, 81735 München, Germany",
+          "ok": "2026-11",
+          "src": "https://www.muenchen.de/freizeit/mbaeder/hallenbaeder-muenchen"
+        },
+        {
+          "name": {
+            "en": "Cosimawellenbad",
+            "th": "โคซีมาเวลเลนบาด"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Cosimastraße 5, Bogenhausen",
+            "th": "Cosimastraße 5 โบเกินเฮาเซิน"
+          },
+          "what": {
+            "en": "A wave pool with the largest children’s area of the city’s indoor pools.",
+            "th": "สระคลื่นที่มีโซนเด็กใหญ่ที่สุดในบรรดาสระในร่มของเมือง"
+          },
+          "why": {
+            "en": "A slide and a playground in the children’s area, with a wave pool beside it.",
+            "th": "มีสไลเดอร์และสนามเด็กเล่นในโซนเด็ก และมีสระคลื่นอยู่ข้างๆ"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Cosimawellenbad, Cosimastraße 5, 81925 München, Germany",
+          "ok": "2026-11",
+          "src": "https://www.muenchen.de/freizeit/hallenbaeder/cosimawellenbad"
+        },
+        {
+          "name": {
+            "en": "Westbad",
+            "th": "เวสท์บาด"
+          },
+          "local": "Westbad (Hallenbad)",
+          "kind": "play",
+          "area": {
+            "en": "Weinbergerstraße 11, Pasing",
+            "th": "Weinbergerstraße 11 ปาซิง"
+          },
+          "what": {
+            "en": "A pool in Pasing with a slide, an adventure pool and a sauna landscape on one ticket.",
+            "th": "สระในปาซิง มีสไลเดอร์ สระผจญภัย และโซนซาวนา ในตั๋วใบเดียว"
+          },
+          "why": {
+            "en": "A slide and an adventure pool for children, on the same ticket as the sauna.",
+            "th": "สไลเดอร์และสระผจญภัยสำหรับเด็ก ในตั๋วเดียวกับซาวนา"
+          },
+          "tip": {
+            "en": "Reopened on 14 October 2026; the outdoor brine pool is still being renovated.",
+            "th": "เปิดใหม่เมื่อ 14 ตุลาคม 2026 สระน้ำเกลือกลางแจ้งยังอยู่ระหว่างปรับปรุง"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Westbad, Weinbergerstraße 11, 81241 München, Germany",
+          "ok": "2026-11",
+          "src": "https://www.muenchen.de/freizeit/mbaeder/hallenbaeder-muenchen"
         }
     ]
     },

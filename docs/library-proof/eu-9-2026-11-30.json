@@ -1,0 +1,483 @@
+{
+  "town": "eu (Europe round 9: places to eat in Rome, London, Stockholm, Madrid, Florence, the Riviera, Berlin, Paris, Milan, Sicily; things to do in Lyon, Hamburg, the Riviera, Venice and Mestre, Heidelberg and Mannheim, Munich, Provence, the Lake District, Florence, the Cotswolds)",
+  "kind": "added",
+  "checked": "2026-11-30",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs; rows that failed only because the live page differed from the agent's saved copy were checked against the saved copy (the Nice family guide PDF and the Florence ludoteca PDF with pdftotext) -> every place opened on Google Maps on 30 Nov 2026 by checker agents, kept only when open, the same name and in the town; the unclear ones opened again by hand -> Thai and English by writer agents to docs/STYLE.md.",
+  "towns": {
+    "de-berlin": {
+      "eat": [
+        {
+          "name": "Kindercafé Kids Fun Palace",
+          "src": "https://www.top10berlin.de/en/cat/family-276/child-friendly-cafes-1984/kindercafe-kids-fun-palace"
+        },
+        {
+          "name": "Blume an der Hasenheide",
+          "src": "https://www.visitberlin.de/de/cafe-blume"
+        },
+        {
+          "name": "Familiencafé Zaunkönig",
+          "src": "https://www.visitberlin.de/de/familiencafe-zaunkoenig"
+        }
+      ]
+    },
+    "es-madrid": {
+      "eat": [
+        {
+          "name": "Churrería Chocolatería Antonio",
+          "src": "https://www.esmadrid.com/en/nightlife/chocolateria-churreria-antonio"
+        },
+        {
+          "name": "El Riojano",
+          "src": "https://www.ifema.es/visita-madrid/gastronomia/churrerias-madrid"
+        },
+        {
+          "name": "Bálamo restaurante",
+          "src": "https://guiadelocio.es/madrid/restaurantes-en-madrid-con-zona-infantil-diversion-y-buena-comida-para-toda-la-familia/"
+        },
+        {
+          "name": "Arturo´s Fuenlabrada Restaurante",
+          "src": "https://guiadelocio.es/madrid/restaurantes-en-madrid-con-zona-infantil-diversion-y-buena-comida-para-toda-la-familia/"
+        },
+        {
+          "name": "Antigua Pastelería del Pozo",
+          "src": "https://www.ifema.es/visita-madrid/gastronomia/churrerias-madrid"
+        }
+      ]
+    },
+    "fr-nice": {
+      "eat": [
+        {
+          "name": "Bay Bistro Café",
+          "src": "https://cotedazurfrance.fr/offres/bay-bistro-cafe-cannes-fr-3466861/"
+        },
+        {
+          "name": "Estérel Plage",
+          "src": "https://provence-alpes-cotedazur.com/sejourner/restaurants/tous-les-restaurants/restaurant-lesterel-antibes-fr-6343067/"
+        },
+        {
+          "name": "Plage des Îles",
+          "src": "https://provence-alpes-cotedazur.com/en/plan-your-stay/restaurants/all-restaurants/restaurant-plage-des-iles-antibes-en-6343014"
+        },
+        {
+          "name": "La Baleine Joyeuse",
+          "src": "https://provence-alpes-cotedazur.com/en/plan-your-stay/restaurants/all-restaurants/la-baleine-joyeuse-villefranche-sur-mer-en-2875515/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Ferry to Sainte-Marguerite island",
+          "src": "https://en.cannes-france.com/offers/horizon-ferry-to-sainte-marguerite-island-from-cannes-cannes-en-3605903/"
+        },
+        {
+          "name": "Parc Municipal Carol de Roumanie",
+          "src": "https://www.explorenicecotedazur.com/app/uploads/2026/03/guide-famille-nice-gb-web-comp2.pdf"
+        },
+        {
+          "name": "Sentier du Vinaigrier",
+          "src": "https://www.explorenicecotedazur.com/app/uploads/2026/03/guide-famille-nice-gb-web-comp2.pdf"
+        },
+        {
+          "name": "Parsec-Astrorama",
+          "src": "https://www.explorenicecotedazur.com/app/uploads/2026/03/guide-famille-nice-gb-web-comp2.pdf"
+        },
+        {
+          "name": "Piscine Jean Bouin",
+          "src": "https://www.explorenicecotedazur.com/app/uploads/2026/03/guide-famille-nice-gb-web-comp2.pdf"
+        }
+      ]
+    },
+    "fr-paris": {
+      "eat": [
+        {
+          "name": "Le Hang'art",
+          "src": "https://www.bellesandgals.com/top-10-kid-friendly-restaurants-in-paris-you-must-visit/"
+        },
+        {
+          "name": "River Café",
+          "src": "https://www.bellesandgals.com/top-10-kid-friendly-restaurants-in-paris-you-must-visit/"
+        },
+        {
+          "name": "SPACE 12 Café Poussette",
+          "src": "https://ptitexplorer.com/kidfriendly/ile-de-france/paris/paris/space-12-cafe-poussette"
+        }
+      ]
+    },
+    "gb-london": {
+      "eat": [
+        {
+          "name": "Mome London",
+          "src": "https://silverspoonlondon.co.uk/2025/09/londons-best-play-cafes-and-indoor-play-spaces-for-kids.html"
+        },
+        {
+          "name": "Apple Tree Childrens Cafe",
+          "src": "https://silverspoonlondon.co.uk/2025/09/londons-best-play-cafes-and-indoor-play-spaces-for-kids.html"
+        },
+        {
+          "name": "Bun House Chinatown",
+          "src": "https://globetotting.com/child-friendly-restaurants-in-london/"
+        },
+        {
+          "name": "Uzumaki London",
+          "src": "https://globetotting.com/child-friendly-restaurants-in-london/"
+        },
+        {
+          "name": "Gelupo",
+          "src": "https://www.kidrated.com/blog/8-ice-cream-parlours-you-must-try-this-summer/"
+        },
+        {
+          "name": "Udderlicious",
+          "src": "https://www.kidrated.com/blog/8-ice-cream-parlours-you-must-try-this-summer/"
+        }
+      ]
+    },
+    "it-florence": {
+      "eat": [
+        {
+          "name": "Trattoria Le Mossacce",
+          "src": "https://italysegreta.com/it/firenze-a-tavola-i-migliori-ristoranti-di-firenze/"
+        },
+        {
+          "name": "Buca dell'Orafo",
+          "src": "https://italysegreta.com/it/firenze-a-tavola-i-migliori-ristoranti-di-firenze/"
+        },
+        {
+          "name": "Ristorante Alla Vecchia Bettola",
+          "src": "https://italysegreta.com/it/firenze-a-tavola-i-migliori-ristoranti-di-firenze/"
+        },
+        {
+          "name": "I'Brindellone",
+          "src": "https://italysegreta.com/it/firenze-a-tavola-i-migliori-ristoranti-di-firenze/"
+        },
+        {
+          "name": "Cucina",
+          "src": "https://italysegreta.com/it/firenze-a-tavola-i-migliori-ristoranti-di-firenze/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Giardino dell'Acciaiolo",
+          "src": "https://www.lanazione.it/firenze/cronaca/giardino-dellacciaiolo-nuovo-look-un-63a3defb"
+        },
+        {
+          "name": "Ludoteca La Tana dell'Orso",
+          "src": "https://educazione.comune.firenze.it/system/files/2026-08/Tana%20dell%27Orso%20settembre%202026-1_compressed.pdf"
+        }
+      ]
+    },
+    "it-milan": {
+      "eat": [
+        {
+          "name": "Eppol",
+          "src": "https://www.viaggiapiccoli.com/ristoranti-per-bambini-milano/"
+        },
+        {
+          "name": "Ristorante Fuorimano OTBP",
+          "src": "https://www.viaggiapiccoli.com/ristoranti-per-bambini-milano/"
+        },
+        {
+          "name": "Triennale di Milano",
+          "src": "https://www.viaggiapiccoli.com/ristoranti-per-bambini-milano/"
+        }
+      ]
+    },
+    "it-rome": {
+      "eat": [
+        {
+          "name": "Margarì",
+          "src": "https://www.romeing.it/it/dove-mangiare-la-migliore-pizza-di-roma/"
+        },
+        {
+          "name": "Ivo a Trastevere",
+          "src": "https://www.romeing.it/it/dove-mangiare-la-migliore-pizza-di-roma/"
+        },
+        {
+          "name": "Pizzeria Remo A Testaccio",
+          "src": "https://www.romeing.it/it/dove-mangiare-la-migliore-pizza-di-roma/"
+        },
+        {
+          "name": "SEU Pizza",
+          "src": "https://www.romeing.it/it/dove-mangiare-la-migliore-pizza-di-roma/"
+        },
+        {
+          "name": "Il Maratoneta",
+          "src": "https://www.romeing.it/it/dove-mangiare-la-migliore-pizza-di-roma/"
+        },
+        {
+          "name": "A Rota & Eufrosino Pizzeria e Osteria Romana",
+          "src": "https://www.romeing.it/it/dove-mangiare-la-migliore-pizza-di-roma/"
+        },
+        {
+          "name": "TAC Thin and Crunchy",
+          "src": "https://www.romeing.it/it/dove-mangiare-la-migliore-pizza-di-roma/"
+        },
+        {
+          "name": "RUVER Teglia Frazionata",
+          "src": "https://www.gamberorosso.it/notizie/ristoranti/ruver-pizza-taglio-roma/"
+        },
+        {
+          "name": "Pizzeria Trattoria Da Pinuccio",
+          "src": "https://www.turismoroma.it/es/node/130137"
+        }
+      ]
+    },
+    "it-sicily": {
+      "eat": [
+        {
+          "name": "Macallè Sicilian Bistrot",
+          "src": "https://www.italia.it/it/sicilia/siracusa/dove-mangiare/macalle-sicilian-bistrot---ristorante-in-ortigia-siracusa"
+        },
+        {
+          "name": "La Tavernetta da Piero",
+          "src": "https://www.italia.it/it/sicilia/siracusa/dove-mangiare/la-tavernetta-da-piero"
+        }
+      ]
+    },
+    "se-stockholm": {
+      "eat": [
+        {
+          "name": "Lekrum Glädjefyllt",
+          "src": "https://www.visitstockholm.com/o/indoor-playground-gladjefyllt/"
+        },
+        {
+          "name": "Bistro Bananas",
+          "src": "https://www.visitstockholm.com/o/bistro-bananas-/"
+        },
+        {
+          "name": "Gelateria Amore",
+          "src": "https://www.visitstockholm.com/o/gelateria-amore/"
+        },
+        {
+          "name": "Elfviks Gårdsbistro",
+          "src": "https://www.visitstockholm.com/o/elfviks-gard/"
+        },
+        {
+          "name": "Bryggartäppan",
+          "src": "https://www.visitstockholm.com/o/bryggartappan/"
+        },
+        {
+          "name": "Vintervikens Trädgårdscafé",
+          "src": "https://visitstockholm.com/o/vintervikens-tradgard"
+        }
+      ]
+    },
+    "de-hamburg": {
+      "do": [
+        {
+          "name": "Stadtpark paddling pool (Planschbecken)",
+          "src": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bukea/aktuelles/pressemeldungen/umweltbehoerde-stellt-mit-einem-flyer-und-online-100-beliebte-spielplaetze-in-hamburg-vor-1049846"
+        },
+        {
+          "name": "Spielplatz Biedermannplatz",
+          "src": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bukea/aktuelles/pressemeldungen/einweihung-des-neuen-spielplatzes-barmbeker-strand-am-biedermannplatz-1072950"
+        },
+        {
+          "name": "Playground at Walter-Möller-Park",
+          "src": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bukea/themen/hamburgs-gruen/spielplaetze/spielplatz-unzerstrasse-1045824"
+        },
+        {
+          "name": "ARRIBA Erlebnisbad",
+          "src": "https://www.hamburg-magazin.de/artikel/arriba-erlebnisbad-norderstedt"
+        },
+        {
+          "name": "Hubertus Wald Kinderreich",
+          "src": "https://www.hamburg.de/freizeit/kinder/museen-fuer-kinder-309098"
+        },
+        {
+          "name": "Bäderland Kaifubad",
+          "src": "https://www.baederland.de/baeder/standorte/kaifu-bad/"
+        }
+      ]
+    },
+    "de-heidelberg": {
+      "do": [
+        {
+          "name": "Happy Kids",
+          "src": "https://freizeitmonster.de/blog/indoor-spielplaetze-schwetzingen"
+        },
+        {
+          "name": "Mannkidu Kinderwelt",
+          "src": "https://freizeitmonster.de/blog/indoor-spielplaetze-schwetzingen"
+        },
+        {
+          "name": "Ole!Ole! Kinderspielplanet",
+          "src": "https://freizeitmonster.de/blog/indoor-spielplaetze-schwetzingen"
+        },
+        {
+          "name": "Kinderpark Pinocchio",
+          "src": "https://freizeitmonster.de/blog/indoor-spielplaetze-schwetzingen"
+        }
+      ]
+    },
+    "de-munich": {
+      "do": [
+        {
+          "name": "Toy Museum Munich",
+          "src": "https://www.muenchen.de/sehenswuerdigkeiten/museen/spielzeugmuseum"
+        },
+        {
+          "name": "Michaelibad",
+          "src": "https://www.muenchen.de/freizeit/mbaeder/hallenbaeder-muenchen"
+        },
+        {
+          "name": "Cosimawellenbad",
+          "src": "https://www.muenchen.de/freizeit/hallenbaeder/cosimawellenbad"
+        },
+        {
+          "name": "Westbad",
+          "src": "https://www.muenchen.de/freizeit/mbaeder/hallenbaeder-muenchen"
+        }
+      ]
+    },
+    "fr-lyon": {
+      "do": [
+        {
+          "name": "Jardin de la Visitation",
+          "src": "https://en.visiterlyon.com/discover/lyon-the-way-you-like-it/as-a-family/lyon-parks-squares-and-play-areas-for-happy-children"
+        },
+        {
+          "name": "Jardin des tout-petits Adolphe Lafont",
+          "src": "https://en.visiterlyon.com/discover/lyon-the-way-you-like-it/as-a-family/lyon-parks-squares-and-play-areas-for-happy-children"
+        },
+        {
+          "name": "LOU Piscine – UCPA Aqua Stadium",
+          "src": "https://en.visiterlyon.com/out-and-about/culture-and-leisure/activities-and-relaxation/swimming-and-pools/lou-swimming-pool"
+        },
+        {
+          "name": "Centre Nautique Tony Bertrand",
+          "src": "https://www.lyon.fr/lieu/piscines-ete/centre-nautique-tony-bertrand-ex-piscine-du-rhone"
+        },
+        {
+          "name": "Eau de Soie baby swimming",
+          "src": "https://en.visiterlyon.com/discover/lyon-the-way-you-like-it/as-a-family/enjoying-lyon-with-a-baby-our-favourite-spots"
+        },
+        {
+          "name": "Île Barbe",
+          "src": "https://en.visiterlyon.com/discover/lyon-the-way-you-like-it/as-a-family/lyon-parks-squares-and-play-areas-for-happy-children"
+        },
+        {
+          "name": "Aire de jeux de la Passerelle du Collège",
+          "src": "https://en.visiterlyon.com/discover/lyon-the-way-you-like-it/as-a-family/lyon-parks-squares-and-play-areas-for-happy-children"
+        },
+        {
+          "name": "Le Petit Musée de Guignol",
+          "src": "https://en.lyon-france.com/discover-lyon/as-a-family/10-must-do-activities-with-kids-in-lyon"
+        },
+        {
+          "name": "City Adventure Lyon Sainte-Foy",
+          "src": "https://en.lyon-france.com/discover-lyon/as-a-family/10-must-do-activities-with-kids-in-lyon"
+        }
+      ]
+    },
+    "fr-provence": {
+      "do": [
+        {
+          "name": "Le Totem, theatre for children and young people",
+          "src": "https://avignon-tourisme.com/en/offres/le-totem-scene-conventionnee-dinteret-national-art-enfance-jeunesse-avignon-en-4143134/"
+        },
+        {
+          "name": "Musée Requien",
+          "src": "https://avignon-tourisme.com/en/offres/requien-museum-natural-history-museum-avignon-en-4143616/"
+        },
+        {
+          "name": "Parc Génicoud",
+          "src": "https://avignon-tourisme.com/en/offres/genicoud-park-avignon-en-5024664/"
+        },
+        {
+          "name": "Parc Jourdan",
+          "src": "https://www.aixenprovencetourism.com/en/fiche/parc-jourdan-5539421"
+        }
+      ]
+    },
+    "gb-cotswolds": {
+      "do": [
+        {
+          "name": "Chedworth Roman Villa (National Trust)",
+          "src": "https://www.nationaltrust.org.uk/visit/gloucestershire-cotswolds/chedworth-roman-villa/family-friendly-things-to-do-at-chedworth-roman-villa"
+        }
+      ]
+    },
+    "gb-lakes": {
+      "do": [
+        {
+          "name": "Hope Park",
+          "src": "https://www.keswick.org/what-to-do/attractions/hope-park"
+        },
+        {
+          "name": "Grizedale Forest",
+          "src": "https://lakedistrict.gov.uk/explore/things-to-do/families-and-children/"
+        },
+        {
+          "name": "Coniston Boating Centre",
+          "src": "https://lakedistrict.gov.uk/explore/things-to-do/families-and-children/"
+        },
+        {
+          "name": "Fell Foot (National Trust)",
+          "src": "https://www.nationaltrust.org.uk/visit/lake-district/fell-foot/visiting-fell-foot-with-family"
+        }
+      ]
+    },
+    "it-venice": {
+      "do": [
+        {
+          "name": "M9 Museum",
+          "src": "https://www.m9museum.it/en/"
+        },
+        {
+          "name": "Parco San Giuliano",
+          "src": "https://www.lonelyplanet.com/articles/best-parks-venice"
+        },
+        {
+          "name": "Giardini Reali",
+          "src": "https://www.lonelyplanet.com/articles/best-parks-venice"
+        },
+        {
+          "name": "Giardino del Convento del Redentore",
+          "src": "https://www.lonelyplanet.com/articles/best-parks-venice"
+        },
+        {
+          "name": "Labirinto Borges",
+          "src": "https://www.viaggiapiccoli.com/en/venice-museums-for-kids/"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "closed on Google Maps (30 Nov 2026), most for the winter": [
+      "Belle Epoque (Milan, for good)",
+      "Le Café Grenadine (for good)",
+      "The 400 Blows (for good)",
+      "At HE's (for good)",
+      "Le Petit Café du Monde Entier (for good)",
+      "Gelato Crema (for good)",
+      "Sjöstaden Gelato",
+      "Le Pop",
+      "La Petite Cannoise",
+      "Les Garçons",
+      "Lakeland Maze Farm Park",
+      "Cotswold Country Park & Beach"
+    ],
+    "another place or town on Google Maps": [
+      "1950 American Diner (Calenzano)",
+      "Café Zwerg",
+      "Carrot Fan",
+      "The Milk Bar",
+      "La granita è una cosa seria",
+      "La Baleine (Paris)",
+      "Piscine Raymond Bochet",
+      "Pro Loco DOL",
+      "Churrería La Madrileña"
+    ],
+    "not pinned to one place on Google Maps": [
+      "La Pinède (Villefranche)"
+    ],
+    "refused source": [
+      "florencetourism.org and stockholmtourism.org (the same paid 'Tourism Guide' network as munichtourism.org)"
+    ],
+    "other": [
+      "chains or several shops: Stikki Nikki, Cinnamon Kitchen, Los Artesanos 1902, Churrería Madrid 1883, Mamma Farina, Chin Chin Labs",
+      "wine-led: Il Santo Bevitore, Osteria dell'Enoteca",
+      "a convent guesthouse's restaurant (4cento)",
+      "Hirschgarten and Brasserie Biscuit (already in the library)"
+    ]
+  }
+}

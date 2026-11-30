@@ -3556,6 +3556,86 @@
           "q": "Giardino di Borgo Allegri, Borgo Allegri 18, Florence, Italy",
           "ok": "2026-11",
           "src": "https://www.feelflorence.it/en/node/46874"
+        },
+        {
+          "name": {
+            "en": "Giardino dell'Acciaiolo",
+            "th": "สวนอัชชาโยโล"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Via Acciaiolo, Scandicci",
+            "th": "Via Acciaiolo สกันดิชชี"
+          },
+          "what": {
+            "en": "A garden on via Acciaiolo whose worn rides had been fenced off for months; the old rides were fixed and new play equipment added.",
+            "th": "สวนบน Via Acciaiolo ที่เคยกั้นเครื่องเล่นเก่าไว้หลายเดือน ตอนนี้ซ่อมเครื่องเล่นเก่าและเพิ่มเครื่องเล่นใหม่"
+          },
+          "why": {
+            "en": "Newly fitted little rides for children; the Comune presents the work as an intervention for families.",
+            "th": "เครื่องเล่นเล็กๆ ติดตั้งใหม่สำหรับเด็ก ทางเทศบาลเสนองานนี้ว่าเป็นโครงการเพื่อครอบครัว"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Giardino dell'Acciaiolo, via Acciaiolo, Scandicci, Firenze, Italy",
+          "ok": "2026-11",
+          "src": "https://www.lanazione.it/firenze/cronaca/giardino-dellacciaiolo-nuovo-look-un-63a3defb"
+        },
+        {
+          "name": {
+            "en": "Ludoteca La Tana dell'Orso",
+            "th": "ลูโดเทกา ลา ตานา เดลล์ออร์โซ"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Viale Edmondo De Amicis 21, Florence",
+            "th": "Viale Edmondo De Amicis 21 ฟลอเรนซ์"
+          },
+          "what": {
+            "en": "A play library run by the Comune di Firenze, with free play, board games and creative workshops, some in the garden.",
+            "th": "ห้องสมุดของเล่นที่เทศบาลฟลอเรนซ์ดูแล มีเล่นอิสระ เกมกระดาน และเวิร์กช็อปสร้างสรรค์ บางส่วนในสวน"
+          },
+          "why": {
+            "en": "Free play, bubble play in the garden and creative workshops for young children; groups of 0–6 year olds are up to 15, one adult per child.",
+            "th": "เล่นอิสระ เล่นฟองสบู่ในสวน และเวิร์กช็อปสร้างสรรค์ กลุ่มอายุ 0-6 ปีสูงสุด 15 คน ผู้ใหญ่ 1 คนต่อเด็ก 1 คน"
+          },
+          "tip": {
+            "en": "Book by phone or e-mail; shoes come off at the entrance. Mon–Sat 09:30–13:00, Mon–Fri 15:30–19:00.",
+            "th": "จองทางโทรศัพท์หรืออีเมล ถอดรองเท้าที่ทางเข้า จันทร์-เสาร์ 09:30–13:00 จันทร์-ศุกร์ 15:30–19:00"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 3.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Ludoteca La Tana dell'Orso, Viale Edmondo De Amicis 21, 50137 Firenze, Italy",
+          "ok": "2026-11",
+          "src": "https://educazione.comune.firenze.it/system/files/2026-08/Tana%20dell%27Orso%20settembre%202026-1_compressed.pdf"
         }
     ]
     },
@@ -7449,6 +7529,208 @@
           "q": "Carlo Goldoni's House, S. Polo, 2794, 30125 Venice, Italy",
           "ok": "2026-11",
           "src": "https://www.visitmuve.it/en/muve-education/families/"
+        },
+        {
+          "name": {
+            "en": "M9 Museum",
+            "th": "พิพิธภัณฑ์ M9 เมสเตร"
+          },
+          "local": "Museo del 900",
+          "kind": "museumkid",
+          "area": {
+            "en": "Via Giovanni Pascoli 11, Mestre",
+            "th": "Via Giovanni Pascoli 11 เมสเตร"
+          },
+          "what": {
+            "en": "A museum of 20th-century Italy told through immersive displays, screens and videos, in central Mestre.",
+            "th": "พิพิธภัณฑ์เรื่องราวอิตาลีศตวรรษที่ 20 ผ่านจอและวิดีโอแบบสัมผัสประสบการณ์ ใจกลางเมสเตร"
+          },
+          "why": {
+            "en": "Interactive screens for a rainy afternoon; the ticket list gives children under 6 a free-entry line.",
+            "th": "จอแบบโต้ตอบเหมาะกับบ่ายฝนตก ตารางราคามีบรรทัดเด็กต่ำกว่า 6 ขวบเข้าฟรี"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "M9 Museum, Via Giovanni Pascoli 11, 30171 Mestre, Venezia, Italy",
+          "ok": "2026-11",
+          "src": "https://www.m9museum.it/en/"
+        },
+        {
+          "name": {
+            "en": "Parco San Giuliano",
+            "th": "ปาร์โกซานจูลีอาโน"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Via Orlanda, Mestre",
+            "th": "Via Orlanda เมสเตร"
+          },
+          "what": {
+            "en": "A 183-acre ecological park on the mainland, the last stop before the bridge to Venice.",
+            "th": "สวนนิเวศ 183 เอเคอร์บนแผ่นดินใหญ่ จุดสุดท้ายก่อนถึงสะพานไปเวนิส"
+          },
+          "why": {
+            "en": "Room for skating, cycling and football, and a breather from the crowds.",
+            "th": "มีที่ให้เล่นสเกต ปั่นจักรยาน เตะฟุตบอล และพักจากฝูงชน"
+          },
+          "tip": {
+            "en": "Allow about three hours",
+            "th": "เผื่อเวลาราว 3 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parco San Giuliano, Via Orlanda, 30173 Mestre, Venezia, Italy",
+          "ok": "2026-11",
+          "src": "https://www.lonelyplanet.com/articles/best-parks-venice"
+        },
+        {
+          "name": {
+            "en": "Giardini Reali",
+            "th": "สวนหลวง จาร์ดินีเรอาลี"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Piazza San Marco",
+            "th": "จัตุรัสซานมาร์โก"
+          },
+          "what": {
+            "en": "Manicured gardens near Piazza San Marco with a pavilion café.",
+            "th": "สวนจัดแต่งใกล้จัตุรัสซานมาร์โก มีคาเฟ่ในศาลา"
+          },
+          "why": {
+            "en": "A quieter lawn away from the square, with a lion-head fountain to refill water bottles.",
+            "th": "สนามหญ้าที่เงียบกว่าห่างจากจัตุรัส มีน้ำพุหัวสิงโตให้เติมน้ำขวด"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Giardini Reali, Piazza San Marco, 30124 Venezia, Italy",
+          "ok": "2026-11",
+          "src": "https://www.lonelyplanet.com/articles/best-parks-venice"
+        },
+        {
+          "name": {
+            "en": "Giardino del Convento del Redentore",
+            "th": "สวนคอนแวนต์เรเดนโตเร"
+          },
+          "local": "Orto Giardino del Santissimo Redentore",
+          "kind": "park",
+          "area": {
+            "en": "Giudecca",
+            "th": "จูเดกกา"
+          },
+          "what": {
+            "en": "A garden on Giudecca, behind Palladio’s church, opened to the public in 2024 after restoration.",
+            "th": "สวนบนจูเดกกา หลังโบสถ์ของพัลลาดีโอ เปิดให้สาธารณชนเข้าในปี 2024 หลังบูรณะ"
+          },
+          "why": {
+            "en": "A quiet garden away from the crowds, a plain break for a short walk.",
+            "th": "สวนเงียบห่างจากฝูงชน พักเดินเล่นสั้นๆ"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Orto Giardino del Santissimo Redentore, Giudecca, 30133 Venezia, Italy",
+          "ok": "2026-11",
+          "src": "https://www.lonelyplanet.com/articles/best-parks-venice"
+        },
+        {
+          "name": {
+            "en": "Labirinto Borges",
+            "th": "เขาวงกตบอร์เกส"
+          },
+          "kind": "play",
+          "area": {
+            "en": "San Giorgio Maggiore",
+            "th": "ซานจอร์โจมัจโจเร"
+          },
+          "what": {
+            "en": "A walk-in labyrinth on San Giorgio Maggiore, a path inspired by the works of Jorge Luis Borges.",
+            "th": "เขาวงกตเดินเข้าไปได้บนเกาะซานจอร์โจมัจโจเร ทางเดินที่ได้แรงบันดาลใจจากงานของฮอร์เก หลุยส์ บอร์เกส"
+          },
+          "why": {
+            "en": "Getting lost and finding the way out; the guide says it is not designed for children but is often fun for them.",
+            "th": "หลงแล้วหาทางออก ไกด์บอกว่าไม่ได้ออกแบบมาสำหรับเด็กแต่เด็กๆ มักสนุก"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Labirinto Borges, San Giorgio Maggiore, 30133 Venezia, Italy",
+          "ok": "2026-11",
+          "src": "https://www.viaggiapiccoli.com/en/venice-museums-for-kids/"
         }
     ]
     }
