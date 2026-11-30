@@ -677,6 +677,293 @@
           },
           "q": "中正紀念堂",
           "ok": "2026-11"
+        },
+        {
+          "local": "象山親山步道",
+          "ok": "2026-11",
+          "name": {
+            "th": "เส้นทางเขาช้าง เซียงซาน",
+            "en": "Xiangshan (Elephant Mountain) trail"
+          },
+          "kind": "views",
+          "area": {
+            "th": "เขตซินอี้",
+            "en": "Xinyi District"
+          },
+          "what": {
+            "th": "เส้นทางเดินขึ้นเนินหินทรายที่ได้ชื่อจากรูปร่างคล้ายช้าง ทางตะวันออกเฉียงใต้ของเขตซินอี้",
+            "en": "A hiking trail up a sandstone hill named for its elephant shape, in the south-east of Xinyi District"
+          },
+          "why": {
+            "th": "เดินขึ้นเขากลางเมือง",
+            "en": "A hill walk right in the city"
+          },
+          "tip": {
+            "th": "เป็นทางขึ้นเขา อุ้มเด็กเล็กขึ้นไป",
+            "en": "A hill trail; carry little ones"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Elephant Mountain Trail, Xinyi District, Taipei",
+          "src": "https://www.travel.taipei/en/attraction/details/564"
+        },
+        {
+          "local": "國立歷史博物館",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์ประวัติศาสตร์แห่งชาติ",
+            "en": "National Museum of History"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "สวนพฤกษศาสตร์ไทเป เขตจงเจิ้ง",
+            "en": "Taipei Botanical Garden, Zhongzheng"
+          },
+          "what": {
+            "th": "พิพิธภัณฑ์อายุกว่า 50 ปีในสวนพฤกษศาสตร์ไทเป คอลเลกชันเริ่มจากชิ้นงานของพิพิธภัณฑ์เหอหนาน",
+            "en": "A museum of over 50 years inside the Taipei Botanical Garden, its collection begun with pieces from the Henan Museum"
+          },
+          "why": {
+            "th": "ได้ทั้งพิพิธภัณฑ์และเดินเล่นในสวนในครั้งเดียว",
+            "en": "A museum and a garden walk in one visit"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "National Museum of History, 49 Nanhai Road, Taipei",
+          "src": "https://www.travel.taipei/en/attraction/details/442"
+        },
+        {
+          "local": "台北偶戲館",
+          "ok": "2026-11",
+          "name": {
+            "th": "ศูนย์ศิลปะหุ่นกระบอกไทเป",
+            "en": "Puppetry Art Center of Taipei"
+          },
+          "kind": "museumkid",
+          "area": {
+            "th": "เขตซงซาน",
+            "en": "Songshan District"
+          },
+          "what": {
+            "th": "ศูนย์ศิลปะหุ่นกระบอก เปิดในปี 1998 ในพื้นที่ที่มูลนิธิวัฒนธรรมมอบให้",
+            "en": "A centre for puppetry, opened in 1998 in space a cultural foundation gave for it"
+          },
+          "why": {
+            "th": "มีหุ่นหลากหลายแบบให้ดู",
+            "en": "Puppets of all kinds to look at"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Puppetry Art Center of Taipei, Taipei",
+          "src": "https://www.travel.taipei/en/attraction/details/460"
+        },
+        {
+          "local": "彩虹河濱公園",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนริมแม่น้ำเรนโบว์",
+            "en": "Rainbow Riverside Park"
+          },
+          "kind": "park",
+          "area": {
+            "th": "แม่น้ำจีหลง ซงซาน",
+            "en": "Keelung River, Songshan"
+          },
+          "what": {
+            "th": "สวนริมแม่น้ำจีหลง มีสะพานสายรุ้งสีแดงทอดข้าม",
+            "en": "A riverside park along the Keelung River, crossed by the red Rainbow Bridge"
+          },
+          "why": {
+            "th": "ทางราบริมแม่น้ำให้เดินหรือปั่นจักรยาน",
+            "en": "Flat riverside paths to walk or cycle"
+          },
+          "tip": {
+            "th": "ทางราบริมแม่น้ำ",
+            "en": "Flat paths by the river"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Rainbow Riverside Park, Taipei",
+          "src": "https://www.travel.taipei/en/attraction/details/2013"
+        },
+        {
+          "local": "大龍峒保安宮",
+          "ok": "2026-11",
+          "name": {
+            "th": "วัดเป่าอันต้าหลงต้ง",
+            "en": "Dalongdong Baoan Temple"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "เขตต้าถง",
+            "en": "Datong District"
+          },
+          "what": {
+            "th": "วัดของเป่าเซิงต้าตี้ \"จักรพรรดิผู้ปกป้องชีวิต\" สร้างโดยผู้อพยพจากถงอานในฝูเจี้ยน",
+            "en": "A temple to Baosheng Dadi, the \"Great Emperor Protecting Life\", built by settlers from Tongan in Fujian"
+          },
+          "why": {
+            "th": "วัดเก่าให้เดินชม",
+            "en": "An old temple to look round"
+          },
+          "tip": {
+            "th": "ในวัดพูดเบา ๆ",
+            "en": "Keep voices low inside the temple"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Dalongdong Baoan Temple, Taipei",
+          "src": "https://www.travel.taipei/en/attraction/details/480"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "ลานมาจี",
+            "en": "MAJI Square"
+          },
+          "kind": "market",
+          "area": {
+            "th": "ไทเปเอ็กซ์โปพาร์ก หยวนซาน",
+            "en": "Taipei Expo Park, Yuanshan"
+          },
+          "what": {
+            "th": "ลานตลาดที่ทำจากตู้คอนเทนเนอร์และแผงไม้ในไทเปเอ็กซ์โปพาร์ก ใกล้พิพิธภัณฑ์ศิลปะ",
+            "en": "A market square of shipping containers and wooden stalls in Taipei Expo Park, near the Fine Arts Museum"
+          },
+          "why": {
+            "th": "มีของกินและพื้นที่โล่งในเอ็กซ์โปพาร์ก",
+            "en": "Snacks and open space in the Expo Park"
+          },
+          "tip": {
+            "th": "ใกล้พิพิธภัณฑ์ศิลปะไทเป",
+            "en": "Near the Taipei Fine Arts Museum"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "MAJI Square, Taipei Expo Park, Taipei",
+          "src": "https://www.travel.taipei/en/attraction/details/2227"
+        },
+        {
+          "local": "白石湖",
+          "ok": "2026-11",
+          "name": {
+            "th": "ไป๋ซือหู ย่านฟาร์ม",
+            "en": "Baishihu (White Stone Lake) farm area"
+          },
+          "kind": "farm",
+          "area": {
+            "th": "เขตเน่ยหู",
+            "en": "Neihu District"
+          },
+          "what": {
+            "th": "หุบเขาที่มีฟาร์มเพื่อการพักผ่อนและเส้นทางเดินป่า ถิ่นของฤดูสตรอว์เบอร์รีเน่ยหู มีสะพานแขวน",
+            "en": "A valley of leisure farms with hiking trails, home of the Neihu strawberry season, with a suspension bridge"
+          },
+          "why": {
+            "th": "เก็บสตรอว์เบอร์รีในฤดู และมีสะพานให้ข้าม",
+            "en": "Strawberry picking in season and a bridge to cross"
+          },
+          "tip": {
+            "th": "ฟาร์มสตรอว์เบอร์รีเปิดตามฤดู เช็กก่อนไป",
+            "en": "Strawberry farms open in their season; check before going"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Baishihu Suspension Bridge, Neihu, Taipei",
+          "src": "https://www.travel.taipei/en/attraction/details/2478"
         }
       ]
     }
