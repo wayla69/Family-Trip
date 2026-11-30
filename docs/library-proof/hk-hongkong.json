@@ -3459,6 +3459,59 @@
           "why": "arts venues with little for children"
         }
       ]
+    },
+    {
+      "town": "hk-hongkong",
+      "kind": "sights",
+      "title": "Things to do round 12 — the LCSD's list of other museums and the AFCD's own visitor-centre pages, Google Maps only",
+      "checked": "2026-11-30",
+      "rule": "An official page (the museum's or the AFCD's own page, reached from the LCSD's list of other museums and the AFCD's list of visitor centres), then Google Maps in the owner's Chrome, reviews sorted by newest: kept only when not marked closed with a review from the last six months.",
+      "added": [
+        {
+          "name": "Lions Nature Education Centre",
+          "src": "https://www.afcd.gov.hk/english/country/cou_lea/cou_lea_ven/lions.html",
+          "map": "Google Maps: a review a day ago"
+        },
+        {
+          "name": "City Gallery",
+          "src": "https://www.citygallery.gov.hk/en/index.html",
+          "map": "Google Maps: a review a week ago"
+        },
+        {
+          "name": "Hong Kong Police Museum",
+          "src": "https://www.police.gov.hk/museum/en/",
+          "map": "Google Maps: a review 6 days ago"
+        },
+        {
+          "name": "Woodside Biodiversity Education Centre",
+          "src": "https://www.afcd.gov.hk/english/country/cou_lea/cou_lea_ven/woodside.html",
+          "map": "Google Maps: a review a day ago"
+        },
+        {
+          "name": "Ngong Ping Nature Centre",
+          "src": "https://www.afcd.gov.hk/english/country/cou_lea/cou_lea_ven/ngongping.html",
+          "map": "Google Maps: a review 5 months ago"
+        },
+        {
+          "name": "Sai Kung Country Park Visitor Centre",
+          "src": "https://www.afcd.gov.hk/english/country/cou_lea/cou_lea_ven/saikung.html",
+          "map": "Google Maps: a review a month ago"
+        }
+      ],
+      "also": [
+        "https://www.lcsd.gov.hk/en/facilities/facilitieslist/museums/others.html",
+        "https://www.afcd.gov.hk/english/country/cou_lea/cou_lea_ven/cou_lea_ven.html"
+      ],
+      "left_out": [
+        {
+          "name": "The Hong Kong Racing Museum, Museum of Medical Sciences, Correctional Services Museum",
+          "why": "little for children"
+        },
+        {
+          "name": "Shing Mun, Tai Mo Shan and Clear Water Bay visitor centres; Aberdeen Tree Centre",
+          "why": "their parks are already in the library, or little for children"
+        }
+      ]
     }
   ]
 }
