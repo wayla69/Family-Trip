@@ -1,19 +1,108 @@
 {
   "town": "ae-dubai",
-  "kind": "eats",
-  "checked": "2026-11",
-  "rule": "A row gets ok only from a current listing, its own site or recent reviews with nothing saying closed (docs/EATS.md). A row is taken out when a search could not find the place at all or the sources disagree; a place found but not freshly confirmed stays without ok.",
-  "scope": "the 1 rows without ok; the rows that already carried ok were not re-checked in this pass",
-  "how": "Google Maps opened in headless Chromium (2026-11-23), limited view without a reviews tab, so no review date could be read; each row's own map query first, then the name with the town, a list result opened when needed; a hotel's own site or one web search only where Maps could not settle it.",
-  "confirmed": [
+  "rounds": [
     {
-      "name": "Home Bakery",
-      "src": "Google Maps",
-      "page_name": "Home Bakery",
-      "evidence": "Home Bakery / هوم بيكري, Bakery, Galleria Mall - Al Wasl Rd - Jumeira First, Floor G, 6743+RP Dubai; \"Open · Closes 12 AM\"; owner post 5 days ago",
-      "ok": "2026-11"
+      "town": "ae-dubai",
+      "kind": "eats",
+      "checked": "2026-11",
+      "rule": "A row gets ok only from a current listing, its own site or recent reviews with nothing saying closed (docs/EATS.md). A row is taken out when a search could not find the place at all or the sources disagree; a place found but not freshly confirmed stays without ok.",
+      "scope": "the 1 rows without ok; the rows that already carried ok were not re-checked in this pass",
+      "how": "Google Maps opened in headless Chromium (2026-11-23), limited view without a reviews tab, so no review date could be read; each row's own map query first, then the name with the town, a list result opened when needed; a hotel's own site or one web search only where Maps could not settle it.",
+      "confirmed": [
+        {
+          "name": "Home Bakery",
+          "src": "Google Maps",
+          "page_name": "Home Bakery",
+          "evidence": "Home Bakery / هوم بيكري, Bakery, Galleria Mall - Al Wasl Rd - Jumeira First, Floor G, 6743+RP Dubai; \"Open · Closes 12 AM\"; owner post 5 days ago",
+          "ok": "2026-11"
+        }
+      ],
+      "kept_without_ok": [],
+      "removed": []
+    },
+    {
+      "town": "ae-dubai",
+      "kind": "sights",
+      "title": "Things to do — Visit Dubai's own place pages, Google Maps only",
+      "checked": "2026-11-30",
+      "rule": "An official page (visitdubai.com, Dubai's Department of Economy and Tourism), then Google Maps in the owner's Chrome, reviews sorted by newest: kept only when not marked closed with a review from the last six months.",
+      "added": [
+        {
+          "name": "Etihad Museum",
+          "src": "https://www.visitdubai.com/en/places-to-visit/etihad-museum",
+          "map": "Google Maps: a review 32 minutes ago"
+        },
+        {
+          "name": "Al Shindagha Museum",
+          "src": "https://www.visitdubai.com/en/places-to-visit/al-shindagha-museum",
+          "map": "Google Maps: a review 22 hours ago"
+        },
+        {
+          "name": "Dubai Dolphinarium",
+          "src": "https://www.visitdubai.com/en/places-to-visit/dubai-dolphinarium",
+          "map": "Google Maps: a review 14 hours ago"
+        },
+        {
+          "name": "The View at The Palm",
+          "src": "https://www.visitdubai.com/en/places-to-visit/the-view-at-the-palm",
+          "map": "Google Maps: The View Palm Jumeirah, a review 32 minutes ago"
+        },
+        {
+          "name": "Expo City Dubai",
+          "src": "https://www.visitdubai.com/en/places-to-visit/expo-city-dubai",
+          "map": "Google Maps: a review 12 hours ago"
+        },
+        {
+          "name": "Al Qudra Lakes",
+          "src": "https://www.visitdubai.com/en/places-to-visit/al-qudra-lakes",
+          "map": "Google Maps: Al Qudra Lake, a review 13 hours ago"
+        },
+        {
+          "name": "Ras Al Khor Wildlife Sanctuary",
+          "src": "https://www.visitdubai.com/en/places-to-visit/ras-al-khor-wildlife-sanctuary",
+          "map": "Google Maps: a review a month ago"
+        },
+        {
+          "name": "AYA Universe",
+          "src": "https://www.visitdubai.com/en/places-to-visit/aya",
+          "map": "Google Maps: a review 7 minutes ago"
+        },
+        {
+          "name": "Theatre of Digital Art (TODA)",
+          "src": "https://www.visitdubai.com/en/places-to-visit/theatre-of-digital-art",
+          "map": "Google Maps: TODA - Theatre of Digital Art, a review 2 days ago"
+        },
+        {
+          "name": "Sky Views Dubai",
+          "src": "https://www.visitdubai.com/en/places-to-visit/sky-views-dubai",
+          "map": "Google Maps: Sky Views Observatory, a review a day ago"
+        },
+        {
+          "name": "Jumeirah Mosque",
+          "src": "https://www.visitdubai.com/en/places-to-visit/jumeirah-mosque",
+          "map": "Google Maps: a review 15 hours ago"
+        },
+        {
+          "name": "Coffee Museum",
+          "src": "https://www.visitdubai.com/en/places-to-visit/coffee-museum",
+          "map": "Google Maps: a review a day ago"
+        },
+        {
+          "name": "Dubai Creek Harbour",
+          "src": "https://www.visitdubai.com/en/places-to-visit/dubai-creek-harbour",
+          "map": "Google Maps: Dubai Creek Harbour Marina Walk, a review 6 days ago"
+        }
+      ],
+      "left_out": [
+        {
+          "name": "Al Seef",
+          "why": "Google Maps finds a street and a hotel of that name, not the waterfront itself"
+        },
+        {
+          "name": "Dubai Water Canal",
+          "why": "Google Maps finds hotels and cruises, not the canal itself"
+        }
+      ]
     }
-  ],
-  "kept_without_ok": [],
-  "removed": []
+  ]
 }

@@ -879,6 +879,539 @@
           "q": "Children's City, Creek Park, Deira, Dubai",
           "ok": "2026-11",
           "src": "https://rentico.ae/blog/en/best-museums-in-dubai-for-kids-a-complete-family-guide"
+        },
+        {
+          "local": "متحف الاتحاد",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์เอทิฮัด",
+            "en": "Etihad Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "จูไมราห์ 1",
+            "en": "Jumeirah 1"
+          },
+          "what": {
+            "th": "พิพิธภัณฑ์เรื่องการก่อตั้งสหรัฐอาหรับเอมิเรตส์ ผ่านนิทรรศการ เอกสาร และเรื่องเล่า",
+            "en": "A museum of how the UAE was formed, told through exhibitions, documents and stories"
+          },
+          "why": {
+            "th": "เรื่องราวของประเทศในอาคารเดียว",
+            "en": "The story of the country in one building"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม หลบร้อนได้",
+            "en": "Indoors, out of the heat"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Etihad Museum, Jumeirah 1, Dubai",
+          "src": "https://www.visitdubai.com/en/places-to-visit/etihad-museum"
+        },
+        {
+          "local": "متحف الشندغة",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์อัลชินดาฆา",
+            "en": "Al Shindagha Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "อัลชินดาฆา ริมดูไบครีก",
+            "en": "Al Shindagha, Dubai Creek"
+          },
+          "what": {
+            "th": "ประวัติศาสตร์ดูไบผ่านนิทรรศการแบบมีส่วนร่วมและบ้านน้ำหอม ริมดูไบครีก",
+            "en": "Dubai's history through interactive exhibits and the Perfume House, by Dubai Creek"
+          },
+          "why": {
+            "th": "มีนิทรรศการให้ลองเล่น และเห็นดูไบเก่าริมครีก",
+            "en": "Exhibits to try, and old Dubai by the creek"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม หลบร้อนได้",
+            "en": "Indoors, out of the heat"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Al Shindagha Museum, Dubai",
+          "src": "https://www.visitdubai.com/en/places-to-visit/al-shindagha-museum"
+        },
+        {
+          "local": "دبي دولفيناريوم",
+          "ok": "2026-11",
+          "name": {
+            "th": "ดูไบ ดอลฟินาเรียม",
+            "en": "Dubai Dolphinarium"
+          },
+          "kind": "show",
+          "area": {
+            "th": "ครีกพาร์ก อุมม์ฮูรัยร์",
+            "en": "Creek Park, Umm Hurair"
+          },
+          "what": {
+            "th": "การแสดงของโลมาและแมวน้ำ",
+            "en": "A show with dolphins and seals"
+          },
+          "why": {
+            "th": "ได้ดูโลมาและแมวน้ำใกล้ ๆ",
+            "en": "Dolphins and seals up close"
+          },
+          "tip": {
+            "th": "เช็กรอบการแสดงก่อนไป",
+            "en": "Check the show times before going"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "Dubai Dolphinarium, Creek Park, Dubai",
+          "src": "https://www.visitdubai.com/en/places-to-visit/dubai-dolphinarium"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "เดอะวิว แอท เดอะปาล์ม",
+            "en": "The View at The Palm"
+          },
+          "kind": "views",
+          "area": {
+            "th": "ปาล์มจูไมราห์",
+            "en": "Palm Jumeirah"
+          },
+          "what": {
+            "th": "จุดชมวิว 360 องศา เห็นปาล์มจูไมราห์และเส้นขอบฟ้าของดูไบ",
+            "en": "A viewing deck with 360-degree views of Palm Jumeirah and the Dubai skyline"
+          },
+          "why": {
+            "th": "เห็นเกาะรูปต้นปาล์มจากที่สูง",
+            "en": "The palm-shaped island from above"
+          },
+          "tip": {
+            "th": "ชั้นบนอยู่ในร่ม เหมาะวันร้อน",
+            "en": "Indoors at the top; good on a hot day"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "The View at The Palm, Palm Jumeirah, Dubai",
+          "src": "https://www.visitdubai.com/en/places-to-visit/the-view-at-the-palm"
+        },
+        {
+          "local": "إكسبو سيتي دبي",
+          "ok": "2026-11",
+          "name": {
+            "th": "เอ็กซ์โปซิตี ดูไบ",
+            "en": "Expo City Dubai"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ดูไบเซาท์",
+            "en": "Dubai South"
+          },
+          "what": {
+            "th": "เข้าฟรี มีพาวิลเลียนยูเออีรูปเหยี่ยว พาวิลเลียนความยั่งยืนเทอร์รา และโดม 360 องศาของอัลวัสล์พลาซา",
+            "en": "Free to enter, with the falcon-shaped UAE Pavilion, Terra the Sustainability Pavilion and Al Wasl Plaza's 360-degree dome"
+          },
+          "why": {
+            "th": "พาวิลเลียนใหญ่และพื้นที่กว้างให้เดินสำรวจ",
+            "en": "Big pavilions and open space to explore"
+          },
+          "tip": {
+            "th": "บางพาวิลเลียนเก็บเงิน เช็กก่อนไป",
+            "en": "Some pavilions charge; check before going"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "both",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Expo City Dubai",
+          "src": "https://www.visitdubai.com/en/places-to-visit/expo-city-dubai"
+        },
+        {
+          "local": "بحيرات القدرة",
+          "ok": "2026-11",
+          "name": {
+            "th": "ทะเลสาบอัลกุดรา",
+            "en": "Al Qudra Lakes"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "ทะเลทรายไซห์อัลสลาม",
+            "en": "Saih Al Salam desert"
+          },
+          "what": {
+            "th": "ทะเลสาบสองแห่งกลางทะเลทรายนอกเมืองดูไบ ปิกนิก ปั่นจักรยาน และดูนกฟลามิงโก จิ้งจอก และออริกซ์",
+            "en": "Two desert lakes outside Dubai for picnics, cycling and spotting flamingos, foxes and oryx"
+          },
+          "why": {
+            "th": "ดูสัตว์ทะเลทรายและปิกนิกตอนพระอาทิตย์ตก",
+            "en": "Desert animals and a sunset picnic"
+          },
+          "tip": {
+            "th": "ไม่มีร่ม พกน้ำ และไปตอนเย็น",
+            "en": "No shade; bring water and go late in the day"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Al Qudra Lake, Dubai",
+          "src": "https://www.visitdubai.com/en/places-to-visit/al-qudra-lakes"
+        },
+        {
+          "local": "محمية رأس الخور للحياة البرية",
+          "ok": "2026-11",
+          "name": {
+            "th": "เขตรักษาพันธุ์สัตว์ป่าราสอัลคอร์",
+            "en": "Ras Al Khor Wildlife Sanctuary"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "ราสอัลคอร์",
+            "en": "Ras Al Khor"
+          },
+          "what": {
+            "th": "เขตรักษาพันธุ์นกฟรีกลางเมือง มีนกฟลามิงโก นกกระสา และนกยาง ดูจากซุ้มดูนก",
+            "en": "A free bird sanctuary in the city with flamingos, herons and egrets, watched from bird hides"
+          },
+          "why": {
+            "th": "นกฟลามิงโกกลางเมืองดูไบ",
+            "en": "Flamingos in the middle of Dubai"
+          },
+          "tip": {
+            "th": "ถ้ามีกล้องส่องทางไกลให้พกไป",
+            "en": "Bring binoculars if you have them"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Ras Al Khor Wildlife Sanctuary, Dubai",
+          "src": "https://www.visitdubai.com/en/places-to-visit/ras-al-khor-wildlife-sanctuary"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "อายา ยูนิเวิร์ส",
+            "en": "AYA Universe"
+          },
+          "kind": "museumkid",
+          "area": {
+            "th": "วาฟีซิตี",
+            "en": "Wafi City"
+          },
+          "what": {
+            "th": "ความบันเทิงแบบอิมเมอร์ซีฟสำหรับครอบครัว แบ่งเป็นโซนตามธีม",
+            "en": "Immersive family entertainment in themed zones"
+          },
+          "why": {
+            "th": "แสงสีและห้องให้เดินผ่าน",
+            "en": "Lights and rooms to walk through"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม หลบร้อนได้",
+            "en": "Indoors, out of the heat"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เริ่ม ≈ 135 ดีแรห์ม",
+            "en": "From ≈ AED 135"
+          },
+          "book": "rec",
+          "q": "AYA Universe, Wafi City, Dubai",
+          "src": "https://www.visitdubai.com/en/places-to-visit/aya"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "โรงละครศิลปะดิจิทัล โทดา",
+            "en": "Theatre of Digital Art (TODA)"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ซุกมาดินัตจูไมราห์",
+            "en": "Souk Madinat Jumeirah"
+          },
+          "what": {
+            "th": "การเล่าเรื่องด้วยศิลปะดิจิทัลแบบอิมเมอร์ซีฟในซุกมาดินัตจูไมราห์",
+            "en": "Immersive digital storytelling in Souk Madinat Jumeirah"
+          },
+          "why": {
+            "th": "ภาพที่เคลื่อนไหวรอบตัว",
+            "en": "Pictures that move all around you"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม หลบร้อนได้",
+            "en": "Indoors, out of the heat"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "TODA Theatre of Digital Art, Souk Madinat Jumeirah, Dubai",
+          "src": "https://www.visitdubai.com/en/places-to-visit/theatre-of-digital-art"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "สกายวิวส์ ดูไบ",
+            "en": "Sky Views Dubai"
+          },
+          "kind": "views",
+          "area": {
+            "th": "ดาวน์ทาวน์ดูไบ",
+            "en": "Downtown Dubai"
+          },
+          "what": {
+            "th": "จุดชมวิวสูงเหนือดาวน์ทาวน์ มีสไลเดอร์กระจกและทางเดินริมขอบตึก",
+            "en": "An observatory high above Downtown, with a glass slide and an edge walk"
+          },
+          "why": {
+            "th": "เห็นเมืองจากที่สูง",
+            "en": "The city from high up"
+          },
+          "tip": {
+            "th": "สไลเดอร์และทางเดินริมขอบมีเกณฑ์อายุและส่วนสูง เช็กก่อน",
+            "en": "The slide and edge walk have their own age and height rules; check first"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เริ่ม ≈ 65 ดีแรห์ม",
+            "en": "From ≈ AED 65"
+          },
+          "book": "rec",
+          "q": "Sky Views Observatory, Downtown Dubai",
+          "src": "https://www.visitdubai.com/en/places-to-visit/sky-views-dubai"
+        },
+        {
+          "local": "مسجد جميرا",
+          "ok": "2026-11",
+          "name": {
+            "th": "มัสยิดจูไมราห์",
+            "en": "Jumeirah Mosque"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "จูไมราห์ 1",
+            "en": "Jumeirah 1"
+          },
+          "what": {
+            "th": "มัสยิดแห่งเดียวในดูไบที่เปิดรับผู้มาเยือนที่ไม่ใช่มุสลิมสัปดาห์ละหกวัน",
+            "en": "The one mosque in Dubai that welcomes non-Muslim visitors six days a week"
+          },
+          "why": {
+            "th": "ได้เข้าไปชมด้านในมัสยิด",
+            "en": "A mosque to see inside"
+          },
+          "tip": {
+            "th": "แต่งกายสุภาพ เช็กเวลาเปิดให้ชม",
+            "en": "Dress modestly; check the visiting times"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Jumeirah Mosque, Jumeirah 1, Dubai",
+          "src": "https://www.visitdubai.com/en/places-to-visit/jumeirah-mosque"
+        },
+        {
+          "local": "متحف القهوة",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์กาแฟ",
+            "en": "Coffee Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ย่านประวัติศาสตร์อัลฟาฮิดี",
+            "en": "Al Fahidi Historical Neighbourhood"
+          },
+          "what": {
+            "th": "พิพิธภัณฑ์ประวัติศาสตร์และวัฒนธรรมกาแฟ ในย่านประวัติศาสตร์อัลฟาฮิดี",
+            "en": "A museum of the history and culture of coffee, in the Al Fahidi Historical Neighbourhood"
+          },
+          "why": {
+            "th": "แวะสั้น ๆ ระหว่างเดินเมืองเก่า",
+            "en": "A small stop on the old-town walk"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม หลบร้อนได้",
+            "en": "Indoors, out of the heat"
+          },
+          "ages": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "hrs": 0.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Coffee Museum, Al Fahidi, Dubai",
+          "src": "https://www.visitdubai.com/en/places-to-visit/coffee-museum"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "ดูไบครีกฮาร์เบอร์",
+            "en": "Dubai Creek Harbour"
+          },
+          "kind": "views",
+          "area": {
+            "th": "ราสอัลคอร์",
+            "en": "Ras Al Khor"
+          },
+          "what": {
+            "th": "ย่านริมน้ำเข้าฟรี มีเส้นทางชมงานศิลปะ และวิวเส้นขอบฟ้าดาวน์ทาวน์",
+            "en": "A free waterfront district with art trails and views of the Downtown skyline"
+          },
+          "why": {
+            "th": "เดินริมน้ำชมวิวกว้าง",
+            "en": "A waterside walk with a big view"
+          },
+          "tip": {
+            "th": "ทางเดินเรียบ เหมาะช่วงเย็น",
+            "en": "Flat promenade; good in the evening"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Dubai Creek Harbour Marina Walk, Dubai",
+          "src": "https://www.visitdubai.com/en/places-to-visit/dubai-creek-harbour"
         }
       ]
     }
