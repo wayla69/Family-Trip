@@ -3512,6 +3512,69 @@
           "why": "their parks are already in the library, or little for children"
         }
       ]
+    },
+    {
+      "town": "hk-hongkong",
+      "kind": "sights",
+      "title": "Things to do round 13 — the LCSD's own park pages, Google Maps only",
+      "checked": "2026-11-30",
+      "rule": "An official page (each park's own LCSD page, reached from the LCSD's list of parks), then Google Maps in the owner's Chrome, reviews sorted by newest: kept only when not marked closed with a review from the last six months.",
+      "added": [
+        {
+          "name": "Kai Tak Cruise Terminal Park",
+          "src": "https://www.lcsd.gov.hk/en/parks/ktctp/index.html",
+          "map": "Google Maps: a review 16 hours ago"
+        },
+        {
+          "name": "Yuen Po Street Bird Garden",
+          "src": "https://www.lcsd.gov.hk/en/parks/ypsbg/index.html",
+          "map": "Google Maps: 園圃街雀鳥花園, a review 3 days ago"
+        },
+        {
+          "name": "Kwun Tong Promenade",
+          "src": "https://www.lcsd.gov.hk/en/parks/ktp/index.html",
+          "map": "Google Maps: a review 7 hours ago"
+        },
+        {
+          "name": "Central and Western District Promenade (Central)",
+          "src": "https://www.lcsd.gov.hk/en/parks/cwdpc/index.html",
+          "map": "Google Maps: a review 14 hours ago"
+        },
+        {
+          "name": "Lung Tsun Stone Bridge Park",
+          "src": "https://www.lcsd.gov.hk/en/parks/ltsbp/index.html",
+          "map": "Google Maps: a review a week ago"
+        },
+        {
+          "name": "Hong Kong Velodrome Park",
+          "src": "https://www.lcsd.gov.hk/en/parks/vdp/intro.html",
+          "map": "Google Maps: a review 12 hours ago"
+        },
+        {
+          "name": "Sha Tin Park",
+          "src": "https://www.lcsd.gov.hk/en/parks/stp/intro.html",
+          "map": "Google Maps: a review a day ago"
+        },
+        {
+          "name": "Yuen Long Park",
+          "src": "https://www.lcsd.gov.hk/en/parks/ylp/intro.html",
+          "map": "Google Maps: a review 21 hours ago"
+        },
+        {
+          "name": "Tin Shui Wai Park",
+          "src": "https://www.lcsd.gov.hk/en/parks/tswp/intro.html",
+          "map": "Google Maps: a review 5 days ago"
+        }
+      ],
+      "also": [
+        "https://www.lcsd.gov.hk/en/facilities/facilitieslist/parks.html"
+      ],
+      "left_out": [
+        {
+          "name": "Tuen Mun Park, North District Park, Diamond Hill Water Feature Park",
+          "why": "their LCSD pages gave no description to write from"
+        }
+      ]
     }
   ]
 }
