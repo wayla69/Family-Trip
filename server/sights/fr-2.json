@@ -3894,6 +3894,46 @@
           "book": "rec",
           "q": "Alligator Bay, 62 Route du Mont Saint-Michel, 50170 Beauvoir, France",
           "src": "https://www.alligator-bay.com/"
+        },
+        {
+          "name": {
+            "en": "Mont-Dol",
+            "th": "ม็องโดล"
+          },
+          "kind": "views",
+          "area": {
+            "en": "Mont-Dol, beside Dol-de-Bretagne",
+            "th": "ม็องโดล ข้างเมืองโดล-เดอ-เบรอตาญ"
+          },
+          "what": {
+            "en": "A 65 m granite rock near Dol-de-Bretagne that has inspired many legends",
+            "th": "หินแกรนิตสูง 65 เมตรใกล้เมืองโดล-เดอ-เบรอตาญ ที่มาของตำนานมากมาย"
+          },
+          "why": {
+            "en": "From the top you see over the whole bay of Mont-Saint-Michel",
+            "th": "จากยอดมองเห็นทั่วทั้งอ่าวมงแซ็งมีแชล"
+          },
+          "tip": {
+            "en": "An open hill: check the weather before you climb",
+            "th": "เป็นเนินเขาโล่ง เช็กสภาพอากาศก่อนขึ้น"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Mont-Dol, 35120 Mont-Dol, France",
+          "ok": "2026-11",
+          "src": "https://www.tourismebretagne.com/destinations/les-10-destinations/cap-frehel-saint-malo-baie-du-mont-saint-michel/dol-de-bretagne-et-le-mont-dol/"
         }
       ]
     },
