@@ -6566,6 +6566,375 @@
           "q": "Ostia Antica, Viale dei Romagnoli 717, Rome, Italy",
           "ok": "2026-11",
           "src": "https://www.coopculture.it/en/poi/archaeological-area-of-ostia-antica/"
+        },
+        {
+          "local": "Scalinata di Trinità dei Monti",
+          "ok": "2026-11",
+          "name": {
+            "th": "บันไดสเปน",
+            "en": "Spanish Steps"
+          },
+          "kind": "oldtown",
+          "area": {
+            "th": "ปิอัซซาดิสปัญญา",
+            "en": "Piazza di Spagna"
+          },
+          "what": {
+            "th": "บันไดจากศตวรรษที่ 18 สร้างในปี 1723–1726 เชื่อมเนินปินโชกับจัตุรัสปิอัซซาดิสปัญญาด้านล่าง",
+            "en": "An 18th-century staircase built in 1723–1726, linking the Pincio hill with Piazza di Spagna below"
+          },
+          "why": {
+            "th": "บันไดชื่อดังให้เดินขึ้นกลางเมืองเก่า",
+            "en": "A famous staircase to climb in the old centre"
+          },
+          "tip": {
+            "th": "บันไดเยอะ ยกรถเข็นหรืออ้อมไป",
+            "en": "Many steps; carry the pram or go round"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Spanish Steps, Piazza di Spagna, Rome",
+          "src": "https://www.turismoroma.it/en/places/spanish-steps"
+        },
+        {
+          "local": "Terme di Caracalla",
+          "ok": "2026-11",
+          "name": {
+            "th": "โรงอาบน้ำคาราคัลลา",
+            "en": "Baths of Caracalla"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "อเวนไทน์ ใกล้ถนนแอปเปียน",
+            "en": "Aventine, near the Appian Way"
+          },
+          "what": {
+            "th": "หนึ่งในโรงอาบน้ำโบราณที่ใหญ่และสมบูรณ์ที่สุด สร้างให้จักรพรรดิคาราคัลลาในปี ค.ศ. 212–216",
+            "en": "One of the largest and best-kept bath complexes of antiquity, built for Emperor Caracalla in 212–216 AD"
+          },
+          "why": {
+            "th": "ซากโรมันขนาดมหึมา มีที่ให้เดินกว้าง",
+            "en": "Huge Roman ruins with room to walk"
+          },
+          "tip": {
+            "th": "ร่มน้อย พกหมวกและน้ำ",
+            "en": "Little shade; bring hats and water"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Baths of Caracalla, Viale delle Terme di Caracalla, Rome",
+          "src": "https://www.turismoroma.it/en/places/baths-caracalla"
+        },
+        {
+          "local": "Circo Massimo",
+          "ok": "2026-11",
+          "name": {
+            "th": "เซอร์คัสแม็กซิมัส",
+            "en": "Circus Maximus"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ระหว่างเนินพาลาไทน์กับอเวนไทน์",
+            "en": "Between the Palatine and Aventine hills"
+          },
+          "what": {
+            "th": "อาคารเพื่อความบันเทิงสาธารณะที่ใหญ่ที่สุดในสมัยโบราณ ยาว 600 เมตร กว้าง 140 เมตร",
+            "en": "The largest building for public entertainment in antiquity, 600 metres long and 140 metres wide"
+          },
+          "why": {
+            "th": "ลานหญ้ายาวให้วิ่งเล่น",
+            "en": "A long grassy track to run along"
+          },
+          "tip": {
+            "th": "เป็นลานโล่ง เหมาะวิ่งเล่นระหว่างเที่ยวซากโบราณ",
+            "en": "Open ground; good for a run between ruins"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Circus Maximus, Via del Circo Massimo, Rome",
+          "src": "https://www.turismoroma.it/en/places/circus-maximus"
+        },
+        {
+          "local": "Museo dell'Ara Pacis",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์อาราปาซิส",
+            "en": "Ara Pacis Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ริมแม่น้ำไทเบอร์ กัมโปมาร์ซิโอ",
+            "en": "Lungotevere, Campo Marzio"
+          },
+          "what": {
+            "th": "แท่นบูชาที่สร้างเพื่อฉลองอำนาจของโรมสมัยออกัสตัส หลังชัยชนะทางเหนือของเทือกเขาแอลป์ในปี 16–13 ก่อนคริสตกาล",
+            "en": "An altar built to celebrate Rome's power under Augustus, after his victories north of the Alps in 16–13 BC"
+          },
+          "why": {
+            "th": "แท่นบูชาสลักลวดลายในอาคารกระจกโปร่ง",
+            "en": "A big carved altar in a light, glass hall"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Museo dell'Ara Pacis, Lungotevere in Augusta, Rome",
+          "src": "https://www.turismoroma.it/en/places/ara-pacis-museum"
+        },
+        {
+          "local": "Domus Aurea",
+          "ok": "2026-11",
+          "name": {
+            "th": "โดมุสออเรีย",
+            "en": "Domus Aurea"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "เนินออปเปียน ใกล้โคลอสเซียม",
+            "en": "Oppian Hill, near the Colosseum"
+          },
+          "what": {
+            "th": "พระราชวังทองของจักรพรรดินีโร เริ่มสร้างหลังไฟไหม้ปี ค.ศ. 64 แผ่จากเนินพาลาไทน์ถึงเนินออปเปียน",
+            "en": "Emperor Nero's golden palace, begun after the fire of 64 AD, stretching from the Palatine to the Oppian Hill"
+          },
+          "why": {
+            "th": "ห้องใต้ดินของพระราชวังจักรพรรดิ",
+            "en": "Underground rooms of an emperor's palace"
+          },
+          "tip": {
+            "th": "ต้องจองรอบเข้าชม เช็กเวลาก่อน",
+            "en": "Visits are booked; check times first"
+          },
+          "ages": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "req",
+          "q": "Domus Aurea, Via della Domus Aurea, Rome",
+          "src": "https://www.turismoroma.it/en/places/domus-aurea"
+        },
+        {
+          "local": "Piazza del Popolo",
+          "ok": "2026-11",
+          "name": {
+            "th": "ปิอัซซาเดลโปโปโล",
+            "en": "Piazza del Popolo"
+          },
+          "kind": "oldtown",
+          "area": {
+            "th": "ตรีเดนเต ฟลามินิโอ",
+            "en": "Tridente, Flaminio"
+          },
+          "what": {
+            "th": "จัตุรัสใหญ่ที่ถนนบาบุยโน ริเปตตา และคอร์โซ สามถนนหลักของเมืองเก่ามาบรรจบกัน",
+            "en": "A grand square where Via del Babuino, Via di Ripetta and Via del Corso meet, the three main streets of the old centre"
+          },
+          "why": {
+            "th": "จัตุรัสกว้าง ไม่มีรถ",
+            "en": "A big open square, no cars"
+          },
+          "tip": {
+            "th": "เดินขึ้นไปลานชมวิวปินโชจากที่นี่ได้",
+            "en": "Walk up to the Pincio terrace from here"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Piazza del Popolo, Rome",
+          "src": "https://www.turismoroma.it/en/places/piazza-del-popolo"
+        },
+        {
+          "local": "Villa Torlonia",
+          "ok": "2026-11",
+          "name": {
+            "th": "วิลลาทอร์โลเนีย",
+            "en": "Villa Torlonia"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ถนนโนเมนตานา",
+            "en": "Via Nomentana"
+          },
+          "what": {
+            "th": "ที่ดินเก่าบนถนนโนเมนตานา นายธนาคารจิโอวานนี ทอร์โลเนียซื้อไว้และให้จูเซปเป วาลาดิเยร์ออกแบบใหม่ ปัจจุบันเป็นสวนที่มีพิพิธภัณฑ์",
+            "en": "A former estate on Via Nomentana, bought by the banker Giovanni Torlonia and redesigned by Giuseppe Valadier, now a park with museums"
+          },
+          "why": {
+            "th": "ทางเดินและสนามหญ้า มีเทคโนทาวน์อยู่ข้างใน",
+            "en": "Paths and lawns, with Technotown inside"
+          },
+          "tip": {
+            "th": "ไปคู่กับเทคโนทาวน์และกาซินาเดลเลชิเวตเต",
+            "en": "Pair with Technotown and the Casina delle Civette"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Villa Torlonia, Via Nomentana, Rome",
+          "src": "https://www.turismoroma.it/en/places/villa-torlonia"
+        },
+        {
+          "local": "Area Sacra di Largo Argentina",
+          "ok": "2026-11",
+          "name": {
+            "th": "ลาร์โกดิตอร์เรอาร์เจนตินา",
+            "en": "Largo di Torre Argentina"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "ย่านเมืองเก่า",
+            "en": "Centro Storico"
+          },
+          "what": {
+            "th": "ลานซากวิหารโบราณที่พบเมื่อรื้อย่านเก่าในปี 1926–1929",
+            "en": "A square of temple ruins found when an old neighbourhood was cleared in 1926–1929"
+          },
+          "why": {
+            "th": "ซากโรมันกลางเมือง",
+            "en": "Roman ruins right in the middle of the city"
+          },
+          "tip": {
+            "th": "ชมได้จากทางเท้ารอบ ๆ",
+            "en": "Seen from the pavement around it"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Largo di Torre Argentina, Rome",
+          "src": "https://www.turismoroma.it/en/places/largo-di-torre-argentina"
+        },
+        {
+          "local": "Hydromania",
+          "ok": "2026-11",
+          "name": {
+            "th": "ไฮโดรมาเนีย",
+            "en": "Hydromania"
+          },
+          "kind": "themepark",
+          "area": {
+            "th": "ชานเมืองฝั่งตะวันตกของโรม",
+            "en": "Western edge of Rome"
+          },
+          "what": {
+            "th": "สวนน้ำของโรม พื้นที่ 90,000 ตารางเมตรท่ามกลางต้นไม้ มีเกมและดนตรี",
+            "en": "Rome's water park, 90,000 square metres among the trees, with games and music"
+          },
+          "why": {
+            "th": "สระและสไลเดอร์ทั้งวันในหน้าร้อน",
+            "en": "A day of pools and slides in summer"
+          },
+          "tip": {
+            "th": "เปิดเฉพาะหน้าร้อน เช็กวันเปิดก่อน",
+            "en": "Summer only; check the opening dates"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 4,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Hydromania, Rome",
+          "src": "https://www.turismoroma.it/en/places/hydromania"
         }
     ]
     },
