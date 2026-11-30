@@ -983,6 +983,166 @@
           "q": "Chedworth Roman Villa, Chedworth, Cheltenham GL54, UK",
           "ok": "2026-11",
           "src": "https://www.nationaltrust.org.uk/visit/gloucestershire-cotswolds/chedworth-roman-villa/family-friendly-things-to-do-at-chedworth-roman-villa"
+        },
+        {
+          "name": {
+            "en": "Cirencester Park",
+            "th": "เซอเรนเซสเตอร์พาร์ก"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Cirencester",
+            "th": "ไซเรนเซสเตอร์"
+          },
+          "what": {
+            "en": "Parkland with wide open landscapes and tree-lined avenues, a short walk from the town centre",
+            "th": "สวนกว้างทิวทัศน์โปร่ง มีถนนต้นไม้เรียงราย เดินจากกลางเมืองไม่ไกล"
+          },
+          "why": {
+            "en": "Wide open ground and peaceful countryside views for a family afternoon",
+            "th": "พื้นที่โล่งกว้างและวิวชนบทสงบ เหมาะกับบ่ายของครอบครัว"
+          },
+          "tip": {
+            "en": "Check the entry and opening before you go",
+            "th": "เช็กการเข้าและเวลาเปิดก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Cirencester Park, Cirencester, Gloucestershire, England",
+          "ok": "2026-11",
+          "src": "https://www.soglos.com/hot-list/the-gloucestershire-family-bucket-list/21261"
+        },
+        {
+          "name": {
+            "en": "New Brewery Arts",
+            "th": "นิวบรูเวอรีอาร์ตส"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Cirencester",
+            "th": "ไซเรนเซสเตอร์"
+          },
+          "what": {
+            "en": "Galleries, resident makers and creative workshops in one arts centre",
+            "th": "ศูนย์ศิลปะที่รวมแกลเลอรี ช่างฝีมือประจำ และเวิร์กช็อปสร้างสรรค์"
+          },
+          "why": {
+            "en": "Special classes designed for children and teenagers",
+            "th": "มีคลาสพิเศษสำหรับเด็กและวัยรุ่น"
+          },
+          "tip": {
+            "en": "Check the current class listings before you go",
+            "th": "เช็กตารางคลาสล่าสุดก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "New Brewery Arts, Brewery Court, Cricklade St, Cirencester GL7 1JH, England",
+          "ok": "2026-11",
+          "src": "https://www.soglos.com/hot-list/the-gloucestershire-family-bucket-list/21261"
+        },
+        {
+          "name": {
+            "en": "Cleeve Hill",
+            "th": "คลีฟฮิลล์"
+          },
+          "kind": "views",
+          "area": {
+            "en": "Cleeve Hill, near Cheltenham",
+            "th": "คลีฟฮิลล์ ใกล้เชลต์นัม"
+          },
+          "what": {
+            "en": "The highest summit of the Cotswolds, with panoramic views across the Severn Vale and Malvern Hills",
+            "th": "ยอดสูงสุดของคอตส์โวลด์ วิวพาโนรามาข้ามหุบเขาเซเวิร์นถึงเทือกเขามัลเวิร์น"
+          },
+          "why": {
+            "en": "A short walk from the car park to big views, with Belas Knap long barrow for older children",
+            "th": "เดินสั้นๆ จากลานจอดรถถึงวิวกว้าง และมีเนินฝังศพโบราณเบลาส์แนปสำหรับเด็กโต"
+          },
+          "tip": {
+            "en": "Walk from the car park for the views; Belas Knap is for a longer walk",
+            "th": "เดินจากลานจอดรถก็ได้วิวแล้ว ส่วนเบลาส์แนปต้องเดินไกลกว่า"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Cleeve Hill, Cheltenham GL54 4EU, England",
+          "ok": "2026-11",
+          "src": "https://www.soglos.com/hot-list/the-gloucestershire-family-bucket-list/21261"
+        },
+        {
+          "name": {
+            "en": "Barn Theatre",
+            "th": "บาร์นเธียเตอร์"
+          },
+          "kind": "show",
+          "area": {
+            "en": "Cirencester",
+            "th": "ไซเรนเซสเตอร์"
+          },
+          "what": {
+            "en": "A Cirencester theatre with its own productions and a family show each winter",
+            "th": "โรงละครในไซเรนเซสเตอร์ มีการแสดงของตัวเองและโชว์สำหรับครอบครัวทุกหน้าหนาว"
+          },
+          "why": {
+            "en": "A family show promising a magical, heartwarming experience for children and adults alike",
+            "th": "โชว์สำหรับครอบครัวที่ให้ประสบการณ์มหัศจรรย์อบอุ่นใจทั้งเด็กและผู้ใหญ่"
+          },
+          "tip": {
+            "en": "Check the season programme before you go",
+            "th": "เช็กโปรแกรมของฤดูกาลก่อนไป"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Barn Theatre, 3-5 Beeches Rd, Cirencester GL7 1BN, England",
+          "ok": "2026-11",
+          "src": "https://www.soglos.com/news/entertainment/cotswolds-leading-theatre-reveals-dazzling-2026-programme/26592/"
         }
       ]
     },
@@ -3272,6 +3432,206 @@
           "q": "Fell Foot, Newby Bridge, Ulverston LA12 8NN, UK",
           "ok": "2026-11",
           "src": "https://www.nationaltrust.org.uk/visit/lake-district/fell-foot/visiting-fell-foot-with-family"
+        },
+        {
+          "name": {
+            "en": "Keswick Climbing Wall",
+            "th": "ผนังปีนเขาเคสวิก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Rookery Woods, Keswick",
+            "th": "รูกเกอรีวูดส์ เคสวิก"
+          },
+          "what": {
+            "en": "Climbing wall and outdoor adventure play area at the Newlands Adventure Centre in Keswick",
+            "th": "ผนังปีนเขาและสนามเด็กเล่นผจญภัยกลางแจ้งที่ศูนย์ผจญภัยนิวแลนส์ในเคสวิก"
+          },
+          "why": {
+            "en": "The page's reviews call it a great adventure playground for smaller children",
+            "th": "รีวิวในหน้าเว็บเรียกว่าเป็นสนามผจญภัยที่ดีสำหรับเด็กเล็ก"
+          },
+          "tip": {
+            "en": "Check the price and opening before you go",
+            "th": "เช็กราคาและเวลาเปิดก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Keswick Climbing Wall, Goosewell Farm, Keswick CA12 4RN, England",
+          "ok": "2026-11",
+          "src": "https://www.keswickclimbingwall.co.uk/"
+        },
+        {
+          "name": {
+            "en": "Honister Slate Mine",
+            "th": "เหมืองหินชนวนฮอนิสเตอร์"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Honister Pass, near Keswick",
+            "th": "ฮอนิสเตอร์พาส ใกล้เคสวิก"
+          },
+          "what": {
+            "en": "A working-history slate mine with guided tours, a rainy-day outing in the Lakes",
+            "th": "เหมืองหินชนวนที่ยังมีประวัติการทำงาน มีทัวร์นำชม เป็นทริปวันฝนตกในเลกดิสทริกต์"
+          },
+          "why": {
+            "en": "Educational and family-friendly, and kids go free with a paying adult",
+            "th": "ให้ความรู้และเหมาะกับครอบครัว เด็กเข้าฟรีเมื่อมีผู้ใหญ่จ่ายตั๋ว"
+          },
+          "tip": {
+            "en": "Check the tour times before you go",
+            "th": "เช็กรอบทัวร์ก่อนไป"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Honister Slate Mine, Honister Pass, Keswick CA12 5XN, England",
+          "ok": "2026-11",
+          "src": "https://honister.com/blog/lake-district-rainy-day-activities"
+        },
+        {
+          "name": {
+            "en": "The Armitt Museum",
+            "th": "พิพิธภัณฑ์อาร์มิตต์"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Ambleside",
+            "th": "แอมเบิลไซด์"
+          },
+          "what": {
+            "en": "A museum, gallery and library with Beatrix Potter's fungi watercolours and archaeology from the Ambleside Roman Fort",
+            "th": "พิพิธภัณฑ์ แกลเลอรี และห้องสมุด มีภาพสีน้ำเห็ดราของบีเอทริกซ์ พอตเตอร์ และโบราณวัตถุจากป้อมโรมันแอมเบิลไซด์"
+          },
+          "why": {
+            "en": "Children under 16 go in free, and it is indoors and compact",
+            "th": "เด็กต่ำกว่า 16 ปีเข้าฟรี อยู่ในร่มและไม่ใหญ่เกินไป"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราวชั่วโมงครึ่ง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Children under 16 free",
+            "th": "เด็กต่ำกว่า 16 ปีเข้าฟรี"
+          },
+          "book": "none",
+          "q": "Armitt Library & Museum Centre, Rydal Rd, Ambleside LA22 9BL, England",
+          "ok": "2026-11",
+          "src": "https://www.armitt.com/"
+        },
+        {
+          "name": {
+            "en": "Rydal Cave",
+            "th": "ถ้ำไรดัล"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Rydal Water, near Ambleside",
+            "th": "ไรดัลวอเตอร์ ใกล้แอมเบิลไซด์"
+          },
+          "what": {
+            "en": "A vast old slate quarry chamber beside Rydal Water",
+            "th": "ห้องเหมืองหินชนวนเก่าขนาดใหญ่ริมไรดัลวอเตอร์"
+          },
+          "why": {
+            "en": "A dry spot for a flask of tea on a wet day",
+            "th": "เป็นที่แห้งๆ ไว้จิบชาจากกระติกในวันฝนตก"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Rydal Cave, Rydal, Ambleside LA22 9LW, England",
+          "ok": "2026-11",
+          "src": "https://onlycumbria.com/articles/rainy-day-guide-to-the-lake-district-what-to-do-when-the-weather-turns-db2613b7"
+        },
+        {
+          "name": {
+            "en": "Keswick Launch Co.",
+            "th": "เคสวิกลอนช์"
+          },
+          "kind": "ride",
+          "area": {
+            "en": "Derwentwater, Keswick",
+            "th": "เดอร์เวนต์วอเตอร์ เคสวิก"
+          },
+          "what": {
+            "en": "Lake cruises and boat hire on Derwentwater",
+            "th": "ล่องเรือชมทะเลสาบและเช่าเรือที่เดอร์เวนต์วอเตอร์"
+          },
+          "why": {
+            "en": "Sail round the islands and the little inlets and beaches of Derwentwater",
+            "th": "ล่องไปรอบเกาะ อ่าวเล็กๆ และชายหาดของเดอร์เวนต์วอเตอร์"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "The Keswick Launch Company, Lake Road, Keswick, England",
+          "ok": "2026-11",
+          "src": "https://www.keswick-launch.co.uk/"
         }
       ]
     },

@@ -4008,6 +4008,289 @@
           "q": "Baboo Park Alhsur, La Zubia, Granada, Spain",
           "ok": "2026-11",
           "src": "https://www.granadadirect.com/guias/granada-con-ninos/"
+        },
+        {
+          "name": {
+            "en": "Alcosa municipal pool",
+            "th": "สระว่ายน้ำเทศบาลอัลโกซา"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Alcosa, Seville",
+            "th": "อัลโกซา เซบียา"
+          },
+          "what": {
+            "en": "A municipal swimming pool in the Alcosa district, open for the summer season, with grass areas around it",
+            "th": "สระว่ายน้ำเทศบาลในย่านอัลโกซา เปิดช่วงฤดูร้อน มีลานหญ้ารอบสระ"
+          },
+          "why": {
+            "en": "One of the best-loved pools in the east of the city",
+            "th": "เป็นหนึ่งในสระที่คนรักมากที่สุดทางตะวันออกของเมือง"
+          },
+          "tip": {
+            "en": "Open in summer; check the dates and hours before you go",
+            "th": "เปิดช่วงฤดูร้อน เช็กวันและเวลาก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "≈ €3–5; smallest children free",
+            "th": "≈ €3–5 เด็กเล็กเข้าฟรี"
+          },
+          "book": "none",
+          "q": "Centro Deportivo Alcosa Piscina, Av. Seneca 1, 41019 Sevilla, Spain",
+          "ok": "2026-11",
+          "src": "https://www.que.es/2026/06/10/piscinas-municipales-sevilla-junio/"
+        },
+        {
+          "name": {
+            "en": "Torreblanca municipal pool",
+            "th": "สระว่ายน้ำเทศบาลตอร์เรบลังกา"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Torreblanca, north Seville",
+            "th": "ตอร์เรบลังกา เหนือเซบียา"
+          },
+          "what": {
+            "en": "A municipal swimming pool in the north of the city, with a wide pool and lawns for the whole day",
+            "th": "สระว่ายน้ำเทศบาลทางเหนือของเมือง มีสระกว้างและสนามหญ้าให้อยู่ได้ทั้งวัน"
+          },
+          "why": {
+            "en": "Lawn areas let a family spend the whole day there",
+            "th": "มีลานหญ้าให้ครอบครัวอยู่ได้ทั้งวัน"
+          },
+          "tip": {
+            "en": "Open in summer; check the dates and hours before you go",
+            "th": "เปิดช่วงฤดูร้อน เช็กวันและเวลาก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "≈ €3–5; smallest children free",
+            "th": "≈ €3–5 เด็กเล็กเข้าฟรี"
+          },
+          "book": "none",
+          "q": "Torreblanca de los Caños, 41017 Sevilla, Spain",
+          "ok": "2026-11",
+          "src": "https://www.que.es/2026/06/10/piscinas-municipales-sevilla-junio/"
+        },
+        {
+          "name": {
+            "en": "Rochelambert municipal pool",
+            "th": "สระว่ายน้ำเทศบาลโรเชลัมเบิร์ต"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Rochelambert, south Seville",
+            "th": "โรเชลัมเบิร์ต ใต้เซบียา"
+          },
+          "what": {
+            "en": "A municipal swimming pool in the south of the city, one of the three pools that open in June",
+            "th": "สระว่ายน้ำเทศบาลทางใต้ของเมือง หนึ่งในสามสระที่เปิดเดือนมิถุนายน"
+          },
+          "why": {
+            "en": "Smallest children enter free",
+            "th": "เด็กเล็กเข้าฟรี"
+          },
+          "tip": {
+            "en": "Open in summer; check the dates and hours before you go",
+            "th": "เปิดช่วงฤดูร้อน เช็กวันและเวลาก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "≈ €3–5; smallest children free",
+            "th": "≈ €3–5 เด็กเล็กเข้าฟรี"
+          },
+          "book": "none",
+          "q": "Rochelambert, 41006 Sevilla, Spain",
+          "ok": "2026-11",
+          "src": "https://www.que.es/2026/06/10/piscinas-municipales-sevilla-junio/"
+        },
+        {
+          "name": {
+            "en": "Museum of Fine Arts",
+            "th": "พิพิธภัณฑ์วิจิตรศิลป์เซบียา"
+          },
+          "local": "Museo de Bellas Artes de Sevilla",
+          "kind": "museumkid",
+          "area": {
+            "en": "Casco Antiguo, Seville",
+            "th": "กัสโกอันติกวโว เซบียา"
+          },
+          "what": {
+            "en": "The fine arts museum, where children can play a looking game with the free brochure given at the entrance",
+            "th": "พิพิธภัณฑ์วิจิตรศิลป์ เด็กเล่นเกมมองหากับโบรชัวร์ฟรีที่รับตรงทางเข้าได้"
+          },
+          "why": {
+            "en": "Children can ask for the free brochure at the entrance and play \"I see, I see\" through the rooms",
+            "th": "เด็กขอโบรชัวร์ฟรีที่ทางเข้าแล้วเล่น \"ฉันเห็น ฉันเห็น\" ไปตามห้องต่างๆ"
+          },
+          "tip": {
+            "en": "Ask for the free brochure at the entrance",
+            "th": "ขอโบรชัวร์ฟรีที่ทางเข้า"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Museo de Bellas Artes de Sevilla, Pl. del Museo 9, 41001 Sevilla, Spain",
+          "ok": "2026-11",
+          "src": "https://visitasevilla.es/en/seville-is-experienced-as-a-family/"
+        },
+        {
+          "name": {
+            "en": "Pedal karts, María Luisa Park",
+            "th": "รถคาร์ทปั่นที่ปาร์เกเดมาเรียลุยซา"
+          },
+          "local": "Kart a Pedales",
+          "kind": "ride",
+          "area": {
+            "en": "Parque de María Luisa, Seville",
+            "th": "ปาร์เกเดมาเรียลุยซา เซบียา"
+          },
+          "what": {
+            "en": "Pedal karts that children drive around the park circles from the Plaza de América",
+            "th": "รถคาร์ทปั่นให้เด็กขับวนรอบวงเวียนในสวนจากพลาซาเดอาเมริกา"
+          },
+          "why": {
+            "en": "Children drive their own kart around the park paths",
+            "th": "เด็กๆ ขับคาร์ทของตัวเองไปตามทางในสวน"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Kart a Pedales, Parque de María Luisa, Sevilla, Spain",
+          "ok": "2026-11",
+          "src": "https://visitasevilla.es/en/seville-is-experienced-as-a-family/"
+        },
+        {
+          "name": {
+            "en": "Museum of Popular Arts and Customs",
+            "th": "พิพิธภัณฑ์ศิลปะและประเพณีพื้นบ้านเซบียา"
+          },
+          "local": "Museo de Artes y Costumbres Populares",
+          "kind": "culture",
+          "area": {
+            "en": "Plaza de América, Seville",
+            "th": "พลาซาเดอาเมริกา เซบียา"
+          },
+          "what": {
+            "en": "A museum on Seville folklore and traditions, indoors",
+            "th": "พิพิธภัณฑ์เรื่องคติชนและประเพณีของเซบียา อยู่ในร่ม"
+          },
+          "why": {
+            "en": "Good for a rainy day: children learn about folklore and traditions indoors",
+            "th": "เหมาะกับวันฝนตก เด็กได้เรียนรู้คติชนและประเพณีในร่ม"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Museo de Artes y Costumbres Populares, Pl. América 3, 41013 Sevilla, Spain",
+          "ok": "2026-11",
+          "src": "https://visitasevilla.es/en/seville-is-experienced-as-a-family/"
+        },
+        {
+          "name": {
+            "en": "Agua Mágica",
+            "th": "อากัวมาฮิกา"
+          },
+          "kind": "themepark",
+          "area": {
+            "en": "Seville",
+            "th": "เซบียา"
+          },
+          "what": {
+            "en": "A water park where children slide down slides and dive into wave pools in summer",
+            "th": "สวนน้ำที่เด็กๆ ไถลสไลเดอร์และเล่นสระคลื่นในหน้าร้อน"
+          },
+          "why": {
+            "en": "Slides and wave pools for a hot afternoon",
+            "th": "สไลเดอร์และสระคลื่นสำหรับบ่ายที่ร้อน"
+          },
+          "tip": {
+            "en": "Open in summer; check the dates before you go",
+            "th": "เปิดช่วงฤดูร้อน เช็กวันก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 4,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Agua Mágica Sevilla, C. José de Gálvez 2, 41092 Sevilla, Spain",
+          "ok": "2026-11",
+          "src": "https://visitasevilla.es/en/seville-is-experienced-as-a-family/"
         }
       ]
     }

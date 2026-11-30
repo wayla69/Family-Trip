@@ -1140,6 +1140,46 @@
           "q": "London Fields Lido, London Fields West Side, London E8 3EU, UK",
           "ok": "2026-11",
           "src": "https://www.better.org.uk/leisure-centre/london/hackney/london-fields-lido"
+        },
+        {
+          "name": {
+            "en": "IFS Cloud Cable Car",
+            "th": "กระเช้า IFS Cloud ลอนดอน"
+          },
+          "kind": "views",
+          "area": {
+            "en": "Greenwich Peninsula to Royal Docks",
+            "th": "กรีนิชเพนนินซูลาถึงรอยัลด็อกส์"
+          },
+          "what": {
+            "en": "A cable car over the Thames between Greenwich Peninsula and the Royal Docks, with a digital audio guide to the views.",
+            "th": "กระเช้าลอยข้ามแม่น้ำเทมส์ระหว่างกรีนิชเพนนินซูลากับรอยัลด็อกส์ มีไกด์เสียงดิจิทัลบอกวิว"
+          },
+          "why": {
+            "en": "The page tags it Family Friendly, and it has a family round-trip fare for two adults and two children.",
+            "th": "เว็บติดป้ายว่าเหมาะกับครอบครัว และมีตั๋วไป-กลับแบบครอบครัวสำหรับผู้ใหญ่ 2 เด็ก 2"
+          },
+          "tip": {
+            "en": "Allow about an hour.",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "≈ £13.50 adults · ≈ £6.75 children 5–15 (round trip)",
+            "th": "≈ £13.50 ผู้ใหญ่ · ≈ £6.75 เด็ก 5–15 ปี (ไป-กลับ)"
+          },
+          "book": "none",
+          "q": "IFS Cloud Cable Car, Greenwich Peninsula, London, UK",
+          "ok": "2026-11",
+          "src": "https://www.visitgreenwich.org.uk/things-to-do/ifs-cloud-cable-car-p1372331"
         }
     ]
     }
