@@ -1293,6 +1293,169 @@
           "q": "KU.BE, Dirch Passers Allé 8A, Frederiksberg, Copenhagen, Denmark",
           "ok": "2026-11",
           "src": "https://visitorservice.kk.dk/en/explore-copenhagen/navigation-frederiksberg/family-time-in-frederiksberg"
+        },
+        {
+          "name": {
+            "en": "The Open Air Museum",
+            "th": "พิพิธภัณฑ์กลางแจ้งฟรีลันส์มูเซต"
+          },
+          "local": "Frilandsmuseet",
+          "kind": "museum",
+          "area": {
+            "en": "Kongens Lyngby",
+            "th": "คองเงนส์ ลึงบี"
+          },
+          "what": {
+            "en": "Denmark's open-air museum of old houses, farms and mills, with old farm breeds of animals",
+            "th": "พิพิธภัณฑ์กลางแจ้งของเดนมาร์ก มีบ้าน ฟาร์ม และโรงสีเก่า พร้อมสัตว์ในฟาร์มพันธุ์ดั้งเดิม"
+          },
+          "why": {
+            "en": "The children's area Frøsnapperbyen has a big maze, small houses and playgrounds, and horses, hens and sheep live between the farms",
+            "th": "โซนเด็ก Frøsnapperbyen มีเขาวงกตใหญ่ บ้านหลังเล็ก และสนามเด็กเล่น และมีม้า ไก่ แกะ อยู่ตามฟาร์ม"
+          },
+          "tip": {
+            "en": "Meeting and petting the animals depends on the season",
+            "th": "การได้เจอและลูบสัตว์ขึ้นกับฤดู"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "≈ DKK 150 at the door · DKK 135 online · under 18 free",
+            "th": "≈ DKK 150 ที่หน้างาน · DKK 135 ซื้อออนไลน์ · อายุต่ำกว่า 18 ปีฟรี"
+          },
+          "book": "none",
+          "q": "Frilandsmuseet, Kongevejen 100, Kongens Lyngby, Denmark",
+          "ok": "2026-11",
+          "src": "https://natmus.dk/frilandsmuseet/"
+        },
+        {
+          "name": {
+            "en": "Blegdamsremisen indoor playground",
+            "th": "สนามเด็กเล่นในร่มเบลกดัมส์เรมิเซิน"
+          },
+          "local": "Remisen",
+          "kind": "play",
+          "area": {
+            "en": "Blegdamsvej, Østerbro",
+            "th": "Blegdamsvej เอสเตอร์โบร"
+          },
+          "what": {
+            "en": "A former tram depot turned indoor playground with a ball field, a pirate ship and creative workshops",
+            "th": "อดีตโรงจอดรถรางที่กลายเป็นสนามเด็กเล่นในร่ม มีสนามบอล เรือโจรสลัด และเวิร์กชอปสร้างสรรค์"
+          },
+          "why": {
+            "en": "Indoors and staffed, one of the city's manned playgrounds, so good for a wet or windy day",
+            "th": "อยู่ในร่มและมีเจ้าหน้าที่ดูแล เป็นหนึ่งในสนามเด็กเล่นที่มีคนดูแลของเมือง เหมาะกับวันฝนตกหรือลมแรง"
+          },
+          "tip": {
+            "en": "Check the opening days on its own site before you go",
+            "th": "เช็กวันเปิดในเว็บของที่นั่นก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Remisen, Blegdamsvej 132a, Østerbro, Copenhagen, Denmark",
+          "ok": "2026-11",
+          "src": "https://m.dk/en/travel-with-the-metro/explore-copenhagen/urban-highlights/take-the-metro-to-fun-places-for-indoor-play-in-the-city/"
+        },
+        {
+          "name": {
+            "en": "Grøndal MultiCenter",
+            "th": "กรึนดัล มัลติเซ็นเตอร์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Hvidkildevej, Grøndal",
+            "th": "Hvidkildevej กรึนดัล"
+          },
+          "what": {
+            "en": "A sports, activity and culture centre with a play area, a café and a bowling centre",
+            "th": "ศูนย์กีฬา กิจกรรม และวัฒนธรรม มีโซนเล่น คาเฟ่ และโบว์ลิ่ง"
+          },
+          "why": {
+            "en": "Indoor fun for young and old, with a play area and a café under one roof",
+            "th": "สนุกในร่มได้ทุกวัย มีโซนเล่นและคาเฟ่อยู่ในตึกเดียวกัน"
+          },
+          "tip": {
+            "en": "Check the opening days on its own site before you go",
+            "th": "เช็กวันเปิดในเว็บของที่นั่นก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Grøndal MultiCenter, Hvidkildevej 64, Copenhagen, Denmark",
+          "ok": "2026-11",
+          "src": "https://www.visitdenmark.com/denmark/plan-your-trip/grondal-multicenter-gdk965088"
+        },
+        {
+          "name": {
+            "en": "Copenhagen Botanical Garden",
+            "th": "สวนพฤกษศาสตร์โคเปนเฮเกน"
+          },
+          "local": "Botanisk Have",
+          "kind": "nature",
+          "area": {
+            "en": "Gothersgade, Indre By",
+            "th": "Gothersgade อินเดรบี"
+          },
+          "what": {
+            "en": "The Natural History Museum's botanical garden, with changing exhibitions and activities through the year",
+            "th": "สวนพฤกษศาสตร์ของพิพิธภัณฑ์ประวัติศาสตร์ธรรมชาติ มีนิทรรศการและกิจกรรมหมุนเวียนตลอดปี"
+          },
+          "why": {
+            "en": "Green paths to walk, and the Palm House lets children explore the tropics under glass",
+            "th": "มีทางเดินเขียวขจี และเรือนปาล์มให้เด็ก ๆ สำรวจป่าเขตร้อนใต้หลังคากระจก"
+          },
+          "tip": {
+            "en": "The Palm House needs its own ticket; check whether it is open before you go",
+            "th": "เรือนปาล์มต้องซื้อบัตรแยก เช็กว่าเปิดอยู่ไหมก่อนไป"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "yes",
+          "price": {
+            "en": "Free · Palm House ≈ DKK 70 adults · DKK 40 children",
+            "th": "ฟรี · เรือนปาล์ม ≈ DKK 70 ผู้ใหญ่ · DKK 40 เด็ก"
+          },
+          "book": "none",
+          "q": "Copenhagen Botanical Garden, Gothersgade 128, Copenhagen, Denmark",
+          "ok": "2026-11",
+          "src": "https://kbhmuseer.dk/en/museum/the-museum-of-natural-history-palm-house-and-botanical-gardens/"
         }
     ]
     }

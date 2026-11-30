@@ -1,0 +1,255 @@
+{
+  "town": "eu (Europe round 18: places to eat in Venice, Mont-Saint-Michel, Nice, Provence, Sicily, Amalfi, Barcelona; things to do in Cologne, Hamburg, Munich, Copenhagen, Milan, Mont-Saint-Michel, Sicily)",
+  "kind": "added",
+  "checked": "2026-11-30",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs (rows the checker could not read checked against the agent's saved copy) -> every place opened on Google Maps on 30 Nov 2026 by checker agents, kept only when open, the same name and in the town -> Thai and English by writer agents to docs/STYLE.md.",
+  "towns": {
+    "es-barcelona": {
+      "eat": [
+        {
+          "name": "Verne",
+          "src": "https://www.salir.com/restaurantes-tematicos-para-ninos-en-barcelona-art-2887.html"
+        }
+      ]
+    },
+    "fr-montstmichel": {
+      "eat": [
+        {
+          "name": "Mont Burger",
+          "src": "https://www.ot-montsaintmichel.com/en/restaurant/mont-burger/"
+        },
+        {
+          "name": "La Popote",
+          "src": "https://fr.gaultmillau.com/fr/restaurants/la-popote-50300"
+        },
+        {
+          "name": "Le Littré",
+          "src": "https://fr.gaultmillau.com/fr/restaurants/le-littre"
+        },
+        {
+          "name": "Plouf",
+          "src": "https://www.saint-malo-tourisme.co.uk/living-like-home/where-to-eat/restaurants/plouf-cancale-en-5293556/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Mont-Dol",
+          "src": "https://www.tourismebretagne.com/destinations/les-10-destinations/cap-frehel-saint-malo-baie-du-mont-saint-michel/dol-de-bretagne-et-le-mont-dol/"
+        }
+      ]
+    },
+    "fr-nice": {
+      "eat": [
+        {
+          "name": "Don Carlo",
+          "src": "https://www.larmoiredebebe.com/blog/nos-adresses-kids-friendly-a-nice/"
+        },
+        {
+          "name": "Boccaccio",
+          "src": "https://niceandbeyond.com/where-to-eat-in-nice-restaurants/"
+        },
+        {
+          "name": "Bocca Nissa",
+          "src": "https://niceandbeyond.com/where-to-eat-in-nice-restaurants/"
+        }
+      ]
+    },
+    "fr-provence": {
+      "eat": [
+        {
+          "name": "La Gueule du Loup",
+          "src": "https://fr.gaultmillau.com/en/restaurant/la-gueule-du-loup"
+        },
+        {
+          "name": "L'Avignon",
+          "src": "https://avignon-tourisme.com/en/offres/le-bistronomic-avignon-en-4144013"
+        }
+      ]
+    },
+    "it-amalfi": {
+      "eat": [
+        {
+          "name": "'O Canonico 1898",
+          "src": "https://www.napolike.it/dove-mangiare-sorrento-ristoranti"
+        }
+      ]
+    },
+    "it-sicily": {
+      "eat": [
+        {
+          "name": "Me Cumpari Turiddu",
+          "src": "https://www.lasicilia.it/news/gusto/3005560/tre-nuovi-ristoranti-siciliani-tra-i-bib-gourmand-della-guida-michelin-2026-due-nel-palermitano-uno-sull-etna.html"
+        },
+        {
+          "name": "Osteria Sànicolò Pizzeria Taormina",
+          "src": "https://www.italia.it/it/sicilia/taormina/dove-mangiare/osteria-sanicolo-pizzeria-taormina"
+        }
+      ],
+      "do": [
+        {
+          "name": "Archimedes and Leonardo Museum",
+          "src": "https://www.familygo.eu/vacanze-con-bambini/musei/siracusa/museo-archimede-leonardo-bambini/"
+        }
+      ]
+    },
+    "it-venice": {
+      "eat": [
+        {
+          "name": "Trattoria del Local",
+          "src": "https://www.gamberorossointernational.com/?p=543631"
+        },
+        {
+          "name": "Venetika",
+          "src": "https://www.gamberorossointernational.com/?p=543631"
+        },
+        {
+          "name": "Osteria Al Cantinon",
+          "src": "https://www.gamberorossointernational.com/?p=543631"
+        },
+        {
+          "name": "Al Giubagiò",
+          "src": "https://www.gamberorossointernational.com/?p=543631"
+        },
+        {
+          "name": "Osteria Giorgione da Masa",
+          "src": "https://www.gamberorossointernational.com/?p=543631"
+        },
+        {
+          "name": "Vittoria 1938",
+          "src": "https://www.gamberorossointernational.com/?p=543631"
+        },
+        {
+          "name": "San Giorgio Café",
+          "src": "https://www.gamberorossointernational.com/?p=543631"
+        },
+        {
+          "name": "Strazzaria",
+          "src": "https://www.gamberorossointernational.com/?p=543631"
+        }
+      ]
+    },
+    "de-cologne": {
+      "do": [
+        {
+          "name": "Glessener Mühlenhof farm",
+          "src": "https://koeln.mitvergnuegen.com/2026/ausfluege-mit-kindern/"
+        },
+        {
+          "name": "Aqualand leisure pool",
+          "src": "https://koeln.mitvergnuegen.com/2026/tag-mit-kindern/"
+        },
+        {
+          "name": "Icedome Troisdorf ice rink",
+          "src": "https://koeln.mitvergnuegen.com/2026/eisstockschiessen-eislaufen/"
+        },
+        {
+          "name": "Friedenspark adventure playground",
+          "src": "https://koeln.mitvergnuegen.com/2025/spielplaetze"
+        }
+      ]
+    },
+    "de-hamburg": {
+      "do": [
+        {
+          "name": "Wildpark Schwarze Berge",
+          "src": "https://www.hamburg-tourism.de/magazin/ausfluege-in-die-natur-mit-kindern/"
+        },
+        {
+          "name": "Hof Eggers organic farm",
+          "src": "https://www.hamburg-tourism.de/magazin/ausfluege-in-die-natur-mit-kindern/"
+        },
+        {
+          "name": "Grasbrookpark adventure playground",
+          "src": "https://www.hamburg-tourism.de/magazin/ausfluege-in-die-natur-mit-kindern/"
+        },
+        {
+          "name": "Wilhelmsburg Island Park",
+          "src": "https://www.hamburg-tourism.de/magazin/ausfluege-in-die-natur-mit-kindern/"
+        }
+      ]
+    },
+    "de-munich": {
+      "do": [
+        {
+          "name": "Prinzregentenstadion ice rink",
+          "src": "https://www.muenchen.de/freizeit/eislaufstadien/eislaufen-prinzregentenstadion"
+        },
+        {
+          "name": "Ice and Fun Sports Centre East",
+          "src": "https://www.muenchen.de/freizeit/eis-und-funsportzentrum-ost"
+        },
+        {
+          "name": "Ramersdorf children's farm",
+          "src": "https://jugendfarm-muenchen.de"
+        }
+      ]
+    },
+    "dk-copenhagen": {
+      "do": [
+        {
+          "name": "The Open Air Museum",
+          "src": "https://natmus.dk/frilandsmuseet/"
+        },
+        {
+          "name": "Blegdamsremisen indoor playground",
+          "src": "https://m.dk/en/travel-with-the-metro/explore-copenhagen/urban-highlights/take-the-metro-to-fun-places-for-indoor-play-in-the-city/"
+        },
+        {
+          "name": "Grøndal MultiCenter",
+          "src": "https://www.visitdenmark.com/denmark/plan-your-trip/grondal-multicenter-gdk965088"
+        },
+        {
+          "name": "Copenhagen Botanical Garden",
+          "src": "https://kbhmuseer.dk/en/museum/the-museum-of-natural-history-palm-house-and-botanical-gardens/"
+        }
+      ]
+    },
+    "it-milan": {
+      "do": [
+        {
+          "name": "Cascina Guzzafame farm",
+          "src": "https://www.milanofree.it/milano/bambini/fattorie-didattiche-vicino-milano-dove-andare-con-i-bambini-tra-cascine-e-agriturismi.html"
+        },
+        {
+          "name": "Cardellino pool",
+          "src": "https://www.viaggiapiccoli.com/piscine-all-aperto-milano/"
+        },
+        {
+          "name": "Romano open-air pool",
+          "src": "https://www.viaggiapiccoli.com/piscine-all-aperto-milano/"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "refused by the rules or by the checks": [
+      "Villaggio delle Meraviglie (a seasonal Christmas event)",
+      "Restaurant Plage Bocca Mar (beach-club restaurant)",
+      "Foodtruck Panivore (a food truck, no fixed place)",
+      "Pizzium (chain (Pizzium))",
+      "Mucca Pazza Peschiera Borromeo (restaurant group with several sites (Ethos))",
+      "Côté Cour (upscale (set menus €65–75))",
+      "Al Covino (small set-menu restaurant, upscale)",
+      "Ristorante Bagni Sant’Anna (beach club, seasonal)",
+      "Ristorante Bagni Sant'Anna (beach club, seasonal)",
+      "Cotswold Country Park & Beach (closed in winter (season March–September))",
+      "La Croix d'Or (hotel restaurant (Hôtel La Croix d'Or))",
+      "Mont Mystery > Escape Game Outdoor (an outdoor game (programme), not a place)",
+      "EisArena Eisland Farmsen (Maps: temporarily closed)",
+      "La Ferme Marine de Cancale (Maps: temporarily closed until February)",
+      "Popote Bistrot (Maps: temporarily closed)",
+      "Chez les Garçons (Maps: temporarily closed)",
+      "Le Pois Chiche (Maps shows another restaurant)",
+      "Restaurant Pizzeria Bagatelle (Maps lists the hotel and campsite only)",
+      "Estaminet Arômes et Tentations (not on Maps under its name)",
+      "La Fenice (Maps: temporarily closed)",
+      "Menu Palais (Maps: permanently closed)",
+      "Belle Epoque (Maps: permanently closed)",
+      "Pollicino Bresso (Maps: permanently closed)",
+      "The Milk Bar (Maps shows another bar at the address)",
+      "Mamma Farina (branches; none at the page's address)",
+      "Wonderwoods by Ephemera - Val d'Europe (already in the library)",
+      "Vaires-Torcy (already in the library)"
+    ]
+  }
+}

@@ -3206,6 +3206,170 @@
           "q": "Botanische Gärten Bonn, Meckenheimer Allee 169, 53115 Bonn, Germany",
           "ok": "2026-11",
           "src": "https://www.botgart.uni-bonn.de/en/your-visit/opening-hours"
+        },
+        {
+          "name": {
+            "en": "Glessener Mühlenhof farm",
+            "th": "ฟาร์มเกลสเซเนอร์ มือเลนโฮฟ"
+          },
+          "local": "Glessener Mühlenhof",
+          "kind": "farm",
+          "area": {
+            "en": "Glessen, Bergheim",
+            "th": "เกลสเซิน แบร์กไฮม์"
+          },
+          "what": {
+            "en": "A working farm with goats, cows and geese, a windmill, a water mill and a farm museum",
+            "th": "ฟาร์มที่ยังทำงานอยู่ มีแพะ วัว และห่าน มีกังหันลม โรงสีน้ำ และพิพิธภัณฑ์ฟาร์ม"
+          },
+          "why": {
+            "en": "Children meet the farm animals, climb a balance course and play on several playgrounds and a pedal-car track",
+            "th": "เด็ก ๆ ได้เจอสัตว์ในฟาร์ม ปีนเส้นทางทรงตัว และเล่นในสนามเด็กเล่นหลายแห่งกับลานรถถีบ"
+          },
+          "tip": {
+            "en": "Check the opening days on its own site before you go",
+            "th": "เช็กวันเปิดในเว็บของที่นั่นก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "≈ €8 · children up to 3: €4",
+            "th": "≈ €8 · เด็กอายุไม่เกิน 3 ปี €4"
+          },
+          "book": "none",
+          "q": "Glessener Mühlenhof, Glessener Mühlenhof 1, Bergheim, Germany",
+          "ok": "2026-11",
+          "src": "https://koeln.mitvergnuegen.com/2026/ausfluege-mit-kindern/"
+        },
+        {
+          "name": {
+            "en": "Aqualand leisure pool",
+            "th": "สระว่ายน้ำอควาแลนด์"
+          },
+          "local": "AQUALAND Freizeitbad",
+          "kind": "play",
+          "area": {
+            "en": "Chorweiler",
+            "th": "คอร์ไวเลอร์"
+          },
+          "what": {
+            "en": "A leisure pool under a glass dome with pools and seven water slides",
+            "th": "สระว่ายน้ำใต้โดมกระจก มีหลายสระและสไลเดอร์น้ำ 7 สาย"
+          },
+          "why": {
+            "en": "Children can spend the whole day in the water, with a wild-water slide and a boomerang tyre slide",
+            "th": "เด็ก ๆ เล่นน้ำได้ทั้งวัน มีสไลเดอร์น้ำเชี่ยวและสไลเดอร์ห่วงยางบูมเมอแรง"
+          },
+          "tip": {
+            "en": "Check the opening days on its own site before you go",
+            "th": "เช็กวันเปิดในเว็บของที่นั่นก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 4,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "AQUALAND Freizeitbad, Merianstraße 1, Chorweiler, Köln, Germany",
+          "ok": "2026-11",
+          "src": "https://koeln.mitvergnuegen.com/2026/tag-mit-kindern/"
+        },
+        {
+          "name": {
+            "en": "Icedome Troisdorf ice rink",
+            "th": "ลานสเกตไอซ์โดม ทร็อยส์ดอร์ฟ"
+          },
+          "local": "Eissporthalle Troisdorf",
+          "kind": "play",
+          "area": {
+            "en": "Uckendorfer Straße, Troisdorf",
+            "th": "Uckendorfer Straße ทร็อยส์ดอร์ฟ"
+          },
+          "what": {
+            "en": "An indoor ice rink with public skating and a disco on ice on Saturday evenings",
+            "th": "ลานสเกตน้ำแข็งในร่ม เปิดให้สเกตทั่วไป และมีดิสโก้บนน้ำแข็งเย็นวันเสาร์"
+          },
+          "why": {
+            "en": "Children can learn to skate on a course, and the Saturday disco has music and coloured lights",
+            "th": "เด็ก ๆ เรียนสเกตในคอร์สได้ และดิสโก้วันเสาร์มีเพลงกับไฟสี"
+          },
+          "tip": {
+            "en": "Open for skating from 26 September 2026 to 4 April 2027 only",
+            "th": "เปิดให้สเกตเฉพาะ 26 ก.ย. 2026 ถึง 4 เม.ย. 2027"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Eissporthalle Troisdorf, Uckendorfer Str. 135, Troisdorf, Germany",
+          "ok": "2026-11",
+          "src": "https://koeln.mitvergnuegen.com/2026/eisstockschiessen-eislaufen/"
+        },
+        {
+          "name": {
+            "en": "Friedenspark adventure playground",
+            "th": "สนามเด็กเล่นผจญภัยในฟรีเดนส์พาร์ก"
+          },
+          "local": "Bauspielplatz im Friedenspark",
+          "kind": "play",
+          "area": {
+            "en": "Friedenspark",
+            "th": "ฟรีเดนส์พาร์ก"
+          },
+          "what": {
+            "en": "An open adventure playground on the grounds of an old fort in the Friedenspark",
+            "th": "สนามเด็กเล่นผจญภัยแบบเปิดบนพื้นที่ป้อมเก่าในฟรีเดนส์พาร์ก"
+          },
+          "why": {
+            "en": "Room to run, build and climb, with fire and water places, a garden, and wood and tools for making huts and boats",
+            "th": "มีที่ให้วิ่ง สร้าง และปีน มีจุดก่อไฟและเล่นน้ำ สวน และไม้กับเครื่องมือให้ต่อกระท่อมและเรือ"
+          },
+          "tip": {
+            "en": "Check the opening days on its own site before you go",
+            "th": "เช็กวันเปิดในเว็บของที่นั่นก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Bauspielplatz Friedenspark, Hans-Abraham-Ochs-Weg 1, Köln, Germany",
+          "ok": "2026-11",
+          "src": "https://koeln.mitvergnuegen.com/2025/spielplaetze"
         }
       ]
     },
@@ -4715,6 +4879,169 @@
           "q": "Jenischpark, Baron-Voght-Straße 50, 22609 Hamburg, Germany",
           "ok": "2026-11",
           "src": "https://www.hamburg-tourism.de/sehen-erleben/gruenes-hamburg/parks-gruenanlagen/jenischpark/"
+        },
+        {
+          "name": {
+            "en": "Wildpark Schwarze Berge",
+            "th": "สวนสัตว์ป่าชวาร์เซอแบร์เกอ"
+          },
+          "kind": "zoo",
+          "area": {
+            "en": "Rosengarten-Vahrendorf, Harburger Berge",
+            "th": "โรเซนการ์เทิน-ฟาเรนดอร์ฟ"
+          },
+          "what": {
+            "en": "A wildlife park with over 100 animal species, deer and bison enclosures and pot-bellied pigs running free",
+            "th": "สวนสัตว์ป่าที่มีสัตว์กว่า 100 ชนิด มีคอกกวางและไบซัน และหมูพุงพลุ้ยเดินอิสระ"
+          },
+          "why": {
+            "en": "The petting enclosures and a huge adventure playground are what children like best",
+            "th": "คอกให้ลูบสัตว์และสนามเด็กเล่นผจญภัยขนาดใหญ่คือที่เด็ก ๆ ชอบที่สุด"
+          },
+          "tip": {
+            "en": "The Hamburg CARD gives 19 % off",
+            "th": "บัตร Hamburg CARD ลด 19 %"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 4,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Wildpark Schwarze Berge, Am Wildpark 1, Rosengarten-Vahrendorf, Germany",
+          "ok": "2026-11",
+          "src": "https://www.hamburg-tourism.de/magazin/ausfluege-in-die-natur-mit-kindern/"
+        },
+        {
+          "name": {
+            "en": "Hof Eggers organic farm",
+            "th": "ฟาร์มออร์แกนิกฮอฟเอ็กเกอร์ส"
+          },
+          "local": "Hof Eggers in der Ohe",
+          "kind": "farm",
+          "area": {
+            "en": "Kirchwerder, Vier- und Marschlande",
+            "th": "เคียร์ชแวร์เดอร์"
+          },
+          "what": {
+            "en": "An organic farm with fields and livestock where you see a working farm's day, with coffee and cake",
+            "th": "ฟาร์มออร์แกนิกที่มีทั้งไร่และปศุสัตว์ ได้ดูงานประจำวันของฟาร์มจริง มีกาแฟและเค้กด้วย"
+          },
+          "why": {
+            "en": "Children explore the farm while the parents have coffee and homemade cake",
+            "th": "เด็ก ๆ เดินสำรวจฟาร์ม ส่วนพ่อแม่นั่งกินกาแฟกับเค้กโฮมเมด"
+          },
+          "tip": {
+            "en": "A bike ride through the Vier- und Marschlande is a good way to get there",
+            "th": "ปั่นจักรยานผ่าน Vier- und Marschlande ไปถึงฟาร์มได้"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Hof Eggers in der Ohe, Kirchwerder Mühlendamm 5, Hamburg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.hamburg-tourism.de/magazin/ausfluege-in-die-natur-mit-kindern/"
+        },
+        {
+          "name": {
+            "en": "Grasbrookpark adventure playground",
+            "th": "สนามเด็กเล่นผจญภัยกราสบรุคพาร์ก"
+          },
+          "local": "Abenteuerspielplatz Grasbrookpark",
+          "kind": "play",
+          "area": {
+            "en": "HafenCity",
+            "th": "ฮาเฟนซิตี"
+          },
+          "what": {
+            "en": "A large adventure playground in a HafenCity park with lawns, hills, a pirate ship, a palm climbing forest and water features",
+            "th": "สนามเด็กเล่นผจญภัยขนาดใหญ่ในสวนที่ฮาเฟนซิตี มีสนามหญ้า เนิน เรือโจรสลัด ป่าปีนต้นปาล์ม และจุดเล่นน้ำ"
+          },
+          "why": {
+            "en": "Children helped plan it, and the pirate ship and water features are what they play on",
+            "th": "เด็ก ๆ ช่วยออกแบบตั้งแต่ต้น เรือโจรสลัดและจุดเล่นน้ำคือของโปรด"
+          },
+          "tip": {
+            "en": "Bring a change of clothes for the water features",
+            "th": "เอาเสื้อผ้าสำรองไปด้วย เพราะมีจุดเล่นน้ำ"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Grasbrookpark, Am Grasbrookpark 1, HafenCity, Hamburg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.hamburg-tourism.de/magazin/ausfluege-in-die-natur-mit-kindern/"
+        },
+        {
+          "name": {
+            "en": "Wilhelmsburg Island Park",
+            "th": "อินเซิลพาร์ก วิลเฮล์มสบวร์ก"
+          },
+          "local": "Wilhelmsburger Inselpark",
+          "kind": "park",
+          "area": {
+            "en": "Wilhelmsburg",
+            "th": "วิลเฮล์มสบวร์ก"
+          },
+          "what": {
+            "en": "A park in two parts, nature and garden, and sport and play, with five playgrounds and an inclusive skate park",
+            "th": "สวนที่แบ่งเป็นสองโซน ธรรมชาติกับสวน และกีฬากับการเล่น มีสนามเด็กเล่น 5 แห่งและสเกตพาร์กสำหรับทุกคน"
+          },
+          "why": {
+            "en": "Five playgrounds with names like Desert Waves and Mysterious Island, and a high-ropes course for older children",
+            "th": "สนามเด็กเล่น 5 แห่งชื่อชวนฝันอย่าง Desert Waves และ Mysterious Island และเชือกโรยตัวสูงสำหรับเด็กโต"
+          },
+          "tip": {
+            "en": "Canoes can be hired at Willi Villa",
+            "th": "เช่าเรือแคนูได้ที่ Willi Villa"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Wilhelmsburger Inselpark, Am Inselpark, Wilhelmsburg, Hamburg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.hamburg-tourism.de/magazin/ausfluege-in-die-natur-mit-kindern/"
         }
       ]
     },
@@ -7381,6 +7708,129 @@
           "q": "Magic Bavaria, Pelkovenstraße 145, Munich, Germany",
           "ok": "2026-11",
           "src": "https://kindaling.de/magazin/muenchen-bei-regen-mit-kindern"
+        },
+        {
+          "name": {
+            "en": "Prinzregentenstadion ice rink",
+            "th": "ลานสเกตพรินซ์เรเกนเทินชตาดิโอน"
+          },
+          "local": "Eislaufen im Prinzregentenstadion",
+          "kind": "play",
+          "area": {
+            "en": "Bogenhausen",
+            "th": "โบเกนเฮาเซิน"
+          },
+          "what": {
+            "en": "An outdoor ice rink of about 30 by 60 metres under floodlights with music, skates to hire and a kiosk",
+            "th": "ลานสเกตน้ำแข็งกลางแจ้งขนาดราว 30 x 60 เมตร มีไฟส่อง เปิดเพลง มีรองเท้าสเกตให้เช่าและซุ้มขายของ"
+          },
+          "why": {
+            "en": "Under-6s go in free with an adult, and a few skating aids are there for beginners",
+            "th": "เด็กต่ำกว่า 6 ปีเข้าฟรีเมื่อมากับผู้ใหญ่ และมีอุปกรณ์ช่วยหัดสเกตจำนวนหนึ่งสำหรับมือใหม่"
+          },
+          "tip": {
+            "en": "Open in the winter season only (2026/27); in the autumn holidays daily 09:30–21:30",
+            "th": "เปิดเฉพาะหน้าหนาว (ฤดู 2026/27) ช่วงปิดเทอมฤดูใบไม้ร่วงเปิดทุกวัน 09:30–21:30"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "≈ €7.20 day ticket · €5 reduced · family €20.50 · under 6 free with an adult",
+            "th": "≈ €7.20 บัตรรายวัน · ลดราคา €5 · ครอบครัว €20.50 · เด็กต่ำกว่า 6 ปีฟรีเมื่อมากับผู้ใหญ่"
+          },
+          "book": "none",
+          "q": "Prinzregentenstadion, Prinzregentenstraße 80, Bogenhausen, Munich, Germany",
+          "ok": "2026-11",
+          "src": "https://www.muenchen.de/freizeit/eislaufstadien/eislaufen-prinzregentenstadion"
+        },
+        {
+          "name": {
+            "en": "Ice and Fun Sports Centre East",
+            "th": "ศูนย์กีฬาน้ำแข็งออสท์"
+          },
+          "local": "Eis- und Funsportzentrum Ost",
+          "kind": "play",
+          "area": {
+            "en": "Ramersdorf-Perlach, by the Ostpark",
+            "th": "รามอร์สดอร์ฟ-แพร์ลัค ข้างออสท์พาร์ก"
+          },
+          "what": {
+            "en": "Open-air skating on the inner rink of the city's ice centre by the Ostpark, with skates to hire",
+            "th": "สเกตน้ำแข็งกลางแจ้งบนลานด้านในของศูนย์น้ำแข็งของเมืองข้างออสท์พาร์ก มีรองเท้าสเกตให้เช่า"
+          },
+          "why": {
+            "en": "Under-6s go in free with a paying adult, and skates can be hired on site",
+            "th": "เด็กต่ำกว่า 6 ปีเข้าฟรีเมื่อมากับผู้ใหญ่ที่ซื้อบัตร และเช่ารองเท้าสเกตได้ในที่"
+          },
+          "tip": {
+            "en": "Season 24 October 2026 to 7 March 2027; the 400 m outer track is closed until further notice",
+            "th": "เปิดฤดู 24 ต.ค. 2026 ถึง 7 มี.ค. 2027 ลู่รอบนอก 400 เมตรปิดจนกว่าจะแจ้ง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "≈ €3 adults · €2 reduced and under 18 · family €6 · under 6 free with an adult",
+            "th": "≈ €3 ผู้ใหญ่ · €2 ลดราคาและอายุไม่เกิน 18 ปี · ครอบครัว €6 · เด็กต่ำกว่า 6 ปีฟรีเมื่อมากับผู้ใหญ่"
+          },
+          "book": "none",
+          "q": "Eis- und Funsportzentrum Ost, Staudingerstraße 17, Munich, Germany",
+          "ok": "2026-11",
+          "src": "https://www.muenchen.de/freizeit/eis-und-funsportzentrum-ost"
+        },
+        {
+          "name": {
+            "en": "Ramersdorf children's farm",
+            "th": "ฟาร์มเด็กรามอร์สดอร์ฟ"
+          },
+          "local": "Kinder- und Jugendfarm Ramersdorf",
+          "kind": "farm",
+          "area": {
+            "en": "Ramersdorf",
+            "th": "รามอร์สดอร์ฟ"
+          },
+          "what": {
+            "en": "A city farm for children with goats, sheep, pigs, hens, ducks, rabbits and bees; children help with the animals and crafts",
+            "th": "ฟาร์มในเมืองสำหรับเด็ก มีแพะ แกะ หมู ไก่ เป็ด กระต่าย และผึ้ง เด็ก ๆ ช่วยดูแลสัตว์และทำงานฝีมือ"
+          },
+          "why": {
+            "en": "A real farm with grounds to play on; in term time, adults may bring under-6s on three mornings a week",
+            "th": "ฟาร์มจริงที่มีพื้นที่ให้เล่น ช่วงเปิดเทอมผู้ใหญ่พาเด็กต่ำกว่า 6 ปีมาได้ 3 เช้าต่อสัปดาห์"
+          },
+          "tip": {
+            "en": "In the school holidays only children aged 6–17 may come; check the opening hours on the farm's site",
+            "th": "ช่วงปิดเทอมรับเฉพาะเด็กอายุ 6–17 ปี เช็กเวลาเปิดในเว็บของฟาร์มก่อนไป"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Kinder- und Jugendfarm Ramersdorf, Görzer Str. 95, Munich, Germany",
+          "ok": "2026-11",
+          "src": "https://jugendfarm-muenchen.de"
         }
     ]
     },

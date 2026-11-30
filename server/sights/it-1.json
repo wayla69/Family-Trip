@@ -6025,6 +6025,129 @@
           "q": "Parco di Monza, Monza, Italy",
           "ok": "2026-11",
           "src": "https://www.milanofree.it/milano/bambini/parco-della-regina-di-monza-il-polmone-verde-di-monza.html"
+        },
+        {
+          "name": {
+            "en": "Cascina Guzzafame farm",
+            "th": "ฟาร์มกาชีนา กุซซาฟาเม"
+          },
+          "local": "Cascina Guzzafame",
+          "kind": "farm",
+          "area": {
+            "en": "Vigano, Gaggiano",
+            "th": "วีกาโน กัจจาโน"
+          },
+          "what": {
+            "en": "A working farm south of Milan with guided visits to the animals and the vegetable garden, workshops and a farm restaurant",
+            "th": "ฟาร์มที่ยังทำงานอยู่ทางใต้ของมิลาน มีทัวร์ชมสัตว์และแปลงผัก เวิร์กชอป และร้านอาหารของฟาร์ม"
+          },
+          "why": {
+            "en": "Guided visits to the animals and the garden, and workshops for young guests",
+            "th": "มีทัวร์ชมสัตว์และแปลงผัก และเวิร์กชอปสำหรับแขกตัวน้อย"
+          },
+          "tip": {
+            "en": "Guided visits are on Sundays, so check times and places first; Saturdays at the farm are for ages 6 and up",
+            "th": "ทัวร์มีวันอาทิตย์ เช็กเวลาและที่ว่างก่อน วันเสาร์ที่ฟาร์มสำหรับเด็กอายุ 6 ปีขึ้นไป"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Cascina Guzzafame, Gaggiano, Milan, Italy",
+          "ok": "2026-11",
+          "src": "https://www.milanofree.it/milano/bambini/fattorie-didattiche-vicino-milano-dove-andare-con-i-bambini-tra-cascine-e-agriturismi.html"
+        },
+        {
+          "name": {
+            "en": "Cardellino pool",
+            "th": "สระว่ายน้ำการ์เดลลีโน"
+          },
+          "local": "Milanosport Piscina Cardellino",
+          "kind": "play",
+          "area": {
+            "en": "Lorenteggio",
+            "th": "โลเรนเตจโจ"
+          },
+          "what": {
+            "en": "A Milanosport public pool with a 50 m outdoor pool, a 25 m indoor pool and a summer sun terrace",
+            "th": "สระว่ายน้ำสาธารณะของ Milanosport มีสระกลางแจ้ง 50 เมตร สระในร่ม 25 เมตร และลานอาบแดดหน้าร้อน"
+          },
+          "why": {
+            "en": "A shallow indoor pool and an outdoor pool in a green area, with parking",
+            "th": "มีสระในร่มน้ำตื้นและสระกลางแจ้งในพื้นที่สีเขียว มีที่จอดรถ"
+          },
+          "tip": {
+            "en": "Closed on Thursdays; the outdoor pool opens from 7 June, daily 10:00–19:00 in August",
+            "th": "ปิดวันพฤหัสบดี สระกลางแจ้งเปิดตั้งแต่ 7 มิ.ย. เดือนสิงหาคมเปิดทุกวัน 10:00–19:00"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Milanosport Piscina Cardellino, Via del Cardellino 3, Milan, Italy",
+          "ok": "2026-11",
+          "src": "https://www.viaggiapiccoli.com/piscine-all-aperto-milano/"
+        },
+        {
+          "name": {
+            "en": "Romano open-air pool",
+            "th": "สระว่ายน้ำกลางแจ้งโรมาโน"
+          },
+          "local": "Milanosport Centro Balneare Romano",
+          "kind": "play",
+          "area": {
+            "en": "Piola, Via Giuseppe Zanoia",
+            "th": "ปีโอลา Via Giuseppe Zanoia"
+          },
+          "what": {
+            "en": "A historic open-air pool from 1929 with a 4,000 m² basin, a park with a bar and a sun terrace",
+            "th": "สระว่ายน้ำกลางแจ้งเก่าแก่ตั้งแต่ปี 1929 สระใหญ่ 4,000 ตร.ม. มีสวนที่มีบาร์และลานอาบแดด"
+          },
+          "why": {
+            "en": "A big open-air pool beside a park, with swimming lessons for all ages",
+            "th": "สระกลางแจ้งขนาดใหญ่ข้างสวน มีคอร์สว่ายน้ำสำหรับทุกวัย"
+          },
+          "tip": {
+            "en": "Open 6 June to 30 August, Tuesday to Sunday 10:00–19:00; closed on Mondays",
+            "th": "เปิด 6 มิ.ย. ถึง 30 ส.ค. วันอังคารถึงอาทิตย์ 10:00–19:00 ปิดวันจันทร์"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Milanosport Centro Balneare Romano, Via Giuseppe Zanoia 2, Milan, Italy",
+          "ok": "2026-11",
+          "src": "https://www.viaggiapiccoli.com/piscine-all-aperto-milano/"
         }
     ]
     },
@@ -9170,6 +9293,47 @@
           "q": "Museo Archeologico Paolo Orsi, Viale Teocrito 66, Siracusa, Italy",
           "ok": "2026-11",
           "src": "https://www.familygo.eu/vacanze-con-bambini/viaggi/siracusa/sicilia_siracusa_mare_bambini_viaggio/"
+        },
+        {
+          "name": {
+            "en": "Archimedes and Leonardo Museum",
+            "th": "พิพิธภัณฑ์อาร์คิมีดีสและเลโอนาร์โด"
+          },
+          "local": "Museo Archimede e Leonardo",
+          "kind": "museumkid",
+          "area": {
+            "en": "Ortigia, Siracusa",
+            "th": "ออร์ทีเจีย ซีราคูซา"
+          },
+          "what": {
+            "en": "A science museum in an old convent in Ortigia, with models of Archimedes' and Leonardo's machines and a virtual reality room",
+            "th": "พิพิธภัณฑ์วิทยาศาสตร์ในคอนแวนต์เก่าที่ออร์ทีเจีย มีแบบจำลองเครื่องจักรของอาร์คิมีดีสและเลโอนาร์โด และห้องเสมือนจริง"
+          },
+          "why": {
+            "en": "Machines and inventions bring the youngest closer to science, and it ends in a room where children try experiments",
+            "th": "เครื่องจักรและสิ่งประดิษฐ์ช่วยให้เด็กเล็กใกล้ชิดวิทยาศาสตร์ และปิดท้ายด้วยห้องที่เด็กได้ลองทดลองเอง"
+          },
+          "tip": {
+            "en": "Open every day 10:30–19:00; a visit takes about 45 minutes and tickets are sold at the door",
+            "th": "เปิดทุกวัน 10:30–19:00 ใช้เวลาชมราว 45 นาที ซื้อบัตรที่หน้างานได้"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "hrs": 0.75,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €8",
+            "th": "≈ €8"
+          },
+          "book": "none",
+          "q": "Museo Archimede e Leonardo, Via Vincenzo Mirabella 31, Ortigia, Siracusa, Italy",
+          "ok": "2026-11",
+          "src": "https://www.familygo.eu/vacanze-con-bambini/musei/siracusa/museo-archimede-leonardo-bambini/"
         }
       ]
     },
