@@ -39,6 +39,44 @@
         }
       ],
       "estimates": "Ages ([1,1,1,1]) and visit hours are placeholders; no page printed them."
+    },
+    {
+      "town": "id-komodo",
+      "kind": "sights",
+      "title": "Things to do — a family guide dated May 2026, Google Maps only",
+      "checked": "2026-11-30",
+      "rule": "A page dated 2026 (komodoresort.com, \"Visiting Komodo with Kids: Family Travel Guide 2026\", 22 May 2026), then Google Maps in the owner's Chrome, reviews sorted by newest: kept only when not marked closed with a review from the last six months.",
+      "added": [
+        {
+          "name": "Flying foxes at sunset, Kalong Island",
+          "src": "https://www.komodoresort.com/blog/komodo-island-with-kids-family-guide/",
+          "map": "Google Maps: Pulau Kalong, a review 2 weeks ago"
+        },
+        {
+          "name": "Taka Makassar sandbank",
+          "src": "https://www.komodoresort.com/blog/komodo-island-with-kids-family-guide/",
+          "map": "Google Maps: the sandbar has no place of its own; checked the island beside it (Pulau Makasar, a review 4 months ago)"
+        },
+        {
+          "name": "Siaba Besar (Turtle City) snorkelling",
+          "src": "https://www.komodoresort.com/blog/komodo-island-with-kids-family-guide/",
+          "map": "Google Maps: Pulau Siaba Besar, a review a month ago"
+        }
+      ],
+      "left_out": [
+        {
+          "name": "Kura-Kura Bus city tour, Labuan Bajo",
+          "why": "no Google Maps place of its own to check"
+        },
+        {
+          "name": "Sebayur Island house reef",
+          "why": "a resort's own reef, for its guests"
+        },
+        {
+          "name": "Flores family guide, Little Steps",
+          "why": "last updated 2022"
+        }
+      ]
     }
   ]
 }
