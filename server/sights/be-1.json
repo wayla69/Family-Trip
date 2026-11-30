@@ -853,6 +853,88 @@
           "q": "Restaurant De Zes Bochten, Nieuwstraat 127, Knokke-Heist, Belgium",
           "ok": "2026-11",
           "src": "https://knokkeheist.com/en/indoor-playground/9069/de-zes-bochten.html"
+        },
+        {
+          "name": {
+            "en": "LAGO Brugge Olympia",
+            "th": "ลาโก บรูจส์ โอลิมเปีย"
+          },
+          "local": "Het subtropisch zwembad",
+          "kind": "play",
+          "area": {
+            "en": "Olympia, Bruges",
+            "th": "โอลิมเปีย บรูจส์"
+          },
+          "what": {
+            "en": "A subtropical swimming paradise with three water slides, a wild-water slide, children's pools, outdoor baths and wellness.",
+            "th": "สระว่ายน้ำกึ่งเขตร้อน มีสไลเดอร์น้ำสามแห่ง สไลเดอร์น้ำเชี่ยว สระเด็ก สระกลางแจ้ง และโซนสปา"
+          },
+          "why": {
+            "en": "Children's pools and slides; the page calls it a day out for the whole family.",
+            "th": "มีสระเด็กและสไลเดอร์ เว็บไซต์เรียกว่าเป็นวันสนุกของทั้งครอบครัว"
+          },
+          "tip": {
+            "en": "The LAGO Bistro is by the pool for a meal in between.",
+            "th": "มี LAGO Bistro ข้างสระไว้กินมื้อกลางวัน"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "LAGO Brugge Olympia, Doornstraat 110, 8200 Brugge, Belgium",
+          "ok": "2026-11",
+          "src": "https://www.lagobrugge.be/"
+        },
+        {
+          "name": {
+            "en": "Lumina Domestica lamp museum",
+            "th": "พิพิธภัณฑ์โคมไฟลูมินา โดเมสติกา"
+          },
+          "local": "Lampenmuseum",
+          "kind": "museum",
+          "area": {
+            "en": "Sint-Jansplein, Bruges",
+            "th": "ซินต์-ยันส์เพลน บรูจส์"
+          },
+          "what": {
+            "en": "The world's largest lamp collection, more than 6,000 antique objects, from torches and grease lamps to LED.",
+            "th": "คอลเลกชันโคมไฟที่ใหญ่ที่สุดในโลก กว่า 6,000 ชิ้น ตั้งแต่คบเพลิงและตะเกียงไขมันไปจนถึงไฟ LED"
+          },
+          "why": {
+            "en": "Open all seven days of the week, so it fits any day of the trip.",
+            "th": "เปิดทั้งเจ็ดวันต่อสัปดาห์ จึงเข้ากับทุกวันของทริป"
+          },
+          "tip": {
+            "en": "Open seven days a week.",
+            "th": "เปิดทุกวัน"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Lumina Domestica, Sint-Jansplein 4, 8000 Brugge, Belgium",
+          "ok": "2026-11",
+          "src": "https://www.luminadomestica.be/"
         }
       ]
     },

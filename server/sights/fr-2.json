@@ -837,6 +837,46 @@
           },
           "q": "Les Planards, 351 Chemin du Pied du Grépon, Chamonix",
           "ok": "2026-11"
+        },
+        {
+          "name": {
+            "en": "Piscine Jean Régis",
+            "th": "สระว่ายน้ำฌอง เรจิส"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Fins district, Annecy",
+            "th": "ย่านแฟ็ง อานซี"
+          },
+          "what": {
+            "en": "Indoor pool in Annecy's Fins district with a play pool (bubble benches, water jets) and a pool heated to 32°C for under-fives.",
+            "th": "สระในร่มย่านแฟ็ง อานซี มีสระเล่นน้ำ (ม้านั่งฟองน้ำ น้ำพุ) และสระอุ่น 32°C สำหรับเด็กต่ำกว่าห้าขวบ"
+          },
+          "why": {
+            "en": "Children under three go in free, and there is a pool built for the little ones (aquabambins sessions).",
+            "th": "เด็กต่ำกว่าสามขวบเข้าฟรี และมีสระสำหรับเด็กเล็กโดยเฉพาะ (รอบ aquabambins)"
+          },
+          "tip": {
+            "en": "Children under 12 must be with an adult; closed on public holidays.",
+            "th": "เด็กต่ำกว่า 12 ปีต้องมีผู้ใหญ่ไปด้วย ปิดวันหยุดราชการ"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €4.90 · reduced €3.70 · under 3 free",
+            "th": "≈ €4.90 · ลดราคา €3.70 · ต่ำกว่า 3 ปีฟรี"
+          },
+          "book": "none",
+          "q": "Piscine municipale Jean Régis, 90 Chem. des Fins N, 74000 Annecy, France",
+          "ok": "2026-11",
+          "src": "https://en.lac-annecy.com/equipment/1/157669-piscine-jean-regis.html"
         }
       ]
     },
@@ -5245,6 +5285,87 @@
           "q": "Piscine du Wacken, 8 Rue Pierre de Coubertin, 67000 Strasbourg, France",
           "ok": "2026-11",
           "src": "https://www.strasbourg.eu/lieu/-/entity/id/684492/piscine-du-wacken"
+        },
+        {
+          "name": {
+            "en": "Parc des Romains",
+            "th": "ปาร์กเดโรแม็ง"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Koenigshoffen, Strasbourg",
+            "th": "เคอนิกโชเฟิน สตราสบูร์ก"
+          },
+          "what": {
+            "en": "A new 5.5-hectare park with 400 newly planted trees, opened in September 2025.",
+            "th": "สวนใหม่ 5.5 เฮกตาร์ ปลูกต้นไม้ใหม่ 400 ต้น เปิดเมื่อกันยายน 2025"
+          },
+          "why": {
+            "en": "Zip lines, suspension bridges and climbing structures on a 1,500 m² playground.",
+            "th": "มีสายสลิง สะพานแขวน และโครงปีนป่ายบนสนามเด็กเล่น 1,500 ตร.ม."
+          },
+          "tip": {
+            "en": "Allow about two hours.",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parc des Romains, 44 Rue de la Charmille, 67200 Strasbourg, France",
+          "ok": "2026-11",
+          "src": "https://en.lebonbon.fr/strasbourg/news/new-park-5-5-hectares-playground-400-trees"
+        },
+        {
+          "name": {
+            "en": "Hardt Lake, Brumath",
+            "th": "ทะเลสาบฮาร์ท บรูมาต"
+          },
+          "local": "Plan d'Eau de la Hardt",
+          "kind": "beach",
+          "area": {
+            "en": "Brumath, about 20 minutes by car",
+            "th": "บรูมาต ขับรถจากสตราสบูร์กราว 20 นาที"
+          },
+          "what": {
+            "en": "A lake with supervised swimming and a recreation area with pedal boats and a cable ski.",
+            "th": "ทะเลสาบที่มีเจ้าหน้าที่ดูแลการว่ายน้ำ และพื้นที่พักผ่อนมีเรือถีบและสกีเคเบิล"
+          },
+          "why": {
+            "en": "A water park for the kids, plus pedal boats and a cable ski.",
+            "th": "สวนน้ำสำหรับเด็ก พร้อมเรือถีบและสกีเคเบิล"
+          },
+          "tip": {
+            "en": "Parking follows the Fun Parc's opening hours; by train, take Stephansfeld station and bike the rest.",
+            "th": "ที่จอดรถเปิดตามเวลา Fun Parc ถ้าไปรถไฟให้ลงสถานีสเตฟานสเฟลด์แล้วปั่นจักรยานต่อ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 4,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Plan d'Eau de la Hardt, 67170 Brumath, France",
+          "ok": "2026-11",
+          "src": "https://en.lebonbon.fr/strasbourg/tops-spots/spots-to-swim-in/"
         }
       ]
     },
