@@ -935,6 +935,47 @@
           "q": "Lumina Domestica, Sint-Jansplein 4, 8000 Brugge, Belgium",
           "ok": "2026-11",
           "src": "https://www.luminadomestica.be/"
+        },
+        {
+          "name": {
+            "en": "Zwin Nature Park",
+            "th": "อุทยานธรรมชาติซวิน"
+          },
+          "local": "Zwin Natuur Park",
+          "kind": "nature",
+          "area": {
+            "en": "Graaf Leon Lippensdreef, Knokke-Heist",
+            "th": "Graaf Leon Lippensdreef คน็อกเคอ-เฮสต์"
+          },
+          "what": {
+            "en": "A nature park of salt marsh and dunes on the Belgian coast, with a hut trail across the Zwin plain.",
+            "th": "อุทยานธรรมชาติบึงน้ำเค็มและเนินทรายริมทะเลเบลเยียม มีเส้นทางเดินแวะกระท่อมข้ามที่ราบซวิน"
+          },
+          "why": {
+            "en": "In summer, children aged 6–12 can join the Fly's Treasure Hunt every day.",
+            "th": "ช่วงหน้าร้อน เด็กอายุ 6–12 ปีเล่นล่าสมบัติของเจ้าแมลงวันได้ทุกวัน"
+          },
+          "tip": {
+            "en": "The treasure hunt and summer trail run only from 1 July to 31 August.",
+            "th": "ล่าสมบัติและเส้นทางหน้าร้อนมีเฉพาะ 1 กรกฎาคม–31 สิงหาคม"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "≈ €6 children 6–17 · under 6 free",
+            "th": "≈ €6 เด็ก 6–17 ปี · ต่ำกว่า 6 ปีฟรี"
+          },
+          "book": "none",
+          "q": "Zwin Natuur Park, Graaf Leon Lippensdreef 8, 8300 Knokke-Heist, Belgium",
+          "ok": "2026-11",
+          "src": "https://zwin.be/en/activities/summer-zwin"
         }
       ]
     },
@@ -1842,6 +1883,88 @@
           "q": "Parc Roi Baudouin, Jette, Brussels, Belgium",
           "ok": "2026-11",
           "src": "https://environnement.brussels/blog-citoyen/sorties-et-actions/chaleur-11-idees-de-sorties-pour-les-enfants-avec-points-deau-bruxelles"
+        },
+        {
+          "name": {
+            "en": "Mechelen Toy Museum",
+            "th": "พิพิธภัณฑ์ของเล่นเมเคอเลิน"
+          },
+          "local": "Speelgoedmuseum Mechelen",
+          "kind": "museumkid",
+          "area": {
+            "en": "Koning Albertplein, by Mechelen station",
+            "th": "Koning Albertplein ข้างสถานีเมเคอเลิน"
+          },
+          "what": {
+            "en": "A museum of toys from across the years, open since 1982, with fun hands-on things for every age.",
+            "th": "พิพิธภัณฑ์ของเล่นหลายยุค เปิดมาตั้งแต่ปี 1982 มีของให้เล่นสนุกสำหรับทุกวัย"
+          },
+          "why": {
+            "en": "The museum says it is approved for and by children.",
+            "th": "พิพิธภัณฑ์บอกว่าผ่านการรับรองจากเด็กและเพื่อเด็ก"
+          },
+          "tip": {
+            "en": "It is right by Mechelen station, so it is easy by train from Brussels.",
+            "th": "อยู่ติดสถานีเมเคอเลิน นั่งรถไฟจากบรัสเซลส์มาได้ง่าย"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Speelgoedmuseum, Koning Albertplein 2B, 2800 Mechelen, Belgium",
+          "ok": "2026-11",
+          "src": "https://www.speelgoedmuseum.be/en"
+        },
+        {
+          "name": {
+            "en": "Leuven Botanical Garden",
+            "th": "สวนพฤกษศาสตร์เลอเวิน"
+          },
+          "local": "Kruidtuin Leuven",
+          "kind": "park",
+          "area": {
+            "en": "Kapucijnenvoer, Leuven",
+            "th": "Kapucijnenvoer เลอเวิน"
+          },
+          "what": {
+            "en": "A garden of herbs, medicinal and water plants, with a 450 m² greenhouse of tropical and subtropical species.",
+            "th": "สวนสมุนไพร พืชสมุนไพรและพืชน้ำ มีเรือนกระจก 450 ตร.ม. ของพืชเขตร้อนและกึ่งเขตร้อน"
+          },
+          "why": {
+            "en": "Free to enter and open all year round, with exhibitions in the open air.",
+            "th": "เข้าฟรีและเปิดทั้งปี มีนิทรรศการกลางแจ้ง"
+          },
+          "tip": {
+            "en": "The gates close only at night.",
+            "th": "ประตูปิดเฉพาะตอนกลางคืน"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Kruidtuin, Kapucijnenvoer 30, 3000 Leuven, Belgium",
+          "ok": "2026-11",
+          "src": "https://www.visitleuven.be/en/kruidtuin"
         }
     ]
     }

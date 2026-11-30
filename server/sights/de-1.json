@@ -9051,6 +9051,47 @@
           "q": "BLZ Arena Füssen, Am Eisstadion 1, Füssen, Germany",
           "ok": "2026-11",
           "src": "https://freizeitmonster.de/blog/indoor-aktivitaeten-fuessen"
+        },
+        {
+          "name": {
+            "en": "Hohenfreyberg Castle ruin",
+            "th": "ซากปราสาทโฮเอินไฟรแบร์ก"
+          },
+          "local": "Burgruine Hohenfreyberg",
+          "kind": "culture",
+          "area": {
+            "en": "Eisenberg (Allgäu), about 15 km from Füssen",
+            "th": "ไอเซินแบร์ก (อัลกอย) ห่างฟึสเซินราว 15 กม."
+          },
+          "what": {
+            "en": "A medieval castle ruin that stands with the Eisenberg ruin beside it, the two reached on foot in one outing.",
+            "th": "ซากปราสาทยุคกลาง ตั้งคู่กับซากปราสาทไอเซินแบร์กข้างกัน เดินไปชมได้ทั้งสองแห่งในรอบเดียว"
+          },
+          "why": {
+            "en": "Two old ruins on one walk, along well-made hiking trails.",
+            "th": "ได้ชมซากปราสาทสองแห่งในการเดินครั้งเดียว ตามเส้นทางเดินป่าที่ทำไว้ดี"
+          },
+          "tip": {
+            "en": "Reached only on foot; no pram on the trail, allow about two hours.",
+            "th": "ไปได้ทางเดินเท้าเท่านั้น รถเข็นไปไม่ได้ เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Burgruine Hohenfreyberg, 87637 Eisenberg (Allgäu), Germany",
+          "ok": "2026-11",
+          "src": "https://www.fuessen.de/en/culture/castles-museums/castle-region-allgaeu/"
         }
       ]
     }
