@@ -940,6 +940,206 @@
           "q": "Lollard Street Adventure Playground, 102 Lollard Street, Kennington, London SE11 6PX, UK",
           "ok": "2026-11",
           "src": "https://whattheredheadsaid.com/free-kids-parks-in-london/"
+        },
+        {
+          "name": {
+            "en": "Holland Park",
+            "th": "ฮอลแลนด์ พาร์ก"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Kensington, Royal Borough of Kensington and Chelsea",
+            "th": "เคนซิงตัน เขตรอยัลบะระห์ออฟเคนซิงตันแอนด์เชลซี"
+          },
+          "what": {
+            "en": "The Royal Borough's largest park, with the Japanese Kyoto Garden, woodland and an adventure playground",
+            "th": "สวนที่ใหญ่ที่สุดของเขตรอยัลบะระห์ มีสวนญี่ปุ่นเกียวโต ป่าไม้ และสนามผจญภัย"
+          },
+          "why": {
+            "en": "Has an adventure playground, and disabled toilets and Changing Places at the Stable Yard and the adventure playground",
+            "th": "มีสนามผจญภัย และห้องน้ำคนพิการกับห้อง Changing Places ที่ Stable Yard และสนามผจญภัย"
+          },
+          "tip": {
+            "en": "The under-5s play area closed for refurbishment from 12 October 2026 until the end of November; check the council page before you go",
+            "th": "ลานเล่นเด็กต่ำกว่า 5 ปีปิดปรับปรุงตั้งแต่ 12 ตุลาคม 2026 ถึงสิ้นเดือนพฤศจิกายน เช็กหน้าเว็บของเขตก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Holland Park, Ilchester Place, London W8 6LU, UK",
+          "ok": "2026-11",
+          "src": "https://www.rbkc.gov.uk/hollandpark"
+        },
+        {
+          "name": {
+            "en": "Brockwell Park",
+            "th": "บร็อกเวลล์ พาร์ก"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Lambeth, south London",
+            "th": "แลมเบธ ลอนดอนใต้"
+          },
+          "what": {
+            "en": "A park with Brockwell Hall, the Brockwell Lido, the Walled Garden, ponds and the 19th-century Tritton Clocktower",
+            "th": "สวนที่มีบร็อกเวลล์ฮอลล์ สระบร็อกเวลล์ ไลโด สวนกำแพง บ่อน้ำ และหอนาฬิกาทริตตันศตวรรษที่ 19"
+          },
+          "why": {
+            "en": "A large children's playground and wet play area, plus tennis and basketball courts and grass football pitches",
+            "th": "มีสนามเด็กเล่นขนาดใหญ่และลานเล่นน้ำ รวมถึงสนามเทนนิส บาสเกตบอล และสนามฟุตบอลหญ้า"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Brockwell Park, Norwood Rd, London SE24 9BJ, UK",
+          "ok": "2026-11",
+          "src": "https://www.lambeth.gov.uk/parks/brockwell-park"
+        },
+        {
+          "name": {
+            "en": "Crystal Palace Park Dinosaur Playground",
+            "th": "สนามเด็กเล่นไดโนเสาร์ คริสตัล พาเลซ พาร์ก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Crystal Palace Park, Bromley",
+            "th": "คริสตัล พาเลซ พาร์ก บรอมลีย์"
+          },
+          "what": {
+            "en": "A new dinosaur-themed playground with a dinosaur skeleton climbing frame, giant dinosaur egg play features, basket swings and a footprint-shaped sandpit for fossil hunting",
+            "th": "สนามเด็กเล่นธีมไดโนเสาร์แห่งใหม่ มีโครงปีนรูปโครงกระดูกไดโนเสาร์ ไข่ไดโนเสาร์ยักษ์ ชิงช้าตะกร้า และบ่อทรายรูปรอยเท้าไว้ขุดฟอสซิล"
+          },
+          "why": {
+            "en": "Accessible features include a wheelchair roundabout, an accessible slide and swing, and adjustable-height games; children from local schools helped test it",
+            "th": "มีอุปกรณ์สำหรับทุกคน เช่น แท่นหมุนรถเข็น สไลเดอร์และชิงช้าที่เข้าถึงได้ และเกมปรับความสูงได้ เด็กจากโรงเรียนในท้องถิ่นช่วยทดลองเล่น"
+          },
+          "tip": {
+            "en": "Opened March 2026 while the park's regeneration continues; the playground is near the main toilets, the Visitor Centre and the café",
+            "th": "เปิดเดือนมีนาคม 2026 ขณะที่การฟื้นฟูสวนยังดำเนินอยู่ สนามอยู่ใกล้ห้องน้ำหลัก ศูนย์ผู้เยี่ยมชม และคาเฟ่"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Dinosaur Playground | Crystal Palace Park, Crystal Palace Park, London, UK",
+          "ok": "2026-11",
+          "src": "https://www.bromley.gov.uk/news/article/960/crystal-palace-park-dinosaur-playground-roars-into-action"
+        },
+        {
+          "name": {
+            "en": "Marylebone Green Playground",
+            "th": "สนามเด็กเล่นแมรีเลอบอน กรีน"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Southern section of The Regent's Park",
+            "th": "ส่วนใต้ของรีเจนท์สปาร์ก"
+          },
+          "what": {
+            "en": "A playground of climbing frames, seesaws and sand pits divided into three themed zones",
+            "th": "สนามเด็กเล่นที่มีโครงปีน กระดานหกและบ่อทราย แบ่งเป็นสามโซนตามธีม"
+          },
+          "why": {
+            "en": "A traditional zone with swings, a seesaw and a climbing frame, for younger children",
+            "th": "มีโซนแบบดั้งเดิมที่มีชิงช้า กระดานหก และโครงปีน สำหรับเด็กเล็ก"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Marylebone Green Playground, The Regent's Park, Chester Rd, London NW1 4NR, UK",
+          "ok": "2026-11",
+          "src": "https://www.royalparks.org.uk/parks/the-regents-park/things-to-see-and-do/childrens-playgrounds/marylebone-green-playground"
+        },
+        {
+          "name": {
+            "en": "London Fields Lido",
+            "th": "ลอนดอน ฟิลด์ส ไลโด"
+          },
+          "kind": "play",
+          "area": {
+            "en": "London Fields Park, Hackney",
+            "th": "ลอนดอน ฟิลด์ส พาร์ก แฮ็กนีย์"
+          },
+          "what": {
+            "en": "An Olympic-sized 50-metre heated outdoor pool, open all year, with a sun terrace and a café",
+            "th": "สระกลางแจ้งน้ำอุ่นขนาดโอลิมปิก 50 เมตร เปิดตลอดปี มีลานอาบแดดและคาเฟ่"
+          },
+          "why": {
+            "en": "Swimming lessons and Swim Doctor sessions for children; the café is a stop after the pool",
+            "th": "มีคลาสสอนว่ายน้ำและเซสชัน Swim Doctor สำหรับเด็ก และแวะคาเฟ่หลังว่ายน้ำได้"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "London Fields Lido, London Fields West Side, London E8 3EU, UK",
+          "ok": "2026-11",
+          "src": "https://www.better.org.uk/leisure-centre/london/hackney/london-fields-lido"
         }
     ]
     }

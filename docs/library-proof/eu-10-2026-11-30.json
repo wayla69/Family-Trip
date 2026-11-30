@@ -1,0 +1,378 @@
+{
+  "town": "eu (Europe round 10: things to do in Ireland, Amsterdam, Berlin and Potsdam, Cologne, Milan, London, Sicily, Venice, the Dolomites, Rothenburg and Dinkelsbühl, York, Stockholm, the Cinque Terre; places to eat in Amsterdam, Seville, the Dolomites, Bruges)",
+  "kind": "added",
+  "checked": "2026-11-30",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs; rows that failed only because the live page differed from the agent's saved copy were checked against the saved copy -> every place opened on Google Maps on 30 Nov 2026 by checker agents, kept only when open, the same name and in the town; the unclear ones opened again by hand; kept by hand: public ferries and the Drachenfels railway (routes Maps lists without one place page), Rifugio Fedare (Passo Giau, filed under Colle Santa Lucia), Cologne's children's library (now in the central library's interim building), the Ballinadee farm (renamed on Maps), Galway's Eyre Square playground (Kennedy Park on Maps), and well-known parks Maps listed without one page -> Thai and English by writer agents to docs/STYLE.md.",
+  "towns": {
+    "be-bruges": {
+      "eat": [
+        {
+          "name": "Frituur De Bosrand",
+          "src": "https://brugesvegan.com/2025/04/22/frituur-de-bosrand-brugge/"
+        }
+      ]
+    },
+    "es-seville": {
+      "eat": [
+        {
+          "name": "Sr. Cangrejo",
+          "src": "https://sevillasecreta.co/los-10-mejores-postres-que-te-comeras-en-sevilla/"
+        },
+        {
+          "name": "Restaurante La Cochera del Abuelo",
+          "src": "https://sevillasecreta.co/los-10-mejores-postres-que-te-comeras-en-sevilla/"
+        }
+      ]
+    },
+    "it-dolomites": {
+      "eat": [
+        {
+          "name": "Rifugio Fedare",
+          "src": "https://cortina.dolomiti.org/dove-dormire/rifugio-fedare-en"
+        },
+        {
+          "name": "i Tablà",
+          "src": "https://www.altabadia.org/en/info/restaurants/detail/gastronomy/i-tabla"
+        }
+      ],
+      "do": [
+        {
+          "name": "Runkelstein Castle",
+          "src": "https://www.bolzano-bozen.it/en/blog-en/bolzano-with-children-stories-science-and-fun"
+        },
+        {
+          "name": "Bolzano Lido outdoor pool",
+          "src": "https://www.suedtirol.info/en/en/experiences-and-events/plp-experiences/experiences-south-tyrol/pdp-experience.smgpoiarchapp98.outdoor-pool-lido-in-bolzano.bolzano-centro-bozen-zentrum"
+        },
+        {
+          "name": "Lake Misurina",
+          "src": "https://www.volpidelvajolet.it/2026/07/lago-di-misurina-come-arrivare.html"
+        }
+      ]
+    },
+    "nl-amsterdam": {
+      "eat": [
+        {
+          "name": "De Waterkant Restaurant",
+          "src": "https://artis.nl/en/plan-your-visit/refreshments/de-waterkant"
+        },
+        {
+          "name": "NEMO Museumrestaurant",
+          "src": "https://www.nemosciencemuseum.nl/en/visit/food-drink"
+        }
+      ],
+      "do": [
+        {
+          "name": "De Natureluur",
+          "src": "https://www.iamsterdam.com/ontdek/voor-familie-en-kinderen/speeltuinen"
+        },
+        {
+          "name": "Speeltuin UJ Klaren",
+          "src": "https://www.iamsterdam.com/ontdek/voor-familie-en-kinderen/speeltuinen"
+        },
+        {
+          "name": "Rembrandtpark",
+          "src": "https://www.iamsterdam.com/ontdek/voor-familie-en-kinderen/speeltuinen"
+        },
+        {
+          "name": "Speeltuin Mariotteplein",
+          "src": "https://www.iamsterdam.com/ontdek/voor-familie-en-kinderen/speeltuinen"
+        },
+        {
+          "name": "Natuurspeeltuin NoordOogst",
+          "src": "https://www.iamsterdam.com/ontdek/voor-familie-en-kinderen/speeltuinen"
+        },
+        {
+          "name": "Speeltuin in Het Brasapark",
+          "src": "https://www.iamsterdam.com/ontdek/voor-familie-en-kinderen/speeltuinen"
+        },
+        {
+          "name": "Het Zuiderbad",
+          "src": "https://www.kidsproof.nl/amsterdam/uitje/Zuiderbad-zwemmen-baby-kleuter-zwembad-waterpret/"
+        },
+        {
+          "name": "Nieuwe Meer beach play area",
+          "src": "https://www.yellowbike.nl/en/cycling-to-amsterdams-best-playgrounds-with-kids/"
+        }
+      ]
+    },
+    "de-berlin": {
+      "do": [
+        {
+          "name": "Mauerpark",
+          "src": "https://gruen-berlin.de/en/projects/parks/mauerpark/leisure-recreation"
+        },
+        {
+          "name": "Children’s Farm at Görlitzer Park",
+          "src": "https://www.visitberlin.de/en/childrens-farm-gorlitzer-park"
+        },
+        {
+          "name": "Görlitzer Park",
+          "src": "https://www.visitberlin.de/en/childrens-farm-gorlitzer-park"
+        },
+        {
+          "name": "Natur-Park Südgelände",
+          "src": "https://www.visitberlin.de/en/natur-park-sudgelande"
+        },
+        {
+          "name": "Rowing ferry F24 Rahnsdorf–Müggelheim",
+          "src": "https://www.berlin.de/en/public-transportation/ferries/3902835-7322324-ferry-f24.en.html"
+        },
+        {
+          "name": "Friendship Island",
+          "src": "https://www.potsdamtourismus.de/en/planung/potsdam-fuer-familien"
+        },
+        {
+          "name": "Potsdam Film Museum",
+          "src": "https://www.potsdamtourismus.de/en/planung/potsdam-fuer-familien"
+        }
+      ]
+    },
+    "de-cologne": {
+      "do": [
+        {
+          "name": "Volksgarten",
+          "src": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/parks/volksgarten"
+        },
+        {
+          "name": "Forstbotanischer Garten",
+          "src": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/parks/forstbotanischer-garten"
+        },
+        {
+          "name": "Rhine ferry Langel–Hitdorf",
+          "src": "https://www.koeln.de/tourismus/ll/beliebte-koelner-schiffstouren/rheinfaehre-koeln-langel-hitdorf/"
+        },
+        {
+          "name": "Children’s Library (Kinderbibliothek)",
+          "src": "https://www.stadt-koeln.de/leben-in-koeln/stadtbibliothek/kinderbibliothek"
+        },
+        {
+          "name": "Drachenfelsbahn",
+          "src": "https://www.drachenfelsbahn.de/"
+        },
+        {
+          "name": "Finkens Garten",
+          "src": "https://www.stadt-koeln.de/artikel/05252/index.html"
+        },
+        {
+          "name": "KölnTriangle (LVR tower)",
+          "src": "https://www.koeln.de/tourismus/sehenswertes/koelntriangle/"
+        }
+      ]
+    },
+    "de-rothenburg": {
+      "do": [
+        {
+          "name": "Hallenbad Dinkelsbühl",
+          "src": "https://freizeitmonster.de/blog/familienfreundliche-aktivitaeten-dinkelsbuehl"
+        },
+        {
+          "name": "City Wall Playground",
+          "src": "https://www.mkewithkids.com/?p=127022"
+        },
+        {
+          "name": "Museum 3. Dimension",
+          "src": "https://www.3D-Museum.de"
+        }
+      ]
+    },
+    "gb-london": {
+      "do": [
+        {
+          "name": "Holland Park",
+          "src": "https://www.rbkc.gov.uk/hollandpark"
+        },
+        {
+          "name": "Brockwell Park",
+          "src": "https://www.lambeth.gov.uk/parks/brockwell-park"
+        },
+        {
+          "name": "Crystal Palace Park Dinosaur Playground",
+          "src": "https://www.bromley.gov.uk/news/article/960/crystal-palace-park-dinosaur-playground-roars-into-action"
+        },
+        {
+          "name": "Marylebone Green Playground",
+          "src": "https://www.royalparks.org.uk/parks/the-regents-park/things-to-see-and-do/childrens-playgrounds/marylebone-green-playground"
+        },
+        {
+          "name": "London Fields Lido",
+          "src": "https://www.better.org.uk/leisure-centre/london/hackney/london-fields-lido"
+        }
+      ]
+    },
+    "gb-york": {
+      "do": [
+        {
+          "name": "West Bank Park play area",
+          "src": "https://www.york.gov.uk/directory-record/2840/west-bank-park-play-area"
+        },
+        {
+          "name": "Yearsley Swimming Pool",
+          "src": "https://www.better.org.uk/leisure-centre/york/yearsley-pool"
+        }
+      ]
+    },
+    "ie-ireland": {
+      "do": [
+        {
+          "name": "Fota Wildlife Park",
+          "src": "https://trips.ie/articles/cork-with-kids/"
+        },
+        {
+          "name": "Ballinadee Bus Coffee Shop & Animal Sanctuary",
+          "src": "https://trips.ie/articles/cork-with-kids/"
+        },
+        {
+          "name": "Fitzgerald Park",
+          "src": "https://trips.ie/articles/cork-with-kids/"
+        },
+        {
+          "name": "Cork Public Museum",
+          "src": "https://trips.ie/articles/cork-with-kids/"
+        },
+        {
+          "name": "Farran Woods",
+          "src": "https://www.echolive.ie/corkviews/arid-41817425.html"
+        },
+        {
+          "name": "St Anne's Park",
+          "src": "https://www.visitdublin.com/guides/dublin-walks-and-cycles"
+        },
+        {
+          "name": "Marlay Park",
+          "src": "https://www.visitdublin.com/guides/dublin-walks-and-cycles"
+        },
+        {
+          "name": "Eyre Square Playground",
+          "src": "https://trips.ie/articles/galway-with-kids/"
+        }
+      ]
+    },
+    "it-cinqueterre": {
+      "do": [
+        {
+          "name": "Punta Secco beach",
+          "src": "https://discoverportovenere.com/best-beaches-in-portovenere/"
+        }
+      ]
+    },
+    "it-milan": {
+      "do": [
+        {
+          "name": "Giardini Pierangelo Bertoli",
+          "src": "https://www.milanofree.it/milano/bambini/parchi-giochi-inclusivi-a-milano-9-aree-accessibili-per-tutti-i-bambini.html"
+        },
+        {
+          "name": "Giardini Santa Maria alla Fontana",
+          "src": "https://www.milanofree.it/milano/bambini/parchi-giochi-inclusivi-a-milano-9-aree-accessibili-per-tutti-i-bambini.html"
+        },
+        {
+          "name": "Giardini di piazza Ovidio",
+          "src": "https://www.milanofree.it/milano/bambini/parchi-giochi-inclusivi-a-milano-9-aree-accessibili-per-tutti-i-bambini.html"
+        },
+        {
+          "name": "Piazza Paci",
+          "src": "https://www.milanofree.it/milano/bambini/parchi-giochi-inclusivi-a-milano-9-aree-accessibili-per-tutti-i-bambini.html"
+        },
+        {
+          "name": "Idrobeach",
+          "src": "https://www.mentelocale.it/milano/126641-piscine-aperte-a-milano-e-dintorni-nell-estate-2026-la-guida-con-orari-e-prezzi.htm"
+        },
+        {
+          "name": "Gioco at the Triennale",
+          "src": "https://www.mentelocale.it/milano/90878-gioco-il-nuovo-spazio-per-bambini-della-triennale-di-milano-info-e-orari.htm"
+        },
+        {
+          "name": "Sant'Abbondio pool",
+          "src": "https://www.mentelocale.it/milano/126641-piscine-aperte-a-milano-e-dintorni-nell-estate-2026-la-guida-con-orari-e-prezzi.htm"
+        }
+      ]
+    },
+    "it-sicily": {
+      "do": [
+        {
+          "name": "Villa Giulia",
+          "src": "https://www.italia.it/en/sicily/palermo/villa-giulia"
+        },
+        {
+          "name": "La Città dei Ragazzi",
+          "src": "https://www.balarm.it/news/la-citta-dei-ragazzi-riapre-a-palermo-il-nuovo-parco-fra-trenino-battello-e-laboratori-170862"
+        },
+        {
+          "name": "Pietro Piraino Toy and Waxwork Museum",
+          "src": "https://www.visitsicily.info/en/holiday-in-palermo-with-children-and-teenagers/"
+        },
+        {
+          "name": "EcoCampus Casaboli",
+          "src": "https://www.visitsicily.info/en/holiday-in-palermo-with-children-and-teenagers/"
+        }
+      ]
+    },
+    "it-venice": {
+      "do": [
+        {
+          "name": "Bluemoon beach",
+          "src": "https://www.visitlido.it/en/?p=18647"
+        },
+        {
+          "name": "San Nicolò beach",
+          "src": "https://www.visitlido.it/en/?p=18647"
+        },
+        {
+          "name": "Casermetta 9, Forte Marghera",
+          "src": "https://muvemestre.visitmuve.it/en/casermette/"
+        },
+        {
+          "name": "Torcello Museum",
+          "src": "https://torcello.visitmuve.it/en/?p=1196"
+        }
+      ]
+    },
+    "se-stockholm": {
+      "do": [
+        {
+          "name": "Rum för barn, Kulturhuset",
+          "src": "https://biblioteket.stockholm.se/bibliotek/rum-for-barn"
+        },
+        {
+          "name": "Medelhavsmuseet",
+          "src": "https://www.varldskulturmuseerna.se/medelhavsmuseet/"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "closed on Google Maps (30 Nov 2026), most for the winter": [
+      "Imaginosity (for good)",
+      "Pof (for good)",
+      "IJ-Kantine (for good)",
+      "Strandbad Wannsee",
+      "the Zardini museum",
+      "York Maze",
+      "Acquatica Park",
+      "Heladería Verdú"
+    ],
+    "another place on Google Maps": [
+      "Lunchroom Lastig",
+      "Frío Fino",
+      "Megaplay Dinkelsbühl",
+      "Villetta Beach",
+      "the ARTIS Planetarium café"
+    ],
+    "not one place on Google Maps": [
+      "the Lido seafront"
+    ],
+    "refused source": [
+      "thetourguy.com (a tour seller)",
+      "happycow.net (a review directory)",
+      "urlaubspartner.net (an affiliate travel guide)"
+    ],
+    "other": [
+      "hotel or lodge restaurants: La Chaumière (Chamonix)",
+      "chains or several shops: Manu Jara, the Benugo-run museum café",
+      "Tumbles' soft-play café (customers only; Tumbles is already a thing to do)",
+      "two more ARTIS zoo cafés (two kept)",
+      "Venice, York, Edinburgh and Chamonix places to eat: nothing dated or open found this round"
+    ]
+  }
+}

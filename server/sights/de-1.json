@@ -1320,6 +1320,290 @@
           "q": "Seebad Friedrichshagen, Müggelseedamm 216, 12587 Berlin, Germany",
           "ok": "2026-11",
           "src": "https://www.berlin.de/en/sports-leisure/swimming-pools/7651659-7642368-strandbad-friedrichshagen.en.html"
+        },
+        {
+          "name": {
+            "en": "Mauerpark",
+            "th": "เมาเออร์ปาร์ก"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Mauerpark, Bernauer Str. 63",
+            "th": "เมาเออร์ปาร์ก, Bernauer Str. 63 เบอร์ลิน"
+          },
+          "what": {
+            "en": "A long city park with a new 2,000 square metre playground made with the children of the neighbourhood, and a Sunday flea market",
+            "th": "สวนยาวกลางเมืองที่มีสนามเด็กเล่นใหม่ 2,000 ตารางเมตรที่ทำร่วมกับเด็กในละแวก และตลาดนัดวันอาทิตย์"
+          },
+          "why": {
+            "en": "A playground built from ideas the local children drew and made, with plenty of benches for parents to sit and watch",
+            "th": "สนามเด็กเล่นสร้างจากไอเดียที่เด็กในละแวกวาดและทำ มีม้านั่งให้พ่อแม่นั่งดูเยอะ"
+          },
+          "tip": {
+            "en": "The Sunday flea market is busy; the page says the flea market area is used as a sports area on weekdays",
+            "th": "ตลาดนัดวันอาทิตย์คนแน่น หน้าเว็บบอกว่าวันธรรมดาพื้นที่ตลาดใช้เป็นลานกีฬา"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Mauerpark, Bernauer Str. 63, 13355 Berlin, Germany",
+          "ok": "2026-11",
+          "src": "https://gruen-berlin.de/en/projects/parks/mauerpark/leisure-recreation"
+        },
+        {
+          "name": {
+            "en": "Children’s Farm at Görlitzer Park",
+            "th": "ฟาร์มเด็กที่เกอร์ลิทเซอร์ปาร์ก"
+          },
+          "local": "Kinderbauernhof am Görlitzer Park",
+          "kind": "farm",
+          "area": {
+            "en": "Kreuzberg, Wiener Str. 59B",
+            "th": "ครอยซ์แบร์ก, Wiener Str. 59B"
+          },
+          "what": {
+            "en": "A children's farm on the edge of Görlitzer Park where children can look at and look after pigs, donkeys, sheep, rabbits, guinea pigs, ducks and geese",
+            "th": "ฟาร์มเด็กริมเกอร์ลิทเซอร์ปาร์ก เด็กดูและช่วยดูแลหมู ลา แกะ กระต่าย หนูตะเภา เป็ด และห่าน"
+          },
+          "why": {
+            "en": "Children can touch and look after the animals, and there is a garden, workshops and an adult-free day for children aged 6 to 15",
+            "th": "เด็กสัมผัสและช่วยดูแลสัตว์ได้ มีสวน เวิร์กช็อป และวันไม่มีผู้ใหญ่สำหรับเด็ก 6–15 ปี"
+          },
+          "tip": {
+            "en": "Adult-free day for children aged 6 to 15 only; check the opening hours on the page before going",
+            "th": "วันไม่มีผู้ใหญ่สำหรับเด็ก 6–15 ปีเท่านั้น เช็กเวลาเปิดที่หน้าเว็บก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Children's Farm on the Görlitz e.V., Wiener Str. 59B, 10999 Berlin, Germany",
+          "ok": "2026-11",
+          "src": "https://www.visitberlin.de/en/childrens-farm-gorlitzer-park"
+        },
+        {
+          "name": {
+            "en": "Görlitzer Park",
+            "th": "เกอร์ลิทเซอร์ปาร์ก"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Kreuzberg, Görlitzer Str. 3",
+            "th": "ครอยซ์แบร์ก, Görlitzer Str. 3"
+          },
+          "what": {
+            "en": "A large city park in Kreuzberg with lawns and playgrounds, next to the children's farm",
+            "th": "สวนใหญ่กลางเมืองในครอยซ์แบร์ก มีสนามหญ้าและสนามเด็กเล่น อยู่ติดฟาร์มเด็ก"
+          },
+          "why": {
+            "en": "After the farm, children can play on the lawns and playgrounds",
+            "th": "หลังดูฟาร์ม เด็กเล่นที่สนามหญ้าและสนามเด็กเล่นได้"
+          },
+          "tip": {
+            "en": "Free to enter; the Edelweiss café restaurant is in the park",
+            "th": "เข้าฟรี มีร้านคาเฟ่ Edelweiss อยู่ในสวน"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Görlitzer Park, Görlitzer Str. 3, 10997 Berlin, Germany",
+          "ok": "2026-11",
+          "src": "https://www.visitberlin.de/en/childrens-farm-gorlitzer-park"
+        },
+        {
+          "name": {
+            "en": "Natur-Park Südgelände",
+            "th": "นาทูร์ปาร์ก ซือด์เกอเลนเด"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Schöneberg, former Tempelhof rail yard",
+            "th": "เชินแบร์ก ลานรถไฟเทมเพิลฮอฟเดิม"
+          },
+          "what": {
+            "en": "A former railway marshalling yard turned into a nature park, with an old steam locomotive, one of the oldest turntables in Germany and a 50-metre water tower",
+            "th": "ลานจอดรถไฟเก่าที่กลายเป็นสวนธรรมชาติ มีหัวรถจักรไอน้ำเก่า แท่นหมุนรถไฟที่เก่าแก่ที่สุดแห่งหนึ่งในเยอรมนี และหอเก็บน้ำสูง 50 เมตร"
+          },
+          "why": {
+            "en": "A real steam locomotive and an old turntable to see, and forest paths to explore; the page says two barrier-free circular trails open up the grounds",
+            "th": "มีหัวรถจักรไอน้ำจริงและแท่นหมุนเก่าให้ดู กับทางป่าให้เดินสำรวจ หน้าเว็บบอกว่ามีเส้นทางวงกลมไร้สิ่งกีดขวางสองเส้น"
+          },
+          "tip": {
+            "en": "The 1-kilometre small circuit covers the water tower and steam locomotive; the large circuit is 2.7 km",
+            "th": "ทางวงเล็ก 1 กิโลเมตรผ่านหอเก็บน้ำและหัวรถจักรไอน้ำ ทางวงใหญ่ยาว 2.7 กม."
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Natur Park Südgelände, Prellerweg 47-49, 12157 Berlin, Germany",
+          "ok": "2026-11",
+          "src": "https://www.visitberlin.de/en/natur-park-sudgelande"
+        },
+        {
+          "name": {
+            "en": "Rowing ferry F24 Rahnsdorf–Müggelheim",
+            "th": "เรือพายข้ามฟาก F24 ราห์นสดอร์ฟ–มึกเกลไฮม์"
+          },
+          "local": "Fähre F24 Rahnsdorf – Müggelheim",
+          "kind": "ride",
+          "area": {
+            "en": "Rahnsdorf to Müggelheim, Treptow-Köpenick",
+            "th": "ราห์นสดอร์ฟถึงมึกเกลไฮม์ เทรปโทว์-เคอเพนิก"
+          },
+          "what": {
+            "en": "A rowboat ferry across the Müggelspree, the smallest ferry in Berlin, crossing in about twelve rowing strokes",
+            "th": "เรือพายข้ามแม่น้ำมึกเกลสเปร ข้ามฟากที่เล็กที่สุดในเบอร์ลิน ข้ามได้ในราว 12 พาย"
+          },
+          "why": {
+            "en": "The crossing is made by rowboat, so children can watch the boat being rowed across the river",
+            "th": "ข้ามด้วยเรือพาย เด็กๆ ดูเรือถูกพายข้ามแม่น้ำได้"
+          },
+          "tip": {
+            "en": "Runs on weekends and public holidays, from early May to early October, every hour from 11:00 to 19:00; check the current timetable first",
+            "th": "วิ่งเฉพาะเสาร์–อาทิตย์และวันหยุดนักขัตฤกษ์ ต้นพฤษภาคมถึงต้นตุลาคม ทุกชั่วโมง 11:00–19:00 เช็กตารางล่าสุดก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Fähre F24 Rahnsdorf – Müggelheim, Rahnsdorf, Berlin, Germany",
+          "ok": "2026-11",
+          "src": "https://www.berlin.de/en/public-transportation/ferries/3902835-7322324-ferry-f24.en.html"
+        },
+        {
+          "name": {
+            "en": "Friendship Island",
+            "th": "เกาะมิตรภาพ พอทซ์ดัม"
+          },
+          "local": "Freundschaftsinsel",
+          "kind": "park",
+          "area": {
+            "en": "Innenstadt, Potsdam",
+            "th": "อินเนนชตัดท์ พอทซ์ดัม"
+          },
+          "what": {
+            "en": "An island park in Potsdam with a large playground, pedal boats and an island café",
+            "th": "สวนบนเกาะในพอทซ์ดัม มีสนามเด็กเล่นใหญ่ เรือถีบ และคาเฟ่บนเกาะ"
+          },
+          "why": {
+            "en": "Children can play on the large playground and the page says they can be the prince or princess on a pedal boat ride",
+            "th": "เด็กเล่นที่สนามเด็กเล่นใหญ่ได้ และหน้าเว็บบอกว่านั่งเรือถีบเป็นเจ้าชายเจ้าหญิงได้"
+          },
+          "tip": {
+            "en": "The page suggests the island café for a relaxing finish to the day",
+            "th": "หน้าเว็บแนะนำคาเฟ่บนเกาะไว้พักผ่อนปิดท้ายวัน"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Freundschaftsinsel, Innenstadt, Potsdam, Germany",
+          "ok": "2026-11",
+          "src": "https://www.potsdamtourismus.de/en/planung/potsdam-fuer-familien"
+        },
+        {
+          "name": {
+            "en": "Potsdam Film Museum",
+            "th": "พิพิธภัณฑ์ภาพยนตร์พอทซ์ดัม"
+          },
+          "local": "Filmmuseum Potsdam",
+          "kind": "museumkid",
+          "area": {
+            "en": "Breite Str. 1A (Marstall), Potsdam",
+            "th": "Breite Str. 1A (มาร์ชทัลล์) พอทซ์ดัม"
+          },
+          "what": {
+            "en": "A film museum in Potsdam with exhibits from famous productions filmed in the city",
+            "th": "พิพิธภัณฑ์ภาพยนตร์ในพอทซ์ดัม มีนิทรรศการจากผลงานดังที่ถ่ายทำในเมือง"
+          },
+          "why": {
+            "en": "The page says there is plenty for children to do at the interactive stations",
+            "th": "หน้าเว็บบอกว่ามีจุดอินเทอร์แอกทีฟให้เด็กทำได้เยอะ"
+          },
+          "tip": {
+            "en": "Indoors, a good rainy-day stop in Potsdam",
+            "th": "อยู่ในร่ม เหมาะเป็นที่หลบฝนในพอทซ์ดัม"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Filmmuseum Potsdam, Breite Str. 1A, 14467 Potsdam, Germany",
+          "ok": "2026-11",
+          "src": "https://www.potsdamtourismus.de/en/planung/potsdam-fuer-familien"
         }
     ]
     },
@@ -2357,6 +2641,288 @@
           },
           "q": "Ossendorfbad, Äußere Kanalstraße 191, Ossendorf, Köln, Germany",
           "src": "https://koelnbaeder.de/bad/ossendorfbad/attraktionen"
+        },
+        {
+          "name": {
+            "en": "Volksgarten",
+            "th": "โฟล์คส์การ์เทน"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Südliche Neustadt, Volksgartenstraße",
+            "th": "ซือด์ลิเชอ นอยชตัดท์, Volksgartenstraße โคโลญ"
+          },
+          "what": {
+            "en": "A park of almost 14 hectares with a rock garden, a large pond with a 28-metre fountain and a hidden rose garden",
+            "th": "สวนเกือบ 14 เฮกตาร์ มีสวนหิน บ่อใหญ่พร้อมน้ำพุสูง 28 เมตร และสวนกุหลาบที่ซ่อนอยู่"
+          },
+          "why": {
+            "en": "A large playground for children to run about in, and pedal boats to rent on the pond",
+            "th": "มีสนามเด็กเล่นใหญ่ให้วิ่งเล่น และเช่าเรือถีบในบ่อได้"
+          },
+          "tip": {
+            "en": "Bus 142 to the Volksgarten stop; the page names no closing time or fee",
+            "th": "นั่งรถบัสสาย 142 ไปป้าย Volksgarten หน้าเว็บไม่ระบุเวลาปิดหรือค่าเข้า"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Volksgarten, Eifelstraße, 50677 Köln, Germany",
+          "ok": "2026-11",
+          "src": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/parks/volksgarten"
+        },
+        {
+          "name": {
+            "en": "Forstbotanischer Garten",
+            "th": "ฟอร์สท์โบทานิเชอร์ การ์เทน โคโลญ"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Rodenkirchen",
+            "th": "โรเดนเคียร์เชน"
+          },
+          "what": {
+            "en": "An arboretum planted from the early 1960s with trees and shrubs from around the world: a rhododendron gorge, a heather garden, a peony meadow and a Japanese section",
+            "th": "สวนรุกขชาติปลูกตั้งแต่ต้นทศวรรษ 1960 มีต้นไม้และพุ่มไม้จากทั่วโลก เช่น หุบเขาโรโดเดนดรอน สวนฮีทเทอร์ ทุ่งโบตั๋น และมุมญี่ปุ่น"
+          },
+          "why": {
+            "en": "Something to see in every season: cherry and azalea blossom in spring, and the autumn colour of the fan maples",
+            "th": "มีของดูทุกฤดู ดอกซากุระและอะซาเลียในฤดูใบไม้ผลิ และสีใบเมเปิลสวนใบพัดในฤดูใบไม้ร่วง"
+          },
+          "tip": {
+            "en": "Open 9–16 in January, February, November and December; 9–18 in March, September and October; 9–20 from April to August",
+            "th": "เปิด 9–16 โมงในเดือนม.ค. ก.พ. พ.ย. และธ.ค. 9–18 โมงในมี.ค. ก.ย. และต.ค. 9–20 โมงช่วงเม.ย.–ส.ค."
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Forstbotanischer Garten Köln, Rodenkirchen, Köln, Germany",
+          "ok": "2026-11",
+          "src": "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/parks/forstbotanischer-garten"
+        },
+        {
+          "name": {
+            "en": "KölnTriangle (LVR tower)",
+            "th": "เคิล์นไทรแองเกิล (หอ LVR)"
+          },
+          "kind": "views",
+          "area": {
+            "en": "Right bank of the Rhine, Ottoplatz 1",
+            "th": "ฝั่งขวาของแม่น้ำไรน์, Ottoplatz 1 โคโลญ"
+          },
+          "what": {
+            "en": "A 400 square metre observation platform more than 100 metres up, with a panoramic view over Cologne and the cathedral",
+            "th": "ชานชมวิว 400 ตารางเมตรสูงกว่า 100 เมตร เห็นวิวพาโนรามาของโคโลญและมหาวิหาร"
+          },
+          "why": {
+            "en": "Children under 12 go in free",
+            "th": "เด็กต่ำกว่า 12 ปีเข้าฟรี"
+          },
+          "tip": {
+            "en": "Printed hours: 11:00–20:00 daily, Friday and Saturday to 22:00; closed in storm and thunder; there is a car park beneath the tower",
+            "th": "เวลาที่พิมพ์ไว้: 11:00–20:00 ทุกวัน ศุกร์และเสาร์ถึง 22:00 ปิดเมื่อมีพายุฟ้าร้อง มีที่จอดรถใต้หอ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €5 adults and teenagers · children up to 12 free",
+            "th": "≈ €5 ผู้ใหญ่และวัยรุ่น · เด็กถึง 12 ปีฟรี"
+          },
+          "book": "none",
+          "q": "Cologne Triangle, Ottoplatz 1, 50679 Köln, Germany",
+          "ok": "2026-11",
+          "src": "https://www.koeln.de/tourismus/sehenswertes/koelntriangle/"
+        },
+        {
+          "name": {
+            "en": "Rhine ferry Langel–Hitdorf",
+            "th": "เรือข้ามฟากไรน์ ลังเงล–ฮิตดอร์ฟ"
+          },
+          "local": "Rheinfähre Langel/Hitdorf",
+          "kind": "ride",
+          "area": {
+            "en": "Langel, north Cologne; landing Hitdorfer Fährweg",
+            "th": "ลังเงล โคโลญเหนือ ท่าเรือ Hitdorfer Fährweg"
+          },
+          "what": {
+            "en": "The car and passenger ferry MS St. Michael crosses the Rhine in the north of Cologne; it also carries bicycles, motorbikes, cars, vans and lorries",
+            "th": "เรือข้ามฟากรถและผู้โดยสาร MS St. Michael ข้ามแม่น้ำไรน์ทางเหนือของโคโลญ รับจักรยาน มอเตอร์ไซค์ รถยนต์ รถตู้ และรถบรรทุกด้วย"
+          },
+          "why": {
+            "en": "A quick trip on the Rhine on a working ferry",
+            "th": "นั่งเรือข้ามแม่น้ำไรน์แบบสั้นๆ บนเรือทำงานจริง"
+          },
+          "tip": {
+            "en": "Adults ≈ €2; vehicles pay other rates",
+            "th": "ผู้ใหญ่ ≈ €2 ยานพาหนะคิดอัตราอื่น"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "≈ €2 adults",
+            "th": "≈ €2 ผู้ใหญ่"
+          },
+          "book": "none",
+          "q": "Rheinfähre Langel/Hitdorf, Langel, Köln, Germany",
+          "ok": "2026-11",
+          "src": "https://www.koeln.de/tourismus/ll/beliebte-koelner-schiffstouren/rheinfaehre-koeln-langel-hitdorf/"
+        },
+        {
+          "name": {
+            "en": "Children’s Library (Kinderbibliothek)",
+            "th": "ห้องสมุดเด็ก คินเดอร์บิบลิโอเทค โคโลญ"
+          },
+          "local": "Stadtbibliothek Köln – Kinderbibliothek",
+          "kind": "culture",
+          "area": {
+            "en": "Cologne city library",
+            "th": "ห้องสมุดเมืองโคโลญ"
+          },
+          "what": {
+            "en": "The children's library of Cologne's city library, with children's media of every kind, a games collection, a library of things and changing exhibitions",
+            "th": "ห้องสมุดเด็กของห้องสมุดเมืองโคโลญ มีสื่อสำหรับเด็กทุกชนิด คลังเกม คลังของให้ยืม และนิทรรศการหมุนเวียน"
+          },
+          "why": {
+            "en": "A reading and play place for children from 0 to 12, with programmes for each age group",
+            "th": "ที่อ่านและเล่นสำหรับเด็ก 0–12 ปี มีกิจกรรมแยกตามวัย"
+          },
+          "tip": {
+            "en": "Check the opening hours on the city's page before you go",
+            "th": "เช็กเวลาเปิดที่หน้าเว็บของเมืองก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Stadtbibliothek Köln – Kinderbibliothek, Interim Zentralbibliothek, Köln, Germany",
+          "ok": "2026-11",
+          "src": "https://www.stadt-koeln.de/leben-in-koeln/stadtbibliothek/kinderbibliothek"
+        },
+        {
+          "name": {
+            "en": "Drachenfelsbahn",
+            "th": "ดรัคเคินเฟลส์บาห์น"
+          },
+          "kind": "ride",
+          "area": {
+            "en": "Königswinter, up to the Drachenfels plateau (Siebengebirge)",
+            "th": "เคอนิกส์วินเทอร์ ขึ้นสู่ที่ราบสูงดรัคเคินเฟลส์ (ซีเบินเกอเบียร์เกอ)"
+          },
+          "what": {
+            "en": "Germany's oldest rack railway, running since 1883 from the old town of Königswinter up to the Drachenfels plateau in the Siebengebirge hills",
+            "th": "รถไฟรางฟันเฟืองที่เก่าแก่ที่สุดของเยอรมนี วิ่งตั้งแต่ปี 1883 จากเมืองเก่าเคอนิกส์วินเทอร์ขึ้นสู่ที่ราบสูงดรัคเคินเฟลส์ในเทือกเขาซีเบินเกอเบียร์เกอ"
+          },
+          "why": {
+            "en": "The ride up the hill is the point of the trip: a cog train on the slope",
+            "th": "การนั่งขึ้นเขาคือจุดเด่นของทริป รถไฟฟันเฟืองไต่ทางลาด"
+          },
+          "tip": {
+            "en": "On Advent weekends the ticket office is open 13:00–18:00 and the train runs from 12:00 to 19:45; tickets are also sold at machines and online",
+            "th": "ช่วงสุดสัปดาห์เทศกาลอเดเวนต์ ห้องจำหน่ายตั๋วเปิด 13:00–18:00 รถไฟวิ่ง 12:00–19:45 มีตู้ขายตั๋วและขายออนไลน์ด้วย"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Drachenfelsbahn, Drachenfelsstraße 53, Königswinter, Germany",
+          "ok": "2026-11",
+          "src": "https://www.drachenfelsbahn.de/"
+        },
+        {
+          "name": {
+            "en": "Finkens Garten",
+            "th": "ฟิงเคินส์ การ์เทน"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Friedrich-Ebert-Straße 49, Rodenkirchen",
+            "th": "Friedrich-Ebert-Straße 49 โรเดนเคียร์เชน โคโลญ"
+          },
+          "what": {
+            "en": "A nature-experience garden where children learn about plants and animals through the four seasons, with chickens to look after",
+            "th": "สวนประสบการณ์ธรรมชาติที่เด็กเรียนรู้เรื่องพืชและสัตว์ตลอดสี่ฤดู มีไก่ให้ดูแล"
+          },
+          "why": {
+            "en": "Free guided nature walks for children, mostly kindergarten groups, weekdays at about 10 a.m.; the page also offers tours for 3 to 6 year olds",
+            "th": "มีทัวร์เดินชมธรรมชาติฟรีสำหรับเด็ก ส่วนใหญ่เป็นกลุ่มอนุบาล วันธรรมดาราว 10:00 และมีทัวร์สำหรับเด็ก 3–6 ปี"
+          },
+          "tip": {
+            "en": "Open daily from 09:00 to sunset; no dogs and no bicycles on the site; group tours are booked by phone",
+            "th": "เปิดทุกวัน 09:00 ถึงพระอาทิตย์ตก ห้ามนำสุนัขและจักรยานเข้า ทัวร์กลุ่มจองทางโทรศัพท์"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            0
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free guided tours",
+            "th": "ทัวร์นำเที่ยวฟรี"
+          },
+          "book": "rec",
+          "q": "Finkens Garten, Friedrich-Ebert-Straße 49, 50996 Köln-Rodenkirchen, Germany",
+          "ok": "2026-11",
+          "src": "https://www.stadt-koeln.de/artikel/05252/index.html"
         }
       ]
     },
@@ -6339,6 +6905,127 @@
           "q": "Frankenhüpfer Trampolinhalle, Südring 6, Uffenheim, Germany",
           "ok": "2026-11",
           "src": "https://www.frankenhuepfer.de/"
+        },
+        {
+          "name": {
+            "en": "Hallenbad Dinkelsbühl",
+            "th": "สระว่ายน้ำในร่มดิงเคิลส์บือล"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Kinderloreweg 2, Dinkelsbühl",
+            "th": "Kinderloreweg 2 ดิงเคิลส์บือล"
+          },
+          "what": {
+            "en": "The indoor swimming pool of Dinkelsbühl, open on cold days as well as warm ones.",
+            "th": "สระว่ายน้ำในร่มของดิงเคิลส์บือล เปิดทั้งวันหนาวและวันอุ่น"
+          },
+          "why": {
+            "en": "A pool for family outings and children's birthdays, and it stays open when the weather is cold.",
+            "th": "สระสำหรับพาครอบครัวไปเล่นและจัดวันเกิดเด็ก และเปิดแม้อากาศหนาว"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Hallenbad Dinkelsbühl, Kinderloreweg 2, Dinkelsbühl, Germany",
+          "ok": "2026-11",
+          "src": "https://freizeitmonster.de/blog/familienfreundliche-aktivitaeten-dinkelsbuehl"
+        },
+        {
+          "name": {
+            "en": "City Wall Playground",
+            "th": "สนามเด็กเล่นข้างกำแพงเมือง"
+          },
+          "local": "Spielplatz an der Stadtmauer",
+          "kind": "play",
+          "area": {
+            "en": "Outside the city wall, near Roderturm Tower",
+            "th": "นอกกำแพงเมือง ใกล้หอคอยโรเดอร์ทูร์ม"
+          },
+          "what": {
+            "en": "A small playground just outside the city walls, next to the Roderturm tower, where families take a break from the walk.",
+            "th": "สนามเด็กเล่นเล็กๆ นอกกำแพงเมือง ติดหอคอยโรเดอร์ทูร์ม ครอบครัวแวะพักจากการเดิน"
+          },
+          "why": {
+            "en": "A playground for the children after the walk along the walls, and parents can rest there.",
+            "th": "สนามให้เด็กเล่นหลังเดินบนกำแพง พ่อแม่นั่งพักได้"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Spielplatz an der Stadtmauer, Rothenburg ob der Tauber, Germany",
+          "ok": "2026-11",
+          "src": "https://www.mkewithkids.com/?p=127022"
+        },
+        {
+          "name": {
+            "en": "Museum 3. Dimension",
+            "th": "พิพิธภัณฑ์มิติที่ 3 (ดิงเคิลส์บือล)"
+          },
+          "kind": "museumkid",
+          "area": {
+            "en": "Nördlinger Str. 62, Dinkelsbühl",
+            "th": "Nördlinger Str. 62 ดิงเคิลส์บือล"
+          },
+          "what": {
+            "en": "A hands-on museum of 3D art and optical illusions over four floors, from stereo pictures to holography.",
+            "th": "พิพิธภัณฑ์ลองเล่นศิลปะ 3 มิติและภาพลวงตา 4 ชั้น ตั้งแต่ภาพสเตอริโอจนถึงโฮโลแกรม"
+          },
+          "why": {
+            "en": "Hands-on exhibits with illusions and brain teasers that children can try themselves.",
+            "th": "นิทรรศการลองเล่นเองได้ มีภาพลวงตาและปริศนาให้เด็กลอง"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "3D Museum, Nördlinger Str. 62, Dinkelsbühl, Germany",
+          "ok": "2026-11",
+          "src": "https://www.3D-Museum.de"
         }
       ]
     },

@@ -1783,6 +1783,47 @@
           "q": "San Terenzo beach, San Terenzo, Lerici, La Spezia, Italy",
           "ok": "2026-11",
           "src": "https://lericicoast.it/en/portfolio/beaches/"
+        },
+        {
+          "name": {
+            "en": "Punta Secco beach",
+            "th": "หาดปุนตาเซกโก"
+          },
+          "local": "Spiaggia di Punta Secco",
+          "kind": "beach",
+          "area": {
+            "en": "Palmaria Island, opposite Portovenere",
+            "th": "เกาะปัลมาเรีย ตรงข้ามปอร์โตเวเนเร"
+          },
+          "what": {
+            "en": "The main beach of Palmaria Island, opposite Portovenere, with free areas and beach club services.",
+            "th": "หาดหลักของเกาะปัลมาเรีย ตรงข้ามปอร์โตเวเนเร มีโซนฟรีและบริการบีชคลับ"
+          },
+          "why": {
+            "en": "A pebbly beach with rocks coming out of the sea, reached by a quick public boat ride.",
+            "th": "หาดกรวดที่มีโขดหินโผล่จากทะเล นั่งเรือสาธารณะไปเพียงไม่นาน"
+          },
+          "tip": {
+            "en": "Bring sturdy footwear; the page warns of rocks in the shallow water.",
+            "th": "พกรองเท้าที่แข็งแรง เว็บเตือนว่ามีก้อนหินในน้ำตื้น"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Spiaggia Punta Secco, Isola Palmaria, Portovenere, Italy",
+          "ok": "2026-11",
+          "src": "https://discoverportovenere.com/best-beaches-in-portovenere/"
         }
       ]
     },
@@ -2652,6 +2693,129 @@
           "q": "MUS LA Museum Ladin - Ursus ladinicus, San Cassiano, Italy",
           "ok": "2026-11",
           "src": "https://www.altabadia.org/en/ladin/ladin-culture/museums"
+        },
+        {
+          "name": {
+            "en": "Runkelstein Castle",
+            "th": "ปราสาทรุนเคลชไตน์ (กาสเตลรอนโคโล)"
+          },
+          "local": "Castel Roncolo",
+          "kind": "culture",
+          "area": {
+            "en": "Bolzano, a few minutes from the Talvera promenade",
+            "th": "โบลซาโน ห่างทางเดินริมแม่น้ำทัลเวราไม่กี่นาที"
+          },
+          "what": {
+            "en": "A medieval castle on a rocky spur with painted frescoes of knights and legends, and a children's audio guide.",
+            "th": "ปราสาทยุคกลางบนสันหินพร้อมภาพเฟรสโกอัศวินและตำนาน มีไกด์เสียงสำหรับเด็ก"
+          },
+          "why": {
+            "en": "A new permanent exhibition has activities and musical stations for children, and the frescoes show dragons and knights.",
+            "th": "นิทรรศการถาวรใหม่มีกิจกรรมและจุดดนตรีสำหรับเด็ก ภาพเฟรสโกมีมังกรและอัศวิน"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Castel Roncolo, Sentiero Imperatore Francesco Giuseppe 1, Bolzano, Italy",
+          "ok": "2026-11",
+          "src": "https://www.bolzano-bozen.it/en/blog-en/bolzano-with-children-stories-science-and-fun"
+        },
+        {
+          "name": {
+            "en": "Bolzano Lido outdoor pool",
+            "th": "สระว่ายน้ำกลางแจ้งลีโดโบลซาโน"
+          },
+          "local": "Lido di Bolzano",
+          "kind": "park",
+          "area": {
+            "en": "Bolzano centre, on the banks of the Isarco river",
+            "th": "ใจกลางโบลซาโน ริมแม่น้ำอีซาร์โก"
+          },
+          "what": {
+            "en": "An outdoor swimming complex in the city centre, laid out as a landscaped garden on the riverbank.",
+            "th": "สระว่ายน้ำกลางแจ้งกลางเมือง จัดเป็นสวนริมฝั่งแม่น้ำ"
+          },
+          "why": {
+            "en": "An open-air pool with lawns and terraces in the middle of town, with the river beside it.",
+            "th": "สระเปิดโล่งพร้อมสนามหญ้าและระเบียงกลางเมือง มีแม่น้ำอยู่ข้างๆ"
+          },
+          "tip": {
+            "en": "An open-air pool, so best on a warm day",
+            "th": "เป็นสระกลางแจ้ง เหมาะกับวันที่อากาศอุ่น"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Lido di Bolzano, Viale Trieste 21, Bolzano, Italy",
+          "ok": "2026-11",
+          "src": "https://www.suedtirol.info/en/en/experiences-and-events/plp-experiences/experiences-south-tyrol/pdp-experience.smgpoiarchapp98.outdoor-pool-lido-in-bolzano.bolzano-centro-bozen-zentrum"
+        },
+        {
+          "name": {
+            "en": "Lake Misurina",
+            "th": "ทะเลสาบมิซูรีนา"
+          },
+          "local": "Lago di Misurina",
+          "kind": "nature",
+          "area": {
+            "en": "Misurina, near Cortina d'Ampezzo",
+            "th": "มิซูรีนา ใกล้กอร์ตีนาดัมเปซโซ"
+          },
+          "what": {
+            "en": "An alpine lake with a flat loop path of about 2.5 km, done in 30 to 45 minutes.",
+            "th": "ทะเลสาบบนเทือกเขาแอลป์ มีทางเดินวนราบยาวราว 2.5 กม. เดินราว 30–45 นาที"
+          },
+          "why": {
+            "en": "The page says the flat path works with a pushchair and is a good family outing.",
+            "th": "เว็บบอกว่าทางราบนี้ใช้กับรถเข็นได้และเหมาะกับครอบครัว"
+          },
+          "tip": {
+            "en": "The loop takes 30 to 45 minutes",
+            "th": "เดินรอบทะเลสาบใช้เวลา 30–45 นาที"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Lago di Misurina, Misurina, Auronzo di Cadore, Italy",
+          "ok": "2026-11",
+          "src": "https://www.volpidelvajolet.it/2026/07/lago-di-misurina-come-arrivare.html"
         }
       ]
     },
@@ -4606,6 +4770,286 @@
           "q": "Acquaworld, Via Giorgio la Pira, 16, 20863 Concorezzo MB, Italy",
           "ok": "2026-11",
           "src": "https://www.viaggiapiccoli.com/cosa-fare-milano-quando-piove-bambini/"
+        },
+        {
+          "name": {
+            "en": "Giardini Pierangelo Bertoli",
+            "th": "สวนปิเอรันเจโล แบร์โตลี"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Quarto Oggiaro-Uruguay, via Giacomo Quarenghi 11",
+            "th": "ควาร์โต ออจจาโร-อุรุกวัย, via Giacomo Quarenghi 11"
+          },
+          "what": {
+            "en": "Inclusive playground in the Municipio 8 gardens, with a music area of pipe and drum instruments, an accessible roundabout and Braille and sign-language signs",
+            "th": "สนามเด็กเล่นสำหรับทุกคนในสวนเขต 8 มีมุมดนตรีที่มีท่อและกลอง แท่นหมุนที่เข้าถึงได้ และป้ายเบรลล์และภาษามือ"
+          },
+          "why": {
+            "en": "Musical instruments kids can play, plus an accessible roundabout; tactile and visual play for all children",
+            "th": "มีเครื่องดนตรีให้เด็กเล่น และแท่นหมุนที่เข้าถึงได้ เล่นด้วยการสัมผัสและการมองสำหรับเด็กทุกคน"
+          },
+          "tip": {
+            "en": "Games and paving can be closed for maintenance; check the condition on arrival",
+            "th": "เครื่องเล่นและพื้นอาจปิดซ่อมบำรุง เช็กสภาพเมื่อไปถึง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Giardini Pierangelo Bertoli, via Giacomo Quarenghi 11, Milano, Italy",
+          "ok": "2026-11",
+          "src": "https://www.milanofree.it/milano/bambini/parchi-giochi-inclusivi-a-milano-9-aree-accessibili-per-tutti-i-bambini.html"
+        },
+        {
+          "name": {
+            "en": "Giardini Santa Maria alla Fontana",
+            "th": "สวนซานตา มาเรีย อัลลา ฟอนตานา"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Isola, via Cusio",
+            "th": "อีโซลา, via Cusio"
+          },
+          "what": {
+            "en": "The ninth inclusive playground of the Comune's Gioco al Centro project, opened in September 2023, with swings, slides and a Fun City village",
+            "th": "สนามเด็กเล่นสำหรับทุกคนแห่งที่เก้าในโครงการ Gioco al Centro ของเทศบาล เปิดเดือนกันยายน 2023 มีชิงช้า สไลเดอร์ และหมู่บ้าน Fun City"
+          },
+          "why": {
+            "en": "Swings, slides, an accessible roundabout and a village for pretend play; a tactile path for children who see less",
+            "th": "มีชิงช้า สไลเดอร์ แท่นหมุนที่เข้าถึงได้ และหมู่บ้านให้เล่นสมมติ กับทางสัมผัสสำหรับเด็กที่มองเห็นน้อย"
+          },
+          "tip": {
+            "en": "Games and paving can be closed for maintenance; check the condition on arrival",
+            "th": "เครื่องเล่นและพื้นอาจปิดซ่อมบำรุง เช็กสภาพเมื่อไปถึง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Giardino Santa Maria Alla Fontana, Via Cusio, 20159 Milano, Italy",
+          "ok": "2026-11",
+          "src": "https://www.milanofree.it/milano/bambini/parchi-giochi-inclusivi-a-milano-9-aree-accessibili-per-tutti-i-bambini.html"
+        },
+        {
+          "name": {
+            "en": "Giardini di piazza Ovidio",
+            "th": "สวนปิอัซซาโอวิดิโอ"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Forlanini, via Toscolano",
+            "th": "ฟอร์ลานีนี, via Toscolano"
+          },
+          "what": {
+            "en": "Inclusive playground of about 630 square metres split into four zones: movement, sensory and creative play, a painted path on the ground and a small stage",
+            "th": "สนามเด็กเล่นสำหรับทุกคนราว 630 ตารางเมตร แบ่งสี่โซน มีทั้งการเคลื่อนไหว การเล่นสัมผัสและสร้างสรรค์ ทางที่ทาสีบนพื้น และเวทีเล็ก"
+          },
+          "why": {
+            "en": "Creative and sensory games, a painted path and a little stage for kids who like making things up",
+            "th": "มีเกมสร้างสรรค์และสัมผัส ทางทาสี และเวทีเล็กสำหรับเด็กที่ชอบจินตนาการ"
+          },
+          "tip": {
+            "en": "Games and paving can be closed for maintenance; check the condition on arrival",
+            "th": "เครื่องเล่นและพื้นอาจปิดซ่อมบำรุง เช็กสภาพเมื่อไปถึง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parco Piazza Ovidio, Via Toscolano, 20138 Milano, Italy",
+          "ok": "2026-11",
+          "src": "https://www.milanofree.it/milano/bambini/parchi-giochi-inclusivi-a-milano-9-aree-accessibili-per-tutti-i-bambini.html"
+        },
+        {
+          "name": {
+            "en": "Piazza Paci",
+            "th": "ปิอัซซา ปาชี"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Sant'Ambrogio, Municipio 6",
+            "th": "ซานต์อัมโบรโจ เขต 6"
+          },
+          "what": {
+            "en": "Inclusive play area of about 530 square metres set in the flowerbeds around the fountain, with a climbing wall-game you can cross, climb and walk along",
+            "th": "ลานเล่นสำหรับทุกคนราว 530 ตารางเมตรท่ามกลางแปลงดอกไม้รอบน้ำพุ มีกำแพงเกมให้ข้าม ปีน และเดินไปตาม"
+          },
+          "why": {
+            "en": "A wall-game to cross, climb and walk along, with no single route; it is an urban square, not a fenced park",
+            "th": "มีกำแพงเกมให้ข้าม ปีน และเดินไปตาม ไม่มีเส้นทางตายตัว เป็นลานในเมือง ไม่ใช่สวนมีรั้ว"
+          },
+          "tip": {
+            "en": "Games and paving can be closed for maintenance; check the condition on arrival",
+            "th": "เครื่องเล่นและพื้นอาจปิดซ่อมบำรุง เช็กสภาพเมื่อไปถึง"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Piazza Paci, Sant’Ambrogio, Milano, Italy",
+          "ok": "2026-11",
+          "src": "https://www.milanofree.it/milano/bambini/parchi-giochi-inclusivi-a-milano-9-aree-accessibili-per-tutti-i-bambini.html"
+        },
+        {
+          "name": {
+            "en": "Idrobeach",
+            "th": "อิโดรบีช"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Idroscalo, Riviera Est entrance, Novegro",
+            "th": "อิโดรสกาโล ทางเข้า Riviera Est โนเวโกร"
+          },
+          "what": {
+            "en": "The old Punta Est pools at the Idroscalo, renamed Idrobeach, with three basins, open for the summer of 2026",
+            "th": "สระ Punta Est เดิมที่อิโดรสกาโล เปลี่ยนชื่อเป็นอิโดรบีช มีสามสระ เปิดช่วงฤดูร้อนปี 2026"
+          },
+          "why": {
+            "en": "Three basins; children from 3 to 10 pay less",
+            "th": "มีสามสระ เด็ก 3–10 ปีจ่ายถูกกว่า"
+          },
+          "tip": {
+            "en": "Swimming cap required; open daily 10:00 to 19:00 in summer 2026",
+            "th": "ต้องสวมหมวกว่ายน้ำ เปิดทุกวัน 10:00–19:00 ในฤดูร้อนปี 2026"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "≈ €12 adults · €10 children 3–10 (weekdays; more at weekends)",
+            "th": "≈ €12 ผู้ใหญ่ · €10 เด็ก 3–10 ปี (วันธรรมดา สุดสัปดาห์แพงกว่า)"
+          },
+          "book": "none",
+          "q": "Idrobeach La Villetta, Via Circonvallazione Idroscalo 51, 20054 Novegro-Tregarezzo, Italy",
+          "ok": "2026-11",
+          "src": "https://www.mentelocale.it/milano/126641-piscine-aperte-a-milano-e-dintorni-nell-estate-2026-la-guida-con-orari-e-prezzi.htm"
+        },
+        {
+          "name": {
+            "en": "Gioco at the Triennale",
+            "th": "จอโก ที่ทรีเอนนาเล"
+          },
+          "kind": "museumkid",
+          "area": {
+            "en": "Piano Parco, Triennale Milano, Viale Emilio Alemagna 6",
+            "th": "ชั้น Piano Parco ทรีเอนนาเล มิลาโน, Viale Emilio Alemagna 6"
+          },
+          "what": {
+            "en": "Triennale Milano's children's space, with modules and tools to play, build, design and draw, plus workshops run by the Triennale's education team",
+            "th": "พื้นที่เด็กของทรีเอนนาเล มิลาโน มีโมดูลและเครื่องมือให้เล่น สร้าง ออกแบบ และวาด พร้อมเวิร์กช็อปโดยทีมการศึกษาของทรีเอนนาเล"
+          },
+          "why": {
+            "en": "Building blocks, tools to play, build and draw; families may use it freely all day",
+            "th": "มีบล็อกก่อสร้างและเครื่องมือให้เล่น สร้าง และวาด ครอบครัวใช้ได้อิสระตลอดวัน"
+          },
+          "tip": {
+            "en": "Open Tuesday to Sunday; the Cucina Triennale restaurant on the same floor has a children's menu",
+            "th": "เปิดอังคารถึงอาทิตย์ ร้าน Cucina Triennale ชั้นเดียวกันมีเมนูเด็ก"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Gioco, Triennale Milano, Viale Emilio Alemagna 6, Milano, Italy",
+          "ok": "2026-11",
+          "src": "https://www.mentelocale.it/milano/90878-gioco-il-nuovo-spazio-per-bambini-della-triennale-di-milano-info-e-orari.htm"
+        },
+        {
+          "name": {
+            "en": "Sant'Abbondio pool",
+            "th": "สระซานต์อับบอนดิโอ"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Via Sant'Abbondio 12, near the Navigli",
+            "th": "Via Sant'Abbondio 12 ใกล้นาวิลี"
+          },
+          "what": {
+            "en": "Outdoor Milanosport pool open from June to late August, with a day ticket for adults and a reduced one for children 5 to 11",
+            "th": "สระกลางแจ้งของ Milanosport เปิดเดือนมิถุนายนถึงปลายสิงหาคม มีตั๋วรายวันสำหรับผู้ใหญ่และตั๋วลดสำหรับเด็ก 5–11 ปี"
+          },
+          "why": {
+            "en": "Children under five go in free at every Milanosport pool; a family rate applies every day",
+            "th": "เด็กต่ำกว่า 5 ปีเข้าฟรีทุกสระของ Milanosport มีราคาครอบครัวทุกวัน"
+          },
+          "tip": {
+            "en": "Summer only: closed on Tuesdays; open 10:00 to 19:00 until 30 Aug 2026",
+            "th": "เฉพาะฤดูร้อน ปิดวันอังคาร เปิด 10:00–19:00 ถึง 30 ส.ค. 2026"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "≈ €9 weekdays · ≈ €10 weekends and holidays · children 5–11 ≈ €5.50",
+            "th": "≈ €9 วันธรรมดา · ≈ €10 สุดสัปดาห์และวันหยุด · เด็ก 5–11 ปี ≈ €5.50"
+          },
+          "book": "none",
+          "q": "Milanosport Sant’Abbondio, Via Sant’Abbondio 12, Milano, Italy",
+          "ok": "2026-11",
+          "src": "https://www.mentelocale.it/milano/126641-piscine-aperte-a-milano-e-dintorni-nell-estate-2026-la-guida-con-orari-e-prezzi.htm"
         }
     ]
     },
@@ -6853,6 +7297,167 @@
           "q": "Isola Bella, Taormina, Messina, Italy",
           "ok": "2026-11",
           "src": "https://www.pianetamamma.it/il-bambino/trasporto-e-viaggi/taormina-con-i-bambini-tra-la-funivia-sul-mare-e-il-borgo-da-storia-illustrata.html"
+        },
+        {
+          "name": {
+            "en": "Villa Giulia",
+            "th": "วิลลาจูเลีย"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Via Lincoln, Palermo",
+            "th": "ถนนลินคอล์น ปาแลร์โม"
+          },
+          "what": {
+            "en": "An Italianate garden dedicated to Giulia d'Avalos, designed in 1777 by Nicolò Palma.",
+            "th": "สวนแบบอิตาเลียนที่อุทิศแด่จูเลีย ดาวาโลส ออกแบบในปี 1777 โดยนีโคโล ปัลมา"
+          },
+          "why": {
+            "en": "A garden to walk through in the middle of the city.",
+            "th": "สวนให้เดินเล่นกลางเมือง"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Villa Giulia, Via Lincoln, Palermo, Italy",
+          "ok": "2026-11",
+          "src": "https://www.italia.it/en/sicily/palermo/villa-giulia"
+        },
+        {
+          "name": {
+            "en": "La Città dei Ragazzi",
+            "th": "ลาชิตตาเดอิรากัซซี"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Viale degli Abruzzi, Palermo (Favorita)",
+            "th": "ถนนวีอาเลเดลิอับรุซซี ปาแลร์โม (ฟาโวริตา)"
+          },
+          "what": {
+            "en": "A new-look park on Viale degli Abruzzi with a programme of activities.",
+            "th": "สวนที่ปรับโฉมใหม่บนถนนวีอาเลเดลิอับรุซซี มีโปรแกรมกิจกรรม"
+          },
+          "why": {
+            "en": "A park with a small train, a boat and workshops, reopened in October 2026.",
+            "th": "สวนที่มีรถไฟเล็ก เรือ และเวิร์กช็อป เปิดใหม่เมื่อ ต.ค. 2026"
+          },
+          "tip": {
+            "en": "The article gives the reopening date (Saturday 24 October); check the current timetable and tickets before going.",
+            "th": "บทความระบุวันเปิดใหม่ (เสาร์ 24 ต.ค.) เช็กตารางเวลาและตั๋วล่าสุดก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "La Città dei Ragazzi, Viale Duca degli Abruzzi 1, Palermo, Italy",
+          "ok": "2026-11",
+          "src": "https://www.balarm.it/news/la-citta-dei-ragazzi-riapre-a-palermo-il-nuovo-parco-fra-trenino-battello-e-laboratori-170862"
+        },
+        {
+          "name": {
+            "en": "Pietro Piraino Toy and Waxwork Museum",
+            "th": "พิพิธภัณฑ์ของเล่นและหุ่นขี้ผึ้งปีเอโตร ปิไรโน"
+          },
+          "local": "Museo del Giocattolo e delle Cere Pietro Piraino",
+          "kind": "museumkid",
+          "area": {
+            "en": "Bagheria, near Palermo",
+            "th": "บาเกเรีย ใกล้ปาแลร์โม"
+          },
+          "what": {
+            "en": "A toy and waxwork museum with porcelain dolls, automata and old mechanical toys.",
+            "th": "พิพิธภัณฑ์ของเล่นและหุ่นขี้ผึ้ง มีตุ๊กตาเคลือบ หุ่นกลไก และของเล่นกลไกเก่า"
+          },
+          "why": {
+            "en": "Old toys and dolls to look at, a museum a child can wander through.",
+            "th": "ของเล่นและตุ๊กตาเก่าให้ดู เด็กเดินเล่นชมได้"
+          },
+          "tip": {
+            "en": "Check the opening hours before going.",
+            "th": "เช็กเวลาเปิดก่อนไป"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Museo Pietro Piraino, Via Dietro la Certosa, Bagheria, Italy",
+          "ok": "2026-11",
+          "src": "https://www.visitsicily.info/en/holiday-in-palermo-with-children-and-teenagers/"
+        },
+        {
+          "name": {
+            "en": "EcoCampus Casaboli",
+            "th": "เอโคแคมปัส คาซาโบลี"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Pioppo, Monreale, near Palermo",
+            "th": "ปิอ็อปโป มอนเรอาเล ใกล้ปาแลร์โม"
+          },
+          "what": {
+            "en": "The adventure park closest to the city of Palermo, at Pioppo.",
+            "th": "สวนผจญภัยที่ใกล้เมืองปาแลร์โมที่สุด อยู่ที่ปิอ็อปโป"
+          },
+          "why": {
+            "en": "An outdoor adventure park near Palermo for a day out of the city.",
+            "th": "สวนผจญภัยกลางแจ้งใกล้ปาแลร์โม สำหรับวันออกไปนอกเมือง"
+          },
+          "tip": {
+            "en": "Allow about three hours",
+            "th": "เผื่อเวลาราว 3 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "EcoCampus Casaboli, Località Piano di Casaboli, Monreale, Italy",
+          "ok": "2026-11",
+          "src": "https://www.visitsicily.info/en/holiday-in-palermo-with-children-and-teenagers/"
         }
       ]
     },
@@ -7731,6 +8336,168 @@
           "q": "Labirinto Borges, San Giorgio Maggiore, 30133 Venezia, Italy",
           "ok": "2026-11",
           "src": "https://www.viaggiapiccoli.com/en/venice-museums-for-kids/"
+        },
+        {
+          "name": {
+            "en": "Bluemoon beach",
+            "th": "หาดบลูมูน"
+          },
+          "kind": "beach",
+          "area": {
+            "en": "Lido di Venezia, central and easy to reach from the lagoon",
+            "th": "ลีโดดิเวเนเซีย ใจกลางเกาะ ไปง่ายจากทะเลสาบ"
+          },
+          "what": {
+            "en": "A public beach on the Lido that opens first each spring, with the Bluepool swimming pool inside its area from 16 May.",
+            "th": "หาดสาธารณะบนลีโดที่เปิดก่อนทุกฤดูใบไม้ผลิ มีสระ Bluepool ในพื้นที่ตั้งแต่ 16 พ.ค."
+          },
+          "why": {
+            "en": "Its services are designed to welcome families; Bluepool is a more intimate, controlled pool that also suits younger guests.",
+            "th": "บริการออกแบบมาต้อนรับครอบครัว Bluepool เป็นสระเล็กที่ดูแลใกล้ชิดและเหมาะกับเด็กเล็กด้วย"
+          },
+          "tip": {
+            "en": "Open in summer only: the season opened 18 April 2026 and Bluepool from 16 May; check the season each year.",
+            "th": "เปิดเฉพาะหน้าร้อน ฤดูกาลปี 2026 เริ่ม 18 เม.ย. และ Bluepool ตั้งแต่ 16 พ.ค. เช็กฤดูกาลทุกปี"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 4,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Bluemoon beach, Piazzale Bucintoro, Lido di Venezia, Italy",
+          "ok": "2026-11",
+          "src": "https://www.visitlido.it/en/?p=18647"
+        },
+        {
+          "name": {
+            "en": "San Nicolò beach",
+            "th": "หาดซานนิโคโล"
+          },
+          "local": "Spiaggia di San Nicolò",
+          "kind": "beach",
+          "area": {
+            "en": "Lido di Venezia, the more secluded northern stretch",
+            "th": "ลีโดดิเวเนเซีย ช่วงเหนือที่เงียบสงบกว่า"
+          },
+          "what": {
+            "en": "A beach establishment on the Lido in a natural setting, with wider spaces than the busier beaches, reopening 22 May.",
+            "th": "หาดบนลีโดท่ามกลางธรรมชาติ พื้นที่กว้างกว่าหาดที่คนพลุกพล่าน เปิดใหม่ 22 พ.ค."
+          },
+          "why": {
+            "en": "The page describes it as more secluded and quieter, with wider space for families who want to be calm.",
+            "th": "เว็บบรรยายว่าเงียบสงบกว่า พื้นที่กว้างสำหรับครอบครัวที่อยากสงบ"
+          },
+          "tip": {
+            "en": "Open in summer only: reopens 22 May per the page; check the season each year.",
+            "th": "เปิดเฉพาะหน้าร้อน เว็บระบุเปิดใหม่ 22 พ.ค. เช็กฤดูกาลทุกปี"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 4,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Spiaggia San Nicolò, Piazzale Rava, Lido di Venezia, Italy",
+          "ok": "2026-11",
+          "src": "https://www.visitlido.it/en/?p=18647"
+        },
+        {
+          "name": {
+            "en": "Casermetta 9, Forte Marghera",
+            "th": "คาแซร์เมตตา 9 ฟอร์เตมาร์เกรา"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Forte Marghera, Via Forte Marghera 30, Mestre",
+            "th": "ฟอร์เตมาร์เกรา Via Forte Marghera 30 เมสเตร"
+          },
+          "what": {
+            "en": "A renovated 19th-century Napoleonic casermetta, reopened as a cultural space with a café and an outdoor seating area.",
+            "th": "ค่ายทหารเล็กยุคนโปเลียนศตวรรษที่ 19 ที่ปรับปรุงใหม่เป็นพื้นที่วัฒนธรรม มีคาเฟ่และที่นั่งกลางแจ้ง"
+          },
+          "why": {
+            "en": "The café has outdoor seating in a setting immersed in greenery, a place to stop for a break.",
+            "th": "คาเฟ่มีที่นั่งกลางแจ้งท่ามกลางต้นไม้เขียว เป็นที่แวะพัก"
+          },
+          "tip": {
+            "en": "The café is open Thursday to Sunday 12:00–16:00 from 1 October to 31 March, per the page.",
+            "th": "คาเฟ่เปิดพฤหัสฯ–อาทิตย์ 12:00–16:00 ตั้งแต่ 1 ต.ค. ถึง 31 มี.ค. ตามเว็บ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Casermetta 9, Forte Marghera, Via Forte Marghera 30, Mestre, Italy",
+          "ok": "2026-11",
+          "src": "https://muvemestre.visitmuve.it/en/casermette/"
+        },
+        {
+          "name": {
+            "en": "Torcello Museum",
+            "th": "พิพิธภัณฑ์ตอร์เชลโล"
+          },
+          "local": "Museo di Torcello",
+          "kind": "museum",
+          "area": {
+            "en": "Torcello island, Venice lagoon",
+            "th": "เกาะตอร์เชลโล ทะเลสาบเวนิส"
+          },
+          "what": {
+            "en": "The Torcello museum run by the Musei Civici di Venezia, on the island reached by vaporetto from Venice.",
+            "th": "พิพิธภัณฑ์ตอร์เชลโลที่ดูแลโดยพิพิธภัณฑ์เทศบาลเวนิส บนเกาะที่ไปได้ด้วยวาปอเรตโตจากเวนิส"
+          },
+          "why": {
+            "en": "Children aged 0 to 5 enter free, and children aged 6 to 14 have a reduced ticket.",
+            "th": "เด็ก 0–5 ปีเข้าฟรี เด็ก 6–14 ปีใช้ตั๋วลดราคา"
+          },
+          "tip": {
+            "en": "Closed Mondays. 1 April–31 October 11:00–17:30, last admission 16:30; winter 11:00–17:00.",
+            "th": "ปิดวันจันทร์ 1 เม.ย.–31 ต.ค. 11:00–17:30 เข้าได้ถึง 16:30 ฤดูหนาว 11:00–17:00"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €7 general · €3.50 reduced (children 6 to 14)",
+            "th": "≈ €7 ทั่วไป · €3.50 ลดราคา (เด็ก 6–14 ปี)"
+          },
+          "book": "rec",
+          "q": "Museo di Torcello, Piazza Torcello, Isola di Torcello, Venice, Italy",
+          "ok": "2026-11",
+          "src": "https://torcello.visitmuve.it/en/?p=1196"
         }
     ]
     }
