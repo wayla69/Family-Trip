@@ -990,6 +990,128 @@
           "book": "none",
           "q": "Kronobergsparken, Parkgatan 6, Kungsholmen, Stockholm, Sweden",
           "src": "https://visitstockholm.com/o/kronobergsparken"
+        },
+        {
+          "name": {
+            "en": "Swedish National Maritime Museum",
+            "th": "พิพิธภัณฑ์การเดินเรือแห่งชาติสวีเดน"
+          },
+          "local": "Sjöhistoriska museet",
+          "kind": "museum",
+          "area": {
+            "en": "Djurgårdsbrunnsvägen, Gärdet",
+            "th": "Djurgårdsbrunnsvägen แกร์เดต"
+          },
+          "what": {
+            "en": "A family museum about people and the sea, lakes and coasts through history, with Blubb, a play area of submarines, fish and shipwrecks",
+            "th": "พิพิธภัณฑ์สำหรับครอบครัวเรื่องคนกับทะเล ทะเลสาบ และชายฝั่งในประวัติศาสตร์ มีบลุบบ์ โซนเล่นที่มีเรือดำน้ำ ปลา และซากเรือ"
+          },
+          "why": {
+            "en": "Children aged 0–6 play in Blubb, a magical corner of the Baltic Sea",
+            "th": "เด็ก 0–6 ขวบเล่นในบลุบบ์ มุมทะเลบอลติกแสนมหัศจรรย์"
+          },
+          "tip": {
+            "en": "Open Tuesday to Sunday; check the opening hours before you go",
+            "th": "เปิดวันอังคารถึงวันอาทิตย์ เช็กเวลาเปิดก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Free for children 0–18",
+            "th": "เด็ก 0–18 ปีฟรี"
+          },
+          "book": "none",
+          "q": "Sjöhistoriska museet, Djurgårdsbrunnsvägen 24, Stockholm, Sweden",
+          "ok": "2026-11",
+          "src": "https://sjohistoriska.se/en"
+        },
+        {
+          "name": {
+            "en": "Eriksdalsbadet",
+            "th": "เอริกส์ดาลส์บาเดต"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Hammarby Slussväg, Södermalm",
+            "th": "Hammarby Slussväg เซอเดอร์มาล์ม"
+          },
+          "what": {
+            "en": "The city's largest swimming centre, with pools for fun swimming and an aqua park with waterslides",
+            "th": "ศูนย์ว่ายน้ำที่ใหญ่ที่สุดของเมือง มีสระเล่นน้ำและสวนน้ำพร้อมสไลเดอร์"
+          },
+          "why": {
+            "en": "Waterslides in the aqua park, and in summer the open-air pools are popular with families",
+            "th": "มีสไลเดอร์ในสวนน้ำ หน้าร้อนสระกลางแจ้งเป็นที่นิยมของครอบครัว"
+          },
+          "tip": {
+            "en": "Open every day except some holidays; the open-air pools are summer only",
+            "th": "เปิดทุกวันยกเว้นวันหยุดบางวัน สระกลางแจ้งเปิดเฉพาะหน้าร้อน"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Eriksdalsbadet, Hammarby Slussväg 20, Stockholm, Sweden",
+          "ok": "2026-11",
+          "src": "https://www.visitstockholm.com/see--do/activities/eriksdalsbadet"
+        },
+        {
+          "name": {
+            "en": "Swedish History Museum",
+            "th": "พิพิธภัณฑ์ประวัติศาสตร์สวีเดน"
+          },
+          "local": "Historiska museet",
+          "kind": "museum",
+          "area": {
+            "en": "Narvavägen, Östermalm",
+            "th": "Narvavägen เออสเตอร์มาล์ม"
+          },
+          "what": {
+            "en": "Sweden's national history museum, with a children's exhibition, Viking Life with Halvdan and Meia, based on a Swedish children's book",
+            "th": "พิพิธภัณฑ์ประวัติศาสตร์แห่งชาติของสวีเดน มีนิทรรศการเด็ก ชีวิตไวกิ้งกับฮัลฟ์ดันและเมยา จากหนังสือเด็กของสวีเดน"
+          },
+          "why": {
+            "en": "Explore a Viking village, play in a Viking boat and say hello to the wooden animals",
+            "th": "เดินสำรวจหมู่บ้านไวกิ้ง เล่นในเรือไวกิ้ง และทักทายสัตว์ไม้"
+          },
+          "tip": {
+            "en": "Check the opening days on its own site before you go",
+            "th": "เช็กวันเปิดในเว็บของที่นั่นก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Free for children 0–18",
+            "th": "เด็ก 0–18 ปีฟรี"
+          },
+          "book": "none",
+          "q": "Historiska museet, Narvavägen 17, Stockholm, Sweden",
+          "ok": "2026-11",
+          "src": "https://historiska.se/en/visit/children-and-families/winter-break-at-the-swedish-history-museum"
         }
     ]
     }

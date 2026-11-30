@@ -2205,6 +2205,47 @@
           "book": "none",
           "q": "House of European History, Rue Belliard 135, 1040 Brussels, Belgium",
           "src": "https://www.brusselstimes.com/2218481/brussels-for-kids-what-to-do-with-your-family-this-weekend-11-to-12-july"
+        },
+        {
+          "name": {
+            "en": "Sonian Forest",
+            "th": "ป่าซวาญ"
+          },
+          "local": "Forêt de Soignes",
+          "kind": "nature",
+          "area": {
+            "en": "The forest south-east of Brussels",
+            "th": "ป่าทางตะวันออกเฉียงใต้ของบรัสเซลส์"
+          },
+          "what": {
+            "en": "A large forest close to the city, with paths for long quiet walks",
+            "th": "ป่าผืนใหญ่ใกล้เมือง มีทางเดินสำหรับเดินเล่นเงียบๆ ได้ไกล"
+          },
+          "why": {
+            "en": "The city's page suggests building the biggest hut in the world there",
+            "th": "หน้าเว็บของเมืองชวนให้ไปสร้างกระท่อมหลังใหญ่ที่สุดในโลกกันที่นี่"
+          },
+          "tip": {
+            "en": "Check the weather before you go",
+            "th": "เช็กสภาพอากาศก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Forêt de Soignes, Brussels, Belgium",
+          "ok": "2026-11",
+          "src": "https://www.visit.brussels/en/visitors/agenda/brussels-kids-teens"
         }
     ]
     }

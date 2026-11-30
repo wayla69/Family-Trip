@@ -2742,6 +2742,166 @@
           "book": "none",
           "q": "Exalto Décines, Allée Nord-Ouest, Décines-Charpieu, France",
           "src": "https://en.visiterlyon.com/out-and-about/culture-and-leisure/activities-and-relaxation/indoor-activities/exalto-park-decines"
+        },
+        {
+          "name": {
+            "en": "Parc de Parilly",
+            "th": "ปาร์กเดอปารีญี"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Bron",
+            "th": "บรง"
+          },
+          "what": {
+            "en": "A 159-hectare park run by Lyon Métropole, with woods and a sports area",
+            "th": "สวนขนาด 159 เฮกตาร์ของลียงเมโทรโปล มีป่าและโซนกีฬา"
+          },
+          "why": {
+            "en": "Games for children and a 5 km woodland trail",
+            "th": "มีเครื่องเล่นสำหรับเด็กและเส้นทางเดินในป่ายาว 5 กม."
+          },
+          "tip": {
+            "en": "Metro D to Parilly, tram T2 to Parilly-Université or bus 39",
+            "th": "นั่งรถไฟใต้ดินสาย D ไปสถานี Parilly รถราง T2 ไป Parilly-Université หรือรถบัสสาย 39"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parc de Parilly, 36 Boulevard Émile Bollaert, Bron, France",
+          "ok": "2026-11",
+          "src": "https://en.visiterlyon.com/out-and-about/parks-gardens-and-places-to-go-for-a-stroll/parc-de-parilly"
+        },
+        {
+          "name": {
+            "en": "Patinoire Baraban",
+            "th": "ลานสเกตบาราบ็อง"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Lyon 3e, Rue Baraban",
+            "th": "ลียง เขต 3 Rue Baraban"
+          },
+          "what": {
+            "en": "A city-run indoor ice rink, open to the public from 16 September 2026 to 23 May 2027",
+            "th": "ลานสเกตน้ำแข็งในร่มของเมือง เปิดให้คนทั่วไป 16 ก.ย. 2026 ถึง 23 พ.ค. 2027"
+          },
+          "why": {
+            "en": "Little skating scooters are kept for children under four only",
+            "th": "มีสกู๊ตเตอร์ไถน้ำแข็งตัวเล็กไว้ให้เด็กอายุต่ำกว่า 4 ขวบเท่านั้น"
+          },
+          "tip": {
+            "en": "Outside school holidays open on Wednesdays 10:00–12:00 and 14:00–16:30; closed on public holidays",
+            "th": "นอกช่วงปิดเทอมเปิดวันพุธ 10:00–12:00 และ 14:00–16:30 ปิดวันหยุดนักขัตฤกษ์"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €4 entry · €8 with skate hire",
+            "th": "≈ €4 ค่าเข้า · €8 รวมเช่ารองเท้าสเกต"
+          },
+          "book": "none",
+          "q": "Patinoire Baraban, 52 Rue Baraban, Lyon 3e, France",
+          "ok": "2026-11",
+          "src": "https://www.lyon.fr/lieu/patinoires/patinoire-baraban"
+        },
+        {
+          "name": {
+            "en": "Patinoire Charlemagne",
+            "th": "ลานสเกตชาร์เลอมาญ"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Lyon 2e, Cours Charlemagne",
+            "th": "ลียง เขต 2 Cours Charlemagne"
+          },
+          "what": {
+            "en": "A public indoor ice rink for 4,200 people, also used for shows and matches",
+            "th": "ลานสเกตน้ำแข็งในร่มสาธารณะ จุได้ 4,200 คน ใช้จัดโชว์และแข่งขันด้วย"
+          },
+          "why": {
+            "en": "Children aged 4 to 7 have their own Jardin des glaces",
+            "th": "เด็กอายุ 4–7 ขวบมีโซน Jardin des glaces ของตัวเอง"
+          },
+          "tip": {
+            "en": "No public skating on match or show days",
+            "th": "วันที่มีแข่งขันหรือมีโชว์ไม่เปิดให้คนทั่วไปเล่น"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €4 adults · under 6 free",
+            "th": "≈ €4 ผู้ใหญ่ · เด็กต่ำกว่า 6 ขวบฟรี"
+          },
+          "book": "none",
+          "q": "Patinoire Charlemagne, 100 Cours Charlemagne, Lyon 2e, France",
+          "ok": "2026-11",
+          "src": "https://www.visiterlyon.com/sortir/culture-et-loisirs/activites-loisirs-et-bien-etre/loisirs-indoor/patinoire-charlemagne"
+        },
+        {
+          "name": {
+            "en": "La Ferme de Charly",
+            "th": "ลาแฟร์มเดอชาร์ลี"
+          },
+          "kind": "farm",
+          "area": {
+            "en": "Charly, Route de Saint-Abdon",
+            "th": "ชาร์ลี Route de Saint-Abdon"
+          },
+          "what": {
+            "en": "A farm in Charly where goats are raised and families can visit",
+            "th": "ฟาร์มเลี้ยงแพะในชาร์ลีที่ครอบครัวเข้าชมได้"
+          },
+          "why": {
+            "en": "Children can visit the goats and taste the farm's cheese",
+            "th": "เด็กๆ ได้ไปดูแพะและชิมชีสของฟาร์ม"
+          },
+          "tip": {
+            "en": "Open every day 07:00–20:00",
+            "th": "เปิดทุกวัน 07:00–20:00"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "La Ferme de Charly, 1232 Route de Saint-Abdon, Charly, France",
+          "ok": "2026-11",
+          "src": "https://www.fermedecharly.fr/"
         }
       ]
     },
@@ -5338,6 +5498,168 @@
           "q": "Musée national Fernand Léger, 255 Chemin du Val de Pôme, 06410 Biot, France",
           "ok": "2026-11",
           "src": "https://cotedazurfrance.fr/offres/musee-national-fernand-leger-biot-fr-3001585/"
+        },
+        {
+          "name": {
+            "en": "Jean Bouin Sport Palace ice rink",
+            "th": "ลานสเกต ปาเลเดสปอร์ ฌ็องบูอ็อง"
+          },
+          "local": "Palais des Sports Jean Bouin",
+          "kind": "play",
+          "area": {
+            "en": "Rue Jean Allègre, Nice",
+            "th": "Rue Jean Allègre นีซ"
+          },
+          "what": {
+            "en": "A public ice rink with a family session on Sunday mornings, with lessons, workshops and a fenced area for little skaters",
+            "th": "ลานสเกตน้ำแข็งสาธารณะ มีรอบครอบครัวเช้าวันอาทิตย์ พร้อมคลาส เวิร์กช็อป และโซนกั้นไว้ให้เด็กเล็ก"
+          },
+          "why": {
+            "en": "The session is for children aged 2 to 8, with sledges and double-blade skates for hire",
+            "th": "รอบนี้สำหรับเด็ก 2–8 ขวบ มีเลื่อนและรองเท้าสเกตใบมีดคู่ให้เช่า"
+          },
+          "tip": {
+            "en": "Family session on Sundays 09:00–12:00, not in July and August",
+            "th": "รอบครอบครัววันอาทิตย์ 09:00–12:00 ไม่มีในเดือนกรกฎาคมและสิงหาคม"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            0
+          ],
+          "hrs": 3,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price · under 4 free",
+            "th": "เช็กราคาก่อนไป · เด็กต่ำกว่า 4 ขวบฟรี"
+          },
+          "book": "none",
+          "q": "Palais des Sports Jean Bouin, 2 Rue Jean Allègre, Nice, France",
+          "ok": "2026-11",
+          "src": "https://www.explorenicecotedazur.com/app/uploads/2026/03/ot-nice-guide-famille-gb-webok-0725.pdf"
+        },
+        {
+          "name": {
+            "en": "Lazaret Cave",
+            "th": "ถ้ำลาซาเร"
+          },
+          "local": "Grotte du Lazaret",
+          "kind": "museum",
+          "area": {
+            "en": "Boulevard Franck Pilatte, Nice",
+            "th": "Boulevard Franck Pilatte นีซ"
+          },
+          "what": {
+            "en": "A cave where Neanderthal people lived, with an audio commentary and a 25-minute sound and light show",
+            "th": "ถ้ำที่มนุษย์นีแอนเดอร์ทัลเคยอาศัย มีเสียงบรรยายและโชว์แสงเสียง 25 นาที"
+          },
+          "why": {
+            "en": "Children can follow the 'In search of Lazaret man' visit and a free outdoor evolution trail on the way up",
+            "th": "เด็กๆ เดินตามเส้นทาง 'ตามหามนุษย์ลาซาเร' และเส้นทางวิวัฒนาการกลางแจ้งฟรีบนทางขึ้นได้"
+          },
+          "tip": {
+            "en": "Closed on Mondays and Tuesdays; the last visit is 30 minutes before closing",
+            "th": "ปิดวันจันทร์และวันอังคาร รอบสุดท้ายเข้าก่อนปิด 30 นาที"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Grotte du Lazaret, 33 bis Boulevard Franck Pilatte, Nice, France",
+          "ok": "2026-11",
+          "src": "https://www.explorenicecotedazur.com/app/uploads/2026/03/ot-nice-guide-famille-gb-webok-0725.pdf"
+        },
+        {
+          "name": {
+            "en": "Villa Arson",
+            "th": "วิลลาอาร์ซง"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Avenue Stephen Liégeard, Nice",
+            "th": "Avenue Stephen Liégeard นีซ"
+          },
+          "what": {
+            "en": "An art school and national contemporary art centre with gardens, open to visitors",
+            "th": "โรงเรียนศิลปะและศูนย์ศิลปะร่วมสมัยแห่งชาติ มีสวน เปิดให้เข้าชม"
+          },
+          "why": {
+            "en": "Tours, game trails and workshops for children and families in the spring and summer holidays",
+            "th": "มีทัวร์ เกมเดินตามเส้นทาง และเวิร์กช็อปสำหรับเด็กและครอบครัวช่วงปิดเทอมฤดูใบไม้ผลิและฤดูร้อน"
+          },
+          "tip": {
+            "en": "Closed on Tuesdays; family activities are mostly in the spring and summer holidays",
+            "th": "ปิดวันอังคาร กิจกรรมครอบครัวส่วนใหญ่มีช่วงปิดเทอมฤดูใบไม้ผลิและฤดูร้อน"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Villa Arson, 20 Avenue Stephen Liégeard, Nice, France",
+          "ok": "2026-11",
+          "src": "https://www.explorenicecotedazur.com/app/uploads/2026/03/ot-nice-guide-famille-gb-webok-0725.pdf"
+        },
+        {
+          "name": {
+            "en": "Nissa'Venture",
+            "th": "นิสซาเวนเจอร์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Parc Phoenix, Promenade des Anglais",
+            "th": "ปาร์กฟินิกซ์ Promenade des Anglais"
+          },
+          "what": {
+            "en": "A tree-climbing park inside Parc Phoenix, with trampoline courses for the youngest and a tree course with a jump for older children",
+            "th": "สวนผจญภัยบนต้นไม้ในปาร์กฟินิกซ์ มีเส้นทางแทรมโพลีนสำหรับเด็กเล็กและเส้นทางบนต้นไม้พร้อมจุดกระโดดสำหรับเด็กโต"
+          },
+          "why": {
+            "en": "Children aged 3 to 7 get four short courses with a trampoline",
+            "th": "เด็ก 3–7 ขวบมีเส้นทางสั้นๆ 4 เส้นพร้อมแทรมโพลีน"
+          },
+          "tip": {
+            "en": "The tree course is from age 8; check the weather before you go",
+            "th": "เส้นทางบนต้นไม้สำหรับอายุ 8 ขวบขึ้นไป เช็กสภาพอากาศก่อนไป"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Nissa'Venture, Parc Phoenix, 405 Promenade des Anglais, Nice, France",
+          "ok": "2026-11",
+          "src": "https://www.explorenicecotedazur.com/app/uploads/2026/03/ot-nice-guide-famille-gb-webok-0725.pdf"
         }
       ]
     },
@@ -6743,6 +7065,128 @@
           "book": "none",
           "q": "Musée du Petit Palais, Place du Palais, Avignon, France",
           "src": "https://www.lonelyplanet.com/articles/top-things-to-do-in-avignon"
+        },
+        {
+          "name": {
+            "en": "Zoo Barben",
+            "th": "สวนสัตว์บาร์แบ็ง"
+          },
+          "local": "Zoo de la Barben",
+          "kind": "zoo",
+          "area": {
+            "en": "La Barben, between Aix and Avignon",
+            "th": "ลาบาร์แบ็ง ระหว่างแอ็กซ์กับอาวีญง"
+          },
+          "what": {
+            "en": "A 33-hectare wooded estate with 130 animal species along shaded paths",
+            "th": "พื้นที่ป่า 33 เฮกตาร์ มีสัตว์ 130 ชนิดตามทางเดินร่มรื่น"
+          },
+          "why": {
+            "en": "Long walks spotting animals, with room to run; children under 3 go free",
+            "th": "เดินดูสัตว์ได้ไกลและมีที่ให้วิ่งเล่น เด็กต่ำกว่า 3 ขวบเข้าฟรี"
+          },
+          "tip": {
+            "en": "Open every day 10:00–17:30 from November to February",
+            "th": "ช่วงพฤศจิกายนถึงกุมภาพันธ์เปิดทุกวัน 10:00–17:30"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "≈ €20 adults (13 and over) · under 3 free",
+            "th": "≈ €20 ผู้ใหญ่ (13 ปีขึ้นไป) · เด็กต่ำกว่า 3 ขวบฟรี"
+          },
+          "book": "none",
+          "q": "Zoo Barben, Route du Château, La Barben, France",
+          "ok": "2026-11",
+          "src": "https://booking.aixenprovencetourism.com/book-family-activities.html"
+        },
+        {
+          "name": {
+            "en": "Tiger Jump trampoline park",
+            "th": "ไทเกอร์จัมป์ แทรมโพลีนพาร์ก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Monteux, near Avignon",
+            "th": "มงเตอ ใกล้อาวีญง"
+          },
+          "what": {
+            "en": "About 1,000 m² of linked trampolines, a foam pit, a ball pool and a central trampoline area with obstacles",
+            "th": "แทรมโพลีนต่อกันราว 1,000 ตร.ม. มีบ่อโฟม บ่อบอล และโซนกลางที่มีด่านอุปสรรค"
+          },
+          "why": {
+            "en": "Jumping, a ball pool and a foam pit for active children",
+            "th": "ทั้งกระโดด บ่อบอล และบ่อโฟม เหมาะกับเด็กที่พลังเหลือ"
+          },
+          "tip": {
+            "en": "Check the opening days on its own site before you go",
+            "th": "เช็กวันเปิดในเว็บของที่นั่นก่อนไป"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Tiger Jump, 1 Place du Marché, Monteux, France",
+          "ok": "2026-11",
+          "src": "https://avignon-tourisme.com/en/offres/tiger-jump-trampoline-park-monteux-en-4157554/"
+        },
+        {
+          "name": {
+            "en": "Musée 1900",
+            "th": "มูเซ 1900"
+          },
+          "local": "Musée 1900 et ses jouets",
+          "kind": "museumkid",
+          "area": {
+            "en": "Arpaillargues-et-Aureillac, about 25 km from Avignon",
+            "th": "อาร์ปายาร์ก-เอ-โอเรยัก ห่างอาวีญงราว 25 กม."
+          },
+          "what": {
+            "en": "More than 5,000 old machines, vehicles and toys over 1,600 m², with a café terrace",
+            "th": "เครื่องจักร ยานพาหนะ และของเล่นเก่ากว่า 5,000 ชิ้นบนพื้นที่ 1,600 ตร.ม. มีระเบียงคาเฟ่"
+          },
+          "why": {
+            "en": "Old toys to touch, scenes of daily life from the past and vehicles to climb aboard",
+            "th": "มีของเล่นเก่าให้จับ ฉากชีวิตในอดีต และรถให้ปีนขึ้นไปนั่ง"
+          },
+          "tip": {
+            "en": "Open from 20 October to 24 December 2026, then again from 26 December",
+            "th": "เปิด 20 ต.ค. ถึง 24 ธ.ค. 2026 แล้วเปิดอีกครั้งตั้งแต่ 26 ธ.ค."
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €14 adults · €13 children 4–15",
+            "th": "≈ €14 ผู้ใหญ่ · €13 เด็ก 4–15 ปี"
+          },
+          "book": "none",
+          "q": "Musée 1900, 15 Chemin du Moulin, Arpaillargues-et-Aureillac, France",
+          "ok": "2026-11",
+          "src": "https://avignon-tourisme.com/en/offres/musee-1900-et-ses-jouets-arpaillargues-et-aureillac-en-4183411/"
         }
       ]
     },

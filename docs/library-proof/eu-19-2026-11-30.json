@@ -1,0 +1,246 @@
+{
+  "town": "eu (Europe round 19: places to eat in Cologne, Paris, Lyon, Brussels, Hamburg, Florence; things to do in Lyon, Nice, Provence, Stockholm, Edinburgh, York, Florence, Heidelberg, Venice, Brussels)",
+  "kind": "added",
+  "checked": "2026-11-30",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs (rows the checker could not read checked against the agent's saved copy) -> every place opened on Google Maps on 30 Nov 2026 by checker agents, kept only when open, the same name and in the town -> Thai and English by writer agents to docs/STYLE.md.",
+  "towns": {
+    "be-brussels": {
+      "eat": [
+        {
+          "name": "La Tricoterie",
+          "src": "https://www.visit.brussels/en/visitors/where-to-eat/brunch-in-brussels/brunch-en-famille"
+        }
+      ],
+      "do": [
+        {
+          "name": "Sonian Forest",
+          "src": "https://www.visit.brussels/en/visitors/agenda/brussels-kids-teens"
+        }
+      ]
+    },
+    "de-cologne": {
+      "eat": [
+        {
+          "name": "Mandalay",
+          "src": "https://koeln.mitvergnuegen.com/2026/restaurants-belgisches-viertel/"
+        },
+        {
+          "name": "Tigermilch",
+          "src": "https://koeln.mitvergnuegen.com/2026/restaurants-belgisches-viertel/"
+        },
+        {
+          "name": "Lúa by Danny",
+          "src": "https://koeln.mitvergnuegen.com/2026/restaurants-belgisches-viertel/"
+        },
+        {
+          "name": "Warung Bayu",
+          "src": "https://koeln.mitvergnuegen.com/2026/restaurants-belgisches-viertel/"
+        },
+        {
+          "name": "Belgischer Hof",
+          "src": "https://koeln.mitvergnuegen.com/2026/restaurants-belgisches-viertel/"
+        },
+        {
+          "name": "Coco Viet",
+          "src": "https://koeln.mitvergnuegen.com/2026/restaurants-belgisches-viertel/"
+        }
+      ]
+    },
+    "de-hamburg": {
+      "eat": [
+        {
+          "name": "Hof Eggers in der Ohe",
+          "src": "https://www.hamburg-tourism.de/shoppen-geniessen/restaurants-cafes/hof-eggers-in-der-ohe/"
+        }
+      ]
+    },
+    "fr-lyon": {
+      "eat": [
+        {
+          "name": "Chabert et Fils",
+          "src": "https://www.visiterlyon.com/se-regaler/restaurants-et-gastronomie/cuisine-lyonnaise/chabert-et-fils"
+        },
+        {
+          "name": "TOMĒ",
+          "src": "https://www.citizenkid.com/sortie/tome-cafe-cantine-lyon-a1061828"
+        }
+      ],
+      "do": [
+        {
+          "name": "Parc de Parilly",
+          "src": "https://en.visiterlyon.com/out-and-about/parks-gardens-and-places-to-go-for-a-stroll/parc-de-parilly"
+        },
+        {
+          "name": "Patinoire Baraban",
+          "src": "https://www.lyon.fr/lieu/patinoires/patinoire-baraban"
+        },
+        {
+          "name": "Patinoire Charlemagne",
+          "src": "https://www.visiterlyon.com/sortir/culture-et-loisirs/activites-loisirs-et-bien-etre/loisirs-indoor/patinoire-charlemagne"
+        },
+        {
+          "name": "La Ferme de Charly",
+          "src": "https://www.fermedecharly.fr/"
+        }
+      ]
+    },
+    "fr-paris": {
+      "eat": [
+        {
+          "name": "Bambin Café",
+          "src": "https://www.sortiraparis.com/en/where-to-eat-in-paris/brunch-cafe-tea-time/guides/39182-kid-friendly-cafes-in-paris-our-best-spots-to-visit-with-kids"
+        },
+        {
+          "name": "Seven Heaven",
+          "src": "https://www.sortiraparis.com/en/where-to-eat-in-paris/brunch-cafe-tea-time/guides/307357-family-brunch-in-paris-our-top-picks-with-games-and-activities-for-kids"
+        }
+      ]
+    },
+    "it-florence": {
+      "eat": [
+        {
+          "name": "Cucina Torcicoda",
+          "src": "https://www.firenzemadeintuscany.com/it/articolo/i-migliori-ristoranti-di-firenze/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Palaghiaccio Giglio Bianco",
+          "src": "https://www.gonews.it/2025/11/15/palaghiaccio-giglio-bianco-il-pattinaggio-artistico-ritorna-a-firenze/"
+        },
+        {
+          "name": "Medici Riccardi Palace",
+          "src": "https://www.pianetamamma.it/il-bambino/trasporto-e-viaggi/firenze-con-i-bambini-nel-palazzo-dei-medici-alla-scoperta-del-passaggio-segreto.html"
+        }
+      ]
+    },
+    "de-heidelberg": {
+      "do": [
+        {
+          "name": "Sprungbude Heidelberg",
+          "src": "https://www.heidelberg24.de/region/tipps-fuer-sommerferien-beliebte-indoor-ausflugsziele-mit-kindern-spielplatz-familie-umgebung-regen-93847667.html"
+        },
+        {
+          "name": "alla hopp Heidelberg",
+          "src": "https://www.heidelberg24.de/region/beliebte-ausflugsziele-mit-kindern-heidelberg-sommerferien-geheimtipp-tagesausflug-outdoor-freibad-93846717.html"
+        }
+      ]
+    },
+    "fr-nice": {
+      "do": [
+        {
+          "name": "Jean Bouin Sport Palace ice rink",
+          "src": "https://www.explorenicecotedazur.com/app/uploads/2026/03/ot-nice-guide-famille-gb-webok-0725.pdf"
+        },
+        {
+          "name": "Lazaret Cave",
+          "src": "https://www.explorenicecotedazur.com/app/uploads/2026/03/ot-nice-guide-famille-gb-webok-0725.pdf"
+        },
+        {
+          "name": "Villa Arson",
+          "src": "https://www.explorenicecotedazur.com/app/uploads/2026/03/ot-nice-guide-famille-gb-webok-0725.pdf"
+        },
+        {
+          "name": "Nissa'Venture",
+          "src": "https://www.explorenicecotedazur.com/app/uploads/2026/03/ot-nice-guide-famille-gb-webok-0725.pdf"
+        }
+      ]
+    },
+    "fr-provence": {
+      "do": [
+        {
+          "name": "Zoo Barben",
+          "src": "https://booking.aixenprovencetourism.com/book-family-activities.html"
+        },
+        {
+          "name": "Tiger Jump trampoline park",
+          "src": "https://avignon-tourisme.com/en/offres/tiger-jump-trampoline-park-monteux-en-4157554/"
+        },
+        {
+          "name": "Musée 1900",
+          "src": "https://avignon-tourisme.com/en/offres/musee-1900-et-ses-jouets-arpaillargues-et-aureillac-en-4183411/"
+        }
+      ]
+    },
+    "gb-edinburgh": {
+      "do": [
+        {
+          "name": "Clambers",
+          "src": "https://www.edinburghleisure.co.uk/activities/soft-play"
+        },
+        {
+          "name": "Scrambles Soft Play",
+          "src": "https://www.edinburghleisure.co.uk/activities/soft-play/scrambles"
+        }
+      ]
+    },
+    "gb-york": {
+      "do": [
+        {
+          "name": "Askham Bog Nature Reserve",
+          "src": "https://www.ywt.org.uk/node/7432"
+        },
+        {
+          "name": "Back Park play area",
+          "src": "https://www.york.gov.uk/directory-record/2747/back-park-play-area"
+        }
+      ]
+    },
+    "it-venice": {
+      "do": [
+        {
+          "name": "Creature di Gomma – Venice Vintage Toys",
+          "src": "https://www.genteveneta.it/venezia/creature-di-gomma-oltre-6000-i-visitatori/"
+        }
+      ]
+    },
+    "se-stockholm": {
+      "do": [
+        {
+          "name": "Swedish National Maritime Museum",
+          "src": "https://sjohistoriska.se/en"
+        },
+        {
+          "name": "Eriksdalsbadet",
+          "src": "https://www.visitstockholm.com/see--do/activities/eriksdalsbadet"
+        },
+        {
+          "name": "Swedish History Museum",
+          "src": "https://sjohistoriska.se/en"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "refused by the rules or by the checks": [
+      "Keiserlich Sülz (ice-cream shop with branches)",
+      "Chin Burger (burger place with branches)",
+      "Nennillo Belgisches Viertel (pizzeria with branches)",
+      "Tinnunculus-Falknerei (falconry (animal shows))",
+      "Tiergartenbad (outdoor pool, closed in winter)",
+      "Rheinauer See (bathing lake, a summer place)",
+      "The Waterhead Inn (inn with rooms, part of a hotel group)",
+      "Parco Albanese (source is a 2025 festival page, not the park)",
+      "Almond Valley Heritage Centre (already in the library)",
+      "Les Petites Cantines Vieux-Lyon (a network of cantines in several cities)",
+      "Trampoline Park You jump Avignon (chain (You Jump))",
+      "TRAIN TOURISTIQUE AIXOIS (a sightseeing train tour)",
+      "Sloopy Jones (several branches in the city)",
+      "Taxisgarten (beer garden)",
+      "Michaeligarten (beer garden)",
+      "Bergson Biergarten (beer garden)",
+      "Gutshof Menterschwaige (beer garden)",
+      "Café Bambusgarten (café in a garden-centre chain (Pflanzen Kölle))",
+      "Farm for children in Jette (open only on open days in May and September)",
+      "La Plage Parisienne (a summer place on the Seine banks)",
+      "Fuor d'acqua (upscale fish restaurant)",
+      "Dschungel-Café im Feierwerk (Maps lists no café of its own)",
+      "Terra Amata Museum (Maps: temporarily closed)",
+      "Parckfarm (Maps: temporarily closed)",
+      "Purino (chain (PURiNO))",
+      "TRIBU (Maps: permanently closed)",
+      "Brutus (crêperie with more than one branch)",
+      "River shuttle Navigône (Maps lists only a transit stop)"
+    ]
+  }
+}
