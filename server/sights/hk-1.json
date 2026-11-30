@@ -3624,6 +3624,293 @@
           "book": "none",
           "q": "Silvermine Bay Beach, Mui Wo, Lantau Island",
           "src": "https://www.discoverhongkong.com/eng/outdoors/a-unique-day-out-on-outlying-islands.html"
+        },
+        {
+          "local": "羅屋民俗館",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์พื้นบ้านหล่ออุก",
+            "en": "Law Uk Folk Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ไฉ่วาน",
+            "en": "Chai Wan"
+          },
+          "what": {
+            "th": "บ้านชาวฮากกาอายุกว่า 200 ปี สร้างโดยตระกูลหล่อในสมัยราชวงศ์ชิง หลังสุดท้ายแบบนี้ที่เหลือในไฉ่วาน",
+            "en": "A Hakka village house over 200 years old, built by the Law family in the Qing dynasty, the last of its kind in Chai Wan"
+          },
+          "why": {
+            "th": "บ้านหมู่บ้านเก่าของจริงให้เดินดู เล็กและดูได้เร็ว",
+            "en": "A real old village house to walk through, small and quick"
+          },
+          "tip": {
+            "th": "เปิด 10:00–18:00 ปิดวันพฤหัส (ยกเว้นวันหยุดราชการ)",
+            "en": "Open 10:00–18:00; closed on Thursdays (except public holidays)"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Law Uk Folk Museum, Chai Wan, Hong Kong",
+          "src": "https://hk.history.museum/en/web/mh/about-us/law-uk-folk-museum.html"
+        },
+        {
+          "local": "李鄭屋漢墓博物館",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์สุสานราชวงศ์ฮั่นเล่ยเจิ่งอุก",
+            "en": "Lei Cheng Uk Han Tomb Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ซัมซุยโป",
+            "en": "Sham Shui Po"
+          },
+          "what": {
+            "th": "สุสานสมัยราชวงศ์ฮั่นตะวันออกที่พบในปี 1955 ตอนปรับหน้าเนินเขา ชมผ่านกระจก มีห้องนิทรรศการอยู่ข้าง ๆ",
+            "en": "An Eastern Han tomb found in 1955 while a hillside was being levelled, seen through a glass panel, with an exhibition hall beside it"
+          },
+          "why": {
+            "th": "สุสานอายุ 2,000 ปีกลางเมือง แวะสั้น ๆ ได้",
+            "en": "A 2,000-year-old tomb right in the city, a short stop"
+          },
+          "tip": {
+            "th": "เปิด 10:00–18:00 ปิดวันพฤหัส (ยกเว้นวันหยุดราชการ)",
+            "en": "Open 10:00–18:00; closed on Thursdays (except public holidays)"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Lei Cheng Uk Han Tomb Museum, Sham Shui Po, Kowloon",
+          "src": "https://hk.history.museum/en/web/mh/about-us/lei-cheng-uk-han-tomb-museum.html"
+        },
+        {
+          "local": "葛量洪號滅火輪展覽館",
+          "ok": "2026-11",
+          "name": {
+            "th": "แกลเลอรีเรือดับเพลิงอเล็กซานเดอร์ แกรนแธม",
+            "en": "Fireboat Alexander Grantham Exhibition Gallery"
+          },
+          "kind": "museumkid",
+          "area": {
+            "th": "สวนควอร์รีเบย์",
+            "en": "Quarry Bay Park"
+          },
+          "what": {
+            "th": "เรือดับเพลิงปลดระวางของจริงจัดแสดงในสวนควอร์รีเบย์ เล่าเรื่องการกู้ภัยทางทะเลของฮ่องกง",
+            "en": "A real retired fireboat on show in Quarry Bay Park, telling the story of sea rescue in Hong Kong"
+          },
+          "why": {
+            "th": "เรือดับเพลิงลำใหญ่ให้ดูใกล้ ๆ",
+            "en": "A big retired fireboat to see up close"
+          },
+          "tip": {
+            "th": "เปิด 10:00–18:00 ปิดวันอังคาร (ยกเว้นวันหยุดราชการ)",
+            "en": "Open 10:00–18:00; closed on Tuesdays (except public holidays)"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Fireboat Alexander Grantham Exhibition Gallery, Quarry Bay Park, Hong Kong",
+          "src": "https://hk.history.museum/en/web/mh/about-us/fireboat-alexander-grantham-exhibition-gallery.html"
+        },
+        {
+          "local": "茶具文物館",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์เครื่องชาแฟล็กสตาฟเฮาส์",
+            "en": "Flagstaff House Museum of Tea Ware"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "สวนฮ่องกง เซ็นทรัล",
+            "en": "Hong Kong Park, Central"
+          },
+          "what": {
+            "th": "พิพิธภัณฑ์เครื่องชาจีนในบ้านยุคอาณานิคมเก่าในสวนฮ่องกง",
+            "en": "A museum of Chinese tea ware in an old colonial house inside Hong Kong Park"
+          },
+          "why": {
+            "th": "แวะพักเงียบ ๆ เย็น ๆ ระหว่างเที่ยวสวนฮ่องกง",
+            "en": "A quiet, cool stop on a day in Hong Kong Park"
+          },
+          "tip": {
+            "th": "เลขที่ 10 ถนนคอตตอนทรีไดรฟ์ ในสวนฮ่องกง",
+            "en": "10 Cotton Tree Drive, inside Hong Kong Park"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Flagstaff House Museum of Tea Ware, Hong Kong Park, Central",
+          "src": "https://hk.art.museum/en/web/ma/tea-ware.html"
+        },
+        {
+          "local": "三棟屋博物館",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์ซัมตงอุก",
+            "en": "Sam Tung Uk Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "จวนวาน",
+            "en": "Tsuen Wan"
+          },
+          "what": {
+            "th": "บ้านล้อมกำแพงของชาวฮากกาอายุ 200 ปี วางผังเหมือนกระดานหมากรุก มีห้องโถงและที่อยู่อาศัยในกำแพง",
+            "en": "A 200-year-old Hakka walled house laid out like a chessboard, with halls and dwellings inside its walls"
+          },
+          "why": {
+            "th": "มีห้องเรียงกันในกำแพงให้เดินดู",
+            "en": "Rows of rooms inside the walls to walk through"
+          },
+          "tip": {
+            "th": "เปิด 10:00–18:00 ปิดวันอังคาร (ยกเว้นวันหยุดราชการ)",
+            "en": "Open 10:00–18:00; closed on Tuesdays (except public holidays)"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Sam Tung Uk Museum, Tsuen Wan, New Territories",
+          "src": "https://www.icho.hk/en/web/icho/sam_tung_uk_museum.html"
+        },
+        {
+          "local": "上窰民俗文物館",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์พื้นบ้านเซิงยิ่ว",
+            "en": "Sheung Yiu Folk Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ปากต๊ามจุง อุทยานชนบทไซกง",
+            "en": "Pak Tam Chung, Sai Kung Country Park"
+          },
+          "what": {
+            "th": "หมู่บ้านชาวฮากกาปลายศตวรรษที่ 19 และเตาเผาปูนขาว บูรณะเป็นพิพิธภัณฑ์ในอุทยานชนบทไซกง",
+            "en": "A late-19th-century Hakka village and its lime kiln, restored as a museum inside Sai Kung Country Park"
+          },
+          "why": {
+            "th": "หมู่บ้านกลางชนบท ไปถึงด้วยทางเดินธรรมชาติง่าย ๆ",
+            "en": "A village in the countryside, reached on an easy nature trail"
+          },
+          "tip": {
+            "th": "อยู่บนเส้นทางธรรมชาติปากต๊ามจุง ปิดวันอังคาร (ยกเว้นวันหยุดราชการ)",
+            "en": "On the Pak Tam Chung Nature Trail; closed on Tuesdays (except public holidays)"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Sheung Yiu Folk Museum, Pak Tam Chung, Sai Kung",
+          "src": "https://www.heritagemuseum.gov.hk/en/branch_museum/sheungyiufolk.html"
+        },
+        {
+          "local": "香港抗戰及海防博物館",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์สงครามต่อต้านและการป้องกันชายฝั่งฮ่องกง",
+            "en": "Hong Kong Museum of the War of Resistance and Coastal Defence"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "เล่ยเยวี่ยมุน เชาเกเหว่าน",
+            "en": "Lei Yue Mun, Shau Kei Wan"
+          },
+          "what": {
+            "th": "ป้อมเหลยเยวี่ยมุนอายุร้อยปีบนแหลมเหนือช่องแคบเล่ยเยวี่ยมุน มีเส้นทางประวัติศาสตร์ 24 จุด",
+            "en": "The century-old Lyemun Fort on a headland over Lei Yue Mun, with a historical trail of 24 stops"
+          },
+          "why": {
+            "th": "ป้อมเก่าบนแหลม สำหรับเด็กโต",
+            "en": "An old fort on a headland, for older children"
+          },
+          "tip": {
+            "th": "ปิดวันพฤหัส (ยกเว้นวันหยุดราชการ) เส้นทางเป็นเนิน",
+            "en": "Closed on Thursdays (except public holidays); the trail is hilly"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Hong Kong Museum of the War of Resistance and Coastal Defence, Shau Kei Wan",
+          "src": "https://hk.waranddefence.museum/en/web/mcd/about-us.html"
         }
     ]
     }
