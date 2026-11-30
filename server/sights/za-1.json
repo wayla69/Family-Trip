@@ -496,7 +496,6 @@
     },
     {
       "place": "za-kruger",
-      "thin": true,
       "sights": [
         {
           "name": { "en": "Kruger National Park self-drive", "th": "ขับรถชมสัตว์เองในอุทยานแห่งชาติครูเกอร์" },
@@ -738,6 +737,416 @@
           },
           "q": "Lower Sabie Rest Camp, Kruger",
           "ok": "2026-11"
+        },
+        {
+          "local": "Masorini",
+          "ok": "2026-11",
+          "name": {
+            "th": "ซากโบราณมาโซรินี",
+            "en": "Masorini Ruins"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "ใกล้ประตูฟาลาบอร์วา",
+            "en": "Near Phalaborwa Gate"
+          },
+          "what": {
+            "th": "แหล่งยุคเหล็กตอนปลายบนเนินเขา ห่างประตูฟาลาบอร์วา 12 กม. ชาวบาฟาลาบอร์วาเคยขุดและถลุงเหล็กที่นี่ในช่วงทศวรรษ 1800 มีจุดปิกนิกและนิทรรศการ",
+            "en": "A late Iron Age site on a hillside 12 km from Phalaborwa Gate, where the BaPhalaborwa mined and smelted iron in the 1800s; a picnic site with a display"
+          },
+          "why": {
+            "th": "เตาดินเผาและเรื่องเล่าของช่างเหล็กโบราณ",
+            "en": "Clay furnaces and a story of old iron makers"
+          },
+          "tip": {
+            "th": "อยู่บนถนนลาดยางระหว่างประตูฟาลาบอร์วากับเลตาบา",
+            "en": "On the tar road between Phalaborwa Gate and Letaba"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Masorini Archaeological Site, Kruger National Park",
+          "src": "https://www.sanparks.org/parks/kruger/explore/cultural-heritage/masorini-ruins"
+        },
+        {
+          "local": "Albasini",
+          "ok": "2026-11",
+          "name": {
+            "th": "ซากโบราณอัลบาซินี",
+            "en": "Albasini Ruins"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "ประตูฟาเบนี ห่างเฮซีวิว 10 กม.",
+            "en": "Phabeni Gate, 10 km from Hazyview"
+          },
+          "what": {
+            "th": "ซากสถานีการค้าศตวรรษที่ 19 ของพ่อค้าชาวโปรตุเกส ฌูเอา อัลบาซินี มีนิทรรศการประวัติศาสตร์และจุดปิกนิกเล็ก ๆ",
+            "en": "The remains of the 19th-century trading post of the Portuguese trader João Albasini, with a historic display and a simple picnic site"
+          },
+          "why": {
+            "th": "แวะดูประวัติศาสตร์สั้น ๆ ตรงประตูทางเข้า",
+            "en": "A short history stop right at the gate"
+          },
+          "tip": {
+            "th": "ไม่มีเตาแก๊ส ห้องน้ำอยู่ที่ประตู",
+            "en": "No gas here; the toilets are at the gate"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Albasini Ruins, Phabeni Gate, Kruger National Park",
+          "src": "https://www.sanparks.org/parks/kruger/explore/cultural-heritage/albasini-ruins"
+        },
+        {
+          "local": "Nkuhlu",
+          "ok": "2026-11",
+          "name": {
+            "th": "จุดปิกนิกนกูลู",
+            "en": "Nkuhlu Picnic Site"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ถนน H4-1 ระหว่างสคูคูซากับโลเวอร์ซาบี",
+            "en": "H4-1, between Skukuza and Lower Sabie"
+          },
+          "what": {
+            "th": "จุดปิกนิกริมแม่น้ำซาบี มีห้องน้ำ เตาแก๊สปิ้งย่าง และร้านค้าเล็ก ๆ",
+            "en": "A picnic site on the banks of the Sabie River, with toilets, gas braais and a small shop"
+          },
+          "why": {
+            "th": "พักริมแม่น้ำระหว่างขับรถชมสัตว์",
+            "en": "A break by the river between game drives"
+          },
+          "tip": {
+            "th": "อยู่ในเขตที่มีรั้วเท่านั้น ที่นี่มีสัตว์ใหญ่ห้าชนิด",
+            "en": "Stay inside the fenced area; this is Big Five country"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Nkuhlu Picnic Site, Kruger National Park",
+          "src": "https://www.sanparks.org/parks/kruger/what-to-do/facilities/picnic-sites"
+        },
+        {
+          "local": "Tshokwane",
+          "ok": "2026-11",
+          "name": {
+            "th": "จุดปิกนิกโชกวาเน",
+            "en": "Tshokwane Picnic Site"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ถนน H1-3 ระหว่างสคูคูซากับซาตารา",
+            "en": "H1-3, between Skukuza and Satara"
+          },
+          "what": {
+            "th": "จุดปิกนิกคึกคักระหว่างสคูคูซากับซาตารา ขายเบอร์เกอร์ แซนด์วิชปิ้ง สลัด เครื่องดื่มเย็น ขนม และของเล่นเด็ก",
+            "en": "A busy picnic site between Skukuza and Satara selling burgers, toasted sandwiches, salads, cold drinks, sweets and toys for the children"
+          },
+          "why": {
+            "th": "กินมื้อกลางวันและซื้อของเล่นไว้เล่นระหว่างทาง",
+            "en": "Lunch and a toy for the next drive"
+          },
+          "tip": {
+            "th": "มีกระทะแก๊สให้เช่าทำอาหาร",
+            "en": "Gas skottel braais can be hired"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Tshokwane Trading Post & Picnic Site, Kruger National Park",
+          "src": "https://www.sanparks.org/parks/kruger/what-to-do/facilities/picnic-sites"
+        },
+        {
+          "local": "N'wanetsi",
+          "ok": "2026-11",
+          "name": {
+            "th": "จุดปิกนิกนวาเนตซี",
+            "en": "N'wanetsi Picnic Site"
+          },
+          "kind": "views",
+          "area": {
+            "th": "ปลายถนน H6 ห่างซาตาราราว 25 กม.",
+            "en": "End of the H6, about 25 km from Satara"
+          },
+          "what": {
+            "th": "จุดปิกนิกปลายถนน H6 มีจุดชมวิวสวยงาม",
+            "en": "A picnic site at the end of the H6 with a spectacular lookout point"
+          },
+          "why": {
+            "th": "ปิกนิกพร้อมวิวสวย",
+            "en": "A picnic with a view"
+          },
+          "tip": {
+            "th": "อยู่ในเขตที่มีรั้วเท่านั้น ที่นี่มีสัตว์ใหญ่ห้าชนิด",
+            "en": "Stay inside the fenced area; this is Big Five country"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "N'wanetsi Picnic Spot, Kruger National Park",
+          "src": "https://www.sanparks.org/parks/kruger/what-to-do/facilities/picnic-sites"
+        },
+        {
+          "local": "Mlondozi",
+          "ok": "2026-11",
+          "name": {
+            "th": "จุดปิกนิกมลอนโดซี",
+            "en": "Mlondozi Picnic Site"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ออกจากถนน S29 ห่างโลเวอร์ซาบีราว 15 กม.",
+            "en": "Off the S29, about 15 km from Lower Sabie"
+          },
+          "what": {
+            "th": "จุดปิกนิกที่มองเห็นเขื่อนมลอนโดซี มีห้องน้ำและเตาแก๊สปิ้งย่าง",
+            "en": "A picnic site overlooking Mlondozi Dam, with toilets and gas braais"
+          },
+          "why": {
+            "th": "นั่งกินข้าวพร้อมมองเขื่อน",
+            "en": "Watch the dam while you eat"
+          },
+          "tip": {
+            "th": "อยู่ในเขตที่มีรั้วเท่านั้น ที่นี่มีสัตว์ใหญ่ห้าชนิด",
+            "en": "Stay inside the fenced area; this is Big Five country"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Mlondozi Picnic Site, Kruger National Park",
+          "src": "https://www.sanparks.org/parks/kruger/what-to-do/facilities/picnic-sites"
+        },
+        {
+          "local": "Timbavati",
+          "ok": "2026-11",
+          "name": {
+            "th": "จุดปิกนิกทิมบาวาตี",
+            "en": "Timbavati Picnic Site"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ใกล้แยกถนน S40 กับ S127 ริมแม่น้ำทิมบาวาตี",
+            "en": "Near the S40 and S127, by the Timbavati River"
+          },
+          "what": {
+            "th": "จุดปิกนิกริมแม่น้ำทิมบาวาตี มีต้นเบาบับใหญ่และซุ้มชมสัตว์ราเทลแพนอยู่ใกล้ ๆ",
+            "en": "A picnic site on the banks of the Timbavati River, with a large baobab tree and the Ratel Pan Hide nearby"
+          },
+          "why": {
+            "th": "ได้ดูต้นเบาบับยักษ์",
+            "en": "A giant baobab to look up at"
+          },
+          "tip": {
+            "th": "อยู่ในเขตที่มีรั้วเท่านั้น ที่นี่มีสัตว์ใหญ่ห้าชนิด",
+            "en": "Stay inside the fenced area; this is Big Five country"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Timbavati Picnic Site, Kruger National Park",
+          "src": "https://www.sanparks.org/parks/kruger/what-to-do/facilities/picnic-sites"
+        },
+        {
+          "local": "Afsaal",
+          "ok": "2026-11",
+          "name": {
+            "th": "จุดปิกนิกอัฟซาล",
+            "en": "Afsaal Picnic Site"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ถนน H3 ระหว่างสคูคูซากับมาเลเลน",
+            "en": "H3, between Skukuza and Malelane"
+          },
+          "what": {
+            "th": "จุดปิกนิกบนถนน H3 ระหว่างสคูคูซากับมาเลเลน มีห้องน้ำ เตาแก๊สปิ้งย่าง และร้านค้าเล็ก ๆ",
+            "en": "A picnic site on the H3 between Skukuza and Malelane, with toilets, gas braais and a small shop"
+          },
+          "why": {
+            "th": "จุดแวะพักสะดวกทางใต้ของอุทยาน",
+            "en": "A handy stop in the south of the park"
+          },
+          "tip": {
+            "th": "อยู่ในเขตที่มีรั้วเท่านั้น ที่นี่มีสัตว์ใหญ่ห้าชนิด",
+            "en": "Stay inside the fenced area; this is Big Five country"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Afsaal Picnic Site, Kruger National Park",
+          "src": "https://www.sanparks.org/parks/kruger/what-to-do/facilities/picnic-sites"
+        },
+        {
+          "local": "Skukuza",
+          "ok": "2026-11",
+          "name": {
+            "th": "พื้นที่ผู้มาเยือนรายวันสคูคูซา",
+            "en": "Skukuza Day Visitor Area"
+          },
+          "kind": "park",
+          "area": {
+            "th": "สคูคูซา ปลายน้ำจากแคมป์หลัก",
+            "en": "Skukuza, downstream from the main camp"
+          },
+          "what": {
+            "th": "จุดปิกนิกปลายน้ำจากแคมป์สคูคูซา มีสระว่ายน้ำสำหรับผู้มาเยือนรายวันและร้านค้าเล็ก ๆ",
+            "en": "The picnic site downstream from Skukuza camp, with a swimming pool for day visitors and a small shop"
+          },
+          "why": {
+            "th": "ได้ว่ายน้ำในวันซาฟารีที่ร้อน",
+            "en": "A swim on a hot safari day"
+          },
+          "tip": {
+            "th": "สระในแคมป์สำหรับผู้เข้าพัก สระนี้สำหรับผู้มาเยือนรายวัน",
+            "en": "The camp pools are for overnight guests; this one is for day visitors"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Day Visitor Picnic Area, Skukuza Rest Camp, Kruger National Park",
+          "src": "https://www.sanparks.org/parks/kruger/what-to-do/activities/swimming"
+        },
+        {
+          "local": "Sable Dam",
+          "ok": "2026-11",
+          "name": {
+            "th": "ซุ้มชมสัตว์เขื่อนเซเบิล",
+            "en": "Sable Dam Hide"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "ครูเกอร์ตอนเหนือ ใกล้ประตูฟาลาบอร์วา",
+            "en": "Northern Kruger, near Phalaborwa Gate"
+          },
+          "what": {
+            "th": "ซุ้มชมสัตว์ที่เขื่อนสวยที่สุดแห่งหนึ่งทางเหนือของอุทยาน ผู้มาเยือนรายวันใช้ได้ก่อนเวลาที่ผู้พักค้างคืนเข้า",
+            "en": "A hide at one of the most scenic dams in the north of the park; day visitors may use it before the overnight guests arrive"
+          },
+          "why": {
+            "th": "นั่งดูสัตว์เงียบ ๆ ในซุ้ม",
+            "en": "Quiet watching from inside a hide"
+          },
+          "tip": {
+            "th": "ห้ามเดินออกนอกรั้วหรือลงไปริมน้ำ",
+            "en": "Do not walk outside the fenced area or to the water"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Sable Sleepover Hide, Kruger National Park",
+          "src": "https://www.sanparks.org/parks/kruger/what-to-do/activities/sable-dam-hide"
         }
       ]
     }
