@@ -213,6 +213,252 @@
           },
           "q": "Four Seasons Resort Maldives at Kuda Huraa",
           "ok": "2026-11"
+        },
+        {
+          "local": "Hanifaru",
+          "ok": "2026-11",
+          "name": {
+            "th": "กระเบนราหูที่อ่าวฮานิฟารุ",
+            "en": "Manta rays at Hanifaru Bay"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "บาอะทอลล์ ใกล้เกาะดาราวันดู",
+            "en": "Baa Atoll, by Dharavandhoo"
+          },
+          "what": {
+            "th": "อ่าวเล็ก ๆ ในเขตสงวนชีวมณฑลบาอะทอลล์ ที่กระเบนราหูมารวมกันได้ถึงร้อยตัวเพื่อกินแพลงก์ตอนที่น้ำขึ้นพัดเข้ามา",
+            "en": "A tiny bay in the Baa Atoll Biosphere Reserve where up to a hundred manta rays gather to feed as the tide pushes plankton in"
+          },
+          "why": {
+            "th": "ยักษ์ใจดีร่อนไปในน้ำ",
+            "en": "Gentle giants gliding through the water"
+          },
+          "tip": {
+            "th": "มีเที่ยวบินทุกวันจากเวลานาไปดาราวันดู ราว 20 นาที",
+            "en": "Daily flights from Velana to Dharavandhoo take about 20 minutes"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "Hanifaru Bay, Baa Atoll",
+          "src": "https://visitmaldives.com/en/places/baa-atoll-biosphere-reserve"
+        },
+        {
+          "local": "Addu Nature Park",
+          "ok": "2026-11",
+          "name": {
+            "th": "อุทยานธรรมชาติอัดดู",
+            "en": "Addu Nature Park"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "ฮิตาดู เมืองอัดดู",
+            "en": "Hithadhoo, Addu City"
+          },
+          "what": {
+            "th": "พื้นที่ชุ่มน้ำเอย์ดิกาลิคิลฮิ มีสะพานไม้ยื่นไปในทะเลสาบและป่าโกงกาง ทางปั่นจักรยาน และทัวร์ธรรมชาติพร้อมไกด์",
+            "en": "The Eydhigali Kilhi wetlands with piers out over lakes and mangroves, cycling routes and guided nature tours"
+          },
+          "why": {
+            "th": "พายแคนูในอ่าวเบดิ ท่ามกลางโกงกางแดง ลูกกระเบน และลูกฉลาม",
+            "en": "Canoe in Bedhi bay among red mangroves, baby stingrays and sharks"
+          },
+          "tip": {
+            "th": "บินจากเวลานาไปกันราว 1 ชม. ครึ่ง",
+            "en": "About 1.5 hours by plane from Velana to Gan"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Addu Nature Park, Hithadhoo",
+          "src": "https://visitmaldives.com/en/places/addu-nature-park"
+        },
+        {
+          "local": "Hukuru Miskiy",
+          "ok": "2026-11",
+          "name": {
+            "th": "มัสยิดวันศุกร์มาเล่ (ฮุกุรุมิสกี)",
+            "en": "Malé Friday Mosque (Hukuru Miskiy)"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "เฮนเวรุ มาเล่",
+            "en": "Henveiru, Malé"
+          },
+          "what": {
+            "th": "สร้างปี 1658 จากก้อนปะการังต่อกันแกะสลักงดงาม หออะซานปี 1675 กับตัวมัสยิดเป็นสิ่งก่อสร้างเก่าที่สุดในมาเล่",
+            "en": "Built in 1658 of interlocking coral blocks with fine carvings; its minaret of 1675 and the mosque are the oldest buildings in Malé"
+          },
+          "why": {
+            "th": "กำแพงทำจากปะการังแกะสลัก",
+            "en": "Walls made of carved coral"
+          },
+          "tip": {
+            "th": "มีป้ายหลุมศพแกะสลักในสุสานเก่าข้าง ๆ",
+            "en": "Carved tombstones in the old graveyard beside it"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Malé Friday Mosque",
+          "src": "https://visitmaldives.com/en/places/hukuru-miskiiy"
+        },
+        {
+          "local": "Rasfannu",
+          "ok": "2026-11",
+          "name": {
+            "th": "หาดราสฟันนู",
+            "en": "Rasfannu beach"
+          },
+          "kind": "beach",
+          "area": {
+            "th": "มาฟันนู มาเล่",
+            "en": "Maafannu, Malé"
+          },
+          "what": {
+            "th": "หาดสร้างของมาเล่ เปิดใหม่มิถุนายน 2026 หลังปรับปรุงทางระบายน้ำ การไหลเวียนของน้ำ และสิ่งอำนวยความสะดวก",
+            "en": "Malé's artificial beach, reopened in June 2026 after works on its drainage, water circulation and public facilities"
+          },
+          "why": {
+            "th": "เล่นน้ำเล่นทรายได้กลางเมือง",
+            "en": "A swim and sand right in the city"
+          },
+          "tip": {
+            "th": "เคยปิดซ่อมช่วงปี 2025 และ 2026 เช็กก่อนว่าเปิดอยู่",
+            "en": "Closed for a time in 2025 and 2026 for works; check it is open"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Rasfannu, Malé",
+          "src": "https://en.mmtv.mv/10252"
+        },
+        {
+          "local": "Vahmaafushi",
+          "ok": "2026-11",
+          "name": {
+            "th": "เกาะปิกนิกวาห์มาฟูชิและซิปไลน์",
+            "en": "Vahmaafushi picnic island and zipline"
+          },
+          "kind": "ride",
+          "area": {
+            "th": "อะทอลล์มาเล่ใต้ ห่างมาฟูชิ 2 นาที",
+            "en": "South Malé Atoll, 2 min from Maafushi"
+          },
+          "what": {
+            "th": "เกาะปิกนิกผจญภัยแห่งแรกของมัลดีฟส์ เปิด 21 พฤษภาคม 2026 มีซิปไลน์ข้ามทะเลจากมาฟูชิ ปิกนิกริมหาด และร้านอาหาร",
+            "en": "The Maldives' first adventure picnic island, opened 21 May 2026, with a zipline over the sea from Maafushi, beach picnics and a restaurant"
+          },
+          "why": {
+            "th": "โหนซิปไลน์ข้ามน้ำทะเลสีฟ้า",
+            "en": "Fly over turquoise water on the zipline"
+          },
+          "tip": {
+            "th": "นั่งเรือเร็วจากสนามบินเวลานาราว 30 นาที",
+            "en": "About 30 minutes by speedboat from Velana airport"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "Zipline to Vahmaafushi",
+          "src": "https://travellingforbusiness.co.uk/destinations/maldives-first-adventure-picnic-island-and-the-worlds-most-beautiful-zipline-set-to-open-21-may-2026/"
+        },
+        {
+          "local": "Channel Park",
+          "ok": "2026-11",
+          "name": {
+            "th": "แชนเนลพาร์ก ฮุลฮุมาเล่",
+            "en": "Channel Park, Hulhumalé"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ระหว่างฮุลฮุมาเล่เฟส 1 และ 2",
+            "en": "Between Hulhumalé Phase I and II"
+          },
+          "what": {
+            "th": "สวนริมน้ำเชื่อมฮุลฮุมาเล่สองฝั่ง ใช้ปิกนิก เล่น และว่ายน้ำ ปรับภูมิทัศน์และติดไฟใหม่เมื่อกุมภาพันธ์ 2026",
+            "en": "A waterside park linking the two parts of Hulhumalé, used for picnics, play and swimming; landscaped and lit again in February 2026"
+          },
+          "why": {
+            "th": "ปิกนิกตอนเย็นกับครอบครัวท้องถิ่น",
+            "en": "Evening picnics with local families"
+          },
+          "tip": {
+            "th": "คนเยอะสุดตอนเย็นช่วงรอมฎอน",
+            "en": "Busiest in the evenings during Ramadan"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Channel Park, Hulhumalé",
+          "src": "https://en.mmtv.mv/8419"
         }
       ]
     }

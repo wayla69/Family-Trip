@@ -112,6 +112,63 @@
         }
       ],
       "estimates": "Ages and visit hours are placeholders; prices and opening notes are the pages' own."
+    },
+    {
+      "town": "mv-atolls",
+      "kind": "sights",
+      "title": "Things to do — Visit Maldives place pages and 2026 news pages, Google Maps only",
+      "checked": "2026-11-30",
+      "rule": "An official page (visitmaldives.com, the Visit Maldives Corporation) or a page dated 2026 (mmtv.mv, travellingforbusiness.co.uk), then Google Maps in the owner's Chrome, reviews sorted by newest: kept only when not marked closed with a review from the last six months.",
+      "added": [
+        {
+          "name": "Manta rays at Hanifaru Bay",
+          "src": "https://visitmaldives.com/en/places/baa-atoll-biosphere-reserve",
+          "map": "Google Maps: the bay has no place of its own; trips leave from Dharavandhoo (Dharavandhoo hanifaru Bay Beach, a review 6 days ago)"
+        },
+        {
+          "name": "Addu Nature Park",
+          "src": "https://visitmaldives.com/en/places/addu-nature-park",
+          "map": "Google Maps: Addu Nature Park, a review 3 days ago"
+        },
+        {
+          "name": "Malé Friday Mosque (Hukuru Miskiy)",
+          "src": "https://visitmaldives.com/en/places/hukuru-miskiiy",
+          "map": "Google Maps: Malé Friday Mosque, a review a week ago"
+        },
+        {
+          "name": "Rasfannu beach",
+          "src": "https://en.mmtv.mv/10252",
+          "map": "Google Maps: Rasfannu, a review 2 weeks ago"
+        },
+        {
+          "name": "Vahmaafushi picnic island and zipline",
+          "src": "https://travellingforbusiness.co.uk/destinations/maldives-first-adventure-picnic-island-and-the-worlds-most-beautiful-zipline-set-to-open-21-may-2026/",
+          "map": "Google Maps: Zipline to Vahmaafushi, a review an hour ago"
+        },
+        {
+          "name": "Channel Park, Hulhumalé",
+          "src": "https://en.mmtv.mv/8419",
+          "map": "Google Maps: Channel Park, a review a month ago"
+        }
+      ],
+      "left_out": [
+        {
+          "name": "ORP Marine Turtle Rescue Centre, Coco Palm Dhuni Kolhu",
+          "why": "newest Google Maps review nine months old"
+        },
+        {
+          "name": "Whale sharks, South Ari Marine Protected Area",
+          "why": "newest Google Maps review six months old"
+        },
+        {
+          "name": "Whale Submarine, Malé",
+          "why": "no official or dated page found"
+        },
+        {
+          "name": "Vaadhoo glowing beach",
+          "why": "sources disagree on which island the photos show"
+        }
+      ]
     }
   ]
 }
