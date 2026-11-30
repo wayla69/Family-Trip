@@ -3402,6 +3402,63 @@
           "why": "shopping streets, malls and bars, or already in the library (Kai Tak Sports Park)"
         }
       ]
+    },
+    {
+      "town": "hk-hongkong",
+      "kind": "sights",
+      "title": "Things to do round 11 — the LCSD's own museum pages (the smaller museums), Google Maps only",
+      "checked": "2026-11-30",
+      "rule": "An official page (each museum's own LCSD site, reached from the LCSD's list of its museums), then Google Maps in the owner's Chrome, reviews sorted by newest: kept only when not marked closed with a review from the last six months.",
+      "added": [
+        {
+          "name": "Law Uk Folk Museum",
+          "src": "https://hk.history.museum/en/web/mh/about-us/law-uk-folk-museum.html",
+          "map": "Google Maps: a review a week ago"
+        },
+        {
+          "name": "Lei Cheng Uk Han Tomb Museum",
+          "src": "https://hk.history.museum/en/web/mh/about-us/lei-cheng-uk-han-tomb-museum.html",
+          "map": "Google Maps: a review 14 hours ago"
+        },
+        {
+          "name": "Fireboat Alexander Grantham Exhibition Gallery",
+          "src": "https://hk.history.museum/en/web/mh/about-us/fireboat-alexander-grantham-exhibition-gallery.html",
+          "map": "Google Maps: a review 2 weeks ago"
+        },
+        {
+          "name": "Flagstaff House Museum of Tea Ware",
+          "src": "https://hk.art.museum/en/web/ma/tea-ware.html",
+          "map": "Google Maps: a review 32 minutes ago"
+        },
+        {
+          "name": "Sam Tung Uk Museum",
+          "src": "https://www.icho.hk/en/web/icho/sam_tung_uk_museum.html",
+          "map": "Google Maps: a review 23 hours ago"
+        },
+        {
+          "name": "Sheung Yiu Folk Museum",
+          "src": "https://www.heritagemuseum.gov.hk/en/branch_museum/sheungyiufolk.html",
+          "map": "Google Maps: a review 2 weeks ago"
+        },
+        {
+          "name": "Hong Kong Museum of the War of Resistance and Coastal Defence",
+          "src": "https://hk.waranddefence.museum/en/web/mcd/about-us.html",
+          "map": "Google Maps: a review 39 minutes ago"
+        }
+      ],
+      "also": [
+        "https://www.lcsd.gov.hk/en/facilities/facilitieslist/museums/lcsdmuseums.html"
+      ],
+      "left_out": [
+        {
+          "name": "Dr Sun Yat-sen Museum",
+          "why": "its pages gave no description or hours to write from"
+        },
+        {
+          "name": "Hong Kong Film Archive, Hong Kong Visual Arts Centre, Oi!",
+          "why": "arts venues with little for children"
+        }
+      ]
     }
   ]
 }
