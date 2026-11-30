@@ -3,7 +3,6 @@
   "towns": [
     {
       "place": "lk-hills",
-      "thin": true,
       "sights": [
         {
           "name": { "en": "Sigiriya Rock Fortress", "th": "ป้อมปราการหินสิกิริยา" },
@@ -370,6 +369,47 @@
           },
           "q": "Horton Plains National Park",
           "ok": "2026-11"
+        },
+        {
+          "local": "Sri Dalada Maligawa",
+          "ok": "2026-11",
+          "name": {
+            "th": "วัดพระเขี้ยวแก้ว แคนดี",
+            "en": "Temple of the Sacred Tooth Relic, Kandy"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "แคนดี ริมทะเลสาบ",
+            "en": "Kandy, by the lake"
+          },
+          "what": {
+            "th": "วัดพระเขี้ยวแก้ว ตั๋วใบเดียวเข้าพิพิธภัณฑ์ดาลาดา พิพิธภัณฑ์พุทธศาสนาโลก พิพิธภัณฑ์ช้างงาและโรงช้างหลวงได้ด้วย",
+            "en": "The temple of the Sacred Tooth Relic; one ticket also covers the Dalada Museum, the World Buddhist Museum, the Tusker Museum and the Royal Elephant Stable"
+          },
+          "why": {
+            "th": "หลายพิพิธภัณฑ์ในตั๋วเดียว ฝนตกก็เที่ยวได้",
+            "en": "Several museums on one ticket, under cover on a rainy day"
+          },
+          "tip": {
+            "th": "แต่งกายสุภาพ ห้ามกางเกงขาสั้นและเสื้อแขนกุด (มีผ้าคลุมที่ทางเข้า) ใช้ได้เฉพาะตั๋วจากเครื่องในวัด",
+            "en": "Dress respectfully: no shorts or sleeveless tops (cover-ups at the entrances); only tickets from the machines on site are valid"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "ชาวต่างชาติ 3,000 รูปี · คนไทยและประเทศ SAARC 2,500 รูปี",
+            "en": "Foreigners LKR 3,000 · Thailand and SAARC LKR 2,500"
+          },
+          "book": "none",
+          "q": "Sri Dalada Maligawa, Kandy",
+          "src": "https://www.sridaladamaligawa.lk/faq"
         }
       ]
     }

@@ -3,7 +3,6 @@
   "towns": [
     {
       "place": "jo-petra",
-      "thin": true,
       "sights": [
         {
           "name": { "en": "Petra Archaeological Park", "th": "อุทยานโบราณคดีเพตรา" },

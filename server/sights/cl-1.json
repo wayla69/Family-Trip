@@ -327,6 +327,47 @@
           "book": "none",
           "q": "Museo del Meteorito, Tocopilla 201, San Pedro de Atacama",
           "src": "https://www.museodelmeteorito.cl/"
+        },
+        {
+          "local": "Aldea de Tulor",
+          "ok": "2026-11",
+          "name": {
+            "th": "หมู่บ้านโบราณตูลอร์",
+            "en": "Tulor village"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "ห่างซานเปโดร 10 กม. ทางตะวันตกเฉียงใต้ ทางไปหุบเขาดวงจันทร์",
+            "en": "10 km southwest of San Pedro, on the road to Valle de la Luna"
+          },
+          "what": {
+            "th": "หมู่บ้านที่จมใต้ทรายมา 1,700 ปี มีพิพิธภัณฑ์เล็ก ๆ บ้านโบราณที่สร้างจำลอง และทางเดินชม",
+            "en": "A village hidden under the sand for 1,700 years, with a small museum, rebuilt ancient houses and walkways"
+          },
+          "why": {
+            "th": "เดินเข้าบ้านแบบที่คนโบราณสร้าง",
+            "en": "Walk into a house as people built it long ago"
+          },
+          "tip": {
+            "th": "ไปช่วงเช้าก่อนแดดแรง ใช้เวลา 45 นาทีถึง 1 ชม.",
+            "en": "Go in the morning, before the sun is strong; 45 min to an hour"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "ชาวต่างชาติ 5,000 เปโซชิลี",
+            "en": "Foreign visitors CLP 5,000"
+          },
+          "book": "none",
+          "q": "Aldea de Tulor, San Pedro de Atacama",
+          "src": "https://chile.travel/en/blog/tulor-village-the-atacama-village-hidden-for-1700-years-under-the-sand/"
         }
       ]
     },

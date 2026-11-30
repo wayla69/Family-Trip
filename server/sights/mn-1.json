@@ -75,6 +75,129 @@
           "q": "South Gobi Museum, Dalanzadgad, Mongolia",
           "ok": "2026-11",
           "src": "https://www.lonelyplanet.com/mongolia/the-gobi/dalanzadgad/attractions/south-gobi-museum/a/poi-sig/499232/357064"
+        },
+        {
+          "local": "Ongiin Khiid",
+          "ok": "2026-11",
+          "name": {
+            "th": "ซากวัดองกี",
+            "en": "Ongi Monastery ruins"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "ริมแม่น้ำองกี ห่างดาลันซัดกัดราว 120 กม.",
+            "en": "On the Ongi River, about 120 km from Dalanzadgad"
+          },
+          "what": {
+            "th": "ซากวัดใหญ่ริมแม่น้ำองกี สถูปยังอยู่ และมีวิหารหนึ่งหลังสร้างขึ้นใหม่ตั้งแต่ปี 1994",
+            "en": "The ruins of a big monastery on the bank of the Ongi River; its stupas survived and one temple has been rebuilt since 1994"
+          },
+          "why": {
+            "th": "ซากโบราณริมแม่น้ำกลางทะเลทราย",
+            "en": "Old ruins by a river in the desert"
+          },
+          "tip": {
+            "th": "ไปช่วงเช้า พฤษภาคมถึงกันยายน",
+            "en": "Best in the morning, May to September"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Ongi Monastery",
+          "src": "https://www.discovermongolia.mn/blogs/ongi-temple"
+        },
+        {
+          "local": "Baga Gazriin Chuluu",
+          "ok": "2026-11",
+          "name": {
+            "th": "บากากาซรีนชูลู",
+            "en": "Baga Gazriin Chuluu"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "อาดาทซัก โกบีกลาง",
+            "en": "Adaatsag, Middle Gobi"
+          },
+          "what": {
+            "th": "เทือกหินแกรนิตสูงราว 1,751 ม. หลายคนว่าเหมือนพื้นผิวดวงจันทร์ มีซากวัดหินเก่า",
+            "en": "A granite range about 1,751 m high that many compare with the moon, with old stone temple ruins"
+          },
+          "why": {
+            "th": "หินหน้าตาเหมือนบนดวงจันทร์",
+            "en": "Rocks shaped like the moon"
+          },
+          "tip": {
+            "th": "มองหาซากวัดหินเก่าในหมู่หิน",
+            "en": "Look for the old stone temple ruins in the rocks"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Baga Gazariin Chuluu",
+          "src": "https://www.discovermongolia.mn/blogs/baga-gazriin-chuluu"
+        },
+        {
+          "local": "Tsagaan Suvarga",
+          "ok": "2026-11",
+          "name": {
+            "th": "ซากานซูวาร์กา (หน้าผาสถูปขาว)",
+            "en": "Tsagaan Suvarga (the White Stupa)"
+          },
+          "kind": "views",
+          "area": {
+            "th": "โกบีกลาง ห่างอูลานบาตอร์ราว 460 กม.",
+            "en": "Middle Gobi, about 460 km from Ulaanbaatar"
+          },
+          "what": {
+            "th": "หน้าผาหินปูนสีขาวตั้งชันขึ้นจากพื้นทะเลทราย ชื่อแปลว่าหน้าผาขาว",
+            "en": "Steep white limestone cliffs rising sharply from the desert floor; the name means white cliffs"
+          },
+          "why": {
+            "th": "หน้าผาขาวสูงกลางทะเลทราย",
+            "en": "Tall white cliffs in the desert"
+          },
+          "tip": {
+            "th": "ช่วง 30 กม. สุดท้ายเป็นทางดินขรุขระ ราว 1 ชม.",
+            "en": "The last 30 km is a bumpy dirt road, about an hour"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Tsagaan Suvarga",
+          "src": "https://meanwhileinmongolia.com/where-is-white-stupa/"
         }
       ]
     },
@@ -225,6 +348,252 @@
           "q": "National Museum of Mongolia, Ulaanbaatar",
           "ok": "2026-11",
           "src": "https://mongolia-guide.com/place/the-national-museum-of-mongolia"
+        },
+        {
+          "local": "Gandantegchinlen Khiid",
+          "ok": "2026-11",
+          "name": {
+            "th": "วัดคันดัน",
+            "en": "Gandan Monastery"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "ฝั่งตะวันตกของใจกลางเมือง",
+            "en": "West of the centre"
+          },
+          "what": {
+            "th": "วัดใหญ่และสำคัญที่สุดของมองโกเลีย วิหารมิกจิดจันไรซิกมีรูปปั้นปิดทองสูง 26 ม.",
+            "en": "Mongolia's largest and most important monastery; its Migjid Janraisig Temple holds a 26 m gilded statue"
+          },
+          "why": {
+            "th": "รูปปั้นทององค์ยักษ์และเสียงสวดตอนเช้า",
+            "en": "A giant golden statue and the chanting of the morning service"
+          },
+          "tip": {
+            "th": "สวดเริ่ม 10:00 ถึงเที่ยง",
+            "en": "Services start at 10:00 and last until midday"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Gandantegchinlen Monastery, Ulaanbaatar",
+          "src": "https://www.discovermongolia.mn/blogs/gandan-monastery"
+        },
+        {
+          "local": "Choijin Lama Temple Museum",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์วัดโชยจินลามะ",
+            "en": "Choijin Lama Temple Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ใกล้จัตุรัสซูคบาตาร์",
+            "en": "Near Sükhbaatar Square"
+          },
+          "what": {
+            "th": "วัดที่ยังคงสภาพเกือบเหมือนเดิม ปัจจุบันเป็นพิพิธภัณฑ์ศิลปะพุทธ ภาพบนผ้าไหม และหน้ากากระบำจาม",
+            "en": "A temple kept almost as it was left, now a museum of Buddhist art, silk icons and tsam dance masks"
+          },
+          "why": {
+            "th": "หน้ากากระบำสีสดขนาดใหญ่",
+            "en": "Huge painted dance masks"
+          },
+          "tip": {
+            "th": "อยู่กลางเมืองท่ามกลางตึกสูง",
+            "en": "In the middle of the city among tall buildings"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Choijin Lama Temple Museum, Ulaanbaatar",
+          "src": "https://www.discovermongolia.mn/blogs/choijin-lam-monastery"
+        },
+        {
+          "local": "Bogd Khaan Palace Museum",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์พระราชวังบอกด์ข่าน",
+            "en": "Bogd Khan Palace Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ทางใต้ของใจกลาง ใกล้ไซซาน",
+            "en": "South of the centre, near Zaisan"
+          },
+          "what": {
+            "th": "พระราชวังฤดูหนาวของบอกด์ข่าน ที่เก็บเรื่องราวจริงของเมือง",
+            "en": "The Winter Palace of the Bogd Khan, where the real stories live"
+          },
+          "why": {
+            "th": "วังสำหรับหน้าหนาว",
+            "en": "A palace kept for the winter"
+          },
+          "tip": {
+            "th": "เผื่อเวลาชั่วโมงครึ่งถึงสองชั่วโมง",
+            "en": "Plan an hour and a half to two hours"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Bogd Khaan Palace Museum, Ulaanbaatar",
+          "src": "https://undiscovered-destinations.com/blog/things-to-do-in-ulaanbaatar/"
+        },
+        {
+          "local": "Sükhbaatar Square",
+          "ok": "2026-11",
+          "name": {
+            "th": "จัตุรัสซูคบาตาร์",
+            "en": "Sükhbaatar Square"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ใจกลางเมือง",
+            "en": "The city centre"
+          },
+          "what": {
+            "th": "จัตุรัสใหญ่ใจกลางเมือง เดินเล่นตอนเย็นได้ฟรี",
+            "en": "The city's main square, a free way to end an evening"
+          },
+          "why": {
+            "th": "เดินเล่นตอนเย็นกลางเมืองฟรี",
+            "en": "A free evening walk in the city centre"
+          },
+          "tip": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Sükhbaatar Square, Ulaanbaatar",
+          "src": "https://undiscovered-destinations.com/blog/things-to-do-in-ulaanbaatar/"
+        },
+        {
+          "local": "International Intellectual Museum",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์ปริศนานานาชาติ",
+            "en": "International Intellectual Museum"
+          },
+          "kind": "museumkid",
+          "area": {
+            "th": "ฝั่งตะวันออกของใจกลาง",
+            "en": "East of the centre"
+          },
+          "what": {
+            "th": "พิพิธภัณฑ์เอกชนแห่งแรกของมองโกเลีย ตั้งปี 1990 มีตัวต่อ เกม และหมากรุกกว่า 11,000 ชิ้น",
+            "en": "Mongolia's first private museum, founded in 1990, with more than 11,000 puzzles, games and chess sets"
+          },
+          "why": {
+            "th": "ตัวต่อและเกมจากทั่วโลก",
+            "en": "Puzzles and games from all over"
+          },
+          "tip": {
+            "th": "เหมาะกับวันหนาวหรือฝนตก",
+            "en": "Good for a cold or rainy day"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "International Intellectual Museum, Ulaanbaatar",
+          "src": "https://undiscovered-destinations.com/blog/things-to-do-in-ulaanbaatar/"
+        },
+        {
+          "local": "Khustain Nuruu",
+          "ok": "2026-11",
+          "name": {
+            "th": "ม้าป่าทาคี อุทยานแห่งชาติฮุสไต",
+            "en": "Takhi wild horses, Hustai National Park"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "ห่างอูลานบาตอร์ราว 100 กม. ไปกลับวันเดียว",
+            "en": "About 100 km from Ulaanbaatar, a day trip"
+          },
+          "what": {
+            "th": "บ้านของม้าป่าพันธุ์สุดท้ายของโลก กว่า 300 ตัวเดินเป็นฝูงครอบครัว จัดไว้ให้มาเที่ยววันเดียวจากอูลานบาตอร์ เปิดทั้งปี",
+            "en": "Home to the world's last wild horse, over 300 roaming in family herds; made for day visitors from Ulaanbaatar and open all year"
+          },
+          "why": {
+            "th": "ดูม้าป่าจริง ๆ",
+            "en": "See truly wild horses"
+          },
+          "tip": {
+            "th": "อยู่ห่างฝูงม้าอย่างน้อย 200 ม.",
+            "en": "Keep at least 200 m from the herds"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 6,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Hustai National Park",
+          "src": "https://www.discovermongolia.mn/blogs/hustai-national-park"
         }
       ]
     }
