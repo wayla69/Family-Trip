@@ -877,6 +877,210 @@
           "q": "Piscine municipale Jean Régis, 90 Chem. des Fins N, 74000 Annecy, France",
           "ok": "2026-11",
           "src": "https://en.lac-annecy.com/equipment/1/157669-piscine-jean-regis.html"
+        },
+        {
+          "name": {
+            "en": "Richard Bozon ice rink",
+            "th": "ลานสเก็ตน้ำแข็งริชาร์ด โบซง"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Avenue de la Plage, Chamonix",
+            "th": "ชามอนี"
+          },
+          "what": {
+            "en": "A covered Olympic-size rink, 60 x 30 m, where you can try ice skating.",
+            "th": "ลานสเก็ตน้ำแข็งในร่มขนาดโอลิมปิก 60 x 30 ม. ให้ลองเล่นสเก็ต"
+          },
+          "why": {
+            "en": "Free entry for children under 6.",
+            "th": "เด็กอายุต่ำกว่า 6 ขวบเข้าฟรี"
+          },
+          "tip": {
+            "en": "Check the opening dates before you go.",
+            "th": "เช็กวันเปิดก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Patinoire Richard Bozon, 214 avenue de la Plage, Chamonix-Mont-Blanc, France",
+          "ok": "2026-11",
+          "src": "https://en.chamonix.com/activites-automne/r-bozon-ice-rink",
+          "local": "Patinoire Richard Bozon"
+        },
+        {
+          "name": {
+            "en": "Place du Mont-Blanc playground",
+            "th": "สนามเด็กเล่นปลาซดูมงบลัง"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Promenade du Fori, Chamonix",
+            "th": "ชามอนี"
+          },
+          "what": {
+            "en": "A new playground on the Promenade du Fori, with slides, swings, climbing and public benches.",
+            "th": "สนามเด็กเล่นใหม่ริมทางเดิน Promenade du Fori มีสไลเดอร์ ชิงช้า ที่ปีนป่าย และม้านั่งสาธารณะ"
+          },
+          "why": {
+            "en": "Slides, swings and climbing for children from 1 to 12 years old.",
+            "th": "สไลเดอร์ ชิงช้า และที่ปีนป่ายสำหรับเด็กอายุ 1 ถึง 12 ปี"
+          },
+          "tip": {
+            "en": "Allow about an hour.",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Aire de jeux Place du Mont-Blanc, Promenade du Fori, Chamonix-Mont-Blanc, France",
+          "ok": "2026-11",
+          "src": "https://www.haute-savoie-tourisme.org/5841697-aire-de-jeux-place-du-mont-blanc",
+          "local": "Aire de jeux Place du Mont-Blanc"
+        },
+        {
+          "name": {
+            "en": "Clairière des Bossons playground",
+            "th": "สนามเด็กเล่นแคลร์ริแยร์เดโบซง"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Les Bossons, Chamonix",
+            "th": "เลโบซง ชามอนี"
+          },
+          "what": {
+            "en": "A playground in a clearing beside a stream, at the Bossons.",
+            "th": "สนามเด็กเล่นในลานโล่งริมลำธาร ที่เลโบซง"
+          },
+          "why": {
+            "en": "Free access, all year round, by a stream.",
+            "th": "เข้าฟรีตลอดปี อยู่ริมลำธาร"
+          },
+          "tip": {
+            "en": "Allow about an hour.",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Aire de jeux de la Clairière des Bossons, Les Bossons, Chamonix, France",
+          "ok": "2026-11",
+          "src": "https://en.chamonix.com/aires-de-jeux-skate-park-pumptrack/playground-clairiere-des-bossons",
+          "local": "Aire de jeux de la Clairière des Bossons"
+        },
+        {
+          "name": {
+            "en": "Bois du Bouchet orienteering route",
+            "th": "เส้นทางหาจุดป่าบัวส์ดูบูเชต์"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Bois du Bouchet, Chamonix",
+            "th": "บัวส์ดูบูเชต์ ชามอนี"
+          },
+          "what": {
+            "en": "A permanent orienteering course of 20 markers through the woods at the foot of Mont Blanc.",
+            "th": "เส้นทางหาจุดถาวร 20 จุดผ่านป่าที่เชิงมงบลัง"
+          },
+          "why": {
+            "en": "A fun activity for all, free of charge and open all year.",
+            "th": "กิจกรรมสนุกสำหรับทุกวัย ไม่เสียค่าใช้จ่าย เปิดตลอดปี"
+          },
+          "tip": {
+            "en": "Follow the map from one marker to the next.",
+            "th": "ตามแผนที่จากจุดหนึ่งไปอีกจุดหนึ่ง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Bois du Bouchet, Chamonix, France",
+          "ok": "2026-11",
+          "src": "https://en.chamonix.com/activities/orienteering-games-and-nature-heritage-quizz/orienteering-route-of-chamonix-bois-du-bouchet"
+        },
+        {
+          "name": {
+            "en": "Cinéma Vox Chamonix",
+            "th": "โรงภาพยนตร์โวกซ์ ชามอนี"
+          },
+          "kind": "show",
+          "area": {
+            "en": "Cours du Bartavel, Chamonix",
+            "th": "ชามอนี"
+          },
+          "what": {
+            "en": "A three-screen cinema with 414 seats, showing recent films in French, in the original version with subtitles, and in 3D.",
+            "th": "โรงภาพยนตร์ 3 โรง 414 ที่นั่ง ฉายหนังใหม่พากย์ฝรั่งเศส เสียงต้นฉบับพร้อมซับ และแบบ 3 มิติ"
+          },
+          "why": {
+            "en": "Open every day, all year round, with national releases in French and original version.",
+            "th": "เปิดทุกวันตลอดปี มีหนังเข้าใหม่ทั้งพากย์ฝรั่งเศสและเสียงต้นฉบับ"
+          },
+          "tip": {
+            "en": "3D sessions cost 2.00 € more for the glasses.",
+            "th": "รอบ 3 มิติจ่ายเพิ่ม 2.00 € ค่าแว่น"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €10.50 adults",
+            "th": "≈ €10.50 ผู้ใหญ่"
+          },
+          "book": "none",
+          "q": "Cinéma Vox, 22 Cours du Bartavel, 74400 Chamonix-Mont-Blanc, France",
+          "ok": "2026-11",
+          "src": "https://en.chamonix.com/en-cas-de-mauvais-temps/le-cinema-vox",
+          "local": "Cinéma Vox"
         }
       ]
     },
@@ -2132,6 +2336,128 @@
           "q": "City Adventure Lyon Sainte-Foy, Chemin de la Croix Berthet, 69110 Sainte-Foy-lès-Lyon, France",
           "ok": "2026-11",
           "src": "https://en.lyon-france.com/discover-lyon/as-a-family/10-must-do-activities-with-kids-in-lyon"
+        },
+        {
+          "name": {
+            "en": "Museum of Fine Arts of Lyon: \"Petits pas au musée\"",
+            "th": "พิพิธภัณฑ์วิจิตรศิลป์ลียง ทัวร์ครอบครัว \"เปอตีปาโอมูเซ\""
+          },
+          "kind": "museumkid",
+          "area": {
+            "en": "Place des Terreaux, Lyon 1st",
+            "th": "ลียง เขต 1 ปลาซเดแตโร"
+          },
+          "what": {
+            "en": "A guided family visit, one hour in the collections for children aged 3 to 5 with the adults who come with them.",
+            "th": "ทัวร์ครอบครัวพร้อมไกด์ 1 ชั่วโมงในห้องจัดแสดง สำหรับเด็กอายุ 3 ถึง 5 ขวบกับผู้ใหญ่ที่มาด้วย"
+          },
+          "why": {
+            "en": "The visit is built around playing, imagining, drawing and listening.",
+            "th": "การเยี่ยมชมเน้นการเล่น จินตนาการ วาดภาพ และตั้งใจฟัง"
+          },
+          "tip": {
+            "en": "The museum may refuse children who are not the age the visit is set for; book before you go.",
+            "th": "พิพิธภัณฑ์อาจไม่รับเด็กที่อายุไม่ตรงกับรอบ ควรจองก่อนไป"
+          },
+          "ages": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €3 for the guided visit + museum entry (adults)",
+            "th": "≈ €3 ค่าทัวร์ + ค่าเข้าพิพิธภัณฑ์ (ผู้ใหญ่)"
+          },
+          "book": "rec",
+          "q": "Musée des Beaux-Arts de Lyon, 20 Place des Terreaux, 69001 Lyon, France",
+          "ok": "2026-11",
+          "src": "https://www.mba-lyon.fr/fr/fiche-programmation/visites-en-famille-petits-pas-au-musee-0",
+          "local": "Musée des Beaux-Arts de Lyon"
+        },
+        {
+          "name": {
+            "en": "Part-Dieu Library, children's department",
+            "th": "ห้องสมุดปาร์-ดีเยอ แผนกเด็ก"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Part-Dieu, Lyon 3rd",
+            "th": "ปาร์-ดีเยอ ลียง"
+          },
+          "what": {
+            "en": "The children's department of the municipal library, on level -1, with the Artothèque Jeunesse on the same floor.",
+            "th": "แผนกเด็กของห้องสมุดเทศบาลที่ชั้น -1 มีอาร์โตแตกเจอเนสอยู่ชั้นเดียวกัน"
+          },
+          "why": {
+            "en": "A baby changing table in the youth corridor on level -1, so a library visit works with a baby.",
+            "th": "มีโต๊ะเปลี่ยนผ้าอ้อมในทางเดินแผนกเยาวชนชั้น -1 พาทารกไปได้"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half.",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Bibliothèque municipale de Lyon Part-Dieu, 30 Boulevard Marius Vivier Merle, 69003 Lyon, France",
+          "ok": "2026-11",
+          "src": "https://www.bm-lyon.fr/16-bibliotheques-et-un-bibliobus/bibliotheque-de-la-part-dieu/",
+          "local": "Bibliothèque de la Part-Dieu"
+        },
+        {
+          "name": {
+            "en": "Parc de la Feyssine",
+            "th": "สวนเฟสซีน วีลเออร์บานน์"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Villeurbanne",
+            "th": "วีลเออร์บานน์"
+          },
+          "what": {
+            "en": "A nature park in Villeurbanne with free nature workshops and treasure hunts for children, run through the Anim'Feyssine programme.",
+            "th": "สวนธรรมชาติในวีลเออร์บานน์ มีเวิร์กช็อปธรรมชาติและล่าขุมทรัพย์สำหรับเด็กฟรี ผ่านโครงการ Anim'Feyssine"
+          },
+          "why": {
+            "en": "A fairy-tale trail for ages 3 to 6, and butterfly and bird workshops for older children.",
+            "th": "มีเส้นทางเทพนิยายสำหรับอายุ 3 ถึง 6 ปี และเวิร์กช็อปผีเสื้อและนกสำหรับเด็กโต"
+          },
+          "tip": {
+            "en": "Some workshops need sign-up and run only in season; check the programme dates before you go.",
+            "th": "บางเวิร์กช็อปต้องลงชื่อและจัดเฉพาะฤดู เช็กวันจัดก่อนไป"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parc de la Feyssine, Villeurbanne, France",
+          "ok": "2026-11",
+          "src": "https://bullesdegones.com/focus/article-au-vert-anim-feyssine-les-p-tits-ecolos-a-la-decouverte-de-la-nature-01-07-2026/Lyon"
         }
       ]
     },
@@ -4361,6 +4687,129 @@
           "q": "Parsec-Astrorama, Èze, France",
           "ok": "2026-11",
           "src": "https://www.explorenicecotedazur.com/app/uploads/2026/03/guide-famille-nice-gb-web-comp2.pdf"
+        },
+        {
+          "name": {
+            "en": "Fort Carré",
+            "th": "ป้อมการ์เร อองตีบ"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Antibes",
+            "th": "อองตีบ"
+          },
+          "what": {
+            "en": "A Renaissance fort built under Henri II, with a rampart walkway 43 metres high and 4 hectares of gardens.",
+            "th": "ป้อมสมัยเรอเนซองส์สร้างในรัชสมัยอ็องรีที่ 2 มีทางเดินบนกำแพงสูง 43 ม. และสวน 4 เฮกตาร์"
+          },
+          "why": {
+            "en": "Its rampart walkway gives wide views, and the gardens are there to walk in.",
+            "th": "ทางเดินบนกำแพงเห็นวิวกว้าง และมีสวนให้เดินเล่น"
+          },
+          "tip": {
+            "en": "Closed Mondays. 10:00–17:00 (last visit 30 minutes before closing); July and August 10:00–18:00. Booking recommended.",
+            "th": "ปิดวันจันทร์ 10:00–17:00 (เข้าชมรอบสุดท้ายก่อนปิด 30 นาที) กรกฎาคมและสิงหาคม 10:00–18:00 แนะนำให้จอง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Fort Carré, Avenue du 11 Novembre, 06600 Antibes, France",
+          "ok": "2026-11",
+          "src": "https://www.antibesjuanlespins.com/en/must-see-must-do/culture-and-heritage/heritage/le-fort-carre-2032216",
+          "local": "Fort Carré d'Antibes"
+        },
+        {
+          "name": {
+            "en": "Princess Antoinette Park",
+            "th": "สวนปรินเซส อ็องตัวเน็ต โมนาโก"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Monaco",
+            "th": "โมนาโก"
+          },
+          "what": {
+            "en": "A Monaco park with shaded paths, playgrounds and picnic areas, and a few ducks and hens moved there from the Zoological Garden.",
+            "th": "สวนในโมนาโก มีทางเดินร่มรื่น สนามเด็กเล่น และโซนปิกนิก มีเป็ดและไก่ที่ย้ายมาจากสวนสัตว์"
+          },
+          "why": {
+            "en": "Children can explore shaded pathways and enjoy playgrounds and picnic areas.",
+            "th": "เด็กๆ เดินสำรวจทางร่มรื่น เล่นสนามเด็กเล่น และปิกนิกได้"
+          },
+          "tip": {
+            "en": "Allow about two hours.",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parc Princesse Antoinette, 54 Boulevard du Jardin Exotique, 98000 Monaco",
+          "ok": "2026-11",
+          "src": "https://www.hellomonaco.com/news/latest-news/six-new-reasons-for-children-to-visit-princess-antoinette-park-this-summer/",
+          "local": "Parc Princesse Antoinette"
+        },
+        {
+          "name": {
+            "en": "Citadelle Saint-Elme",
+            "th": "ป้อมซิตาแดล แซ็งต์-แอลม์ วีลฟรองช์"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Villefranche-sur-Mer",
+            "th": "วีลฟรองช์-ซูร์-แมร์"
+          },
+          "what": {
+            "en": "A 16th-century citadel above the bay of Villefranche, built from 1557 on the orders of Emmanuel-Philibert of Savoy.",
+            "th": "ป้อมศตวรรษที่ 16 เหนืออ่าววีลฟรองช์ สร้างตั้งแต่ปี 1557 ตามคำสั่งของเอ็มมานูเอล-ฟีลิแบร์แห่งซาวอย"
+          },
+          "why": {
+            "en": "Free to walk round on your own; the page gives an average visit of 30 minutes.",
+            "th": "เดินชมเองได้ฟรี เว็บระบุเวลาเยี่ยมชมเฉลี่ย 30 นาที"
+          },
+          "tip": {
+            "en": "Closes at 17:00 according to the tourism office page.",
+            "th": "ปิด 17:00 ตามหน้าเว็บสำนักงานท่องเที่ยว"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "La Citadelle de Villefranche-sur-Mer, 17 Place Emmanuel Philibert, 06230 Villefranche-sur-Mer, France",
+          "ok": "2026-11",
+          "src": "https://www.explorenicecotedazur.com/culture/citadelle-saint-elme/",
+          "local": "Citadelle Saint-Elme"
         }
       ]
     },
@@ -5444,6 +5893,167 @@
           "q": "Parc Jourdan, Avenue Jules Ferry, 13100 Aix-en-Provence, France",
           "ok": "2026-11",
           "src": "https://www.aixenprovencetourism.com/en/fiche/parc-jourdan-5539421"
+        },
+        {
+          "name": {
+            "en": "Promenade de la Torse",
+            "th": "ทางเดินริมลำธารตอร์ส"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Eastern Aix-en-Provence",
+            "th": "ทางตะวันออกของแอ็กซ็องโพรวองซ์"
+          },
+          "what": {
+            "en": "A path along the Torse stream with a 2,500 m2 lake of fish and ducks.",
+            "th": "ทางเดินริมลำธารตอร์ส มีทะเลสาบขนาด 2,500 ตร.ม. ที่มีปลาและเป็ด"
+          },
+          "why": {
+            "en": "Fish and ducks to watch along the stream path.",
+            "th": "ได้ดูปลาและเป็ดตลอดทางเดินริมลำธาร"
+          },
+          "tip": {
+            "en": "The park is open every day of the week.",
+            "th": "สวนเปิดทุกวัน"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Promenade de la Torse, 12 Rue Pierre de Coubertin, 13100 Aix-en-Provence, France",
+          "ok": "2026-11",
+          "src": "https://provence-alpes-cotedazur.com/en/things-to-do/culture-and-heritage/places/promenade-de-la-torse-aix-en-provence-en-2863573"
+        },
+        {
+          "name": {
+            "en": "Water-wheel walk, L'Isle-sur-la-Sorgue",
+            "th": "เดินชมกังหันน้ำ ลิล-ซูร์-ลา-ซอร์ก"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Along the Sorgue, L'Isle-sur-la-Sorgue",
+            "th": "ริมแม่น้ำซอร์ก ลิล-ซูร์-ลา-ซอร์ก"
+          },
+          "what": {
+            "en": "A 2 km discovery trail along the Sorgue through the town centre, past the old water wheels.",
+            "th": "เส้นทางเดินชม 2 กม. ริมแม่น้ำซอร์กผ่านใจกลางเมือง ผ่านกังหันน้ำเก่า"
+          },
+          "why": {
+            "en": "Water wheels, one of the town's most distinctive features.",
+            "th": "กังหันน้ำคือเอกลักษณ์เด่นอย่างหนึ่งของเมือง"
+          },
+          "tip": {
+            "en": "Allow about an hour.",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "L'Isle-sur-la-Sorgue, France",
+          "ok": "2026-11",
+          "src": "https://uk.islesurlasorguetourisme.com/page/itineraire-des-roues-a-aubes---en+5798.html",
+          "local": "Itinéraire des roues à aubes, L'Isle-sur-la-Sorgue"
+        },
+        {
+          "name": {
+            "en": "La Petite Provence, village of santons",
+            "th": "ลา เปอตีต โพรวองซ์ หมู่บ้านซองตง"
+          },
+          "kind": "museumkid",
+          "area": {
+            "en": "Fontaine-de-Vaucluse",
+            "th": "ฟงแตน-เดอ-โวว์กลูซ"
+          },
+          "what": {
+            "en": "A miniature village of santon figurines, with scenes of life in the past and cribs.",
+            "th": "หมู่บ้านจำลองของตุ๊กตาซองตง มีฉากชีวิตในอดีตและฉากการประสูติ"
+          },
+          "why": {
+            "en": "A magical visit for everyone, with small figures to look at closely.",
+            "th": "เยี่ยมชมได้ทุกวัย มีตุ๊กตาตัวเล็กให้ดูใกล้ๆ"
+          },
+          "tip": {
+            "en": "Free entry for children under 6. Open daily 10:00–12:30 and 14:00–18:00 in 2026.",
+            "th": "เด็กอายุต่ำกว่า 6 ขวบเข้าฟรี เปิดทุกวัน 10:00–12:30 และ 14:00–18:00 ในปี 2026"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "La Petite Provence village de santons, Chemin de la Fontaine, 84800 Fontaine-de-Vaucluse, France",
+          "ok": "2026-11",
+          "src": "https://uk.islesurlasorguetourisme.com/la-petite-provence---le-village-de-santons---en-231582"
+        },
+        {
+          "name": {
+            "en": "Fontaine de Vaucluse spring",
+            "th": "ต้นน้ำฟงแตน-เดอ-โวว์กลูซ"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Fontaine-de-Vaucluse",
+            "th": "ฟงแตน-เดอ-โวว์กลูซ"
+          },
+          "what": {
+            "en": "The spring of the Sorgue in the Closed Valley, the village that gave the county its name.",
+            "th": "ต้นน้ำของแม่น้ำซอร์กในหุบเขาปิด หมู่บ้านที่เป็นที่มาของชื่อเคาน์ตี"
+          },
+          "why": {
+            "en": "An exceptional natural site, with the spring and the village together.",
+            "th": "แหล่งธรรมชาติโดดเด่น มีทั้งต้นน้ำและหมู่บ้านอยู่ด้วยกัน"
+          },
+          "tip": {
+            "en": "Allow about two hours.",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Fontaine-de-Vaucluse, 84800, France",
+          "ok": "2026-11",
+          "src": "https://provence-alpes-cotedazur.com/en/things-to-do/culture-and-heritage/places/fontaine-de-vaucluse-fontaine-de-vaucluse-en-2891491/"
         }
       ]
     },

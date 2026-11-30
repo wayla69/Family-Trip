@@ -1,0 +1,346 @@
+{
+  "town": "eu (Europe round 12: things to do in Hamburg, Seville, Chamonix and Annecy, the Lake District, Provence, the Cotswolds, Heidelberg and Mannheim, Lyon, the Riviera, London; places to eat in Amsterdam, Lyon, London, Ireland, Florence, Copenhagen, Munich)",
+  "kind": "added",
+  "checked": "2026-11-30",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs (rows that failed only because the live page differed from the agent's saved copy checked against the saved copy) -> every place opened on Google Maps on 30 Nov 2026 by checker agents, kept only when open, the same name and in the town; the unclear ones opened again by hand; kept by hand: the London cable car, Chamonix's ice rink and playgrounds, Cirencester Park, Fontaine-de-Vaucluse and the L'Isle-sur-la-Sorgue water-wheel walk, museum cafés under their museum on Maps -> Thai and English by writer agents to docs/STYLE.md.",
+  "towns": {
+    "de-munich": {
+      "eat": [
+        {
+          "name": "Mokum",
+          "src": "https://grandgourmand.de/michelin-bib-gourmand-2026-deutschland/"
+        }
+      ]
+    },
+    "dk-copenhagen": {
+      "eat": [
+        {
+          "name": "Københavns Bageri",
+          "src": "https://www.visitdenmark.com/denmark/plan-your-trip/kobenhavns-bageri-gdk1141256"
+        }
+      ]
+    },
+    "fr-lyon": {
+      "eat": [
+        {
+          "name": "Le zeste gourmand",
+          "src": "https://www.visiterlyon.com/se-regaler/bons-plans/les-restaurants-de-lyon-au-guide-michelin"
+        },
+        {
+          "name": "Agastache Restaurant",
+          "src": "https://www.visiterlyon.com/se-regaler/bons-plans/les-restaurants-de-lyon-au-guide-michelin"
+        },
+        {
+          "name": "Cinq Mains",
+          "src": "https://www.visiterlyon.com/se-regaler/bons-plans/les-restaurants-de-lyon-au-guide-michelin"
+        },
+        {
+          "name": "Restaurant Bergamote",
+          "src": "https://www.visiterlyon.com/se-regaler/bons-plans/les-restaurants-de-lyon-au-guide-michelin"
+        },
+        {
+          "name": "Le Tiroir",
+          "src": "https://www.visiterlyon.com/se-regaler/bons-plans/les-restaurants-de-lyon-au-guide-michelin"
+        }
+      ],
+      "do": [
+        {
+          "name": "Museum of Fine Arts of Lyon: \"Petits pas au musée\"",
+          "src": "https://www.mba-lyon.fr/fr/fiche-programmation/visites-en-famille-petits-pas-au-musee-0"
+        },
+        {
+          "name": "Part-Dieu Library, children's department",
+          "src": "https://www.bm-lyon.fr/16-bibliotheques-et-un-bibliobus/bibliotheque-de-la-part-dieu/"
+        },
+        {
+          "name": "Parc de la Feyssine",
+          "src": "https://bullesdegones.com/focus/article-au-vert-anim-feyssine-les-p-tits-ecolos-a-la-decouverte-de-la-nature-01-07-2026/Lyon"
+        }
+      ]
+    },
+    "gb-london": {
+      "eat": [
+        {
+          "name": "Parliament Hill Café by Daisy Green",
+          "src": "https://www.daisygreenfood.com/location-parliament-hill"
+        },
+        {
+          "name": "Roe - Canary Wharf",
+          "src": "https://citizen-femme.com/2025/10/07/best-kid-friendly-restaurants-london/"
+        }
+      ],
+      "do": [
+        {
+          "name": "IFS Cloud Cable Car",
+          "src": "https://www.visitgreenwich.org.uk/things-to-do/ifs-cloud-cable-car-p1372331"
+        }
+      ]
+    },
+    "ie-ireland": {
+      "eat": [
+        {
+          "name": "Phoenix Park Cafe",
+          "src": "https://www.phoenixpark.ie/where-to-eat/"
+        },
+        {
+          "name": "Phoenix Park Tea Rooms",
+          "src": "https://www.phoenixpark.ie/where-to-eat/"
+        }
+      ]
+    },
+    "it-florence": {
+      "eat": [
+        {
+          "name": "Sbrino - Gelatificio Contadino",
+          "src": "https://www.dissapore.com/locali/le-11-migliori-gelaterie-artigianali-della-toscana-nel-2025/"
+        },
+        {
+          "name": "’A Puteca",
+          "src": "https://www.dissapore.com/pizzerie/pizzeria-a-puteca-a-firenze-recensione/"
+        }
+      ]
+    },
+    "nl-amsterdam": {
+      "eat": [
+        {
+          "name": "Rijksmuseum Café",
+          "src": "https://www.rijksmuseum.nl/en/families-and-children/practical-information"
+        },
+        {
+          "name": "Hortus café (The Orangery)",
+          "src": "https://www.iamsterdam.com/zien-en-doen/eten-en-drinken/museumcafes"
+        },
+        {
+          "name": "Wereldmuseum Amsterdam – De Tropen",
+          "src": "https://www.iamsterdam.com/zien-en-doen/eten-en-drinken/museumcafes"
+        },
+        {
+          "name": "IJssalon IJskoud de Beste",
+          "src": "https://www.iamsterdam.com/nl/zien-en-doen/eten-en-drinken/beste-restaurants/de-beste-ijssalons-van-amsterdam"
+        },
+        {
+          "name": "IJs van Oost",
+          "src": "https://www.iamsterdam.com/nl/zien-en-doen/eten-en-drinken/beste-restaurants/de-beste-ijssalons-van-amsterdam"
+        },
+        {
+          "name": "Van der Linde",
+          "src": "https://www.iamsterdam.com/nl/zien-en-doen/eten-en-drinken/beste-restaurants/de-beste-ijssalons-van-amsterdam"
+        }
+      ]
+    },
+    "de-hamburg": {
+      "do": [
+        {
+          "name": "Children's library, Hamburg Central Library",
+          "src": "https://www.hamburg.de/freizeit/kinder/geheimtipps-314580"
+        },
+        {
+          "name": "Speicherstadt Museum",
+          "src": "https://www.hamburg.de/freizeit/kinder/geheimtipps-314580"
+        },
+        {
+          "name": "Nordwand",
+          "src": "https://www.hamburg.de/freizeit/ausfluege/schlechtes-wetter-317402"
+        },
+        {
+          "name": "Monkey Island",
+          "src": "https://www.hamburg.de/freizeit/aktivitaeten/indoor/uebersicht-304710"
+        },
+        {
+          "name": "Indoo Park",
+          "src": "https://www.hamburg.de/freizeit/aktivitaeten/indoor/uebersicht-304710"
+        },
+        {
+          "name": "Schwarzlichtviertel",
+          "src": "https://www.hamburg.de/freizeit/aktivitaeten/indoor/uebersicht-304710"
+        },
+        {
+          "name": "Fun Arena",
+          "src": "https://www.hamburg.de/freizeit/aktivitaeten/indoor/uebersicht-304710"
+        },
+        {
+          "name": "Jenischpark",
+          "src": "https://www.hamburg-tourism.de/sehen-erleben/gruenes-hamburg/parks-gruenanlagen/jenischpark/"
+        }
+      ]
+    },
+    "de-heidelberg": {
+      "do": [
+        {
+          "name": "Water playground on the Neckarwiese",
+          "src": "https://www.neckartalradweg-bw.de/en/poi/detail/water-playground-uferstrasse-west-neuenheim-c2c750acef"
+        },
+        {
+          "name": "Reiss-Engelhorn Museums",
+          "src": "https://www.rem-mannheim.de/"
+        },
+        {
+          "name": "German Packaging Museum",
+          "src": "https://www.verpackungsmuseum.de/"
+        }
+      ]
+    },
+    "es-seville": {
+      "do": [
+        {
+          "name": "Torreblanca municipal pool",
+          "src": "https://www.que.es/2026/06/10/piscinas-municipales-sevilla-junio/"
+        },
+        {
+          "name": "Rochelambert municipal pool",
+          "src": "https://www.que.es/2026/06/10/piscinas-municipales-sevilla-junio/"
+        },
+        {
+          "name": "Museum of Fine Arts",
+          "src": "https://visitasevilla.es/en/seville-is-experienced-as-a-family/"
+        },
+        {
+          "name": "Pedal karts, María Luisa Park",
+          "src": "https://visitasevilla.es/en/seville-is-experienced-as-a-family/"
+        },
+        {
+          "name": "Museum of Popular Arts and Customs",
+          "src": "https://visitasevilla.es/en/seville-is-experienced-as-a-family/"
+        },
+        {
+          "name": "Agua Mágica",
+          "src": "https://visitasevilla.es/en/seville-is-experienced-as-a-family/"
+        },
+        {
+          "name": "Alcosa municipal pool",
+          "src": "https://www.que.es/2026/06/10/piscinas-municipales-sevilla-junio/"
+        }
+      ]
+    },
+    "fr-alps": {
+      "do": [
+        {
+          "name": "Richard Bozon ice rink",
+          "src": "https://en.chamonix.com/activites-automne/r-bozon-ice-rink"
+        },
+        {
+          "name": "Place du Mont-Blanc playground",
+          "src": "https://www.haute-savoie-tourisme.org/5841697-aire-de-jeux-place-du-mont-blanc"
+        },
+        {
+          "name": "Clairière des Bossons playground",
+          "src": "https://en.chamonix.com/aires-de-jeux-skate-park-pumptrack/playground-clairiere-des-bossons"
+        },
+        {
+          "name": "Bois du Bouchet orienteering route",
+          "src": "https://en.chamonix.com/activities/orienteering-games-and-nature-heritage-quizz/orienteering-route-of-chamonix-bois-du-bouchet"
+        },
+        {
+          "name": "Cinéma Vox Chamonix",
+          "src": "https://en.chamonix.com/en-cas-de-mauvais-temps/le-cinema-vox"
+        }
+      ]
+    },
+    "fr-nice": {
+      "do": [
+        {
+          "name": "Fort Carré",
+          "src": "https://www.antibesjuanlespins.com/en/must-see-must-do/culture-and-heritage/heritage/le-fort-carre-2032216"
+        },
+        {
+          "name": "Princess Antoinette Park",
+          "src": "https://www.hellomonaco.com/news/latest-news/six-new-reasons-for-children-to-visit-princess-antoinette-park-this-summer/"
+        },
+        {
+          "name": "Citadelle Saint-Elme",
+          "src": "https://www.explorenicecotedazur.com/culture/citadelle-saint-elme/"
+        }
+      ]
+    },
+    "fr-provence": {
+      "do": [
+        {
+          "name": "Promenade de la Torse",
+          "src": "https://provence-alpes-cotedazur.com/en/things-to-do/culture-and-heritage/places/promenade-de-la-torse-aix-en-provence-en-2863573"
+        },
+        {
+          "name": "Water-wheel walk, L'Isle-sur-la-Sorgue",
+          "src": "https://uk.islesurlasorguetourisme.com/page/itineraire-des-roues-a-aubes---en+5798.html"
+        },
+        {
+          "name": "Fontaine de Vaucluse spring",
+          "src": "https://provence-alpes-cotedazur.com/en/things-to-do/culture-and-heritage/places/fontaine-de-vaucluse-fontaine-de-vaucluse-en-2891491/"
+        },
+        {
+          "name": "La Petite Provence, village of santons",
+          "src": "https://uk.islesurlasorguetourisme.com/la-petite-provence---le-village-de-santons---en-231582"
+        }
+      ]
+    },
+    "gb-cotswolds": {
+      "do": [
+        {
+          "name": "Cirencester Park",
+          "src": "https://www.soglos.com/hot-list/the-gloucestershire-family-bucket-list/21261"
+        },
+        {
+          "name": "New Brewery Arts",
+          "src": "https://www.soglos.com/hot-list/the-gloucestershire-family-bucket-list/21261"
+        },
+        {
+          "name": "Cleeve Hill",
+          "src": "https://www.soglos.com/hot-list/the-gloucestershire-family-bucket-list/21261"
+        },
+        {
+          "name": "Barn Theatre",
+          "src": "https://www.soglos.com/news/entertainment/cotswolds-leading-theatre-reveals-dazzling-2026-programme/26592/"
+        }
+      ]
+    },
+    "gb-lakes": {
+      "do": [
+        {
+          "name": "Keswick Climbing Wall",
+          "src": "https://www.keswickclimbingwall.co.uk/"
+        },
+        {
+          "name": "Honister Slate Mine",
+          "src": "https://honister.com/blog/lake-district-rainy-day-activities"
+        },
+        {
+          "name": "The Armitt Museum",
+          "src": "https://www.armitt.com/"
+        },
+        {
+          "name": "Rydal Cave",
+          "src": "https://onlycumbria.com/articles/rainy-day-guide-to-the-lake-district-what-to-do-when-the-weather-turns-db2613b7"
+        },
+        {
+          "name": "Keswick Launch Co.",
+          "src": "http://www.keswick-launch.co.uk/"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "closed on Google Maps (30 Nov 2026), most for the winter": [
+      "IJshoeve Sloten",
+      "Monte Pelmo",
+      "Cheltenham Lido",
+      "the Herzogenriedpark water playground (for good)",
+      "the Tiergartenbad",
+      "the Fontaine-de-Vaucluse underground-world museum",
+      "Seville's archaeological museum"
+    ],
+    "not confirmed on Google Maps": [
+      "Tuinhuis (Amsterdam)"
+    ],
+    "refused source": [
+      "copenhagentourism.org (the paid 'Tourism Guide' network; seven Copenhagen rows)",
+      "sluurpy (a machine-ranked listing)",
+      "ryo.co (an audio-guide seller)"
+    ],
+    "other": [
+      "chains or several sites: Cotidiano, Padella, Where the Pancakes Are, Jumping Point, the You Jump trampoline park",
+      "Fallow (upscale; its sister Roe kept)",
+      "M restaurant (a €51 set menu)",
+      "Sea Dreams (part of the Boudewijn Seapark row)",
+      "Barcelona and Milan places to eat: nothing dated and open found this round"
+    ]
+  }
+}

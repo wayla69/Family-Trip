@@ -4111,6 +4111,327 @@
           "q": "Bäderland Kaifubad, Hohe Weide 15, 20259 Hamburg, Germany",
           "ok": "2026-11",
           "src": "https://www.baederland.de/baeder/standorte/kaifu-bad/"
+        },
+        {
+          "name": {
+            "en": "Children's library, Hamburg Central Library",
+            "th": "ห้องสมุดเด็ก ห้องสมุดกลางฮัมบวร์ก"
+          },
+          "local": "Zentralbibliothek – Kinderbibliothek",
+          "kind": "culture",
+          "area": {
+            "en": "Hühnerposten, Hamburg",
+            "th": "ฮือเนอร์โพสเทิน ฮัมบวร์ก"
+          },
+          "what": {
+            "en": "The central children's library of Hamburg's Bücherhallen, with readings, picture-book hours and craft and board-game afternoons",
+            "th": "ห้องสมุดเด็กกลางของบือเชอร์ฮัลเลินฮัมบวร์ก มีเวลาอ่านนิทาน กิจกรรมงานฝีมือ และบอร์ดเกม"
+          },
+          "why": {
+            "en": "Story hours and craft afternoons for little readers when the weather turns",
+            "th": "ชั่วโมงนิทานและงานฝีมือสำหรับนักอ่านตัวน้อยยามอากาศไม่ดี"
+          },
+          "tip": {
+            "en": "Check the programme of the day before you go",
+            "th": "เช็กโปรแกรมของวันก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Zentralbibliothek Kinderbibliothek, Hühnerposten 1, Hamburg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.hamburg.de/freizeit/kinder/geheimtipps-314580"
+        },
+        {
+          "name": {
+            "en": "Speicherstadt Museum",
+            "th": "พิพิธภัณฑ์สไปเชอร์ชตัท"
+          },
+          "kind": "museumkid",
+          "area": {
+            "en": "Speicherstadt, Hamburg",
+            "th": "สไปเชอร์ชตัท ฮัมบวร์ก"
+          },
+          "what": {
+            "en": "A 90-minute discovery tour for children, ending with a treasure hunt",
+            "th": "ทัวร์สำรวจสำหรับเด็กราว 90 นาที จบด้วยการล่าสมบัติ"
+          },
+          "why": {
+            "en": "Aimed at children aged six to twelve, with a treasure hunt at the end",
+            "th": "จัดสำหรับเด็กอายุ 6–12 ปี และมีล่าสมบัติตอนท้าย"
+          },
+          "tip": {
+            "en": "Booking is recommended; children under five join free",
+            "th": "แนะนำให้จองล่วงหน้า เด็กต่ำกว่า 5 ปีเข้าฟรี"
+          },
+          "ages": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "≈ €8.50–10",
+            "th": "≈ €8.50–10"
+          },
+          "book": "rec",
+          "q": "Speicherstadtmuseum, Am Sandtorkai 36, 20457 Hamburg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.hamburg.de/freizeit/kinder/geheimtipps-314580"
+        },
+        {
+          "name": {
+            "en": "Nordwand",
+            "th": "นอร์ดวันด์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Wilhelmsburg, Hamburg",
+            "th": "วิลเฮล์มสบวร์ก ฮัมบวร์ก"
+          },
+          "what": {
+            "en": "One of the largest indoor climbing halls in northern Germany, with about 320 routes and new bouldering problems each week",
+            "th": "หอปีนผาในร่มที่ใหญ่ที่สุดแห่งหนึ่งของเยอรมนีตอนเหนือ มีราว 320 เส้นทาง และโจทย์บูลเดอริงใหม่ทุกสัปดาห์"
+          },
+          "why": {
+            "en": "Routes and bouldering from easy to hard, so beginners and experienced climbers both find something",
+            "th": "มีเส้นทางและบูลเดอริงตั้งแต่ง่ายถึงยาก ทั้งมือใหม่และมือเก๋าก็มีให้เล่น"
+          },
+          "tip": {
+            "en": "Check the price and opening before you go",
+            "th": "เช็กราคาและเวลาเปิดก่อนไป"
+          },
+          "ages": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Nordwandhalle, Am Inselpark 20, 21109 Hamburg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.hamburg.de/freizeit/ausfluege/schlechtes-wetter-317402"
+        },
+        {
+          "name": {
+            "en": "Monkey Island",
+            "th": "มังกี้ไอส์แลนด์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Bergedorf, Hamburg",
+            "th": "แบร์เกดอร์ฟ ฮัมบวร์ก"
+          },
+          "what": {
+            "en": "An indoor playground that opened early in 2025, for jumping, climbing and sliding",
+            "th": "สนามเด็กเล่นในร่มที่เปิดต้นปี 2025 สำหรับกระโดด ปีน และไถลสไลเดอร์"
+          },
+          "why": {
+            "en": "Made for children from one to fifteen years old, with plenty to climb and slide on",
+            "th": "สร้างสำหรับเด็กอายุ 1–15 ปี มีของให้ปีนและไถลมากมาย"
+          },
+          "tip": {
+            "en": "Check the price and opening before you go",
+            "th": "เช็กราคาและเวลาเปิดก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Monkey Island, Havighorster Weg 16, 21031 Bergedorf, Hamburg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.hamburg.de/freizeit/aktivitaeten/indoor/uebersicht-304710"
+        },
+        {
+          "name": {
+            "en": "Indoo Park",
+            "th": "อินดูพาร์ก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Ahrensburg, north-east of Hamburg",
+            "th": "อาเรนส์บวร์ก ทางตะวันออกเฉียงเหนือของฮัมบวร์ก"
+          },
+          "what": {
+            "en": "An indoor adventure park in Ahrensburg with a climbing volcano and a pirate-ship climbing tower",
+            "th": "สวนผจญภัยในร่มที่อาเรนส์บวร์ก มีภูเขาไฟให้ปีนและหอปีนรูปเรือโจรสลัด"
+          },
+          "why": {
+            "en": "A climbing volcano and a pirate-ship tower, for children on a rainy day",
+            "th": "มีภูเขาไฟและหอเรือโจรสลัดให้ปีน เหมาะกับวันฝนตก"
+          },
+          "tip": {
+            "en": "Check the price and opening before you go",
+            "th": "เช็กราคาและเวลาเปิดก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Indoo Park, Ewige Weide 1, 22926 Ahrensburg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.hamburg.de/freizeit/aktivitaeten/indoor/uebersicht-304710"
+        },
+        {
+          "name": {
+            "en": "Schwarzlichtviertel",
+            "th": "ชวาร์ซลิชท์วีร์เทิล"
+          },
+          "kind": "show",
+          "area": {
+            "en": "Eimsbüttel, Hamburg",
+            "th": "อายม์สบึทเทิล ฮัมบวร์ก"
+          },
+          "what": {
+            "en": "A blacklight quarter that mixes illusion and play, with light and sound effects",
+            "th": "ย่านแสงแบล็กไลท์ที่ผสมภาพลวงตากับการเล่น พร้อมเอฟเฟกต์แสงเสียง"
+          },
+          "why": {
+            "en": "Light and sound effects make it a play-and-illusion experience for families",
+            "th": "เอฟเฟกต์แสงและเสียงทำให้เป็นประสบการณ์เล่นและภาพลวงตาของครอบครัว"
+          },
+          "tip": {
+            "en": "Check the price and opening before you go",
+            "th": "เช็กราคาและเวลาเปิดก่อนไป"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Schwarzlichtviertel, Kieler Str. 571, 22525 Hamburg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.hamburg.de/freizeit/aktivitaeten/indoor/uebersicht-304710"
+        },
+        {
+          "name": {
+            "en": "Fun Arena",
+            "th": "ฟันอารีนา"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Henstedt-Ulzburg, north of Hamburg",
+            "th": "เฮนชเตดท์-อุลซ์บวร์ก ทางเหนือของฮัมบวร์ก"
+          },
+          "what": {
+            "en": "An indoor play centre with an inline track, bouncy castles, indoor football pitches and a laser sports arena",
+            "th": "ศูนย์เล่นในร่มที่มีลู่อินไลน์ ปราสาทเป่าลม สนามฟุตบอลในร่ม และสนามเลเซอร์สปอร์ต"
+          },
+          "why": {
+            "en": "Bouncy castles, an inline track and indoor football for children to run off energy",
+            "th": "มีปราสาทเป่าลม ลู่อินไลน์ และฟุตบอลในร่มให้เด็กได้ปลดปล่อยพลัง"
+          },
+          "tip": {
+            "en": "Check the price and opening before you go",
+            "th": "เช็กราคาและเวลาเปิดก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Fun Arena, Heidekoppel 3-5, 24558 Henstedt-Ulzburg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.hamburg.de/freizeit/aktivitaeten/indoor/uebersicht-304710"
+        },
+        {
+          "name": {
+            "en": "Jenischpark",
+            "th": "เยนิชพาร์ก"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Othmarschen, Altona, Hamburg",
+            "th": "ออทมาร์เชิน อัลโทนา ฮัมบวร์ก"
+          },
+          "what": {
+            "en": "A 43-hectare historic park on the Elbe with the Jenisch House and the Ernst Barlach House",
+            "th": "สวนประวัติศาสตร์ 43 เฮกตาร์ริมแม่น้ำเอลเบอ มีบ้านเยนิชและบ้านแอร์นส์ท บาร์ลัค"
+          },
+          "why": {
+            "en": "A large green park with the Flottbektal nature reserve beside it, for walks and picnics",
+            "th": "สวนเขียวขนาดใหญ่ติดเขตอนุรักษ์ฟลอตต์เบ็คทาล เหมาะกับเดินเล่นและปิกนิก"
+          },
+          "tip": {
+            "en": "Allow about two hours for a walk",
+            "th": "เผื่อเวลาราว 2 ชั่วโมงสำหรับเดินเล่น"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Jenischpark, Baron-Voght-Straße 50, 22609 Hamburg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.hamburg-tourism.de/sehen-erleben/gruenes-hamburg/parks-gruenanlagen/jenischpark/"
         }
       ]
     },
@@ -5283,6 +5604,129 @@
           "q": "Kinderpark Pinocchio, Obere Riedstraße 84, 68309 Mannheim, Germany",
           "ok": "2026-11",
           "src": "https://freizeitmonster.de/blog/indoor-spielplaetze-schwetzingen"
+        },
+        {
+          "name": {
+            "en": "Water playground on the Neckarwiese",
+            "th": "สนามเล่นน้ำที่เนคคาร์วีเซอ"
+          },
+          "local": "Wasserspielplatz Uferstraße West Neuenheim",
+          "kind": "play",
+          "area": {
+            "en": "Neuenheim, on the Neckarwiese",
+            "th": "นอยเอินไฮม์ ริมเนคคาร์วีเซอ"
+          },
+          "what": {
+            "en": "Water playground on the Neckarwiese, right on the banks of the Neckar, with a wide green area for playing and relaxing",
+            "th": "สนามเล่นน้ำที่เนคคาร์วีเซอ ติดริมแม่น้ำเนคคาร์ มีลานหญ้ากว้างให้เล่นและพักผ่อน"
+          },
+          "why": {
+            "en": "Water fun for children; one of the most popular playgrounds for families on warm days",
+            "th": "เล่นน้ำสนุกสำหรับเด็ก เป็นสนามเด็กเล่นยอดนิยมของครอบครัวในวันอากาศอุ่น"
+          },
+          "tip": {
+            "en": "Best on warm days",
+            "th": "เหมาะกับวันที่อากาศอุ่น"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Aqua-Spielplatz am Neckar, Neuenheim, Heidelberg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.neckartalradweg-bw.de/en/poi/detail/water-playground-uferstrasse-west-neuenheim-c2c750acef"
+        },
+        {
+          "name": {
+            "en": "Reiss-Engelhorn Museums",
+            "th": "พิพิธภัณฑ์ไรส์-เองเงิลฮอร์น"
+          },
+          "local": "Reiss-Engelhorn-Museen",
+          "kind": "museumkid",
+          "area": {
+            "en": "Mannheim",
+            "th": "มันน์ไฮม์"
+          },
+          "what": {
+            "en": "Museums in Mannheim with exhibitions and a hands-on programme for children, young people and families",
+            "th": "พิพิธภัณฑ์ในมันน์ไฮม์ มีนิทรรศการและกิจกรรมลงมือทำสำหรับเด็ก วัยรุ่น และครอบครัว"
+          },
+          "why": {
+            "en": "A hands-on programme (Mitmach-Programm) for children and families alongside the exhibitions",
+            "th": "มีกิจกรรมลงมือทำสำหรับเด็กและครอบครัวควบคู่กับนิทรรศการ"
+          },
+          "tip": {
+            "en": "Also open on Baden-Württemberg public holidays",
+            "th": "เปิดในวันหยุดนักขัตฤกษ์ของแคว้นบาเดิน-เวือร์ทเทมแบร์กด้วย"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Reiss-Engelhorn-Museen, D5 1, 68159 Mannheim, Germany",
+          "ok": "2026-11",
+          "src": "https://www.rem-mannheim.de/"
+        },
+        {
+          "name": {
+            "en": "German Packaging Museum",
+            "th": "พิพิธภัณฑ์บรรจุภัณฑ์เยอรมัน"
+          },
+          "local": "Deutsches Verpackungs-Museum",
+          "kind": "museum",
+          "area": {
+            "en": "Altstadt, Heidelberg",
+            "th": "เมืองเก่า ไฮเดลแบร์ก"
+          },
+          "what": {
+            "en": "Museum of German packaging, with a collection covering more than a hundred years of product packaging",
+            "th": "พิพิธภัณฑ์บรรจุภัณฑ์เยอรมัน มีของสะสมบรรจุภัณฑ์สินค้ากว่าร้อยปี"
+          },
+          "why": {
+            "en": "Old packaging from brands you may still recognise",
+            "th": "บรรจุภัณฑ์เก่าของแบรนด์ที่อาจยังคุ้นตา"
+          },
+          "tip": {
+            "en": "Open Thursday to Sunday, 11:00–17:00",
+            "th": "เปิดวันพฤหัสบดีถึงวันอาทิตย์ 11:00–17:00"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Deutsches Verpackungs-Museum, Hauptstraße 22, 69117 Heidelberg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.verpackungsmuseum.de/"
         }
       ]
     },
