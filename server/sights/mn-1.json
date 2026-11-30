@@ -198,12 +198,93 @@
           "book": "none",
           "q": "Tsagaan Suvarga",
           "src": "https://meanwhileinmongolia.com/where-is-white-stupa/"
+        },
+        {
+          "local": "Danzanravjaa Museum",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์ดันซันราฟจา ไซน์ชานด์",
+            "en": "Danzan Ravjaa Museum, Sainshand"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ไซน์ชานด์ โกบีตะวันออก",
+            "en": "Sainshand, East Gobi"
+          },
+          "what": {
+            "th": "พิพิธภัณฑ์เล็ก ๆ ใกล้ใจกลางเมืองไซน์ชานด์ ประตูสู่โกบี",
+            "en": "A small museum near the town centre of Sainshand, a gateway to the Gobi"
+          },
+          "why": {
+            "th": "แวะหลบแดดสั้น ๆ",
+            "en": "A short stop out of the sun"
+          },
+          "tip": {
+            "th": "แวะพักได้ดี",
+            "en": "A good pit stop"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Danzanravjaa Museum, Sainshand",
+          "src": "https://www.islands.com/1875921/sainshand-mongolia-gateway-gobi-desert-crowd-free-destination-surreal-tourist-friendly-views"
+        },
+        {
+          "local": "Khamariin Khiid",
+          "ok": "2026-11",
+          "name": {
+            "th": "วัดคามาร์",
+            "en": "Khamariin Khiid monastery"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "ขับรถจากไซน์ชานด์ราว 40 นาที",
+            "en": "About 40 min by car from Sainshand"
+          },
+          "what": {
+            "th": "หนึ่งในสองไฮไลต์รอบไซน์ชานด์ และเป็นที่แสวงบุญที่ยังมีคนมา",
+            "en": "One of the two highlights around Sainshand and an active place of pilgrimage"
+          },
+          "why": {
+            "th": "วัดกลางทะเลทรายที่คนยังเดินทางมาไหว้",
+            "en": "A desert monastery people still travel to"
+          },
+          "tip": {
+            "th": "ขับรถจากเมืองราว 40 นาที",
+            "en": "About 40 minutes by car from town"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Khamariin Khiid Monastery",
+          "src": "https://www.islands.com/1875921/sainshand-mongolia-gateway-gobi-desert-crowd-free-destination-surreal-tourist-friendly-views"
         }
       ]
     },
     {
       "place": "mn-ulaanbaatar",
-      "thin": true,
       "sights": [
         {
           "name": { "en": "Chinggis Khaan National Museum", "th": "พิพิธภัณฑ์แห่งชาติชิงกิสข่าน" },
@@ -594,6 +675,47 @@
           "book": "none",
           "q": "Hustai National Park",
           "src": "https://www.discovermongolia.mn/blogs/hustai-national-park"
+        },
+        {
+          "local": "Zanabazar Museum of Fine Arts",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์ศิลปะซานาบาซาร์",
+            "en": "Zanabazar Museum of Fine Arts"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ใจกลางเมือง",
+            "en": "City centre"
+          },
+          "what": {
+            "th": "ก่อตั้งปี 1966 มี 12 ห้องจัดแสดง ตั้งแต่สมัยโบราณถึงต้นศตวรรษที่ 20 ของเกือบ 16,600 ชิ้น",
+            "en": "Founded in 1966, with 12 galleries from ancient times to the early 20th century and nearly 16,600 objects"
+          },
+          "why": {
+            "th": "ดูงานศิลป์เก่าในวันหนาวหรือฝนตก",
+            "en": "Old art for a cold or rainy day"
+          },
+          "tip": {
+            "th": "เปิดจันทร์–ศุกร์ 10:00–17:00 ปิดเสาร์อาทิตย์",
+            "en": "Open Monday to Friday 10:00–17:00, closed at the weekend"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Zanabazar Museum of Fine Arts, Ulaanbaatar",
+          "src": "https://artsandculture.google.com/partner/the-fine-arts-zanabazar-museum"
         }
       ]
     }

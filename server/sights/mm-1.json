@@ -3,7 +3,6 @@
   "towns": [
     {
       "place": "mm-bagan",
-      "thin": true,
       "sights": [
         {
           "name": { "en": "Bagan temples by e-bike", "th": "ปั่นอีไบก์ชมวัดพุกาม" },
@@ -267,6 +266,170 @@
           },
           "q": "Shwesandaw Pagoda, Old Bagan",
           "ok": "2026-11"
+        },
+        {
+          "local": "Ananda Phaya",
+          "ok": "2026-11",
+          "name": {
+            "th": "วิหารอานันดา",
+            "en": "Ananda Temple"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "พุกามเก่า",
+            "en": "Old Bagan"
+          },
+          "what": {
+            "th": "ได้ชื่อว่าวิหารที่งามที่สุดในพุกาม สร้างเสร็จราวปี 1105 มีพระพุทธรูปยืนสูงเกือบ 9 ม. สี่องค์หันสี่ทิศ",
+            "en": "Widely called the most beautiful temple in Bagan, finished around 1105; four standing Buddha images, each nearly 9 m tall, face the four directions"
+          },
+          "why": {
+            "th": "พระองค์ยักษ์สี่องค์ หันไปสี่ทิศ",
+            "en": "Four giant statues, one for each direction"
+          },
+          "tip": {
+            "th": "ประตูเปิดแต่เช้า เริ่มที่นี่ได้ ใช้เวลา 45–60 นาที",
+            "en": "The doors open early, so start here; allow 45–60 min"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "ใช้ตั๋วเขตโบราณสถานพุกาม",
+            "en": "Bagan zone ticket covers it"
+          },
+          "book": "none",
+          "q": "Ananda Temple, Bagan",
+          "src": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-bagan/"
+        },
+        {
+          "local": "Dhammayangyi Phaya",
+          "ok": "2026-11",
+          "name": {
+            "th": "วิหารธรรมยางจี",
+            "en": "Dhammayangyi Temple"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "ที่ราบพุกาม",
+            "en": "Bagan plain"
+          },
+          "what": {
+            "th": "ก่ออิฐไม่ใช้ปูน ชิดกันจนเข็มแทงไม่เข้า เดินรอบนอกแล้วชะโงกดูโถงมืดด้านใน",
+            "en": "Brickwork laid without mortar, so tight a pin cannot be pushed between the joints; walk round outside and peer into the dark inner halls"
+          },
+          "why": {
+            "th": "อิฐชิดกันจนเข็มยังแทรกไม่ได้",
+            "en": "Bricks so tight not even a pin fits"
+          },
+          "tip": {
+            "th": "ไปช่วงบ่ายตอนแดดส่องลาน ใช้เวลา 45 นาที",
+            "en": "Come in the afternoon when the terraces catch the sun; allow 45 min"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 0.75,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "ใช้ตั๋วเขตโบราณสถานพุกาม",
+            "en": "Bagan zone ticket covers it"
+          },
+          "book": "none",
+          "q": "Dhammayangyi Temple, Bagan",
+          "src": "https://riderchris.com/bagan-temples-travel-guide-e-bikes-sunrise-tips/"
+        },
+        {
+          "local": "Taung Kalat",
+          "ok": "2026-11",
+          "name": {
+            "th": "เขาโปปา (ตองกะลาด)",
+            "en": "Mount Popa (Taung Kalat)"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "ห่างพุกามราว 50 กม. ทางตะวันออกเฉียงใต้ ขับรถ 1 ชม. ครึ่ง",
+            "en": "About 50 km south-east of Bagan, 1.5 h by road"
+          },
+          "what": {
+            "th": "ขึ้นบันไดเท้าเปล่าราว 777 ขั้นผ่านศาลต่าง ๆ ขึ้นยอด ระหว่างทางมีลิง",
+            "en": "A climb of about 777 barefoot steps past shrines to the top, with monkeys on the way"
+          },
+          "why": {
+            "th": "ลิงกับวัดบนยอดหิน",
+            "en": "Monkeys and a temple on a rock"
+          },
+          "tip": {
+            "th": "เก็บขนมในกระเป๋า ลิงชอบแย่ง",
+            "en": "Keep snacks in your bag: the monkeys snatch food"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 5,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "รถรวม ≈ 10–15 ดอลลาร์ต่อคน · แท็กซี่ ≈ 35–45 ดอลลาร์ต่อคัน",
+            "en": "Shared pickup ≈ US$10–15 each · taxi ≈ US$35–45 the car"
+          },
+          "book": "none",
+          "q": "Taung Kalat, Mount Popa",
+          "src": "https://www.takeyourbackpack.com/backpacking-in-myanmar/visit-bagan/"
+        },
+        {
+          "local": "Shwe Inn Thein",
+          "ok": "2026-11",
+          "name": {
+            "th": "กลุ่มเจดีย์อินเดน ทะเลสาบอินเล",
+            "en": "Indein pagodas, Inle Lake"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "ทะเลสาบอินเล ไปทางเรือ",
+            "en": "Inle Lake, by boat"
+          },
+          "what": {
+            "th": "กลุ่มเจดีย์ที่อยู่ไกลกว่าทัวร์เรือทั้งวันแบบปกติ",
+            "en": "A pagoda site farther out than the usual day-long boat tour"
+          },
+          "why": {
+            "th": "นั่งเรือไกลขึ้นไปดูเจดีย์เก่า",
+            "en": "A longer boat ride to old pagodas"
+          },
+          "tip": {
+            "th": "แพงกว่าทัวร์เรือปกติเพราะไกลกว่า",
+            "en": "Costs more than the standard boat tour because it is farther"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Shwe Indein Pagoda, Inle",
+          "src": "https://halfhalftravel.com/travel-guides/inle-lake-travel-tips.html"
         }
       ]
     },
@@ -440,6 +603,252 @@
           },
           "q": "Shwedagon Pagoda, Yangon",
           "ok": "2026-11"
+        },
+        {
+          "local": "Sule Paya",
+          "ok": "2026-11",
+          "name": {
+            "th": "เจดีย์ซูเล",
+            "en": "Sule Pagoda"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "ใจกลางเมือง ล้อมด้วยตึกยุคอาณานิคม",
+            "en": "Downtown, among colonial buildings"
+          },
+          "what": {
+            "th": "เจดีย์กลางเมือง ล้อมด้วยตึกยุคอาณานิคมที่อังกฤษสร้าง",
+            "en": "A pagoda in the heart of downtown, surrounded by colonial buildings built by the British"
+          },
+          "why": {
+            "th": "เจดีย์ทองกลางเมือง",
+            "en": "A golden pagoda in the middle of the city"
+          },
+          "tip": {
+            "th": "เปิด 04:00–23:00",
+            "en": "Open 04:00–23:00"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "≈ 10,000 จั๊ต",
+            "en": "≈ MMK 10,000"
+          },
+          "book": "none",
+          "q": "Sule Pagoda, Yangon",
+          "src": "https://myanmar-travels.com/things-to-do-in-yangon/"
+        },
+        {
+          "local": "Botahtaung Paya",
+          "ok": "2026-11",
+          "name": {
+            "th": "เจดีย์โบตาทาวน์",
+            "en": "Botahtaung Pagoda"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "ริมแม่น้ำ ใกล้ท่าเรือ",
+            "en": "By the river, near the jetties"
+          },
+          "what": {
+            "th": "เจดีย์ที่เดินวนข้างในได้รอบ ล้อมด้วยทองและพระธาตุ แถวนั้นคึกคักมีแผงค้าและเรือ",
+            "en": "A pagoda you can walk right round inside, surrounded by gold and relics; a lively area with stalls and boats nearby"
+          },
+          "why": {
+            "th": "เดินเข้าไปข้างในเจดีย์ทอง",
+            "en": "Walk inside a golden pagoda"
+          },
+          "tip": {
+            "th": "ถอดรองเท้าและถุงเท้าใส่ตู้ เปิด 04:00–20:00",
+            "en": "Shoes and socks off, into a locker; open 04:00–20:00"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "both",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Botahtaung Pagoda, Yangon",
+          "src": "https://backpackmoments.com/1-day-in-yangon-places-to-visit/"
+        },
+        {
+          "local": "Chaukhtatgyi Paya",
+          "ok": "2026-11",
+          "name": {
+            "th": "พระนอนเจาทัตจี",
+            "en": "Chaukhtatgyi reclining Buddha"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "ทางเหนือของใจกลางเมือง",
+            "en": "North of the centre"
+          },
+          "what": {
+            "th": "พระนอนองค์ยักษ์ยาวราว 65 ม. ต่างจากเจดีย์อื่นในย่างกุ้งตรงที่ชาวต่างชาติเข้าฟรี",
+            "en": "A giant reclining Buddha about 65 m long; unlike other Yangon pagodas, it is free for foreigners too"
+          },
+          "why": {
+            "th": "พระนอนองค์ยักษ์",
+            "en": "A giant lying-down Buddha"
+          },
+          "tip": {
+            "th": "แต่งกายปิดแขนและขา",
+            "en": "Cover arms and legs"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Chaukhtatgyi Buddha Temple, Yangon",
+          "src": "https://backpackmoments.com/1-day-in-yangon-places-to-visit/"
+        },
+        {
+          "local": "Inya Lake",
+          "ok": "2026-11",
+          "name": {
+            "th": "ทะเลสาบอินยา",
+            "en": "Inya Lake"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ทางเหนือของใจกลางเมือง",
+            "en": "North of the centre"
+          },
+          "what": {
+            "th": "ทะเลสาบที่อังกฤษขุดไว้เป็นอ่างเก็บน้ำของเมือง",
+            "en": "A lake made by the British as a reservoir for the city"
+          },
+          "why": {
+            "th": "เดินเล่นริมน้ำ",
+            "en": "A walk by the water"
+          },
+          "tip": {
+            "th": "เปิดตลอด เข้าฟรี",
+            "en": "Open all the time, free"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Inya Lake, Yangon",
+          "src": "https://myanmar-travels.com/things-to-do-in-yangon/"
+        },
+        {
+          "local": "Hlawga Park",
+          "ok": "2026-11",
+          "name": {
+            "th": "อุทยานแห่งชาติลอกา",
+            "en": "Hlawga National Park"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "ทางเหนือของย่างกุ้ง ไปกลับวันเดียว",
+            "en": "North of Yangon, a day trip"
+          },
+          "what": {
+            "th": "ป่าทึบ มีทะเลสาบและบ่อน้ำมากมาย",
+            "en": "Dense jungle with many lakes and ponds"
+          },
+          "why": {
+            "th": "ป่าและทะเลสาบใกล้เมือง",
+            "en": "Jungle and lakes close to the city"
+          },
+          "tip": {
+            "th": "เปิด 08:00–17:00 เผื่อเวลากลับถึงประตูก่อนปิด",
+            "en": "Open 08:00–17:00; leave time to get back to the gate before closing"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "≈ 10,000 จั๊ต",
+            "en": "≈ MMK 10,000"
+          },
+          "book": "none",
+          "q": "Hlawga National Park",
+          "src": "https://myanmar-travels.com/things-to-do-in-yangon/"
+        },
+        {
+          "local": "Ye Le Paya",
+          "ok": "2026-11",
+          "name": {
+            "th": "เจดีย์กลางน้ำเจาตาน",
+            "en": "Kyauktan Ye Le Pagoda"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "เจาตาน ทางตะวันออกเฉียงใต้ของย่างกุ้ง",
+            "en": "Kyauktan, south-east of Yangon"
+          },
+          "what": {
+            "th": "เจดีย์บนเกาะเล็กกลางลำน้ำ ไปได้ทางเรือเท่านั้น",
+            "en": "A pagoda on a small island in a creek, only reachable by boat"
+          },
+          "why": {
+            "th": "นั่งเรือไปเจดีย์กลางน้ำ",
+            "en": "A boat ride to a pagoda in the water"
+          },
+          "tip": {
+            "th": "เปิด 06:00–17:00 เหมารถจากย่างกุ้ง ≈ 100,000 จั๊ต",
+            "en": "Open 06:00–17:00; a day driver from Yangon ≈ MMK 100,000"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "≈ 10,000 จั๊ต",
+            "en": "≈ MMK 10,000"
+          },
+          "book": "none",
+          "q": "Midstream Kyauktan Pagoda",
+          "src": "https://myanmar-travels.com/things-to-do-in-yangon/"
         }
       ]
     }
