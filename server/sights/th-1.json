@@ -777,6 +777,867 @@
           },
           "q": "Fantasia Lagoon, ถนนเพชรเกษม, กรุงเทพฯ",
           "ok": "2026-11"
+        },
+        {
+          "local": "วัดอรุณราชวราราม",
+          "ok": "2026-11",
+          "name": {
+            "th": "วัดอรุณราชวราราม",
+            "en": "Wat Arun (Temple of Dawn)"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "บางกอกใหญ่ ฝั่งธนบุรี",
+            "en": "Bangkok Yai, Thonburi side"
+          },
+          "what": {
+            "th": "วัดริมฝั่งตะวันตกของแม่น้ำเจ้าพระยา ขึ้นชื่อเรื่ององค์ปรางค์ที่สร้างในสมัยรัชกาลที่ 2",
+            "en": "A temple on the west bank of the Chao Phraya, known for its spires built in the reign of King Rama II"
+          },
+          "why": {
+            "th": "หนึ่งในแลนด์มาร์กที่รู้จักที่สุดของไทย อยู่ริมแม่น้ำ",
+            "en": "One of Thailand's best-known landmarks, by the river"
+          },
+          "tip": {
+            "th": "แต่งกายสุภาพ ปิดไหล่และเข่า พูดเบา ๆ",
+            "en": "Cover shoulders and knees; keep voices low"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Wat Arun Ratchawararam, Bangkok Yai, Bangkok",
+          "src": "https://www.tourismthailand.org/Attraction/phraprang-wat-arun-ratchawararam-ratchawora-mahawi"
+        },
+        {
+          "local": "วัดสระเกศราชวรมหาวิหาร",
+          "ok": "2026-11",
+          "name": {
+            "th": "วัดสระเกศ ภูเขาทอง",
+            "en": "Wat Saket and the Golden Mount"
+          },
+          "kind": "views",
+          "area": {
+            "th": "ผ่านฟ้าลีลาศ ป้อมปราบ",
+            "en": "Phan Fa Lilat, Pom Prap"
+          },
+          "what": {
+            "th": "วัดเก่าใกล้แยกผ่านฟ้าลีลาศ มีเจดีย์ภูเขาทองที่เริ่มสร้างสมัยรัชกาลที่ 4 และเสร็จสมัยรัชกาลที่ 5",
+            "en": "An old temple near the Phan Fa Lilat intersection, with the Golden Mount chedi begun under King Rama IV and finished under King Rama V"
+          },
+          "why": {
+            "th": "เดินขึ้นเขาที่คนสร้างกลางเมืองเก่า",
+            "en": "A climb up a man-made hill in the old town"
+          },
+          "tip": {
+            "th": "บันไดเยอะ ใช้เป้อุ้มดีกว่ารถเข็น",
+            "en": "Many steps; a carrier beats a pram"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Wat Saket Golden Mount, Pom Prap, Bangkok",
+          "src": "https://www.tourismthailand.org/Attraction/wat-saket-and-the-golden-mount"
+        },
+        {
+          "local": "สวนหลวง ร.9",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนหลวง ร.9",
+            "en": "Suan Luang Rama IX"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ประเวศ",
+            "en": "Prawet"
+          },
+          "what": {
+            "th": "สวนสาธารณะใหญ่แบ่งเป็น 6 ส่วน มีอุทยานมหาราช สระน้ำ และน้ำพุ",
+            "en": "A big public park in six parts, with the Garden of the Great King, ponds and fountains"
+          },
+          "why": {
+            "th": "มีที่ให้วิ่งเล่นและสวนให้เดิน",
+            "en": "Room to run and gardens to walk"
+          },
+          "tip": {
+            "th": "สวนกว้าง พกน้ำและรถเข็นไปด้วย",
+            "en": "Big park; bring water and a pram"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Suan Luang Rama IX, Prawet, Bangkok",
+          "src": "https://www.tourismthailand.org/Attraction/suan-luang-rama-ix"
+        },
+        {
+          "local": "สวนสมเด็จพระนางเจ้าสิริกิติ์",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนสมเด็จพระนางเจ้าสิริกิติ์",
+            "en": "Queen Sirikit Park"
+          },
+          "kind": "park",
+          "area": {
+            "th": "จตุจักร",
+            "en": "Chatuchak"
+          },
+          "what": {
+            "th": "สวนพฤกษศาสตร์ระหว่างสวนจตุจักรกับสวนวชิรเบญจทัศ มีพืชกว่า 2,000 ชนิด",
+            "en": "A botanical park between Chatuchak and Vachira Benchathat parks, with more than 2,000 kinds of plants"
+          },
+          "why": {
+            "th": "ร่มรื่น เขียวขจี อยู่ข้างจตุจักร",
+            "en": "Shade and green space next to Chatuchak"
+          },
+          "tip": {
+            "th": "ไปต่อตลาดจตุจักรได้สะดวก",
+            "en": "Easy to pair with the Chatuchak market"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Queen Sirikit Park, Chatuchak, Bangkok",
+          "src": "https://www.tourismthailand.org/Attraction/queen-sirikit-park"
+        },
+        {
+          "local": "สวนสันติชัยปราการ",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนสันติชัยปราการ",
+            "en": "Santi Chai Prakan Park"
+          },
+          "kind": "park",
+          "area": {
+            "th": "พระอาทิตย์ พระนคร",
+            "en": "Phra Athit, Phra Nakhon"
+          },
+          "what": {
+            "th": "สวนเล็กริมแม่น้ำเจ้าพระยาที่ปลายถนนพระอาทิตย์ ย่านบางลำพู",
+            "en": "A small park by the Chao Phraya at the end of Phra Athit Road, in Banglamphu"
+          },
+          "why": {
+            "th": "ที่พักริมแม่น้ำใกล้ข้าวสาร",
+            "en": "A riverside rest near Khao San"
+          },
+          "tip": {
+            "th": "สวนเล็ก เหมาะแวะสั้น ๆ",
+            "en": "Small; good for a short stop"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Santi Chai Prakan Park, Phra Athit Road, Bangkok",
+          "src": "https://www.tourismthailand.org/Attraction/santi-chai-prakan-royal-pavilion"
+        },
+        {
+          "local": "เสาชิงช้า",
+          "ok": "2026-11",
+          "name": {
+            "th": "เสาชิงช้า",
+            "en": "The Giant Swing (Sao Chingcha)"
+          },
+          "kind": "oldtown",
+          "area": {
+            "th": "พระนคร",
+            "en": "Phra Nakhon"
+          },
+          "what": {
+            "th": "เสาชิงช้าที่สร้างในสมัยรัชกาลที่ 1 กลางเมืองเก่า",
+            "en": "The Giant Swing, built in the reign of King Rama I at the centre of the old city"
+          },
+          "why": {
+            "th": "แลนด์มาร์กสีแดงสูงใหญ่ให้แหงนดู",
+            "en": "A huge red landmark to look up at"
+          },
+          "tip": {
+            "th": "ถนนรถเยอะ จูงมือไว้",
+            "en": "A busy road; hold hands"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "The Giant Swing, Phra Nakhon, Bangkok",
+          "src": "https://www.tourismthailand.org/Attraction/sao-chingcha"
+        },
+        {
+          "local": "ฟาร์มลุงรีย์",
+          "ok": "2026-11",
+          "name": {
+            "th": "ฟาร์มลุงรีย์",
+            "en": "Uncle Ree Farm"
+          },
+          "kind": "farm",
+          "area": {
+            "th": "เพชรเกษม 46 ภาษีเจริญ",
+            "en": "Phet Kasem 46, Phasi Charoen"
+          },
+          "what": {
+            "th": "ฟาร์มเล็กชานกรุงเทพฯ ที่เปลี่ยนเศษอาหารเป็นการเลี้ยงไส้เดือน",
+            "en": "A small farm on the edge of Bangkok that turns food waste into earthworm farming"
+          },
+          "why": {
+            "th": "ได้เรียนรู้เรื่องไส้เดือนและฟาร์มจริง",
+            "en": "Worms and a working farm to learn from"
+          },
+          "tip": {
+            "th": "เป็นฟาร์มเรียนรู้ เช็กวันเวลาเปิดก่อนไป",
+            "en": "A learning farm; check when it opens to visitors"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "Uncle Ree Farm, Phet Kasem 46, Bangkok",
+          "src": "https://www.tourismthailand.org/Attraction/uncle-ree-farm"
+        },
+        {
+          "local": "ตลาดน้ำคลองลัดมะยม",
+          "ok": "2026-11",
+          "name": {
+            "th": "ตลาดน้ำคลองลัดมะยม",
+            "en": "Khlong Lat Mayom Floating Market"
+          },
+          "kind": "market",
+          "area": {
+            "th": "บางระมาด ตลิ่งชัน",
+            "en": "Bang Ramat, Taling Chan"
+          },
+          "what": {
+            "th": "ตลาดน้ำบนถนนบางระมาด มีอาหารและขนมไทย และนั่งเรือเที่ยวคลองบางระมาด",
+            "en": "A floating market on Bang Ramat Road with Thai food and desserts, and boat trips on Khlong Bang Ramat"
+          },
+          "why": {
+            "th": "ของกินและนั่งเรือในคลอง",
+            "en": "Snacks and a boat ride on a canal"
+          },
+          "tip": {
+            "th": "จับมือเด็กเล็กไว้ใกล้น้ำและในเรือ",
+            "en": "Hold little ones near the water and in the boat"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Khlong Lat Mayom Floating Market, Bang Ramat, Bangkok",
+          "src": "https://www.tourismthailand.org/Attraction/khlong-lat-mayom-floating-market"
+        },
+        {
+          "local": "ใบหยก สกาย",
+          "ok": "2026-11",
+          "name": {
+            "th": "จุดชมวิวใบหยกสกาย",
+            "en": "Baiyoke Sky observation deck"
+          },
+          "kind": "views",
+          "area": {
+            "th": "ประตูน้ำ ราชเทวี",
+            "en": "Pratunam, Ratchathewi"
+          },
+          "what": {
+            "th": "ตึกสูง 88 ชั้นในประตูน้ำ ชมวิวเมือง ขึ้นด้วยลิฟต์แก้วความเร็วสูง",
+            "en": "An 88-storey tower in Pratunam with views over the city, reached by a fast glass lift"
+          },
+          "why": {
+            "th": "เห็นทั้งเมืองจากที่สูง",
+            "en": "The whole city from up high"
+          },
+          "tip": {
+            "th": "ชั้นบนอยู่ในร่ม เหมาะวันร้อน",
+            "en": "Indoors at the top; good on a hot day"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "both",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Baiyoke Sky Observation Deck, Ratchathewi, Bangkok",
+          "src": "https://www.tourismthailand.org/Attraction/baiyoke-sky-tower"
+        },
+        {
+          "local": "โรงละครอักษรา",
+          "ok": "2026-11",
+          "name": {
+            "th": "โรงละครอักษรา หุ่นละครเล็ก",
+            "en": "Aksra Theatre puppet show"
+          },
+          "kind": "show",
+          "area": {
+            "th": "คิง เพาเวอร์ รางน้ำ ราชเทวี",
+            "en": "King Power Rangnam, Ratchathewi"
+          },
+          "what": {
+            "th": "โรงละคร 600 ที่นั่งบนชั้น 3 คิง เพาเวอร์ ดาวน์ทาวน์ แสดงหุ่นละครเล็กอักษราเรื่องรามเกียรติ์",
+            "en": "A 600-seat theatre on the third floor of King Power Downtown where the Aksra Thai puppet show tells the Ramayana"
+          },
+          "why": {
+            "th": "หุ่นไทยตัวใหญ่บนเวที",
+            "en": "Big Thai puppets on stage"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "Aksra Theatre, King Power Rangnam, Bangkok",
+          "src": "https://www.tourismthailand.org/Attraction/aksra-theatre-king-power"
+        },
+        {
+          "local": "พิพิธภัณฑ์ แบทแคท มิวเซียม แอนด์ ทอยส์ ไทยแลนด์",
+          "ok": "2026-11",
+          "name": {
+            "th": "แบทแคท มิวเซียม แอนด์ ทอยส์",
+            "en": "Batcat Museum & Toys"
+          },
+          "kind": "museumkid",
+          "area": {
+            "th": "รามคำแหง 14 บางกะปิ",
+            "en": "Ramkhamhaeng 14, Bang Kapi"
+          },
+          "what": {
+            "th": "คอลเลกชันของเล่นและของสะสมซูเปอร์ฮีโร่ ตั้งแต่ฟิกเกอร์จิ๋วไปจนถึงตัวขนาดเท่าคนจริง",
+            "en": "A collection of superhero toys and collectibles, from mini figures to life-sized models"
+          },
+          "why": {
+            "th": "มีซูเปอร์ฮีโร่ให้ดูเต็มไปหมด",
+            "en": "Superheroes everywhere you look"
+          },
+          "tip": {
+            "th": "ดูด้วยตา ไม่จับของ",
+            "en": "Look with eyes, not hands"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Batcat Museum & Toys, Ramkhamhaeng 14, Bangkok",
+          "src": "https://www.tourismthailand.org/Attraction/batcat-muserum-and-toys-thailand"
+        },
+        {
+          "local": "พิพิธภัณฑสถานกองทัพอากาศ",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์กองทัพอากาศ",
+            "en": "Royal Thai Air Force Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ถนนพหลโยธิน ดอนเมือง",
+            "en": "Phahonyothin Road, Don Mueang"
+          },
+          "what": {
+            "th": "เครื่องบินปลดประจำการให้ชม ทั้งเครื่องบินขับไล่ เครื่องบินลำเลียง และเฮลิคอปเตอร์ บางลำเหลือลำเดียวในโลก",
+            "en": "Retired aircraft on show — fighters, transport planes and helicopters, some the last of their kind"
+          },
+          "why": {
+            "th": "ได้ดูเครื่องบินและเฮลิคอปเตอร์จริงใกล้ ๆ",
+            "en": "Real planes and helicopters up close"
+          },
+          "tip": {
+            "th": "มีทั้งในอาคารและลานกลางแจ้ง พกหมวกไปด้วย",
+            "en": "Halls and outdoor planes; bring a hat"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Royal Thai Air Force and National Aviation Museum, Don Mueang, Bangkok",
+          "src": "https://www.tourismthailand.org/Attraction/royal-thai-air-force-museum"
+        },
+        {
+          "local": "สถานเสาวภา สภากาชาดไทย",
+          "ok": "2026-11",
+          "name": {
+            "th": "สถานเสาวภา สวนงู",
+            "en": "Snake Farm, Queen Saovabha Memorial Institute"
+          },
+          "kind": "zoo",
+          "area": {
+            "th": "ถนนพระรามที่ 4 ปทุมวัน",
+            "en": "Rama IV Road, Pathum Wan"
+          },
+          "what": {
+            "th": "สถาบันก่อตั้งปี 1922 ผลิตเซรุ่มแก้พิษงูและวัคซีน มีสวนงู",
+            "en": "An institute founded in 1922 that makes antivenom and vaccines, with a snake farm"
+          },
+          "why": {
+            "th": "ได้ดูงูและรู้ว่าเซรุ่มทำอย่างไร",
+            "en": "Snakes to see, and how antivenom is made"
+          },
+          "tip": {
+            "th": "เช็กรอบการแสดงก่อนไป",
+            "en": "Check the show times before going"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Snake Farm, 1871 Rama IV Road, Bangkok",
+          "src": "https://www.tourismthailand.org/Attraction/snake-farm-queen-saovabha-memorial-institute"
+        },
+        {
+          "local": "อุทยานการเรียนรู้ ทีเค พาร์ค",
+          "ok": "2026-11",
+          "name": {
+            "th": "ทีเคพาร์ค อุทยานการเรียนรู้",
+            "en": "TK Park"
+          },
+          "kind": "play",
+          "area": {
+            "th": "เซ็นทรัลเวิลด์ ปทุมวัน",
+            "en": "CentralWorld, Pathum Wan"
+          },
+          "what": {
+            "th": "ห้องสมุดมีชีวิตบนชั้น 8 เซ็นทรัลเวิลด์ ตั้งขึ้นเพื่อชวนเด็กและเยาวชนรักการอ่าน",
+            "en": "A living library on the 8th floor of CentralWorld, set up to get children and young people reading"
+          },
+          "why": {
+            "th": "หนังสือและเวลาเงียบ ๆ กลางห้าง",
+            "en": "Books and a quiet hour in the middle of the shops"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "TK Park, CentralWorld, Bangkok",
+          "src": "https://www.tourismthailand.org/Attraction/tk-park"
+        },
+        {
+          "local": "พิพิธภัณฑ์บ้านจิม ทอมป์สัน",
+          "ok": "2026-11",
+          "name": {
+            "th": "บ้านจิม ทอมป์สัน",
+            "en": "Jim Thompson House"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "เกษมสันต์ 2 ถนนพระรามที่ 1",
+            "en": "Kasemsan 2, Rama I Road"
+          },
+          "what": {
+            "th": "บ้านไม้สักของจิม ทอมป์สัน ผู้บุกเบิกอุตสาหกรรมผ้าไหมไทย อยู่ตรงข้ามสนามกีฬาแห่งชาติ",
+            "en": "The Thai teak house of Jim Thompson, who began the Thai silk industry, opposite the National Stadium"
+          },
+          "why": {
+            "th": "บ้านไทยเก่าในสวน",
+            "en": "An old Thai house in a garden"
+          },
+          "tip": {
+            "th": "เป็นบ้านมีบันได อุ้มเด็กเล็กขึ้น",
+            "en": "A house with stairs; little ones are carried"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "hrs": 1,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Jim Thompson House Museum, Rama I Road, Bangkok",
+          "src": "https://www.tourismthailand.org/Attraction/jim-thomson-house"
+        },
+        {
+          "local": "พิพิธภัณฑ์ธรรมชาติวิทยา จุฬาฯ",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์ธรรมชาติวิทยา จุฬาลงกรณ์มหาวิทยาลัย",
+            "en": "Chulalongkorn University Museum of Natural History"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "จุฬาลงกรณ์มหาวิทยาลัย ปทุมวัน",
+            "en": "Chulalongkorn University, Pathum Wan"
+          },
+          "what": {
+            "th": "พิพิธภัณฑ์ธรรมชาติวิทยาที่มีตัวอย่างทรัพยากรธรรมชาติของไทย",
+            "en": "A natural history museum with specimens of Thailand's natural resources"
+          },
+          "why": {
+            "th": "มีตัวอย่างสัตว์ให้ดู",
+            "en": "Animal specimens to look at"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Chulalongkorn University Museum of Natural History, Bangkok",
+          "src": "https://www.tourismthailand.org/Attraction/chulalongkorn-university-museum-of-natural-history"
+        },
+        {
+          "local": "สวนเสรีไทย",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนเสรีไทย",
+            "en": "Seri Thai Park"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ถนนเสรีไทย บึงกุ่ม",
+            "en": "Serithai Road, Bueng Kum"
+          },
+          "what": {
+            "th": "สวน 57 ไร่รอบบึงกุ่มเดิม ฟื้นฟูตั้งแต่ปี 1985",
+            "en": "A 57-rai park around the old Bueng Kum pond, restored from 1985"
+          },
+          "why": {
+            "th": "มีบึงให้เดินรอบ",
+            "en": "A lake to walk round"
+          },
+          "tip": {
+            "th": "จูงมือไว้ใกล้น้ำ",
+            "en": "Hold hands by the water"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Seri Thai Park, Bueng Kum, Bangkok",
+          "src": "https://www.tourismthailand.org/Attraction/seri-thai-garden"
+        },
+        {
+          "local": "พิพิธภัณฑสถานแห่งชาติ พระนคร",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑสถานแห่งชาติ พระนคร",
+            "en": "Bangkok National Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "สนามหลวง พระนคร",
+            "en": "Sanam Luang, Phra Nakhon"
+          },
+          "what": {
+            "th": "พิพิธภัณฑ์แห่งชาติของไทย เริ่มในพระบรมมหาราชวังสมัยรัชกาลที่ 4 และเปิดให้ประชาชนชมในสมัยรัชกาลที่ 5",
+            "en": "Thailand's national museum, begun in the Grand Palace under King Rama IV and opened to the public under King Rama V"
+          },
+          "why": {
+            "th": "ประวัติศาสตร์ไทยในที่เดียว",
+            "en": "Thai history in one place"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "National Museum Bangkok, Na Phra That Road, Bangkok",
+          "src": "https://www.tourismthailand.org/Attraction/national-museum"
+        },
+        {
+          "local": "ปากคลองตลาด",
+          "ok": "2026-11",
+          "name": {
+            "th": "ปากคลองตลาด",
+            "en": "Pak Khlong Talat flower market"
+          },
+          "kind": "market",
+          "area": {
+            "th": "ถนนจักรเพชร พระนคร",
+            "en": "Chak Phet Road, Phra Nakhon"
+          },
+          "what": {
+            "th": "ตลาดเก่าขายผัก ผลไม้ และดอกไม้สด เดิมเคยเป็นตลาดปลาใหญ่",
+            "en": "An old market of vegetables, fruit and fresh flowers, once a big fish market"
+          },
+          "why": {
+            "th": "ดอกไม้หลากสี",
+            "en": "Flowers in every colour"
+          },
+          "tip": {
+            "th": "คนเยอะทางแคบ ใช้เป้อุ้มสะดวกกว่า",
+            "en": "Busy and narrow; a carrier helps"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 1,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Pak Khlong Talat, Chak Phet Road, Bangkok",
+          "src": "https://www.tourismthailand.org/Attraction/pak-khlong-talat-night-market"
+        },
+        {
+          "local": "วัดไตรมิตรวิทยาราม",
+          "ok": "2026-11",
+          "name": {
+            "th": "วัดไตรมิตรวิทยาราม",
+            "en": "Wat Traimit"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "ถนนเจริญกรุง ใกล้เยาวราช",
+            "en": "Charoen Krung Road, near Yaowarat"
+          },
+          "what": {
+            "th": "พระอารามหลวงบนถนนเจริญกรุง ใกล้หัวลำโพงและเยาวราช ประดิษฐานหลวงพ่อทองคำ",
+            "en": "A royal temple on Charoen Krung Road near Hua Lamphong and Yaowarat, home of Luang Pho Thong Kham"
+          },
+          "why": {
+            "th": "ไปต่อเยาวราชได้สะดวก",
+            "en": "Easy to pair with Chinatown"
+          },
+          "tip": {
+            "th": "แต่งกายสุภาพ ปิดไหล่และเข่า พูดเบา ๆ",
+            "en": "Cover shoulders and knees; keep voices low"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Wat Traimit, Charoen Krung Road, Bangkok",
+          "src": "https://www.tourismthailand.org/Attraction/wat-traimit-withayaram"
+        },
+        {
+          "local": "สนามหลวง",
+          "ok": "2026-11",
+          "name": {
+            "th": "สนามหลวง",
+            "en": "Sanam Luang"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ทิศเหนือของพระบรมมหาราชวัง พระนคร",
+            "en": "North of the Grand Palace, Phra Nakhon"
+          },
+          "what": {
+            "th": "ลานกว้าง 78 ไร่ใจกลางกรุงเทพฯ ทางทิศเหนือของพระบรมมหาราชวัง",
+            "en": "A 78-rai open ground at the heart of Bangkok, north of the Grand Palace"
+          },
+          "why": {
+            "th": "ลานโล่งระหว่างที่เที่ยวในเมืองเก่า",
+            "en": "Open space between the old-town sights"
+          },
+          "tip": {
+            "th": "ร่มน้อย ไปเช้าหรือเย็น",
+            "en": "Little shade; go early or late"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Sanam Luang, Phra Nakhon, Bangkok",
+          "src": "https://www.tourismthailand.org/Attraction/sanam-luang"
         }
       ]
     },
