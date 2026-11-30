@@ -1370,6 +1370,168 @@
           "q": "Speeltuineiland Nieuwe Meer, 1066 BV Amsterdam, Netherlands",
           "ok": "2026-11",
           "src": "https://www.yellowbike.nl/en/cycling-to-amsterdams-best-playgrounds-with-kids/"
+        },
+        {
+          "name": {
+            "en": "Teylers Museum",
+            "th": "พิพิธภัณฑ์เทย์เลอร์ส ฮาร์เลม"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Spaarne, Haarlem",
+            "th": "สปาร์เนอ ฮาร์เลม"
+          },
+          "what": {
+            "en": "The oldest museum in the Netherlands, with fossils, preserved animals, sparkling minerals and old scientific instruments",
+            "th": "พิพิธภัณฑ์เก่าแก่ที่สุดของเนเธอร์แลนด์ มีฟอสซิล สัตว์สตัฟฟ์ แร่ระยิบระยับ และเครื่องมือวิทยาศาสตร์โบราณ"
+          },
+          "why": {
+            "en": "Children up to 12 can take a free treasure hunt through the collection; best for slightly older children",
+            "th": "เด็กอายุไม่เกิน 12 ปีเล่นล่าสมบัติในพิพิธภัณฑ์ได้ฟรี เหมาะกับเด็กโตหน่อย"
+          },
+          "tip": {
+            "en": "Allow about two hours; Haarlem is a day trip from Amsterdam",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง ฮาร์เลมไปเช้าเย็นกลับจากอัมสเตอร์ดัมได้"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Teylers Museum, Spaarne 16, 2011 CH Haarlem, Netherlands",
+          "ok": "2026-11",
+          "src": "https://www.iamsterdam.com/en/explore/area/regional-art-and-culture/family-and-kids"
+        },
+        {
+          "name": {
+            "en": "ABC Architecture Centre Haarlem",
+            "th": "ศูนย์สถาปัตยกรรมเอบีซี ฮาร์เลม"
+          },
+          "local": "ABC Architectuurcentrum Haarlem",
+          "kind": "culture",
+          "area": {
+            "en": "Groot Heiligland, Haarlem",
+            "th": "Groot Heiligland ฮาร์เลม"
+          },
+          "what": {
+            "en": "A centre for architecture with exhibitions on Haarlem's buildings and a LEGO room of its own",
+            "th": "ศูนย์สถาปัตยกรรม มีนิทรรศการเรื่องอาคารในฮาร์เลม และมีห้องเลโก้ของตัวเอง"
+          },
+          "why": {
+            "en": "With so many bricks, children can build to their heart's content while the grown-ups look round",
+            "th": "มีตัวต่อเยอะมาก เด็กต่อเล่นได้เต็มที่ระหว่างที่ผู้ใหญ่เดินดูนิทรรศการ"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half; pair it with Teylers Museum in Haarlem",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง ไปคู่กับพิพิธภัณฑ์เทย์เลอร์สในฮาร์เลมได้"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "ABC Architectuurcentrum Haarlem, Groot Heiligland 47, 2011 EP Haarlem, Netherlands",
+          "ok": "2026-11",
+          "src": "https://www.iamsterdam.com/en/explore/area/regional-art-and-culture/family-and-kids"
+        },
+        {
+          "name": {
+            "en": "Zaanse Schans",
+            "th": "ซานส์ สคันส์"
+          },
+          "kind": "oldtown",
+          "area": {
+            "en": "Zaandam, north of Amsterdam",
+            "th": "ซานดัม ทางเหนือของอัมสเตอร์ดัม"
+          },
+          "what": {
+            "en": "A village of green wooden houses with working windmills, craft workshops and small museums",
+            "th": "หมู่บ้านบ้านไม้สีเขียว มีกังหันลมที่ยังทำงาน โรงงานงานฝีมือ และพิพิธภัณฑ์เล็กๆ"
+          },
+          "why": {
+            "en": "The village is a public area, free to walk round every day; only the windmills and some museums charge",
+            "th": "หมู่บ้านเป็นพื้นที่สาธารณะ เดินเที่ยวฟรีทุกวัน เสียเงินเฉพาะกังหันลมและพิพิธภัณฑ์บางแห่ง"
+          },
+          "tip": {
+            "en": "Most places open daily 09:00–17:00; each windmill keeps its own hours, shown on the site's map",
+            "th": "ส่วนใหญ่เปิดทุกวัน 09:00–17:00 กังหันลมแต่ละหลังเปิดปิดไม่เท่ากัน ดูในแผนที่ของเว็บไซต์"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free · windmills and some museums charge",
+            "th": "ฟรี · กังหันลมและพิพิธภัณฑ์บางแห่งเสียค่าเข้า"
+          },
+          "book": "none",
+          "q": "Zaanse Schans, Zaandam, Netherlands",
+          "ok": "2026-11",
+          "src": "https://www.zaanseschans.nl/"
+        },
+        {
+          "name": {
+            "en": "Het Twiske recreation area",
+            "th": "พื้นที่พักผ่อนเฮ็ท ทวิสเกอ"
+          },
+          "local": "Recreatiegebied Het Twiske",
+          "kind": "nature",
+          "area": {
+            "en": "Oostzaan, north of Amsterdam",
+            "th": "โอสต์ซาน ทางเหนือของอัมสเตอร์ดัม"
+          },
+          "what": {
+            "en": "A green recreation area with beaches, an adventure playground, a water play area and boats and kayaks to hire",
+            "th": "พื้นที่สีเขียวมีชายหาด สนามเด็กเล่นผจญภัย ลานเล่นน้ำ และเรือกับคายักให้เช่า"
+          },
+          "why": {
+            "en": "Made for children: an adventure playground, a water playground and a play ditch to splash in",
+            "th": "ทำไว้สำหรับเด็ก มีสนามเด็กเล่นผจญภัย ลานเล่นน้ำ และคูน้ำตื้นให้ลุยเล่น"
+          },
+          "tip": {
+            "en": "Allow a half day and bring a change of clothes for the water play",
+            "th": "เผื่อเวลาครึ่งวัน และพกเสื้อผ้าสำรองไว้เปลี่ยนหลังเล่นน้ำ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Het Twiske, De Noorderlaaik 1, 1511 BX Oostzaan, Netherlands",
+          "ok": "2026-11",
+          "src": "https://www.iamsterdam.com/nl/zien-en-doen/parken-en-natuur/natuurgebieden/recreatiegebied-het-twiske"
         }
     ]
     }

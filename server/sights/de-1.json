@@ -1604,6 +1604,208 @@
           "q": "Filmmuseum Potsdam, Breite Str. 1A, 14467 Potsdam, Germany",
           "ok": "2026-11",
           "src": "https://www.potsdamtourismus.de/en/planung/potsdam-fuer-familien"
+        },
+        {
+          "name": {
+            "en": "Volkspark Friedrichshain",
+            "th": "โฟล์คสพาร์ค ฟรีดริชส์ไฮน์"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Friedrichshain, Berlin",
+            "th": "ฟรีดริชส์ไฮน์ เบอร์ลิน"
+          },
+          "what": {
+            "en": "A 49-hectare park with many playgrounds, two bunker hills and the Märchenbrunnen, a big fountain with Grimm fairy-tale figures",
+            "th": "สวนสาธารณะ 49 เฮกตาร์ มีสนามเด็กเล่นหลายแห่ง เนินบังเกอร์ และน้ำพุแมร์เชินบรุนเนินที่มีรูปปั้นตัวละครนิทานกริมม์"
+          },
+          "why": {
+            "en": "Plenty of playgrounds to run between, and children love the fairy-tale figures at the fountain",
+            "th": "มีสนามเด็กเล่นให้วิ่งเล่นหลายแห่ง และเด็กๆ ชอบรูปปั้นตัวละครนิทานที่น้ำพุ"
+          },
+          "tip": {
+            "en": "The fairy-tale fountain is at the park's western entrance, on Am Friedrichshain",
+            "th": "น้ำพุนิทานอยู่ทางเข้าฝั่งตะวันตกของสวน บนถนน Am Friedrichshain"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Volkspark Friedrichshain, 10249 Berlin, Germany",
+          "ok": "2026-11",
+          "src": "https://www.visitberlin.de/de/volkspark-friedrichshain"
+        },
+        {
+          "name": {
+            "en": "Cable car at the Gardens of the World",
+            "th": "กระเช้าสวนแห่งโลก เบอร์ลิน"
+          },
+          "local": "IGA-Seilbahn",
+          "kind": "ride",
+          "area": {
+            "en": "Blumberger Damm, Marzahn-Hellersdorf",
+            "th": "Blumberger Damm มาร์ซาน-เฮลเลอร์สดอร์ฟ"
+          },
+          "what": {
+            "en": "Berlin's only cabin cable car, between Kienberg underground station and the Gardens of the World visitor centre",
+            "th": "กระเช้าลอยฟ้าแบบกระเช้าแห่งเดียวของเบอร์ลิน วิ่งระหว่างสถานีรถไฟใต้ดินคีนแบร์กกับศูนย์บริการสวนแห่งโลก"
+          },
+          "why": {
+            "en": "A ride over the gardens with views across Kienberg park; stations and cabins are step-free",
+            "th": "นั่งชมวิวเหนือสวนและสวนคีนแบร์ก สถานีและกระเช้าไม่มีขั้นบันได เข็นรถเข็นเด็กเข้าได้"
+          },
+          "tip": {
+            "en": "April to September 2026 it runs daily 10:00–19:00; it stops in strong wind or thunderstorms",
+            "th": "เมษายนถึงกันยายน 2026 เปิดทุกวัน 10:00–19:00 หยุดวิ่งเมื่อลมแรงหรือมีพายุฝนฟ้าคะนอง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "≈ €7.50 return adults · €5 reduced",
+            "th": "≈ €7.50 ไปกลับ ผู้ใหญ่ · €5 ราคาลด"
+          },
+          "book": "none",
+          "q": "IGA-Seilbahn, Blumberger Damm 31, 12685 Berlin, Germany",
+          "ok": "2026-11",
+          "src": "https://www.berlin.de/sehenswuerdigkeiten/5094238-3558930-seilbahn-an-den-gaerten-der-welt.html"
+        },
+        {
+          "name": {
+            "en": "Britzer Garten",
+            "th": "บริทเซอร์ การ์เทิน"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Sangerhauser Weg, Neukölln",
+            "th": "Sangerhauser Weg น็อยเคิลน์"
+          },
+          "what": {
+            "en": "A large park with a clay-village playground, climbing, a boating lake, a model boat harbour and grazing goats and sheep",
+            "th": "สวนใหญ่มีสนามเด็กเล่นหมู่บ้านดินเหนียว ที่ปีนป่าย ทะเลสาบพายเรือ ท่าเรือจำลอง และแพะแกะเล็มหญ้า"
+          },
+          "why": {
+            "en": "A big playground with its own clay village, plus goats and sheep to watch",
+            "th": "สนามเด็กเล่นใหญ่ที่มีหมู่บ้านดินเหนียวของตัวเอง และมีแพะแกะให้ดู"
+          },
+          "tip": {
+            "en": "The water playgrounds run in summer only",
+            "th": "ลานเล่นน้ำเปิดเฉพาะหน้าร้อน"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Britzer Garten, Sangerhauser Weg 1, 12349 Berlin, Germany",
+          "ok": "2026-11",
+          "src": "https://www.berlin.de/tourismus-neukoelln/erleben/artikel.1154066.php"
+        },
+        {
+          "name": {
+            "en": "NANO science centre, Potsdam",
+            "th": "ศูนย์วิทยาศาสตร์นาโน พอทซ์ดัม"
+          },
+          "local": "NANO – Wissenschaft begreifen",
+          "kind": "museumkid",
+          "area": {
+            "en": "Am Kanal, Potsdam",
+            "th": "Am Kanal พอทซ์ดัม"
+          },
+          "what": {
+            "en": "A hands-on science exhibition with over 80 interactive exhibits in physics, chemistry, biology and computing",
+            "th": "นิทรรศการวิทยาศาสตร์ให้ลงมือเล่น มีของจัดแสดงแบบโต้ตอบกว่า 80 ชิ้น ทั้งฟิสิกส์ เคมี ชีววิทยา และคอมพิวเตอร์"
+          },
+          "why": {
+            "en": "Live experiments and changing themes, and children can try experiments themselves on a course",
+            "th": "มีการทดลองสดและธีมที่เปลี่ยนไปเรื่อยๆ เด็กลงมือทดลองเองในคอร์สได้"
+          },
+          "tip": {
+            "en": "Closed on Mondays and Sundays; book a time slot ahead on busy days",
+            "th": "ปิดวันจันทร์และวันอาทิตย์ วันคนเยอะจองรอบเวลาล่วงหน้า"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €14 from age 4, children and adults alike · under 3 free",
+            "th": "≈ €14 ตั้งแต่ 4 ขวบ ราคาเดียวทั้งเด็กและผู้ใหญ่ · ต่ำกว่า 3 ขวบฟรี"
+          },
+          "book": "rec",
+          "q": "NANO - Wissenschaft begreifen, Am Kanal 57, 14467 Potsdam, Germany",
+          "ok": "2026-11",
+          "src": "https://www.top10berlin.de/de/cat/familie-275/indoor-aktivitaeten-fuer-kinder-1524/extavium-1011"
+        },
+        {
+          "name": {
+            "en": "Biosphäre Potsdam",
+            "th": "ไบโอสเฟียร์ พอทซ์ดัม"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Georg-Hermann-Allee, Potsdam",
+            "th": "Georg-Hermann-Allee พอทซ์ดัม"
+          },
+          "what": {
+            "en": "A tropical rainforest house with more than 20,000 plants, a butterfly house, an aquarium world and animal feeding",
+            "th": "บ้านป่าฝนเขตร้อนที่มีพืชกว่า 20,000 ต้น บ้านผีเสื้อ โลกใต้น้ำ และรอบให้อาหารสัตว์"
+          },
+          "why": {
+            "en": "Walk among tropical birds and plants whatever the weather; children under 3 go in free",
+            "th": "เดินชมนกและพืชเขตร้อนได้ทุกสภาพอากาศ เด็กต่ำกว่า 3 ขวบเข้าฟรี"
+          },
+          "tip": {
+            "en": "Indoors and warm all year, a good rainy-day stop in Potsdam",
+            "th": "อยู่ในร่มและอบอุ่นทั้งปี เหมาะเป็นที่หลบฝนในพอทซ์ดัม"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price · under 3 free",
+            "th": "เช็กราคาก่อนไป · ต่ำกว่า 3 ขวบฟรี"
+          },
+          "book": "rec",
+          "q": "Biosphäre Potsdam, Georg-Hermann-Allee 99, 14469 Potsdam, Germany",
+          "ok": "2026-11",
+          "src": "https://www.biosphaere-potsdam.de/die-tropenwelt/"
         }
     ]
     },
@@ -2923,6 +3125,87 @@
           "q": "Finkens Garten, Friedrich-Ebert-Straße 49, 50996 Köln-Rodenkirchen, Germany",
           "ok": "2026-11",
           "src": "https://www.stadt-koeln.de/artikel/05252/index.html"
+        },
+        {
+          "name": {
+            "en": "Museum Ludwig",
+            "th": "พิพิธภัณฑ์ลุดวิก โคโลญ"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Heinrich-Böll-Platz, Cologne",
+            "th": "Heinrich-Böll-Platz โคโลญ"
+          },
+          "what": {
+            "en": "A modern art museum in the centre of Cologne, with permanent and changing exhibitions",
+            "th": "พิพิธภัณฑ์ศิลปะสมัยใหม่กลางเมืองโคโลญ มีทั้งนิทรรศการถาวรและนิทรรศการหมุนเวียน"
+          },
+          "why": {
+            "en": "Free for children and young people under 18, with workshops and tours for families listed on the museum portal",
+            "th": "เด็กและเยาวชนอายุต่ำกว่า 18 ปีเข้าฟรี มีเวิร์กช็อปและทัวร์สำหรับครอบครัวในเว็บของพิพิธภัณฑ์"
+          },
+          "tip": {
+            "en": "Open Tuesday to Sunday and public holidays 10:00–18:00",
+            "th": "เปิดวันอังคารถึงวันอาทิตย์และวันหยุดนักขัตฤกษ์ 10:00–18:00"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €15.40 adults · under 18 free",
+            "th": "≈ €15.40 ผู้ใหญ่ · ต่ำกว่า 18 ปีฟรี"
+          },
+          "book": "none",
+          "q": "Museum Ludwig, Heinrich-Böll-Platz, 50667 Köln, Germany",
+          "ok": "2026-11",
+          "src": "https://museenkoeln.de/portal/Museum-Ludwig-EN"
+        },
+        {
+          "name": {
+            "en": "Bonn Botanic Gardens",
+            "th": "สวนพฤกษศาสตร์บอนน์"
+          },
+          "local": "Botanische Gärten Bonn",
+          "kind": "nature",
+          "area": {
+            "en": "Poppelsdorf, Bonn",
+            "th": "ป็อพเพิลส์ดอร์ฟ บอนน์"
+          },
+          "what": {
+            "en": "The university's botanic gardens in the palace garden of Poppelsdorf, with greenhouses and a garden of useful plants",
+            "th": "สวนพฤกษศาสตร์ของมหาวิทยาลัยในสวนพระราชวังป็อพเพิลส์ดอร์ฟ มีเรือนกระจกและสวนพืชใช้ประโยชน์"
+          },
+          "why": {
+            "en": "Free on weekdays, and always free for children up to and including 12",
+            "th": "เข้าฟรีวันธรรมดา และเด็กอายุไม่เกิน 12 ปีเข้าฟรีทุกวัน"
+          },
+          "tip": {
+            "en": "Winter hours apply from 26 October 2026 and the gardens close at sunset; at weekends use the main entrance",
+            "th": "ตั้งแต่ 26 ตุลาคม 2026 ใช้เวลาเปิดช่วงหน้าหนาว สวนปิดตอนพระอาทิตย์ตก วันหยุดเข้าทางประตูหลักเท่านั้น"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "yes",
+          "price": {
+            "en": "Free on weekdays · €4 (reduced €2) at weekends and on holidays · children up to 12 free",
+            "th": "ฟรีวันธรรมดา · €4 (ราคาลด €2) วันเสาร์อาทิตย์และวันหยุด · เด็กไม่เกิน 12 ปีฟรี"
+          },
+          "book": "none",
+          "q": "Botanische Gärten Bonn, Meckenheimer Allee 169, 53115 Bonn, Germany",
+          "ok": "2026-11",
+          "src": "https://www.botgart.uni-bonn.de/en/your-visit/opening-hours"
         }
       ]
     },
@@ -7790,6 +8073,129 @@
           "q": "3D Museum, Nördlinger Str. 62, Dinkelsbühl, Germany",
           "ok": "2026-11",
           "src": "https://www.3D-Museum.de"
+        },
+        {
+          "name": {
+            "en": "Haus der Geschichte, Dinkelsbühl",
+            "th": "พิพิธภัณฑ์เฮาส์แดร์เกชิชเทอ ดิงเคิลส์บึล"
+          },
+          "local": "Haus der Geschichte Dinkelsbühl",
+          "kind": "museumkid",
+          "area": {
+            "en": "Altrathausplatz, Dinkelsbühl",
+            "th": "Altrathausplatz ดิงเคิลส์บึล"
+          },
+          "what": {
+            "en": "Dinkelsbühl's history museum in the old town hall, with a children's path and a picture hunt through the rooms",
+            "th": "พิพิธภัณฑ์ประวัติศาสตร์ของดิงเคิลส์บึลในศาลากลางเก่า มีเส้นทางสำหรับเด็กและเกมตามหาภาพในแต่ละห้อง"
+          },
+          "why": {
+            "en": "Children may try on armour and wooden neck stocks, then peek into the dark prison cells",
+            "th": "เด็กๆ ลองสวมชุดเกราะและขื่อคอไม้ได้ แล้วไปดูห้องขังมืดๆ"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราวชั่วโมงครึ่ง"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Haus der Geschichte, Altrathausplatz 14, Dinkelsbühl, Germany",
+          "ok": "2026-11",
+          "src": "https://www.tourismus-dinkelsbuehl.de/freizeit-kultur/kinderhighlights"
+        },
+        {
+          "name": {
+            "en": "Papilonia butterfly house",
+            "th": "บ้านผีเสื้อปาปิโลเนีย"
+          },
+          "local": "Schmetterlingshaus Papilonia",
+          "kind": "nature",
+          "area": {
+            "en": "Dr.-Martin-Luther-Straße, Dinkelsbühl",
+            "th": "Dr.-Martin-Luther-Straße ดิงเคิลส์บึล"
+          },
+          "what": {
+            "en": "A butterfly house in Dinkelsbühl with exotic butterflies in designed habitats",
+            "th": "บ้านผีเสื้อในดิงเคิลส์บึล มีผีเสื้อต่างถิ่นในสวนจำลองถิ่นที่อยู่"
+          },
+          "why": {
+            "en": "Children watch the butterflies up close, indoors, whatever the weather",
+            "th": "เด็กๆ ดูผีเสื้อได้ใกล้ๆ ในอาคาร ไม่ต้องห่วงอากาศ"
+          },
+          "tip": {
+            "en": "May–October daily 11:00–18:00; in winter weekdays 13:00–18:00, weekends and holidays 11:00–18:00",
+            "th": "พ.ค.–ต.ค. เปิดทุกวัน 11:00–18:00 ช่วงหนาววันธรรมดา 13:00–18:00 เสาร์อาทิตย์และวันหยุด 11:00–18:00"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €9.90 adults · €5.90 children 3–15",
+            "th": "≈ €9.90 ผู้ใหญ่ · €5.90 เด็ก 3–15 ปี"
+          },
+          "book": "none",
+          "q": "Papilonia Schmetterlingshaus, Dr.-Martin-Luther-Straße 2, Dinkelsbühl, Germany",
+          "ok": "2026-11",
+          "src": "https://www.tourismus-dinkelsbuehl.de/freizeit-kultur/schmetterlingshaus-papilonia"
+        },
+        {
+          "name": {
+            "en": "Franconian Museum, Feuchtwangen",
+            "th": "พิพิธภัณฑ์ฟรังโกเนีย ฟอยช์ทวังเงิน"
+          },
+          "local": "Fränkisches Museum Feuchtwangen",
+          "kind": "museum",
+          "area": {
+            "en": "Museumstraße, Feuchtwangen",
+            "th": "Museumstraße ฟอยช์ทวังเงิน"
+          },
+          "what": {
+            "en": "A folk-art museum in Feuchtwangen's old town, about 2,000 m² on everyday life in small Franconian towns",
+            "th": "พิพิธภัณฑ์ศิลปะพื้นบ้านในเมืองเก่าฟอยช์ทวังเงิน ราว 2,000 ตร.ม. เล่าชีวิตประจำวันในเมืองเล็กของฟรังโกเนีย"
+          },
+          "why": {
+            "en": "A plain indoor choice for a rainy day, best for school-age children",
+            "th": "ทางเลือกในร่มสำหรับวันฝนตก เหมาะกับเด็กวัยเรียน"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราวชั่วโมงครึ่ง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Fränkisches Museum, Museumstraße 19, Feuchtwangen, Germany",
+          "ok": "2026-11",
+          "src": "https://www.feuchtwangen.de/museen/"
         }
       ]
     },
