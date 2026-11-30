@@ -1341,6 +1341,457 @@
           "q": "Piscines Bernat Picornell, Av. de l'Estadi 30, Barcelona, Spain",
           "ok": "2026-11",
           "src": "https://www.barcelona.cat/infobarcelona/es/abren-15-piscinas-municipales-al-aire-libre-para-la-temporada-de-verano_1640558.html"
+        },
+        {
+          "local": "Museu Egipci de Barcelona",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์อียิปต์บาร์เซโลนา",
+            "en": "Egyptian Museum of Barcelona"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "เอซัมเปล ใกล้ปาเซจเดกราเซีย",
+            "en": "Eixample, near Passeig de Gràcia"
+          },
+          "what": {
+            "th": "ของจริงกว่า 1,200 ชิ้น เล่าประวัติศาสตร์และวัฒนธรรมอียิปต์โบราณ",
+            "en": "More than 1,200 original pieces on the history and culture of Ancient Egypt"
+          },
+          "why": {
+            "th": "มัมมี่และสมบัติของอียิปต์โบราณ",
+            "en": "Mummies and treasures of Ancient Egypt"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Museu Egipci de Barcelona, Carrer de València 284, Barcelona",
+          "src": "https://thisisbarcelona.com/museums-and-exhibitions/museu-egipci-de-barcelona"
+        },
+        {
+          "local": "IDEAL Centre d'Arts Digitals",
+          "ok": "2026-11",
+          "name": {
+            "th": "ไอเดียล ศูนย์ศิลปะดิจิทัล",
+            "en": "IDEAL Centre for Digital Arts"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ปอบเลนอว์",
+            "en": "Poblenou"
+          },
+          "what": {
+            "th": "การแสดงศิลปะดิจิทัลแบบอิมเมอร์ซีฟ ในโรงหนังเก่าปี 1917 ย่านปอบเลนอว์",
+            "en": "Immersive digital-art shows in a former 1917 cinema in Poblenou"
+          },
+          "why": {
+            "th": "ภาพที่เคลื่อนไหวรอบตัว",
+            "en": "Pictures that move all around you"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "IDEAL Centre d'Arts Digitals, Poblenou, Barcelona",
+          "src": "https://thisisbarcelona.com/museums-and-exhibitions/ideal-centre-d-arts-digitals"
+        },
+        {
+          "local": "Moco Museum",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์โมโค บาร์เซโลนา",
+            "en": "Moco Museum Barcelona"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ถนนมงกาดา เอลบอร์น",
+            "en": "Carrer Montcada, El Born"
+          },
+          "what": {
+            "th": "ศิลปะสมัยใหม่และร่วมสมัยในพระราชวังเซร์เบโย",
+            "en": "Modern and contemporary art in the Palau Cervelló"
+          },
+          "why": {
+            "th": "งานศิลปะสมัยใหม่สีสด ดูสนุก",
+            "en": "Bright, playful modern art"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "Moco Museum Barcelona, Carrer de Montcada 25, Barcelona",
+          "src": "https://thisisbarcelona.com/museums-and-exhibitions/museu-moco"
+        },
+        {
+          "local": "Parc del Laberint d'Horta",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนเขาวงกตออร์ตา",
+            "en": "Labyrinth Park of Horta"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ออร์ตา-กินาร์โด",
+            "en": "Horta-Guinardó"
+          },
+          "what": {
+            "th": "เขาวงกตต้นสนไซเปรสเก่าแก่และสวนแบบนีโอคลาสสิก บนเนินเขาในย่านเมืองบน",
+            "en": "A historic cypress maze and neoclassical gardens on a hillside in the upper city"
+          },
+          "why": {
+            "th": "เขาวงกตต้นไม้จริงให้เดินหลง",
+            "en": "A real hedge maze to get lost in"
+          },
+          "tip": {
+            "th": "ทางชัน จูงมือไว้ในเขาวงกต",
+            "en": "Steep paths; hold hands in the maze"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Parc del Laberint d'Horta, Barcelona",
+          "src": "https://thisisbarcelona.com/architecture/urban-spaces-and-elements/parc-del-laberint"
+        },
+        {
+          "local": "Mirador de Colom",
+          "ok": "2026-11",
+          "name": {
+            "th": "จุดชมวิวอนุสาวรีย์โคลัมบัส",
+            "en": "Columbus Monument viewpoint"
+          },
+          "kind": "views",
+          "area": {
+            "th": "ปลายถนนลารัมบลา ปอร์ตเบล",
+            "en": "Foot of La Rambla, Port Vell"
+          },
+          "what": {
+            "th": "เสาสูงมีรูปปั้นคริสโตเฟอร์ โคลัมบัส จุดชมวิว 360 องศาเห็นท่าเรือและตัวเมือง",
+            "en": "A column topped by Christopher Columbus, with a 360° viewpoint over the port and the city"
+          },
+          "why": {
+            "th": "ขึ้นลิฟต์ในเสาสูงไปชมวิว",
+            "en": "A lift up a tall column for the view"
+          },
+          "tip": {
+            "th": "ทางเข้าต้องลงบันไดไปหนึ่งชั้น",
+            "en": "The entrance is down a flight of stairs"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "both",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Mirador de Colom, Plaça Portal de la Pau, Barcelona",
+          "src": "https://thisisbarcelona.com/architecture/urban-spaces-and-elements/mirador-de-colom"
+        },
+        {
+          "local": "Torre de Collserola",
+          "ok": "2026-11",
+          "name": {
+            "th": "จุดชมวิวหอคอยกอลเซโรลา",
+            "en": "Collserola Tower viewpoint"
+          },
+          "kind": "views",
+          "area": {
+            "th": "เทือกเขากอลเซโรลา ใกล้ทิบิดาโบ",
+            "en": "Collserola hills, near Tibidabo"
+          },
+          "what": {
+            "th": "หอคอยสื่อสารที่มีจุดชมวิวเห็นบาร์เซโลนาและเทือกเขารอบ ๆ",
+            "en": "A communications tower with a viewpoint over Barcelona and the hills around it"
+          },
+          "why": {
+            "th": "เห็นทั้งเมืองจากบนเขา",
+            "en": "The whole city from the hills"
+          },
+          "tip": {
+            "th": "เช็กวันเปิดก่อนขึ้นไป",
+            "en": "Check the opening days before going up"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Torre de Collserola, Barcelona",
+          "src": "https://thisisbarcelona.com/architecture/urban-spaces-and-elements/mirador-torre-de-collserola"
+        },
+        {
+          "local": "Parc Central de Nou Barris",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนกลางนอวบาร์ริส",
+            "en": "Parc Central de Nou Barris"
+          },
+          "kind": "park",
+          "area": {
+            "th": "นอวบาร์ริส",
+            "en": "Nou Barris"
+          },
+          "what": {
+            "th": "สวนสมัยใหม่ พื้นที่สีเขียวกว้าง มีลานเด็กเล่นสำหรับเด็กถึง 12 ปี",
+            "en": "A modern park with wide green spaces and a children's play area for up to 12 years old"
+          },
+          "why": {
+            "th": "สนามเด็กเล่นใหญ่และที่ให้วิ่งเล่น",
+            "en": "A big playground and room to run"
+          },
+          "tip": {
+            "th": "ลานเด็กเล่นออกแบบให้ทุกคนเข้าถึงได้",
+            "en": "The play area has accessible features"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Parc Central de Nou Barris, Barcelona",
+          "src": "https://thisisbarcelona.com/architecture/urban-spaces-and-elements/parc-central-de-nou-barris"
+        },
+        {
+          "local": "Hivernacle del Parc de la Ciutadella",
+          "ok": "2026-11",
+          "name": {
+            "th": "เรือนกระจกซิวตาเดยา",
+            "en": "Ciutadella Greenhouse"
+          },
+          "kind": "park",
+          "area": {
+            "th": "สวนซิวตาเดยา",
+            "en": "Parc de la Ciutadella"
+          },
+          "what": {
+            "th": "เรือนกระจกเหล็กและกระจกแบบโมเดิร์นนิสม์ในสวนซิวตาเดยา",
+            "en": "A modernist iron-and-glass greenhouse in the Ciutadella Park"
+          },
+          "why": {
+            "th": "บ้านกระจกเต็มไปด้วยต้นไม้กลางสวน",
+            "en": "A glass house of plants inside the park"
+          },
+          "tip": {
+            "th": "ไปคู่กับสวนและทะเลสาบพายเรือ",
+            "en": "Pair with the park and its boating lake"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 0.5,
+          "io": "both",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Hivernacle del Parc de la Ciutadella, Barcelona",
+          "src": "https://thisisbarcelona.com/architecture/urban-spaces-and-elements/hivernacle"
+        },
+        {
+          "local": "Parc Natural de la Serra de Collserola",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนกอลเซโรลา",
+            "en": "Collserola Park"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "เทือกเขาเหนือตัวเมือง",
+            "en": "The hills above the city"
+          },
+          "what": {
+            "th": "พื้นที่สีเขียวที่ใหญ่ที่สุดของเขตมหานคร มีเส้นทางเดินที่ทำเครื่องหมายไว้และจุดให้ข้อมูลธรรมชาติ",
+            "en": "The largest metropolitan green space, with marked trails and nature information services"
+          },
+          "why": {
+            "th": "เดินป่าใกล้เมือง",
+            "en": "Forest walks close to the city"
+          },
+          "tip": {
+            "th": "เลือกเส้นทางสั้นที่มีป้ายบอกเมื่อพาเด็กเล็ก",
+            "en": "Pick a short marked trail with little ones"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Parc Natural de la Serra de Collserola, Barcelona",
+          "src": "https://thisisbarcelona.com/sea-and-mountains/mountains-and-hiking/parc-de-collserola"
+        },
+        {
+          "local": "Parc de les Glòries",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนเกลอเรียส",
+            "en": "Parc de les Glòries"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ปลาซาเดเลสเกลอเรียส เอซัมเปล",
+            "en": "Plaça de les Glòries, Eixample"
+          },
+          "what": {
+            "th": "สวนใหญ่กลางเมือง มีสนามหญ้ากรันกลาเรียนาและพื้นที่สีเขียว",
+            "en": "A big urban park with the Gran Clariana lawn and green areas"
+          },
+          "why": {
+            "th": "สนามหญ้ากว้างให้วิ่งเล่น",
+            "en": "A big lawn to run on"
+          },
+          "tip": {
+            "th": "เรียบและโล่ง เข็นรถเข็นสะดวก",
+            "en": "Flat and open; easy with a pram"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Parc de les Glòries, Barcelona",
+          "src": "https://thisisbarcelona.com/architecture/urban-spaces-and-elements/parc-de-les-glories"
+        },
+        {
+          "local": "Jardí Botànic de Barcelona",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนพฤกษศาสตร์บาร์เซโลนา",
+            "en": "Barcelona Botanical Garden"
+          },
+          "kind": "park",
+          "area": {
+            "th": "มงจวิก",
+            "en": "Montjuïc"
+          },
+          "what": {
+            "th": "คอลเลกชันพืชเมดิเตอร์เรเนียนจากทั่วโลก บนเนินมงจวิก",
+            "en": "Collections of Mediterranean plants from around the world, on Montjuïc"
+          },
+          "why": {
+            "th": "ทางเดินชมพืชจากหลายประเทศ",
+            "en": "Paths of plants from many countries"
+          },
+          "tip": {
+            "th": "สวนบนเนินเขา หน้าร้อนพกหมวกไป",
+            "en": "A hillside garden; bring hats in summer"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Jardí Botànic de Barcelona, Montjuïc, Barcelona",
+          "src": "https://thisisbarcelona.com/architecture/urban-spaces-and-elements/jardi-botanic-de-barcelona"
         }
     ]
     },
