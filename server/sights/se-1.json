@@ -830,6 +830,166 @@
           "q": "Tumba bruksmuseum, Sven Palmes väg 2, Tumba, Sweden",
           "ok": "2026-11",
           "src": "https://www.visitstockholm.com/guides/stockholm-for-kids"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "DINOS Experience",
+            "th": "ไดโนส เอ็กซ์พีเรียนซ์"
+          },
+          "kind": "museumkid",
+          "area": {
+            "en": "Svensksundsvägen, Skeppsholmen",
+            "th": "Svensksundsvägen เชปส์โฮล์มเมน"
+          },
+          "what": {
+            "en": "An underground world of tunnels and chambers with 26 moving, roaring dinosaurs.",
+            "th": "โลกใต้ดินที่มีอุโมงค์และห้องหิน กับไดโนเสาร์หุ่นยนต์ 26 ตัวที่ขยับและคำรามได้"
+          },
+          "why": {
+            "en": "Children meet a Triceratops and a T. rex face to face in the rocky passages.",
+            "th": "เด็ก ๆ ได้เจอไทรเซอราทอปส์และทีเร็กซ์แบบตัวต่อตัวในทางเดินหิน"
+          },
+          "tip": {
+            "en": "Open daily; add a walk along Skeppsholmen's waterfront.",
+            "th": "เปิดทุกวัน เดินเล่นริมน้ำเชปส์โฮล์มเมนต่อได้"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ SEK 195 adults · SEK 145 children (from)",
+            "th": "≈ SEK 195 ผู้ใหญ่ · SEK 145 เด็ก (เริ่มต้น)"
+          },
+          "book": "none",
+          "q": "DINOS Experience, Svensksundsvägen 5, Skeppsholmen, Stockholm, Sweden",
+          "src": "https://www.timeout.com/stockholm/kids/best-things-to-do-in-stockholm-with-kids"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Uggleparken",
+            "th": "อูกเลพาร์เกน"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Kristineberg Castle Park, Kungsholmen",
+            "th": "สวนปราสาทคริสตีนแบร์ย คุงส์โฮล์มเมน"
+          },
+          "what": {
+            "en": "A playground of wooden animals and mushrooms inside Kristineberg Castle Park.",
+            "th": "สนามเด็กเล่นที่มีสัตว์และเห็ดไม้ขนาดใหญ่ ในสวนปราสาทคริสตีนแบร์ย"
+          },
+          "why": {
+            "en": "Children climb in and explore the wooden animals and mushrooms.",
+            "th": "เด็ก ๆ ปีนและมุดเล่นในสัตว์และเห็ดไม้ได้"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half.",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Uggleparken, Kristinebergs slottspark, Kungsholmen, Stockholm, Sweden",
+          "src": "https://www.visitstockholm.com/o/uggleparken/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "The Viking Museum",
+            "th": "พิพิธภัณฑ์ไวกิ้ง"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Djurgårdsvägen, Djurgården",
+            "th": "Djurgårdsvägen ยูร์กอร์เดน"
+          },
+          "what": {
+            "en": "Interactive exhibitions, real Viking-age objects and guides in period dress.",
+            "th": "นิทรรศการแบบมีส่วนร่วม ของจริงจากยุคไวกิ้ง และไกด์แต่งชุดย้อนยุค"
+          },
+          "why": {
+            "en": "The adventure ride Ragnfrid's Saga tells a Viking story.",
+            "th": "มีเครื่องเล่นผจญภัย Ragnfrid's Saga เล่าเรื่องชาวไวกิ้ง"
+          },
+          "tip": {
+            "en": "Allow about two hours.",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "The Viking Museum, Djurgårdsvägen 15, Djurgården, Stockholm, Sweden",
+          "src": "https://www.visitstockholm.com/o/the_viking_museum/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Kronobergsparken",
+            "th": "โครโนแบร์ยส์พาร์เกน"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Parkgatan, Kungsholmen",
+            "th": "Parkgatan คุงส์โฮล์มเมน"
+          },
+          "what": {
+            "en": "A green park on a former mill site on Kungsholmen, with a playground.",
+            "th": "สวนสีเขียวบนที่ตั้งโรงสีเก่าในคุงส์โฮล์มเมน มีสนามเด็กเล่น"
+          },
+          "why": {
+            "en": "A green oasis in the city with a playground for children.",
+            "th": "มุมสีเขียวกลางเมือง มีสนามเด็กเล่นให้เด็ก ๆ"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half.",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Kronobergsparken, Parkgatan 6, Kungsholmen, Stockholm, Sweden",
+          "src": "https://visitstockholm.com/o/kronobergsparken"
         }
     ]
     }

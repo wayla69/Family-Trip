@@ -2458,6 +2458,167 @@
           "q": "Parc de la Feyssine, Villeurbanne, France",
           "ok": "2026-11",
           "src": "https://bullesdegones.com/focus/article-au-vert-anim-feyssine-les-p-tits-ecolos-a-la-decouverte-de-la-nature-01-07-2026/Lyon"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Ampère Museum",
+            "th": "พิพิธภัณฑ์อ็องแปร์"
+          },
+          "local": "Musée Ampère",
+          "kind": "museumkid",
+          "area": {
+            "en": "Poleymieux-au-Mont-d'Or (about 20 min from Lyon)",
+            "th": "โปเลมีเยอโอมงดอร์ (ห่างลียงราว 20 นาที)"
+          },
+          "what": {
+            "en": "Ampère's family home, with 14 rooms of old instruments and hands-on workshops on electricity and magnets.",
+            "th": "บ้านเดิมของอ็องแปร์ 14 ห้อง มีเครื่องมือโบราณและเวิร์กช็อปให้ลองเรื่องไฟฟ้ากับแม่เหล็ก"
+          },
+          "why": {
+            "en": "Lots of experiments to try in France's first interactive science museum.",
+            "th": "มีการทดลองให้ลองมือเยอะ เป็นพิพิธภัณฑ์วิทยาศาสตร์แบบลงมือทำแห่งแรกของฝรั่งเศส"
+          },
+          "tip": {
+            "en": "Open Saturdays and Sundays only, 14:00–18:00; it is in the country, so plan the drive.",
+            "th": "เปิดเฉพาะเสาร์–อาทิตย์ 14:00–18:00 อยู่นอกเมือง วางแผนการขับรถไว้"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Musée Ampère, 300 Route d'Ampère, Poleymieux-au-Mont-d'Or, France",
+          "src": "https://lyonsecret.com/en/ampere-museum/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Climb Up Lyon Confluence",
+            "th": "ไคลม์บอัป ลียงกงฟลูว็องซ์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Cours Charlemagne, Confluence",
+            "th": "Cours Charlemagne กงฟลูว็องซ์"
+          },
+          "what": {
+            "en": "An indoor climbing gym with family classes and taster workshops.",
+            "th": "ยิมปีนผาในร่ม มีคลาสครอบครัวและเวิร์กช็อปสำหรับมือใหม่"
+          },
+          "why": {
+            "en": "Families can climb safely together in a class.",
+            "th": "ครอบครัวปีนด้วยกันได้อย่างปลอดภัยในคลาส"
+          },
+          "tip": {
+            "en": "Book a family class ahead; allow about an hour and a half.",
+            "th": "จองคลาสครอบครัวล่วงหน้า เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Climb Up Lyon Confluence, 112 Cours Charlemagne, Lyon, France",
+          "src": "https://lyonsecret.com/en/things-to-do-with-children-lyon/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Trampoline Park Lyon",
+            "th": "แทรมโพลีนพาร์ก ลียง"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Route de Grenoble, Saint-Priest",
+            "th": "Route de Grenoble แซ็งพรีสต์"
+          },
+          "what": {
+            "en": "A 1,500 m² indoor play park with a ninja course, giant trampolines, team games and sports challenges.",
+            "th": "สวนสนุกในร่ม 1,500 ตร.ม. มีด่านนินจา แทรมโพลีนยักษ์ เกมทีม และด่านกีฬา"
+          },
+          "why": {
+            "en": "Open to children from age 3, with more than eight activities.",
+            "th": "เด็กตั้งแต่ 3 ขวบเล่นได้ มีกิจกรรมมากกว่า 8 อย่าง"
+          },
+          "tip": {
+            "en": "About 20 minutes from Lyon; allow two hours.",
+            "th": "ห่างลียงราว 20 นาที เผื่อเวลา 2 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "≈ €9 a child (from)",
+            "th": "≈ €9 ต่อเด็ก (เริ่มต้น)"
+          },
+          "book": "rec",
+          "q": "Trampoline Park Lyon, 151 Route de Grenoble, Saint-Priest, France",
+          "src": "https://www.visiterlyon.com/sortir/culture-et-loisirs/activites-loisirs-et-bien-etre/loisirs-indoor/trampoline-park-lyon-un-parc-de-jeux-indoor-pour-enfants-de-1500m2"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Exalto Décines",
+            "th": "เอ็กซัลโต เดซีน"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Allée Nord-Ouest, Décines-Charpieu",
+            "th": "Allée Nord-Ouest เดซีน-ชาร์ปีเยอ"
+          },
+          "what": {
+            "en": "An indoor leisure centre with a trampoline park, a giant airbag, dodgeball and an interactive screen game.",
+            "th": "ศูนย์สันทนาการในร่ม มีแทรมโพลีน เบาะลมยักษ์ ดอดจ์บอล และเกมจอโต้ตอบ"
+          },
+          "why": {
+            "en": "Trampolines and a giant airbag indoors, a good plan for a rainy day.",
+            "th": "แทรมโพลีนและเบาะลมยักษ์ในร่ม เหมาะกับวันฝนตก"
+          },
+          "tip": {
+            "en": "Allow about two hours; there is a group rate for more than 10 people.",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง มีราคากลุ่มสำหรับ 10 คนขึ้นไป"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "≈ €14 for an hour of trampoline",
+            "th": "≈ €14 แทรมโพลีน 1 ชั่วโมง"
+          },
+          "book": "none",
+          "q": "Exalto Décines, Allée Nord-Ouest, Décines-Charpieu, France",
+          "src": "https://en.visiterlyon.com/out-and-about/culture-and-leisure/activities-and-relaxation/indoor-activities/exalto-park-decines"
         }
       ]
     },
@@ -6136,6 +6297,167 @@
           "q": "Fontaine-de-Vaucluse, 84800, France",
           "ok": "2026-11",
           "src": "https://provence-alpes-cotedazur.com/en/things-to-do/culture-and-heritage/places/fontaine-de-vaucluse-fontaine-de-vaucluse-en-2891491/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Alyscamps",
+            "th": "อาลิสก็อง"
+          },
+          "local": "Les Alyscamps",
+          "kind": "oldtown",
+          "area": {
+            "en": "Avenue des Alyscamps, Arles",
+            "th": "Avenue des Alyscamps อาร์ล"
+          },
+          "what": {
+            "en": "A long avenue of Roman tombs and stone coffins, ending at an unfinished 11th-century chapel.",
+            "th": "ถนนยาวเรียงรายด้วยหลุมศพและโลงหินสมัยโรมัน ปลายทางเป็นโบสถ์เล็กศตวรรษที่ 11 ที่สร้างไม่เสร็จ"
+          },
+          "why": {
+            "en": "A short, easy walk among old stones, close to the centre of Arles.",
+            "th": "เดินสั้น ๆ สบาย ๆ ท่ามกลางหินโบราณ ใกล้ใจกลางเมืองอาร์ล"
+          },
+          "tip": {
+            "en": "Just outside the old town walls; allow about an hour.",
+            "th": "อยู่นอกกำแพงเมืองเก่าไม่ไกล เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Alyscamps, Avenue des Alyscamps, Arles, France",
+          "src": "https://www.lonelyplanet.com/articles/top-things-to-do-in-arles"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "LUMA Arles",
+            "th": "ลูมา อาร์ล"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Parc des Ateliers, Avenue Victor Hugo, Arles",
+            "th": "ปาร์กเดซาเตอลีเย อาร์ล"
+          },
+          "what": {
+            "en": "An arts centre in a former railway depot, around Frank Gehry's tower, with studios and exhibition spaces.",
+            "th": "ศูนย์ศิลปะในโรงซ่อมรถไฟเก่า รอบหอคอยของแฟรงก์ เกห์รี มีสตูดิโอและห้องนิทรรศการ"
+          },
+          "why": {
+            "en": "A striking tower and modern art spaces to explore on an arty afternoon.",
+            "th": "หอคอยรูปทรงแปลกตาและพื้นที่ศิลปะสมัยใหม่ให้เดินสำรวจยามบ่าย"
+          },
+          "tip": {
+            "en": "Open 10:00–18:00 every day except Tuesday; Envia bus line 1 runs from the station.",
+            "th": "เปิด 10:00–18:00 ทุกวันยกเว้นวันอังคาร ขึ้นรถเมล์ Envia สาย 1 จากสถานีรถไฟ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "LUMA Arles, Parc des Ateliers, 35 Avenue Victor Hugo, Arles, France",
+          "src": "https://www.lonelyplanet.com/articles/top-things-to-do-in-arles"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Musée Réattu",
+            "th": "พิพิธภัณฑ์เรอัตตู"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Rue du Grand Prieuré, Arles",
+            "th": "Rue du Grand Prieuré อาร์ล"
+          },
+          "what": {
+            "en": "A modern art museum in a 15th-century priory by the Rhône, with Picasso paintings and sketches and Provençal works.",
+            "th": "พิพิธภัณฑ์ศิลปะสมัยใหม่ในอารามศตวรรษที่ 15 ริมแม่น้ำโรน มีภาพวาดและภาพร่างของปิกัสโซ"
+          },
+          "why": {
+            "en": "Picasso and changing shows in an old building by the river.",
+            "th": "มีงานปิกัสโซและนิทรรศการหมุนเวียนในอาคารเก่าริมน้ำ"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half.",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Musée Réattu, 10 Rue du Grand Prieuré, Arles, France",
+          "src": "https://www.lonelyplanet.com/articles/top-things-to-do-in-arles"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Musée du Petit Palais",
+            "th": "พิพิธภัณฑ์เปอตีปาเล"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Place du Palais, Avignon",
+            "th": "Place du Palais อาวีญง"
+          },
+          "what": {
+            "en": "Italian paintings of the 13th to 16th centuries in the former archbishops' palace, the best known by Botticelli.",
+            "th": "ภาพวาดอิตาลีศตวรรษที่ 13–16 ในวังอาร์ชบิชอปเดิม ภาพเด่นเป็นของบอตทิเชลลี"
+          },
+          "why": {
+            "en": "A short visit right beside the Palais des Papes.",
+            "th": "แวะชมสั้น ๆ ติดกับพระราชวังพระสันตะปาปา"
+          },
+          "tip": {
+            "en": "Open until 18:00; closed on Mondays.",
+            "th": "เปิดถึง 18:00 ปิดวันจันทร์"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Musée du Petit Palais, Place du Palais, Avignon, France",
+          "src": "https://www.lonelyplanet.com/articles/top-things-to-do-in-avignon"
         }
       ]
     },

@@ -1,0 +1,375 @@
+{
+  "town": "eu (Europe round 15: places to eat in the Alps, Strasbourg, Provence, Heidelberg, Amalfi, Lyon, Florence, Stockholm, Madrid; things to do in Rothenburg, the Dolomites, Seville, Edinburgh, the Lake District, Provence, Heidelberg, Florence, Venice, Lyon, Stockholm)",
+  "kind": "added",
+  "checked": "2026-11-30",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs (rows the checker could not read — PDFs, blocked sites — checked against the agent's saved copy) -> every place opened on Google Maps on 30 Nov 2026 by checker agents, kept only when open, the same name and in the town -> Thai and English by writer agents to docs/STYLE.md.",
+  "towns": {
+    "de-heidelberg": {
+      "eat": [
+        {
+          "name": "Café Ly",
+          "src": "https://cafely.de/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Thingstätte Heidelberg",
+          "src": "https://www.heidelberg24.de/heidelberg/sehenswuerdigkeit-baden-wuerttemberg-geheimtipp-geschichte-nationalsozialisten-ns-thingstaette-drittes-reich-goebbels-93859614.html"
+        },
+        {
+          "name": "Planetarium Mannheim",
+          "src": "https://www.planetarium-mannheim.de/programme/kinderprogramme"
+        },
+        {
+          "name": "Via Naturae forest trail",
+          "src": "https://www.heidelberg.de/,Lde/HD/Leben/Kinderstadtplan+_+Ausfluege.html"
+        },
+        {
+          "name": "Miramar",
+          "src": "https://www.schwaebische.de/regional/baden-wuerttemberg/was-die-gaeste-mit-der-thermeneroeffnung-im-miramar-erwartet-4678611"
+        }
+      ]
+    },
+    "es-madrid": {
+      "eat": [
+        {
+          "name": "Magasand Retiro",
+          "src": "https://www.esmadrid.com/en/restaurants-eat-out-children-madrid"
+        }
+      ]
+    },
+    "fr-alps": {
+      "eat": [
+        {
+          "name": "Les Chineurs de la Cuisine",
+          "src": "https://fr.gaultmillau.com/en/restaurants/les-chineurs-de-la-cuisine"
+        },
+        {
+          "name": "Ô Bon Bec",
+          "src": "https://hautesavoiemontblanc-tourisme.com/offres/o-bon-bec-annecy-fr-5833972/"
+        },
+        {
+          "name": "Chez Ingalls",
+          "src": "https://auvergnerhonealpes-tourisme.com/en/fiches/chez-ingalls-2"
+        },
+        {
+          "name": "La Cabane des Praz",
+          "src": "https://en.chamonix.com/usual-information-services/food-and-drink/restaurants/cabane-des-praz-restaurant"
+        }
+      ]
+    },
+    "fr-lyon": {
+      "eat": [
+        {
+          "name": "Aux Trois Maries",
+          "src": "https://aux3maries.fr/en/restaurant-familial-lyon"
+        },
+        {
+          "name": "Palmarosa Café",
+          "src": "https://www.palmarosacafe.fr/un-restaurant-a-lyon-7-kids-friendly/"
+        },
+        {
+          "name": "Bartholomé",
+          "src": "https://www.josephinelyon.fr/post/restaurant-kids-friendly-%C3%A0-lyon-notre-top-5-des-adresses-pour-manger-avec-des-enfants"
+        },
+        {
+          "name": "Gomex Cantina",
+          "src": "https://lyon.familycrunch.fr/ou-manger-a-lyon-avec-les-enfants-10-adresses-kid-friendly-pour-passer-un-bon-moment-en-famille/"
+        },
+        {
+          "name": "Chez Grand Père",
+          "src": "https://chezgrandmere.fr/chez-grand-pere/"
+        },
+        {
+          "name": "Chez Grand-Mère",
+          "src": "https://chezgrandmere.fr/chez-grand-mere/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Ampère Museum",
+          "src": "https://lyonsecret.com/en/ampere-museum/"
+        },
+        {
+          "name": "Climb Up Lyon Confluence",
+          "src": "https://lyonsecret.com/en/things-to-do-with-children-lyon/"
+        },
+        {
+          "name": "Trampoline Park Lyon",
+          "src": "https://www.visiterlyon.com/sortir/culture-et-loisirs/activites-loisirs-et-bien-etre/loisirs-indoor/trampoline-park-lyon-un-parc-de-jeux-indoor-pour-enfants-de-1500m2"
+        },
+        {
+          "name": "Exalto Décines",
+          "src": "https://en.visiterlyon.com/out-and-about/culture-and-leisure/activities-and-relaxation/indoor-activities/exalto-park-decines"
+        }
+      ]
+    },
+    "fr-provence": {
+      "eat": [
+        {
+          "name": "Les Artistes",
+          "src": "https://provence-alpes-cotedazur.com/en/plan-your-stay/restaurants/all-restaurants/les-artistes-aix-en-provence-en-2855471"
+        },
+        {
+          "name": "Le Goût du Jour",
+          "src": "https://fr.gaultmillau.com/en/restaurants/le-gout-du-jour"
+        },
+        {
+          "name": "V&G Veggie et Gourmand",
+          "src": "https://fr.gaultmillau.com/en/restaurants/v-and-g"
+        },
+        {
+          "name": "Licandro Le Bistro",
+          "src": "https://fr.gaultmillau.com/en/restaurants/licandro-le-bistro"
+        },
+        {
+          "name": "Le Riad",
+          "src": "https://fr.gaultmillau.com/en/restaurants/le-riad"
+        }
+      ],
+      "do": [
+        {
+          "name": "Alyscamps",
+          "src": "https://www.lonelyplanet.com/articles/top-things-to-do-in-arles"
+        },
+        {
+          "name": "LUMA Arles",
+          "src": "https://www.lonelyplanet.com/articles/top-things-to-do-in-arles"
+        },
+        {
+          "name": "Musée Réattu",
+          "src": "https://www.lonelyplanet.com/articles/top-things-to-do-in-arles"
+        },
+        {
+          "name": "Musée du Petit Palais",
+          "src": "https://www.lonelyplanet.com/articles/top-things-to-do-in-avignon"
+        }
+      ]
+    },
+    "fr-strasbourg": {
+      "eat": [
+        {
+          "name": "Les Funambules",
+          "src": "https://fr.gaultmillau.com/en/restaurants/les-funambules-restaurant"
+        },
+        {
+          "name": "L'Oignon",
+          "src": "https://fr.gaultmillau.com/en/restaurant/l-oignon"
+        },
+        {
+          "name": "S'Musauer Stuebel",
+          "src": "https://fr.gaultmillau.com/en/restaurants/s-musauer-stuebel"
+        },
+        {
+          "name": "Fink Stuebel",
+          "src": "https://fr.gaultmillau.com/en/restaurants/fink-stuebel"
+        }
+      ]
+    },
+    "it-amalfi": {
+      "eat": [
+        {
+          "name": "La Taverna del Leone",
+          "src": "https://misstourist.com/amalfi-coast-restaurants-italy/"
+        },
+        {
+          "name": "Ristorante Pizzeria Tasso",
+          "src": "https://www.italia.it/it/campania/sorrento/dove-mangiare/ristorante-pizzeria-tasso"
+        }
+      ]
+    },
+    "it-florence": {
+      "eat": [
+        {
+          "name": "Lungarno 23",
+          "src": "https://www.familygo.eu/vacanze-con-bambini/viaggi/firenze/ristoranti_firenze"
+        },
+        {
+          "name": "Dalla Lola",
+          "src": "https://italysegreta.com/it/firenze-a-tavola-i-migliori-ristoranti-di-firenze/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Giotto's Bell Tower",
+          "src": "https://www.viaggiapiccoli.com/firenze-con-i-bambini/"
+        },
+        {
+          "name": "Ponte Vecchio",
+          "src": "https://www.wanderluststorytellers.com/things-to-do-in-florence-with-kids/"
+        }
+      ]
+    },
+    "se-stockholm": {
+      "eat": [
+        {
+          "name": "Verandan",
+          "src": "https://www.skansen.se/en/see-and-do/food-and-beverages/the-veranda/"
+        },
+        {
+          "name": "Vasa Museum Restaurant",
+          "src": "https://www.vasamuseet.se/en/visit/restaurant/"
+        },
+        {
+          "name": "The Visitors Bistro",
+          "src": "https://abbathemuseum.com/en/eat-sleep"
+        },
+        {
+          "name": "Sundbergs Konditori",
+          "src": "https://visitstockholm.com/eat-drink/cafes/cafes-in-gamla-stan"
+        },
+        {
+          "name": "Bleck",
+          "src": "https://www.visitstockholm.com/eat-drink/restaurants/guide-brunch/"
+        }
+      ],
+      "do": [
+        {
+          "name": "DINOS Experience",
+          "src": "https://www.timeout.com/stockholm/kids/best-things-to-do-in-stockholm-with-kids"
+        },
+        {
+          "name": "Uggleparken",
+          "src": "https://www.visitstockholm.com/o/uggleparken/"
+        },
+        {
+          "name": "The Viking Museum",
+          "src": "https://www.visitstockholm.com/o/the_viking_museum/"
+        },
+        {
+          "name": "Kronobergsparken",
+          "src": "https://visitstockholm.com/o/kronobergsparken"
+        }
+      ]
+    },
+    "de-rothenburg": {
+      "do": [
+        {
+          "name": "Lindlein Tower",
+          "src": "https://www.creglingen.de/fileadmin/Dateien/Cross7/Root/de/Tourismus_%26_Freizeit/Sommerferienprogramm_2026/Ferienprogramm_2026.pdf"
+        },
+        {
+          "name": "Thimble Museum",
+          "src": "https://www.creglingen.de/fileadmin/Dateien/Cross7/Root/de/Tourismus_%26_Freizeit/Sommerferienprogramm_2026/Ferienprogramm_2026.pdf"
+        },
+        {
+          "name": "Weikersheim Palace and Garden",
+          "src": "https://www.schloesser-und-gaerten.de/fileadmin/Presse/pressemeldungen/65_mergentheim_rsl_2026/ssg_mergentheim-weikersheim_pm_saisonstart_260310.pdf"
+        },
+        {
+          "name": "Fire Brigade Museum at Waldmannshofen Castle",
+          "src": "https://www.creglingen.de/fileadmin/Dateien/Cross7/Root/de/Tourismus_%26_Freizeit/Sommerferienprogramm_2026/Ferienprogramm_2026.pdf"
+        }
+      ]
+    },
+    "es-seville": {
+      "do": [
+        {
+          "name": "Infanta Elena Public Library",
+          "src": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/planes/cosas-de-ninos-planes-antiaburrimiento-en-sevilla"
+        },
+        {
+          "name": "Flamenco Dance Museum",
+          "src": "https://museodelbaileflamenco.com/en/"
+        }
+      ]
+    },
+    "gb-edinburgh": {
+      "do": [
+        {
+          "name": "Deep Sea World",
+          "src": "https://www.deepseaworld.com/"
+        },
+        {
+          "name": "Blackness Castle",
+          "src": "https://www.historicenvironment.scot/visit-a-place/places/blackness-castle/"
+        },
+        {
+          "name": "Almond Valley Heritage Centre",
+          "src": "https://www.almondvalley.co.uk/the-farm/"
+        }
+      ]
+    },
+    "gb-lakes": {
+      "do": [
+        {
+          "name": "Castlerigg Stone Circle",
+          "src": "https://english-heritage.org.uk/visit/places/castlerigg-stone-circle"
+        },
+        {
+          "name": "Wordsworth Grasmere",
+          "src": "https://www.historichouses.org/house/wordsworth-grasmere/"
+        },
+        {
+          "name": "Aira Force",
+          "src": "https://www.nationaltrust.org.uk/visit/lake-district/aira-force-and-gowbarrow-park/visiting-aira-force-and-gowbarrrow-park-with-family"
+        }
+      ]
+    },
+    "it-dolomites": {
+      "do": [
+        {
+          "name": "Furdenan Ski & Fun",
+          "src": "https://www.valgardena.it/en/addresses/detail/base/poi/st-ulrich-groeden/furdenan-ski-fun/BCE7C1FC3D7DF2A79CFF782F471E6C4D/"
+        }
+      ]
+    },
+    "it-venice": {
+      "do": [
+        {
+          "name": "Villa Furstenberg Sculpture Park",
+          "src": "https://www.ilnordest.it/italia-ed-esteri/il-parco-internazionale-di-scultura-di-villa-furstenberg-a-mestre-apre-a-nuovi-percorsi-tra-arte-e-natura-og3pc396"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "refused by the rules (wine bars, hotel restaurants, upscale, shops, closed in winter, no facts about children)": [
+      "Vinaino Fiorenza (wine bar)",
+      "Il Santo bevitore (no children menu, wine-led)",
+      "Teatro Del Sale (dinner-and-show club, children not said)",
+      "Experiencity Express Train (no child facts)",
+      "Wok 4 You (no child facts)",
+      "Ristorante Buca di Bacco (hotel restaurant)",
+      "Farollo e Falpalà (a shop)",
+      "Nani Pittori (a shop)",
+      "Gucci Museo (fashion museum, renamed, nothing for children)",
+      "Tabitha Twitchit's Bookshop (a shop)",
+      "Freibad Freudenbach (outdoor pool, closed in winter)",
+      "Borg's Café Gourmandise (no food or child facts)",
+      "Brunnsvikens trädgård (pick-your-own, closed in winter)",
+      "Ivar Lo's Park (only a viewpoint, no child facts)",
+      "Borg‘s Café Gourmandise (no food or child facts)",
+      "Nives (Michelin modern cuisine, upscale)"
+    ],
+    "already in the library": [
+      "Park of Mª Luisa (already in es-1)",
+      "Alamillo Park (already in es-1)"
+    ],
+    "not found on Google Maps under the page's name, or moved": [
+      "Sollidens restaurang (not found on Maps)",
+      "Sightseeing cruise (operator not found on Maps)",
+      "Escape The City (Maps rating 1.0)",
+      "Santarpia (moved, page address out of date)",
+      "1950 American Diner (only branch on Maps is in Calenzano)",
+      "Rhein-Neckar-Fahrgastschifffahrt (no Maps page)",
+      "Tofana Freccia nel Cielo (Maps list only, seasonal)",
+      "Planetenweg (not on Maps)",
+      "Solarkatamaran (not on Maps under its name)",
+      "Stauwehr Karlstor (not on Maps under its name)",
+      "Mama Campo (not on Maps)",
+      "La Morenilla (no branch at the page address)",
+      "Costello Río (Maps name differs)",
+      "Runni (not on Maps under its name)"
+    ],
+    "closed on Google Maps (30 Nov 2026)": [
+      "Bergerie de Planpraz (Maps temporarily closed)",
+      "Da Adolfo (Maps temporarily closed)",
+      "Velù (Maps temporarily closed)",
+      "Forte di Belvedere (Maps temporarily closed)",
+      "Bartolucci wooden toys workshop (Maps permanently closed)",
+      "Musée Calvet (Maps temporarily closed)",
+      "Jardins de St-André (Maps listing temporarily closed)"
+    ]
+  }
+}

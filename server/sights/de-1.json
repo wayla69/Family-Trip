@@ -6010,6 +6010,168 @@
           "q": "Deutsches Verpackungs-Museum, Hauptstraße 22, 69117 Heidelberg, Germany",
           "ok": "2026-11",
           "src": "https://www.verpackungsmuseum.de/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Thingstätte Heidelberg",
+            "th": "ทิงชเต็ทเทอ ไฮเดลแบร์ก"
+          },
+          "local": "Heidelberger Thingstätte",
+          "kind": "culture",
+          "area": {
+            "en": "Heiligenberg, Handschuhsheim",
+            "th": "ไฮลิเกนแบร์ก ฮันท์ชูส์ไฮม์"
+          },
+          "what": {
+            "en": "An open-air stone amphitheatre built in 1934–1935 on the Heiligenberg, with 56 steps across its terraces.",
+            "th": "อัฒจันทร์หินกลางแจ้งบนเขาไฮลิเกนแบร์ก สร้างปี 1934–1935 มีขั้นบันได 56 ขั้น"
+          },
+          "why": {
+            "en": "Huge open terraces with room for 20,000 people to climb and look round.",
+            "th": "ลานขั้นบันไดกว้างจุคนได้ถึง 20,000 คน เดินปีนและชมรอบ ๆ ได้"
+          },
+          "tip": {
+            "en": "Closed from 30 April 16:00 to 1 May 06:00 (Walpurgis night).",
+            "th": "ปิดตั้งแต่ 30 เม.ย. 16:00 ถึง 1 พ.ค. 06:00 (คืนวัลพูร์กิส)"
+          },
+          "ages": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Thingstätte Heidelberg, Heiligenberg, 69121 Heidelberg, Germany",
+          "src": "https://www.heidelberg24.de/heidelberg/sehenswuerdigkeit-baden-wuerttemberg-geheimtipp-geschichte-nationalsozialisten-ns-thingstaette-drittes-reich-goebbels-93859614.html"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Planetarium Mannheim",
+            "th": "ท้องฟ้าจำลองมันไฮม์"
+          },
+          "kind": "show",
+          "area": {
+            "en": "Wilhelm-Varnholt-Allee, Mannheim",
+            "th": "Wilhelm-Varnholt-Allee มันไฮม์"
+          },
+          "what": {
+            "en": "A planetarium in Mannheim with a children's programme of shows.",
+            "th": "ท้องฟ้าจำลองในเมืองมันไฮม์ มีรอบฉายสำหรับเด็ก"
+          },
+          "why": {
+            "en": "The children's list includes \"Fritz Fliege fliegt ins Weltall\", for ages four and up.",
+            "th": "รายการสำหรับเด็กมีเรื่อง \"Fritz Fliege fliegt ins Weltall\" สำหรับเด็กตั้งแต่ 4 ขวบ"
+          },
+          "tip": {
+            "en": "Tickets are sold online; check the children's programme before you go.",
+            "th": "ซื้อตั๋วออนไลน์ได้ เช็กรอบฉายสำหรับเด็กก่อนไป"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Planetarium Mannheim, Wilhelm-Varnholt-Allee 1, 68165 Mannheim, Germany",
+          "src": "https://www.planetarium-mannheim.de/programme/kinderprogramme"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Via Naturae forest trail",
+            "th": "เส้นทางป่าเวียนาทูเร"
+          },
+          "local": "Walderlebnispfad \"via naturae\"",
+          "kind": "nature",
+          "area": {
+            "en": "Königstuhl, Heidelberg",
+            "th": "เคอนิกส์ชตูล ไฮเดลแบร์ก"
+          },
+          "what": {
+            "en": "A forest adventure trail on the Königstuhl with walking routes made for children.",
+            "th": "เส้นทางผจญภัยในป่าบนเขาเคอนิกส์ชตูล ออกแบบมาให้เด็กเดิน"
+          },
+          "why": {
+            "en": "The paths are laid out for children to explore the woods.",
+            "th": "ทางเดินออกแบบมาให้เด็กได้สำรวจป่า"
+          },
+          "tip": {
+            "en": "Pair it with the Märchenparadies at the Königstuhl station; wear sturdy shoes.",
+            "th": "ไปคู่กับสวนเทพนิยาย Märchenparadies ที่สถานีเคอนิกส์ชตูล ใส่รองเท้าที่เดินสบาย"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Walderlebnispfad via naturae, Königstuhl 4, 69117 Heidelberg, Germany",
+          "src": "https://www.heidelberg.de/,Lde/HD/Leben/Kinderstadtplan+_+Ausfluege.html"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Miramar",
+            "th": "มิรามาร์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Waid, Weinheim (about 18 km from Heidelberg)",
+            "th": "ไวด์ ไวน์ไฮม์ (ห่างไฮเดลแบร์กราว 18 กม.)"
+          },
+          "what": {
+            "en": "A leisure pool with a thermal bath, a sauna area, many slides and an outdoor sandy beach on a lake.",
+            "th": "สวนน้ำมีบ่อน้ำแร่ โซนซาวน่า สไลเดอร์มากมาย และหาดทรายริมทะเลสาบกลางแจ้ง"
+          },
+          "why": {
+            "en": "Lots of slides indoors and a sandy beach outside.",
+            "th": "มีสไลเดอร์เยอะในร่ม และหาดทรายให้เล่นข้างนอก"
+          },
+          "tip": {
+            "en": "The thermal bath reopened on 1 July 2026; children pay from age three.",
+            "th": "บ่อน้ำแร่เปิดใหม่ 1 ก.ค. 2026 เด็กเสียค่าเข้าตั้งแต่ 3 ขวบ"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "hrs": 4,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "≈ €30.90 adults (day rate)",
+            "th": "≈ €30.90 ผู้ใหญ่ (ทั้งวัน)"
+          },
+          "book": "none",
+          "q": "Miramar, Waidallee 100, 69469 Weinheim, Germany",
+          "src": "https://www.schwaebische.de/regional/baden-wuerttemberg/was-die-gaeste-mit-der-thermeneroeffnung-im-miramar-erwartet-4678611"
         }
       ]
     },
@@ -8196,6 +8358,170 @@
           "q": "Fränkisches Museum, Museumstraße 19, Feuchtwangen, Germany",
           "ok": "2026-11",
           "src": "https://www.feuchtwangen.de/museen/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Lindlein Tower",
+            "th": "หอคอยลินด์ไลน์"
+          },
+          "local": "Lindleinturm",
+          "kind": "museumkid",
+          "area": {
+            "en": "Stadtgraben, Creglingen",
+            "th": "Stadtgraben เครกลิงเงิน"
+          },
+          "what": {
+            "en": "An old town tower kept as a museum of how people once lived in it, with a tower guide.",
+            "th": "หอคอยเมืองเก่าที่เก็บไว้เป็นพิพิธภัณฑ์ชีวิตคนสมัยก่อน มีไกด์ประจำหอ"
+          },
+          "why": {
+            "en": "Children from 8 ask the guide how people heated, cooked and lived without a bathroom.",
+            "th": "เด็กตั้งแต่ 8 ขวบถามไกด์ได้ว่าคนสมัยก่อนก่อไฟ ทำอาหาร และอยู่โดยไม่มีห้องน้ำอย่างไร"
+          },
+          "tip": {
+            "en": "Open at weekends; book the children's visit with the tourist office.",
+            "th": "เปิดเสาร์–อาทิตย์ รอบสำหรับเด็กต้องจองกับศูนย์ข้อมูลท่องเที่ยว"
+          },
+          "ages": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "rec",
+          "q": "Lindleinturm, Stadtgraben 10, Creglingen, Germany",
+          "src": "https://www.creglingen.de/fileadmin/Dateien/Cross7/Root/de/Tourismus_%26_Freizeit/Sommerferienprogramm_2026/Ferienprogramm_2026.pdf"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Thimble Museum",
+            "th": "พิพิธภัณฑ์ปลอกนิ้ว"
+          },
+          "local": "Fingerhutmuseum",
+          "kind": "museum",
+          "area": {
+            "en": "Kohlesmühle, Creglingen",
+            "th": "Kohlesmühle เครกลิงเงิน"
+          },
+          "what": {
+            "en": "A museum of thimbles next to the Herrgottskirche, open by appointment.",
+            "th": "พิพิธภัณฑ์ปลอกนิ้วติดกับโบสถ์แฮร์กอทท์สเคียร์เชอ เปิดตามนัด"
+          },
+          "why": {
+            "en": "It sits beside the church, so one stop covers both.",
+            "th": "อยู่ติดโบสถ์ แวะครั้งเดียวได้ชมทั้งสองแห่ง"
+          },
+          "tip": {
+            "en": "Open only by appointment, so arrange the visit before you go.",
+            "th": "เปิดเฉพาะตามนัด ต้องนัดก่อนไป"
+          },
+          "ages": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "req",
+          "q": "Fingerhutmuseum, Kohlesmühle 6, Creglingen, Germany",
+          "src": "https://www.creglingen.de/fileadmin/Dateien/Cross7/Root/de/Tourismus_%26_Freizeit/Sommerferienprogramm_2026/Ferienprogramm_2026.pdf"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Weikersheim Palace and Garden",
+            "th": "พระราชวังและสวนไวเคอร์สไฮม์"
+          },
+          "local": "Schloss und Schlossgarten Weikersheim",
+          "kind": "culture",
+          "area": {
+            "en": "Marktplatz, Weikersheim",
+            "th": "Marktplatz ไวเคอร์สไฮม์"
+          },
+          "what": {
+            "en": "A Renaissance palace and its Baroque garden; the rooms are seen on a guided tour.",
+            "th": "พระราชวังยุคเรอเนซองส์กับสวนบาโรก ชมห้องข้างในได้กับทัวร์นำชม"
+          },
+          "why": {
+            "en": "Costume tours take visitors back to Renaissance and Baroque times.",
+            "th": "มีทัวร์ที่ไกด์แต่งชุดย้อนยุคพาไปสู่ยุคเรอเนซองส์และบาโรก"
+          },
+          "tip": {
+            "en": "The rooms are by guided tour only; the garden is open to walk round.",
+            "th": "ห้องข้างในชมได้กับทัวร์เท่านั้น สวนเดินชมเองได้"
+          },
+          "ages": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Schloss Weikersheim, Marktplatz 11, Weikersheim, Germany",
+          "src": "https://www.schloesser-und-gaerten.de/fileadmin/Presse/pressemeldungen/65_mergentheim_rsl_2026/ssg_mergentheim-weikersheim_pm_saisonstart_260310.pdf"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Fire Brigade Museum at Waldmannshofen Castle",
+            "th": "พิพิธภัณฑ์ดับเพลิงปราสาทวาลด์มันส์โฮเฟิน"
+          },
+          "local": "Feuerwehrmuseum Schloss Waldmannshofen",
+          "kind": "museum",
+          "area": {
+            "en": "Waldmannshofen, Creglingen",
+            "th": "วาลด์มันส์โฮเฟิน เครกลิงเงิน"
+          },
+          "what": {
+            "en": "A fire brigade museum inside the castle at Waldmannshofen, near Creglingen.",
+            "th": "พิพิธภัณฑ์หน่วยดับเพลิงในปราสาทวาลด์มันส์โฮเฟิน ใกล้เครกลิงเงิน"
+          },
+          "why": {
+            "en": "Fire engines and a castle in one visit.",
+            "th": "ได้ดูของหน่วยดับเพลิงและปราสาทในที่เดียว"
+          },
+          "tip": {
+            "en": "Open on Saturdays and on the 1st and 3rd Sunday of the month.",
+            "th": "เปิดวันเสาร์ และวันอาทิตย์ที่ 1 กับที่ 3 ของเดือน"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Feuerwehrmuseum Schloss Waldmannshofen, Waldmannshofen 1, Creglingen, Germany",
+          "src": "https://www.creglingen.de/fileadmin/Dateien/Cross7/Root/de/Tourismus_%26_Freizeit/Sommerferienprogramm_2026/Ferienprogramm_2026.pdf"
         }
       ]
     },

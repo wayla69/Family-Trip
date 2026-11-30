@@ -2387,6 +2387,126 @@
           "q": "Ainslie Park Leisure Centre, 92 Pilton Drive, Edinburgh EH5 2HF, Scotland",
           "ok": "2026-11",
           "src": "https://www.edinburghleisure.co.uk/venues/ainslie-park-leisure-centre/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Deep Sea World",
+            "th": "ดีปซีเวิลด์"
+          },
+          "kind": "aquarium",
+          "area": {
+            "en": "North Queensferry, Fife",
+            "th": "นอร์ทควีนส์เฟอร์รี ไฟฟ์"
+          },
+          "what": {
+            "en": "A large aquarium with sharks, stingrays and fish, and an underwater tunnel.",
+            "th": "อะควาเรียมขนาดใหญ่ มีฉลาม ปลากระเบน ฝูงปลา และอุโมงค์ใต้น้ำ"
+          },
+          "why": {
+            "en": "Shark talks and feeds make a family day out; children aged 8 to 15 can even dive with sharks in the tunnel.",
+            "th": "มีการบรรยายและให้อาหารฉลาม เด็กอายุ 8–15 ปีดำน้ำกับฉลามในอุโมงค์ได้ด้วย"
+          },
+          "tip": {
+            "en": "Open every day except Christmas Day; last entry an hour before closing, and winter hours are shorter.",
+            "th": "เปิดทุกวันยกเว้นวันคริสต์มาส เข้าได้ถึงหนึ่งชั่วโมงก่อนปิด ฤดูหนาวปิดเร็วกว่า"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Deep Sea World, Battery Quarry, North Queensferry, Fife, UK",
+          "src": "https://www.deepseaworld.com/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Blackness Castle",
+            "th": "ปราสาทแบล็กเนส"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Blackness, Linlithgow",
+            "th": "แบล็กเนส ลินลิทโกว์"
+          },
+          "what": {
+            "en": "A 15th-century castle on the shore of the Firth of Forth.",
+            "th": "ปราสาทศตวรรษที่ 15 ริมอ่าวเฟิร์ทออฟฟอร์ท"
+          },
+          "why": {
+            "en": "A castle for children to explore, with family tickets sold.",
+            "th": "ปราสาทให้เด็ก ๆ เดินสำรวจ มีตั๋วครอบครัวขาย"
+          },
+          "tip": {
+            "en": "Book a date and time online and check the opening hours before you go.",
+            "th": "จองวันและเวลาทางออนไลน์ และเช็กเวลาเปิดก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Blackness Castle, Blackness, Linlithgow EH49 7NH, UK",
+          "src": "https://www.historicenvironment.scot/visit-a-place/places/blackness-castle/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Almond Valley Heritage Centre",
+            "th": "อัลมอนด์แวลลีย์"
+          },
+          "kind": "farm",
+          "area": {
+            "en": "Livingston Village, Livingston",
+            "th": "ลิฟวิงสตันวิลเลจ ลิฟวิงสตัน"
+          },
+          "what": {
+            "en": "A heritage centre with a rare-breed farm, indoor and outdoor adventure zones, a train or tractor ride and a café.",
+            "th": "ศูนย์มรดกท้องถิ่นที่มีฟาร์มสัตว์พันธุ์หายาก โซนผจญภัยในร่มและกลางแจ้ง รถไฟหรือรถแทรกเตอร์ให้นั่ง และคาเฟ่"
+          },
+          "why": {
+            "en": "Children get close to Clydesdale horses, goats and ferrets, then run off in the adventure zones.",
+            "th": "เด็ก ๆ ได้ใกล้ชิดม้าไคลส์เดล แพะ และเฟอร์เร็ต แล้ววิ่งเล่นในโซนผจญภัย"
+          },
+          "tip": {
+            "en": "Made for rain or shine; a Christmas event runs each season.",
+            "th": "เที่ยวได้ทั้งฝนตกและแดดออก ทุกปีมีงานช่วงคริสต์มาส"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 4,
+          "io": "both",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Almond Valley, 37 Millfield, Livingston EH54 7AR, UK",
+          "src": "https://www.almondvalley.co.uk/the-farm/"
         }
       ]
     },
@@ -3632,6 +3752,126 @@
           "q": "The Keswick Launch Company, Lake Road, Keswick, England",
           "ok": "2026-11",
           "src": "https://www.keswick-launch.co.uk/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Castlerigg Stone Circle",
+            "th": "วงหินคาสเซิลริกก์"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Castle Lane, Keswick",
+            "th": "Castle Lane เคซิก"
+          },
+          "what": {
+            "en": "A ring of 38 standing stones above Keswick, about 4,500 years old.",
+            "th": "วงหินตั้ง 38 ก้อนเหนือเมืองเคซิก อายุราว 4,500 ปี"
+          },
+          "why": {
+            "en": "Open grass to run on, with Helvellyn and High Seat behind the stones.",
+            "th": "ลานหญ้าโล่งให้วิ่งเล่น มีภูเขาเฮลเวลลินและไฮซีตเป็นฉากหลัง"
+          },
+          "tip": {
+            "en": "Open in daylight hours; the ground can be muddy and slippery.",
+            "th": "เข้าได้ช่วงกลางวัน พื้นอาจเป็นโคลนและลื่น"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Castlerigg Stone Circle, Castle Lane, Keswick CA12 4RN, UK",
+          "src": "https://english-heritage.org.uk/visit/places/castlerigg-stone-circle"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Wordsworth Grasmere",
+            "th": "เวิร์ดสเวิร์ธ แกรสเมียร์"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Town End, Grasmere",
+            "th": "ทาวน์เอนด์ แกรสเมียร์"
+          },
+          "what": {
+            "en": "Dove Cottage, where William Wordsworth and his family lived, with the garden-orchard behind it.",
+            "th": "บ้านโดฟคอตเทจที่วิลเลียม เวิร์ดสเวิร์ธกับครอบครัวเคยอยู่ มีสวนผลไม้ด้านหลัง"
+          },
+          "why": {
+            "en": "Handling baskets for children keep the little ones busy.",
+            "th": "มีตะกร้าของให้เด็กหยิบจับเล่น เด็กเล็กไม่เบื่อ"
+          },
+          "tip": {
+            "en": "Look for the mice Ditty and Dotty hidden in the cottage.",
+            "th": "ชวนเด็กหาหนูดิตตี้กับดอตตี้ที่ซ่อนอยู่ในบ้าน"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Wordsworth Grasmere, Town End, Grasmere LA22 9PP, UK",
+          "src": "https://www.historichouses.org/house/wordsworth-grasmere/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Aira Force",
+            "th": "น้ำตกแอราฟอร์ซ"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Aira Green, Ullswater",
+            "th": "แอรากรีน อัลส์วอเตอร์"
+          },
+          "what": {
+            "en": "A waterfall in a wooded gorge by Ullswater, with a glade, bridges and a viewing platform.",
+            "th": "น้ำตกในหุบป่าริมทะเลสาบอัลส์วอเตอร์ มีลานโล่ง สะพาน และจุดชมวิว"
+          },
+          "why": {
+            "en": "Woodland for wild play and red squirrels to look out for.",
+            "th": "มีป่าให้เด็กเล่นอิสระ และมีกระรอกแดงให้มองหา"
+          },
+          "tip": {
+            "en": "Car parks fill by 11:00 in school holidays; a pushchair cannot reach the waterfall.",
+            "th": "ช่วงปิดเทอมที่จอดรถเต็มก่อน 11:00 รถเข็นเด็กไปไม่ถึงตัวน้ำตก"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Aira Force, Aira Green, Ullswater, Penrith, UK",
+          "src": "https://www.nationaltrust.org.uk/visit/lake-district/aira-force-and-gowbarrow-park/visiting-aira-force-and-gowbarrrow-park-with-family"
         }
       ]
     },
