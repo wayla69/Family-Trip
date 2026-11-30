@@ -1,34 +1,77 @@
 {
   "town": "mn-gobi",
-  "kind": "eats",
-  "checked": "2026-11",
-  "rule": "A row gets ok only from a current listing, its own site or recent reviews with nothing saying closed (docs/EATS.md). A row is taken out when a search could not find the place at all or the sources disagree; a place found but not freshly confirmed stays without ok.",
-  "scope": "the 4 rows without ok; the rows already confirmed were not checked again",
-  "how": "Google Maps opened in headless Chromium (2026-11-23), limited view without a reviews tab, so no review date could be read; a place with current hours and no closed notice counts as a current listing",
-  "confirmed": [
+  "rounds": [
     {
-      "name": "Coffee by Khot Ail",
-      "src": "https://www.google.com/maps/place/KHOT+AIL+Restaurant+%26+Coffee+shop/@43.5725339,104.430469,17z",
-      "page_name": "KHOT AIL Restaurant & Coffee shop",
-      "evidence": "Google Maps: food court, 3.9★, Dalanzadgad, Ömnögovi (HCFJ+25), 'Open · Closes 10 PM', phone listed; nothing says closed. Found by its Mongolian name (Хот айл); the map query now names it as Maps does",
-      "ok": "2026-11"
-    }
-  ],
-  "kept_without_ok": [
-    {
-      "name": "Gobi Nomad Lodge",
-      "src": "https://www.google.com/maps/place/Gobi+Nomad+Lodge/@43.720388,104.0583209,17z",
-      "evidence": "Google Maps: 'Gobi Nomad Lodge', lodging, 4.3★, Ömnögovi (P3C5+584), but no prices ('Contact this property for rates and availability') and no source seen for its restaurant"
+      "town": "mn-gobi",
+      "kind": "eats",
+      "checked": "2026-11",
+      "rule": "A row gets ok only from a current listing, its own site or recent reviews with nothing saying closed (docs/EATS.md). A row is taken out when a search could not find the place at all or the sources disagree; a place found but not freshly confirmed stays without ok.",
+      "scope": "the 4 rows without ok; the rows already confirmed were not checked again",
+      "how": "Google Maps opened in headless Chromium (2026-11-23), limited view without a reviews tab, so no review date could be read; a place with current hours and no closed notice counts as a current listing",
+      "confirmed": [
+        {
+          "name": "Coffee by Khot Ail",
+          "src": "https://www.google.com/maps/place/KHOT+AIL+Restaurant+%26+Coffee+shop/@43.5725339,104.430469,17z",
+          "page_name": "KHOT AIL Restaurant & Coffee shop",
+          "evidence": "Google Maps: food court, 3.9★, Dalanzadgad, Ömnögovi (HCFJ+25), 'Open · Closes 10 PM', phone listed; nothing says closed. Found by its Mongolian name (Хот айл); the map query now names it as Maps does",
+          "ok": "2026-11"
+        }
+      ],
+      "kept_without_ok": [
+        {
+          "name": "Gobi Nomad Lodge",
+          "src": "https://www.google.com/maps/place/Gobi+Nomad+Lodge/@43.720388,104.0583209,17z",
+          "evidence": "Google Maps: 'Gobi Nomad Lodge', lodging, 4.3★, Ömnögovi (P3C5+584), but no prices ('Contact this property for rates and availability') and no source seen for its restaurant"
+        },
+        {
+          "name": "Gobi Tour Camp",
+          "src": "https://www.google.com/maps/place/Gobi+Tour+Tourist+camp/@44.1224071,103.7292194,17z",
+          "evidence": "Google Maps: 'Gobi Tour Tourist camp', campground, 3.9★, Ömnögovi (4PCH+XM5, by Bayanzag), with no hours and no prices"
+        },
+        {
+          "name": "Dalanzadgad Market",
+          "evidence": "Google Maps: 'Dalanzadgad market' found only a shop inside it ('Korean mart Dalanzadgad', 3r bag 33-r bair Dalanzadgad Market — 'Permanently closed'); searching 'Даланзадгад зах' listed several markets in town with hours (e.g. ORNAGE, 'Open · Closes 10 PM') but none that is clearly the town market the row names"
+        }
+      ],
+      "removed": []
     },
     {
-      "name": "Gobi Tour Camp",
-      "src": "https://www.google.com/maps/place/Gobi+Tour+Tourist+camp/@44.1224071,103.7292194,17z",
-      "evidence": "Google Maps: 'Gobi Tour Tourist camp', campground, 3.9★, Ömnögovi (4PCH+XM5, by Bayanzag), with no hours and no prices"
-    },
-    {
-      "name": "Dalanzadgad Market",
-      "evidence": "Google Maps: 'Dalanzadgad market' found only a shop inside it ('Korean mart Dalanzadgad', 3r bag 33-r bair Dalanzadgad Market — 'Permanently closed'); searching 'Даланзадгад зах' listed several markets in town with hours (e.g. ORNAGE, 'Open · Closes 10 PM') but none that is clearly the town market the row names"
+      "town": "mn-gobi",
+      "kind": "sights",
+      "title": "Things to do — pages dated October 2025 to June 2026, Google Maps only",
+      "checked": "2026-11-30",
+      "rule": "An official page (a tourism board, park or the place's own site) or a page dated 2025–2026, then Google Maps in the owner's Chrome, reviews sorted by newest: kept only when not marked closed with a review from the last six months.",
+      "added": [
+        {
+          "name": "Ongi Monastery ruins",
+          "src": "https://www.discovermongolia.mn/blogs/ongi-temple",
+          "map": "Google Maps: Ongi Monastery, a review 2 weeks ago"
+        },
+        {
+          "name": "Baga Gazriin Chuluu",
+          "src": "https://www.discovermongolia.mn/blogs/baga-gazriin-chuluu",
+          "map": "Google Maps: Baga Gazariin Chuluu, a review 2 weeks ago"
+        },
+        {
+          "name": "Tsagaan Suvarga (the White Stupa)",
+          "src": "https://meanwhileinmongolia.com/where-is-white-stupa/",
+          "map": "Google Maps: Tsagaan Suvarga, a review a month ago"
+        }
+      ],
+      "left_out": [
+        {
+          "name": "Camel rides, sandboarding and ger visits at Khongoryn Els",
+          "why": "activities at a place already listed, with no place of their own to check"
+        },
+        {
+          "name": "Dalanzadgad museum",
+          "why": "the only page is from 2020"
+        },
+        {
+          "name": "Khermen Tsav",
+          "why": "only undated pages; two days from Dalanzadgad"
+        }
+      ]
     }
-  ],
-  "removed": []
+  ]
 }

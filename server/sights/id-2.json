@@ -334,12 +334,93 @@
           "book": "rec",
           "q": "Pulau Siaba Besar, Komodo",
           "src": "https://www.komodoresort.com/blog/komodo-island-with-kids-family-guide/"
+        },
+        {
+          "local": "Gua Rangko",
+          "ok": "2026-11",
+          "name": {
+            "th": "ถ้ำรังโก",
+            "en": "Rangko Cave"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "นั่งเรือจากหมู่บ้านรังโก ทางเหนือของลาบวนบาโจ",
+            "en": "By boat from Rangko village, north of Labuan Bajo"
+          },
+          "what": {
+            "th": "ถ้ำหินปูนมีสระน้ำทะเลลึกราว 3–4 ม. ให้ลงว่ายน้ำ ไปทางเรือ",
+            "en": "A limestone cave with a seawater pool about 3–4 m deep for a swim, reached by boat"
+          },
+          "why": {
+            "th": "ว่ายน้ำในสระกลางถ้ำ",
+            "en": "Swim in a pool inside a cave"
+          },
+          "tip": {
+            "th": "ทางลงเป็นขั้นบันไดเปียก ไม่เหมาะกับเด็กเล็กมาก ใส่เสื้อชูชีพให้เด็ก จ่ายเงินสดที่ท่าเรือ",
+            "en": "Wet steps on the way down: not for toddlers; life jackets for children, cash at the jetty booth"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "no",
+          "price": {
+            "th": "≈ 50,000 รูเปียห์ต่อคน · เรือจากรังโก ≈ 250,000–300,000 รูเปียห์",
+            "en": "≈ IDR 50,000 a person · boat from Rangko ≈ IDR 250,000–300,000"
+          },
+          "book": "none",
+          "q": "Gua Rangko, Labuan Bajo",
+          "src": "https://www.komodoresort.com/blog/rangko-cave/"
+        },
+        {
+          "local": "Compang To'e Melo",
+          "ok": "2026-11",
+          "name": {
+            "th": "หมู่บ้านวัฒนธรรมเมโล",
+            "en": "Melo cultural village"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "บนเขาเหนือลาบวนบาโจ สูง 624 ม.",
+            "en": "Hills above Labuan Bajo, 624 m up"
+          },
+          "what": {
+            "th": "ประตูสู่วัฒนธรรมของลาบวนบาโจ มีระบำกาจีถือแส้กับโล่ ทอผ้าซงเก็ต สานตะกร้า และหมวกกอมปัง",
+            "en": "The cultural gateway to Labuan Bajo: the Caci whip-and-shield dance, songket weaving, baskets and the Compang cap"
+          },
+          "why": {
+            "th": "ดูระบำชุดพื้นเมือง อากาศบนเขาเย็นกว่า",
+            "en": "A dance in costume and cooler hill air"
+          },
+          "tip": {
+            "th": "เย็นกว่าริมทะเล",
+            "en": "Cooler than the coast"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "Melo Village, Labuan Bajo",
+          "src": "https://www.indonesia.travel/us-en/travel-ideas/culture/dekat-labuan-bajo-eksplorasi-kampung-budaya-compang-toe-melo-yuk"
         }
       ]
     },
     {
       "place": "id-lombok",
-      "thin": true,
       "sights": [
         {
           "name": { "en": "Sendang Gile and Tiu Kelep waterfalls", "th": "น้ำตกเซนดังกีเลและติวเกเลป" },

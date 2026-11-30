@@ -3,7 +3,6 @@
   "towns": [
     {
       "place": "mv-atolls",
-      "thin": true,
       "sights": [
         {
           "name": { "en": "Artificial Beach, Malé", "th": "หาดเทียมมาเล" },
@@ -459,6 +458,47 @@
           "book": "none",
           "q": "Channel Park, Hulhumalé",
           "src": "https://en.mmtv.mv/8419"
+        },
+        {
+          "local": "Jumhooree Maidhaan",
+          "ok": "2026-11",
+          "name": {
+            "th": "จัตุรัสสาธารณรัฐ มาเล่",
+            "en": "Republic Square, Malé"
+          },
+          "kind": "park",
+          "area": {
+            "th": "ริมน้ำมาเล่",
+            "en": "Malé waterfront"
+          },
+          "what": {
+            "th": "จัตุรัสโล่งกว้างริมน้ำ มีพื้นที่ให้วิ่งเล่นเยอะ",
+            "en": "A big open square on the waterfront with lots of space"
+          },
+          "why": {
+            "th": "วิ่ง ไถสกู๊ตเตอร์ หรือเล่นว่าว",
+            "en": "Run, scoot or fly a cheap kite"
+          },
+          "tip": {
+            "th": "ฟรี เอาว่าวไปด้วย",
+            "en": "Free; bring a kite"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Republic Square, Malé",
+          "src": "https://maldives-magazine.com/activities/male-with-kids-family-friendly-guide.htm"
         }
       ]
     }

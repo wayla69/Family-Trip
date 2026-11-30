@@ -93,6 +93,30 @@
           "why": "no official or dated page found"
         }
       ]
+    },
+    {
+      "town": "cl-atacama",
+      "kind": "sights",
+      "title": "Things to do — Chile Travel's page dated July 2026, Google Maps only",
+      "checked": "2026-11-30",
+      "rule": "An official page (a tourism board, park or the place's own site) or a page dated 2025–2026, then Google Maps in the owner's Chrome, reviews sorted by newest: kept only when not marked closed with a review from the last six months.",
+      "added": [
+        {
+          "name": "Tulor village",
+          "src": "https://chile.travel/en/blog/tulor-village-the-atacama-village-hidden-for-1700-years-under-the-sand/",
+          "map": "Google Maps: Tulor, a review a day ago"
+        }
+      ],
+      "left_out": [
+        {
+          "name": "ALMA observatory visits",
+          "why": "public visits are not possible now, and under-5s are not allowed (ESO)"
+        },
+        {
+          "name": "Iglesia de San Pedro; the craft market",
+          "why": "no official or dated page found"
+        }
+      ]
     }
   ]
 }

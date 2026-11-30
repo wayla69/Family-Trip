@@ -3,7 +3,6 @@
   "towns": [
     {
       "place": "fj-islands",
-      "thin": true,
       "sights": [
         {
           "name": { "en": "Garden of the Sleeping Giant", "th": "การ์เดนออฟเดอะสลีปปิ้งไจแอนท์" },
