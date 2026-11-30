@@ -242,6 +242,88 @@
           "why": "a tour or a route, no single place"
         }
       ]
+    },
+    {
+      "town": "sg-singapore",
+      "kind": "sights",
+      "title": "Things to do round 3 — Sentosa's own attraction pages, Google Maps only",
+      "checked": "2026-11-30",
+      "rule": "An official page (Sentosa's own attraction pages, sentosa.com.sg), then Google Maps in the owner's Chrome, reviews sorted by newest: kept only when not marked closed with a review from the last six months.",
+      "added": [
+        {
+          "name": "Skyline Luge Singapore",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/skyline-luge-singapore/",
+          "map": "Google Maps: a review 10 minutes ago"
+        },
+        {
+          "name": "Wings of Time",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/wings-of-time/",
+          "map": "Google Maps: Wings of Time Fireworks Symphony, a review 3 hours ago"
+        },
+        {
+          "name": "Fort Siloso and its Skywalk",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/fort-siloso/",
+          "map": "Google Maps: a review a day ago"
+        },
+        {
+          "name": "Siloso Beach",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/siloso-beach/",
+          "map": "Google Maps: Sentosa Siloso Beach, a review a week ago"
+        },
+        {
+          "name": "Tanjong Beach",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/tanjong-beach/",
+          "map": "Google Maps: Sentosa Tanjong Beach, a review a week ago"
+        },
+        {
+          "name": "KidZania Singapore",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/kidzania-singapore/",
+          "map": "Google Maps: a review 3 days ago"
+        },
+        {
+          "name": "Madame Tussauds Singapore",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/madame-tussauds-singapore/",
+          "map": "Google Maps: a review a day ago"
+        },
+        {
+          "name": "Mega Adventure Park",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/mega-adventure-park/",
+          "map": "Google Maps: Mega Adventure - Singapore, a review 6 hours ago"
+        },
+        {
+          "name": "SkyHelix Sentosa",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/skyhelix-sentosa/",
+          "map": "Google Maps: a review 2 days ago"
+        },
+        {
+          "name": "HydroDash",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/hydrodash/",
+          "map": "Google Maps: a review 2 days ago"
+        },
+        {
+          "name": "Sentosa Nature Discovery",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/sentosa-nature-discovery/",
+          "map": "Google Maps: a review a week ago"
+        },
+        {
+          "name": "Harry Potter: Visions of Magic",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/harry-potter-visions-of-magic/",
+          "map": "Google Maps: a review a day ago"
+        }
+      ],
+      "also": [
+        "https://www.sentosa.com.sg/en/things-to-do/attractions/"
+      ],
+      "left_out": [
+        {
+          "name": "Southernmost Point of Continental Asia",
+          "why": "at Palawan Beach, already in the library"
+        },
+        {
+          "name": "Beach clubs, axe throwing, golf, bars",
+          "why": "not for children"
+        }
+      ]
     }
   ]
 }
