@@ -1097,6 +1097,539 @@
           "book": "none",
           "q": "Peranakan Houses, Koon Seng Road, Singapore",
           "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/culture-heritage/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์เด็กสิงคโปร์",
+            "en": "Children's Museum Singapore"
+          },
+          "kind": "museumkid",
+          "area": {
+            "th": "ถนนอาร์เมเนียน",
+            "en": "Armenian Street"
+          },
+          "what": {
+            "th": "พิพิธภัณฑ์ที่ทำมาเพื่อเด็ก มีนิทรรศการแบบดื่มด่ำและกิจกรรมให้ลงมือทำ",
+            "en": "A museum made for children, with immersive exhibits and hands-on experiences for young minds"
+          },
+          "why": {
+            "th": "ทำมาให้เด็กเล็กได้จับและเล่น",
+            "en": "Built for little ones to touch and play"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            0
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Children's Museum Singapore, 23B Coleman Street, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/museums-galleries/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์ประวัติศาสตร์ธรรมชาติลีกงเจียน",
+            "en": "Lee Kong Chian Natural History Museum"
+          },
+          "kind": "museumkid",
+          "area": {
+            "th": "มหาวิทยาลัยแห่งชาติสิงคโปร์ เคนต์ริดจ์",
+            "en": "National University of Singapore, Kent Ridge"
+          },
+          "what": {
+            "th": "ไดโนเสาร์ ฟอสซิล และตัวอย่างสัตว์ ในพิพิธภัณฑ์เรื่องความหลากหลายทางชีวภาพและการอนุรักษ์",
+            "en": "Dinosaurs, fossils and animal specimens in a museum of biodiversity and conservation"
+          },
+          "why": {
+            "th": "มีไดโนเสาร์และฟอสซิลให้ดู",
+            "en": "Dinosaurs and fossils to see"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "Lee Kong Chian Natural History Museum, 2 Conservatory Drive, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/museums-galleries/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์ของเล่นมินต์",
+            "en": "MINT Museum of Toys"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ถนนซีอาห์ ซิตีฮอลล์",
+            "en": "Seah Street, City Hall"
+          },
+          "what": {
+            "th": "คอลเลกชันของเล่นวินเทจใหญ่ที่สุดในเอเชีย จากกว่า 50 ประเทศ มีไกด์ AI ในพิพิธภัณฑ์",
+            "en": "Asia's largest collection of vintage toys and collectibles from over 50 countries, with an AI museum guide"
+          },
+          "why": {
+            "th": "มีของเล่นเก่าจากทั่วโลกให้ตามหา",
+            "en": "Old toys from all over the world to spot"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "MINT Museum of Toys, 26 Seah Street, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/museums-galleries/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์อารยธรรมเอเชีย",
+            "en": "Asian Civilisations Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "เอ็มเพรสเพลส ริมแม่น้ำสิงคโปร์",
+            "en": "Empress Place, by the Singapore River"
+          },
+          "what": {
+            "th": "การเดินทางผ่านวัฒนธรรมหลากหลายของเอเชียด้วยศิลปะ ข้าวของ และนิทรรศการ",
+            "en": "A journey through Asia's many cultures in art, objects and exhibitions"
+          },
+          "why": {
+            "th": "ศิลปะและข้าวของจากทั่วเอเชียสำหรับเด็กโตที่ช่างสงสัย",
+            "en": "Art and objects from across Asia for curious older children"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Asian Civilisations Museum, 1 Empress Place, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/museums-galleries/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "หอศิลป์แห่งชาติสิงคโปร์",
+            "en": "National Gallery Singapore"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ซิตีฮอลล์",
+            "en": "City Hall"
+          },
+          "what": {
+            "th": "ที่จัดแสดงศิลปะสมัยใหม่ของเอเชียตะวันออกเฉียงใต้ใหญ่ที่สุดในโลก ในอาคารศาลาว่าการและศาลฎีกาเก่า",
+            "en": "The world's largest public display of modern Southeast Asian art, in the old City Hall and Supreme Court buildings"
+          },
+          "why": {
+            "th": "อาคารเก่าโอ่อ่าและงานศิลปะสีสันสดใส",
+            "en": "Grand old buildings and colourful art"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "National Gallery Singapore, 1 St Andrew’s Road, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/museums-galleries/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "แกลเลอรีการเดินเรือสิงคโปร์",
+            "en": "Singapore Maritime Gallery"
+          },
+          "kind": "museumkid",
+          "area": {
+            "th": "ท่าเรือมารีน่าเซาท์",
+            "en": "Marina South Pier"
+          },
+          "what": {
+            "th": "เรื่องราวการเดินเรือของสิงคโปร์และการเป็นเมืองท่าสำคัญ เล่าผ่านเครื่องจำลอง ทัวร์ และนิทรรศการ",
+            "en": "Singapore's sea-faring story and how it became a great port, told through simulations, tours and exhibitions"
+          },
+          "why": {
+            "th": "มีเครื่องจำลองการเดินเรือให้ลอง",
+            "en": "Ship simulators to try"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Singapore Maritime Gallery, Marina South Pier, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/museums-galleries/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "สเปกตรา โชว์แสงสีและน้ำ",
+            "en": "Spectra, a light and water show"
+          },
+          "kind": "show",
+          "area": {
+            "th": "มารีน่าเบย์แซนด์ส",
+            "en": "Marina Bay Sands"
+          },
+          "what": {
+            "th": "โชว์แสงสีและน้ำที่จัดทุกวันริมน้ำของมารีน่าเบย์แซนด์ส",
+            "en": "A light and water show held daily on the waterfront at Marina Bay Sands"
+          },
+          "why": {
+            "th": "แสง น้ำ และดนตรีปิดท้ายวัน",
+            "en": "Lights, water and music to end the day"
+          },
+          "tip": {
+            "th": "เช็กเวลาโชว์ในวันนั้น",
+            "en": "Check the show times on the day"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Spectra Light and Water Show, Marina Bay Sands, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/after-dark/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "ล่องเรือแม่น้ำสิงคโปร์",
+            "en": "Singapore River Cruise"
+          },
+          "kind": "ride",
+          "area": {
+            "th": "แม่น้ำสิงคโปร์",
+            "en": "Singapore River"
+          },
+          "what": {
+            "th": "นั่งเรือบัมโบ๊ทแบบดั้งเดิมไปตามแม่น้ำสิงคโปร์ เห็นไฟเมืองตอนกลางคืน",
+            "en": "A ride on a traditional bumboat along the Singapore River, with the city lights at night"
+          },
+          "why": {
+            "th": "นั่งเรือง่าย ๆ ผ่านจุดเด่นของเมือง",
+            "en": "An easy boat ride past the city sights"
+          },
+          "tip": {
+            "th": "สวยมากตอนค่ำ",
+            "en": "Lovely after dark"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Singapore River Cruise, Clarke Quay, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/after-dark/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "อัลติจูดเอ็กซ์",
+            "en": "AltitudeX"
+          },
+          "kind": "play",
+          "area": {
+            "th": "เซ็นโตซ่า",
+            "en": "Sentosa"
+          },
+          "what": {
+            "th": "ลอยตัวในร่มบนเกาะเซ็นโตซ่า สัมผัสความรู้สึกเหมือนได้บิน",
+            "en": "Soar indoors on Sentosa and feel what flying is like"
+          },
+          "why": {
+            "th": "ได้รู้สึกเหมือนบินจริงสำหรับเด็กโตที่กล้า",
+            "en": "A real flying feeling for bold older children"
+          },
+          "tip": {
+            "th": "เช็กเกณฑ์อายุและขนาดตัวตอนจอง",
+            "en": "Check the age and size rules when booking"
+          },
+          "ages": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "req",
+          "q": "AltitudeX, Sentosa, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/unique-experiences/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "คุลนารี มิสเทอรีกอล์ฟ",
+            "en": "Kulnari Mystery Golf"
+          },
+          "kind": "play",
+          "area": {
+            "th": "สิงคโปร์",
+            "en": "Singapore"
+          },
+          "what": {
+            "th": "มินิกอล์ฟที่มีปริศนาให้ไขระหว่างเล่น",
+            "en": "Mini golf with puzzles and mysteries to solve as you play"
+          },
+          "why": {
+            "th": "ตีกอล์ฟและไขปริศนาไปพร้อมกันสำหรับเด็กโต",
+            "en": "Putting and puzzles together for older children"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "Kulnari Mystery Golf, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/unique-experiences/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "เกาะลาซารัส",
+            "en": "Lazarus Island"
+          },
+          "kind": "beach",
+          "area": {
+            "th": "หมู่เกาะทางใต้",
+            "en": "Southern Islands"
+          },
+          "what": {
+            "th": "เกาะเงียบสงบมีชายหาดและสัตว์ทะเล นั่งเรือไปจากแผ่นดินใหญ่",
+            "en": "A quiet island of beaches and sea life, a ferry ride from the mainland"
+          },
+          "why": {
+            "th": "ชายหาดสงบห่างจากเมือง",
+            "en": "Calm sand away from the city"
+          },
+          "tip": {
+            "th": "ต้องนั่งเรือไป เช็กเวลาไปกลับ",
+            "en": "Reached by ferry; check the times both ways"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 4,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Lazarus Island, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/city-in-nature/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "เกาะเซนต์จอห์น",
+            "en": "St John's Island"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "หมู่เกาะทางใต้",
+            "en": "Southern Islands"
+          },
+          "what": {
+            "th": "เกาะที่มีหาดเงียบสงบและสัตว์ทะเล นั่งเรือไปจากแผ่นดินใหญ่",
+            "en": "An island of quiet beaches and sea life, a ferry ride from the mainland"
+          },
+          "why": {
+            "th": "วันเที่ยวเกาะง่าย ๆ นั่งเรือไป",
+            "en": "An easy island day by ferry"
+          },
+          "tip": {
+            "th": "ต้องนั่งเรือไป เช็กเวลาไปกลับ",
+            "en": "Reached by ferry; check the times both ways"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 4,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "St John's Island, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/city-in-nature/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "บึงครานจี",
+            "en": "Kranji Marshes"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "ครานจี ทางเหนือของสิงคโปร์",
+            "en": "Kranji, north Singapore"
+          },
+          "what": {
+            "th": "พื้นที่ชุ่มน้ำมีสัตว์ป่าและทางเดินเงียบ ๆ ทางเหนือของเกาะ",
+            "en": "Wetlands of wildlife and quiet trails in the north of the island"
+          },
+          "why": {
+            "th": "มีสัตว์ป่าให้ตามหาบนทางเดินเงียบ ๆ",
+            "en": "Wildlife to spot on quiet trails"
+          },
+          "tip": {
+            "th": "พกน้ำและครีมกันแดด",
+            "en": "Bring water and sun cream"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Kranji Marshes, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/city-in-nature/"
         }
       ]
     }
