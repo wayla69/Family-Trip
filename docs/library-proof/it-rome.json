@@ -1,51 +1,124 @@
 {
   "town": "it-rome",
-  "kind": "eats + sights",
-  "checked": "2026-11-24",
-  "rule": "library-check.cjs, then the Google Maps Reviews tab sorted by newest: ok only when not marked closed, with a review from the last six months, and the map's name matching the page's.",
-  "agents": "one Haiku agent; 6 rows from Mama Loves Rome (May 2026) and Turismo Roma (2026 pages), all passed library-check.cjs, 5 went in",
-  "added": [
+  "rounds": [
     {
-      "name": "Piccolo Arancio",
-      "page_name": "Piccolo Arancio",
-      "src": "https://mamalovesrome.com/family-restaurants-rome-centre/",
-      "date": "2026-05",
-      "map": "Google Maps 'Piccolo Arancio', 3,048 reviews, newest shown 3 days ago"
+      "town": "it-rome",
+      "kind": "eats + sights",
+      "checked": "2026-11-24",
+      "rule": "library-check.cjs, then the Google Maps Reviews tab sorted by newest: ok only when not marked closed, with a review from the last six months, and the map's name matching the page's.",
+      "agents": "one Haiku agent; 6 rows from Mama Loves Rome (May 2026) and Turismo Roma (2026 pages), all passed library-check.cjs, 5 went in",
+      "added": [
+        {
+          "name": "Piccolo Arancio",
+          "page_name": "Piccolo Arancio",
+          "src": "https://mamalovesrome.com/family-restaurants-rome-centre/",
+          "date": "2026-05",
+          "map": "Google Maps 'Piccolo Arancio', 3,048 reviews, newest shown 3 days ago"
+        },
+        {
+          "name": "Lola (Flaminio)",
+          "page_name": "Lola Roma – Flaminio",
+          "src": "https://mamalovesrome.com/family-restaurants-rome-centre/",
+          "date": "2026-05",
+          "map": "Google Maps 'Lola al Villa Flaminia', 1,243 reviews, newest shown 8 days ago"
+        },
+        {
+          "name": "Tribeca (Porta Pia)",
+          "page_name": "Tribeca – Porta Pia",
+          "src": "https://mamalovesrome.com/family-restaurants-rome-centre/",
+          "date": "2026-05",
+          "map": "Google Maps 'Tribeca', 1,051 reviews, newest shown 26 days ago"
+        },
+        {
+          "name": "Planetario di Roma",
+          "page_name": "PLANETARIO DI ROMA",
+          "src": "https://turismoroma.it/it/page/attivit%C3%A0-bambini",
+          "date": "2026-11",
+          "map": "Google Maps 'Planetario Roma', 489 reviews, newest shown 1 day ago"
+        },
+        {
+          "name": "Luneur Park",
+          "page_name": "LUNEUR PARK",
+          "src": "https://www.turismoroma.it/en/page/things-do-kids-rome",
+          "date": "official",
+          "map": "Google Maps 'Luneur Park', 7,924 reviews, newest shown 29 days ago"
+        }
+      ],
+      "left_out": [
+        {
+          "name": "Butterfly Eden",
+          "why": "temporarily closed on the map"
+        }
+      ],
+      "estimates": "Ages and visit hours are placeholders; prices and opening notes are the pages' own."
     },
     {
-      "name": "Lola (Flaminio)",
-      "page_name": "Lola Roma – Flaminio",
-      "src": "https://mamalovesrome.com/family-restaurants-rome-centre/",
-      "date": "2026-05",
-      "map": "Google Maps 'Lola al Villa Flaminia', 1,243 reviews, newest shown 8 days ago"
-    },
-    {
-      "name": "Tribeca (Porta Pia)",
-      "page_name": "Tribeca – Porta Pia",
-      "src": "https://mamalovesrome.com/family-restaurants-rome-centre/",
-      "date": "2026-05",
-      "map": "Google Maps 'Tribeca', 1,051 reviews, newest shown 26 days ago"
-    },
-    {
-      "name": "Planetario di Roma",
-      "page_name": "PLANETARIO DI ROMA",
-      "src": "https://turismoroma.it/it/page/attivit%C3%A0-bambini",
-      "date": "2026-11",
-      "map": "Google Maps 'Planetario Roma', 489 reviews, newest shown 1 day ago"
-    },
-    {
-      "name": "Luneur Park",
-      "page_name": "LUNEUR PARK",
-      "src": "https://www.turismoroma.it/en/page/things-do-kids-rome",
-      "date": "official",
-      "map": "Google Maps 'Luneur Park', 7,924 reviews, newest shown 29 days ago"
+      "town": "it-rome",
+      "kind": "sights",
+      "title": "Things to do — Turismo Roma's own place pages, Google Maps only",
+      "checked": "2026-11-30",
+      "rule": "An official page (turismoroma.it, Roma Capitale), then Google Maps in the owner's Chrome, reviews sorted by newest: kept only when not marked closed with a review from the last six months.",
+      "added": [
+        {
+          "name": "Spanish Steps",
+          "src": "https://www.turismoroma.it/en/places/spanish-steps",
+          "map": "Google Maps: a review 4 hours ago"
+        },
+        {
+          "name": "Baths of Caracalla",
+          "src": "https://www.turismoroma.it/en/places/baths-caracalla",
+          "map": "Google Maps: a review 11 hours ago"
+        },
+        {
+          "name": "Circus Maximus",
+          "src": "https://www.turismoroma.it/en/places/circus-maximus",
+          "map": "Google Maps: a review 12 hours ago"
+        },
+        {
+          "name": "Ara Pacis Museum",
+          "src": "https://www.turismoroma.it/en/places/ara-pacis-museum",
+          "map": "Google Maps: a review an hour ago"
+        },
+        {
+          "name": "Domus Aurea",
+          "src": "https://www.turismoroma.it/en/places/domus-aurea",
+          "map": "Google Maps: a review 10 hours ago"
+        },
+        {
+          "name": "Piazza del Popolo",
+          "src": "https://www.turismoroma.it/en/places/piazza-del-popolo",
+          "map": "Google Maps: a review 40 minutes ago"
+        },
+        {
+          "name": "Villa Torlonia",
+          "src": "https://www.turismoroma.it/en/places/villa-torlonia",
+          "map": "Google Maps: a review a day ago"
+        },
+        {
+          "name": "Largo di Torre Argentina",
+          "src": "https://www.turismoroma.it/en/places/largo-di-torre-argentina",
+          "map": "Google Maps: a review 10 hours ago"
+        },
+        {
+          "name": "Hydromania",
+          "src": "https://www.turismoroma.it/en/places/hydromania",
+          "map": "Google Maps: a review 4 days ago"
+        }
+      ],
+      "left_out": [
+        {
+          "name": "Time Elevator",
+          "why": "newest Google Maps review two years old"
+        },
+        {
+          "name": "Museo delle Mura",
+          "why": "its page gave nothing to write from"
+        },
+        {
+          "name": "Centrale Montemartini",
+          "why": "its page gave nothing to write from"
+        }
+      ]
     }
-  ],
-  "left_out": [
-    {
-      "name": "Butterfly Eden",
-      "why": "temporarily closed on the map"
-    }
-  ],
-  "estimates": "Ages and visit hours are placeholders; prices and opening notes are the pages' own."
+  ]
 }
