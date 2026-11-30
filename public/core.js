@@ -690,12 +690,24 @@ function kidBadge(slug, off) {
   const c = (children().find((k) => k.slug === slug) || {}).color;
   return `<span class="kid ${esc(slug)}${off ? ' off' : ''}${kidArt(slug) || slug === 'both' ? ' drawn' : ''}"${c ? ` style="--c:${esc(c)}"` : ''} title="${esc(kidName(slug))}">${art}</span>`;
 }
-// two taps to delete (no confirm()): first tap arms for 3 s
+// two taps to delete (no confirm()): first tap arms for 3 s. The arming is remembered by the button's action and data (armKey), not only on
+// the element: a redraw between the two taps (the planner's eat and sights lists arrive and redraw the page) swapped the button for a new one,
+// so the second tap only armed it again and the day was never removed (a CI failure of 30 Nov 2026). render() puts the arming back (armRestore).
+let armSig = null;
+const armKey = (b) => (b && b.dataset && b.dataset.a ? Object.entries(b.dataset).filter(([k]) => k !== 'armed').map(([k, v]) => `${k}=${v}`).sort().join('&') : '');
 function armed(btn, label) {
-  if (btn.dataset.armed) return true;
+  const k = armKey(btn);
+  if (btn.dataset.armed || (k && armSig && armSig.k === k && Date.now() < armSig.until)) { armSig = null; return true; }
   btn.dataset.armed = '1'; const old = btn.textContent; btn.textContent = label || L('แตะอีกครั้งเพื่อลบ', 'Tap again to delete');
+  armSig = k ? { k, label: btn.textContent, old, until: Date.now() + 3000 } : null;
   setTimeout(() => { if (btn.isConnected) { delete btn.dataset.armed; btn.textContent = old; } }, 3000);
   return false;
+}
+function armRestore() {   // after a redraw: the button armed a moment ago is armed again, with its label, until its 3 s are up
+  if (!armSig || Date.now() >= armSig.until) { armSig = null; return; }
+  const s = armSig, b = [...document.querySelectorAll('[data-a]')].find((x) => !x.dataset.armed && armKey(x) === s.k); if (!b) return;
+  b.dataset.armed = '1'; b.textContent = s.label;
+  setTimeout(() => { if (b.isConnected && b.dataset.armed) { delete b.dataset.armed; b.textContent = s.old; } }, s.until - Date.now());
 }
 
 /* ---------- router ---------- */

@@ -909,7 +909,12 @@ try {
       await pp.click('#pld0 [data-a="planadd"]');
       ok(await pp.locator('.plday').count() === 4 && await pp.evaluate(() => pln.route.to === '2027-04-04' && pln.a.to === '2027-04-04'), 'planner page: a day added — the trip is a day longer, the answers follow');
       await pp.click('#pld1 [data-a="plandel"]'); ok(await pp.locator('.plday').count() === 4, 'planner page: removing a day takes two taps');
-      await pp.click('#pld1 [data-a="plandel"]'); ok(await pp.locator('.plday').count() === 3 && await dates() === '2027-04-01,2027-04-02,2027-04-03', 'planner page: the day removed, the dates laid out again');
+      // a redraw between the two taps (the route's eat and sights lists arriving redraw the page) must not lose the first tap (a CI failure of 30 Nov 2026:
+      // the second tap only armed the new button again, the day stayed and the next three checks failed with it)
+      await pp.evaluate(() => render());
+      const armedAfter = await pp.evaluate(() => !!document.querySelector('#pld1 [data-a="plandel"][data-armed]'));
+      await pp.click('#pld1 [data-a="plandel"]'); const nleft = await pp.locator('.plday').count(), dleft = await dates();
+      ok(armedAfter && nleft === 3 && dleft === '2027-04-01,2027-04-02,2027-04-03', `planner page: the day removed, the dates laid out again, even with a redraw between the two taps (${JSON.stringify({ armedAfter, nleft, dleft })})`);
       await pp.click('[data-a="planundo"]'); ok(await pp.locator('.plday').count() === 4, 'planner page: one undo brings the last change back');
       await pp.click('#pld0 [data-a="planedit"]'); await pp.fill('[data-pr="0.title"]', 'Pandas first'); await pp.click('#pld0 [data-a="planedit"]');
       ok((await titles())[0] === 'Pandas first', 'planner page: a day renamed by hand');
