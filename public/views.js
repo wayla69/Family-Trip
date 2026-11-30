@@ -42,6 +42,7 @@ function chvAdd(root) {
   });
 }
 function render() {
+  if (armSig) queueMicrotask(armRestore);   // a two-tap button armed before this redraw stays armed (core.js armed)
   const app = $('#app');
   if (!S) { app.innerHTML = route().parts[0] === 'privacy' ? `<main class="wrap">${viewPrivacy()}</main>` : route().parts[0] === 'help' ? `<main class="wrap">${viewHelp()}</main>` : loginView(); document.documentElement.style.cssText = ''; return; }
   const r = route(), p = r.parts;
