@@ -660,7 +660,6 @@
     },
     {
       "place": "hr-plitvice",
-      "thin": true,
       "sights": [
         {
           "name": { "en": "Plitvice Lakes National Park", "th": "อุทยานแห่งชาติทะเลสาบพลิตวิเซ" },
@@ -919,6 +918,211 @@
           },
           "q": "Kotlac, Slunj",
           "ok": "2026-11"
+        },
+        {
+          "local": "Jezero Kozjak",
+          "ok": "2026-11",
+          "name": {
+            "th": "เรือพายในทะเลสาบคอซยัก",
+            "en": "Rowing boats on Lake Kozjak"
+          },
+          "kind": "ride",
+          "area": {
+            "th": "ท่าเรือ P1 ทะเลสาบพลิตวิเซ",
+            "en": "P1 dock, Plitvice Lakes"
+          },
+          "what": {
+            "th": "พายเรือได้ในคอซยัก ทะเลสาบที่ใหญ่ที่สุด เช่าเรือสำหรับ 4 คนได้ที่ท่า P1 ทุกวัน",
+            "en": "Rowing is allowed on Kozjak, the largest lake; boats for four can be rented at the P1 dock every day"
+          },
+          "why": {
+            "th": "พายเรือกันทั้งครอบครัวบนทะเลสาบสีเขียว",
+            "en": "Row the family across a green lake"
+          },
+          "tip": {
+            "th": "เปิด 10:00–15:00 ต้องมีบัตรเข้าอุทยานด้วย",
+            "en": "Open 10:00–15:00; the park ticket is needed too"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "15 ยูโรต่อชั่วโมงต่อลำ",
+            "en": "€15 an hour per boat"
+          },
+          "book": "none",
+          "q": "Plitvice Lakes National Park, P1 Kozjak",
+          "src": "https://np-plitvicka-jezera.hr/en/plan-your-visit/istrazite-jezera/activities/rowing/"
+        },
+        {
+          "local": "Mukinje",
+          "ok": "2026-11",
+          "name": {
+            "th": "ลานเลื่อนหิมะมูคินเย",
+            "en": "Mukinje sledging slope"
+          },
+          "kind": "play",
+          "area": {
+            "th": "มูคินเย ห่างทางเข้า 2 ราว 2.5 กม.",
+            "en": "Mukinje, 2.5 km from Entrance 2"
+          },
+          "what": {
+            "th": "ลานสกีเล็ก ๆ ของอุทยานริมถนน D429 มีทางสกีสั้น ๆ และเนินเลื่อนหิมะ คนเล่นเลื่อนเดินขึ้นเนินเอง",
+            "en": "The park's small ski resort by the D429, with short ski trails and a slope for sledging; sledgers climb up on their own"
+          },
+          "why": {
+            "th": "เล่นเลื่อนหิมะในหน้าหนาว",
+            "en": "Sledging in the snow in winter"
+          },
+          "tip": {
+            "th": "เฉพาะหน้าหนาว เช็กบนหน้าเว็บว่าเปิดอยู่ไหม",
+            "en": "Winter only; the page says whether the trails are open"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "ŠRC Mukinje, Plitvička Jezera",
+          "src": "https://np-plitvicka-jezera.hr/en/plan-your-visit/istrazite-jezera/activities/skiing-and-sleighing/"
+        },
+        {
+          "local": "Utočište za mlade medvjede Kuterevo",
+          "ok": "2026-11",
+          "name": {
+            "th": "ศูนย์พักพิงหมีคูเตเรโว",
+            "en": "Kuterevo Bear Refuge"
+          },
+          "kind": "zoo",
+          "area": {
+            "th": "คูเตเรโว ใกล้โอโตชาตส์",
+            "en": "Kuterevo, near Otočac"
+          },
+          "what": {
+            "th": "ศูนย์พักพิงแห่งแรกในโครเอเชียสำหรับลูกหมีที่ถูกทิ้ง ดูแลโดยนักชีววิทยาและอาสาสมัคร ติดอุทยานธรรมชาติเวเลบิต",
+            "en": "The first refuge in Croatia for young, abandoned bears, cared for by biologists and volunteers on the edge of Velebit Nature Park"
+          },
+          "why": {
+            "th": "หมีสีน้ำตาลที่ได้อยู่ใกล้ธรรมชาติที่สุด",
+            "en": "Brown bears living as close to nature as they can"
+          },
+          "tip": {
+            "th": "อยู่บนถนนระหว่างเซนย์ โอโตชาตส์ และพลิตวิเซ",
+            "en": "On the road between Senj, Otočac and Plitvice"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Bear Sanctuary, Kuterevo",
+          "src": "https://discover-otocac.com/en/discover/the-kuterevo-bear-refuge"
+        },
+        {
+          "local": "Izvori Gacke",
+          "ok": "2026-11",
+          "name": {
+            "th": "ต้นน้ำกัตสกาและโรงสีน้ำ ซินัตส์",
+            "en": "The Gacka springs and mills, Sinac"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "ซินัตส์ ใกล้โอโตชาตส์",
+            "en": "Sinac, near Otočac"
+          },
+          "what": {
+            "th": "ต้นน้ำของแม่น้ำกัตสกา ที่ยังมีโรงสีน้ำเก่าบางหลังใช้แรงน้ำโม่แป้งอยู่",
+            "en": "The springs of the Gacka river, where a few of the old water mills still grind using the river"
+          },
+          "why": {
+            "th": "น้ำใส และกังหันโรงสีที่หมุนอยู่",
+            "en": "Clear water and turning mill wheels"
+          },
+          "tip": {
+            "th": "จับมือเด็กไว้ใกล้น้ำไหลแรง",
+            "en": "Hold hands by the fast water"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Izvor Gacke, Sinac",
+          "src": "https://discover-otocac.com/en/discover/the-gacka-springs"
+        },
+        {
+          "local": "Utvrda Fortica",
+          "ok": "2026-11",
+          "name": {
+            "th": "ป้อมฟอร์ติตซา โอโตชาตส์",
+            "en": "Fortica Fortress, Otočac"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "โอโตชาตส์",
+            "en": "Otočac"
+          },
+          "what": {
+            "th": "หอคอยทรงสามเหลี่ยมหนึ่งในสองแห่งที่เหลืออยู่ในโครเอเชีย บนเนินที่มีรูปสลักหิน 15 จุดของทางกางเขน",
+            "en": "One of only two regular triangular towers left in Croatia, on a hillside with fifteen stone Stations of the Cross"
+          },
+          "why": {
+            "th": "เดินขึ้นไปดูหอคอยสามเหลี่ยม",
+            "en": "A three-sided tower to climb up to"
+          },
+          "tip": {
+            "th": "ทางขึ้นเนิน ใช้เป้อุ้มดีกว่ารถเข็น",
+            "en": "A hill path; a carrier beats a pram"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Utvrda Fortica, Otočac",
+          "src": "https://discover-otocac.com/en/discover/fortica-fortress"
         }
       ]
     }
