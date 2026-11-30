@@ -2624,6 +2624,86 @@
           "q": "Midlothian Snowsports Centre, Biggar Road, Edinburgh EH10 7DU, UK",
           "ok": "2026-11",
           "src": "https://www.midlothian.gov.uk/info/200281/snowsports_centre/915/tubing"
+        },
+        {
+          "name": {
+            "en": "Clambers",
+            "th": "แคลมเบอร์ส"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Royal Commonwealth Pool, Dalkeith Road",
+            "th": "รอยัลคอมมอนเวลท์พูล Dalkeith Road"
+          },
+          "what": {
+            "en": "Indoor soft play with separate baby, toddler and junior areas, open seven days a week",
+            "th": "ซอฟต์เพลย์ในร่ม แยกโซนทารก เด็กเล็ก และเด็กโต เปิดทุกวัน"
+          },
+          "why": {
+            "en": "Baby, toddler and junior areas for children up to 10, and a café for parents",
+            "th": "มีโซนทารก เด็กเล็ก และเด็กโตถึง 10 ขวบ และมีคาเฟ่ให้พ่อแม่"
+          },
+          "tip": {
+            "en": "Sessions are 60 or 90 minutes and need no booking; Tuesday 16:00–17:00 is for children with additional support needs only",
+            "th": "รอบละ 60 หรือ 90 นาที ไม่ต้องจอง วันอังคาร 16:00–17:00 เป็นรอบสำหรับเด็กที่ต้องการการดูแลพิเศษเท่านั้น"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ £1.50 and up, pay as you go",
+            "th": "≈ £1.50 ขึ้นไป จ่ายตามรอบ"
+          },
+          "book": "none",
+          "q": "Clambers, Royal Commonwealth Pool, 21 Dalkeith Road, Edinburgh, UK",
+          "ok": "2026-11",
+          "src": "https://www.edinburghleisure.co.uk/activities/soft-play"
+        },
+        {
+          "name": {
+            "en": "Scrambles Soft Play",
+            "th": "สแครมเบิลส์ ซอฟต์เพลย์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "EICA, Ratho",
+            "th": "EICA ราโธ"
+          },
+          "what": {
+            "en": "Soft play with a large separate baby area and frames of their own for toddlers and juniors",
+            "th": "ซอฟต์เพลย์ที่มีโซนทารกแยกขนาดใหญ่ และโครงปีนแยกสำหรับเด็กเล็กกับเด็กโต"
+          },
+          "why": {
+            "en": "Toddler frames (18 months to 3) and junior frames (4 to 10) that parents can see from the café",
+            "th": "โครงปีนเด็กเล็ก (18 เดือน–3 ขวบ) และเด็กโต (4–10 ขวบ) พ่อแม่มองเห็นได้จากคาเฟ่"
+          },
+          "tip": {
+            "en": "Weekdays 09:30–16:30, weekends 09:00–16:30",
+            "th": "วันธรรมดา 09:30–16:30 เสาร์-อาทิตย์ 09:00–16:30"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Scrambles Soft Play, EICA, South Platt Hill, Ratho, Edinburgh, UK",
+          "ok": "2026-11",
+          "src": "https://www.edinburghleisure.co.uk/activities/soft-play/scrambles"
         }
       ]
     },
@@ -5321,6 +5401,86 @@
           "q": "Piglets Adventure Farm, Towthorpe Moor Lane, York YO32 9ST, UK",
           "ok": "2026-11",
           "src": "https://pigletsadventurefarm.com/"
+        },
+        {
+          "name": {
+            "en": "Askham Bog Nature Reserve",
+            "th": "เขตอนุรักษ์ธรรมชาติแอสกัมบ็อก"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Askham Bryan, York",
+            "th": "แอสกัมไบรอัน ยอร์ก"
+          },
+          "what": {
+            "en": "A 750 m boardwalk loop around the middle of Askham Bog, with a short walk to the pond",
+            "th": "ทางเดินไม้วนรอบใจกลางแอสกัมบ็อกยาว 750 ม. มีทางเดินสั้นๆ ไปบ่อน้ำ"
+          },
+          "why": {
+            "en": "A flat boardwalk loop that buggies can use, with Dexter cattle grazing there in summer",
+            "th": "ทางเดินไม้เรียบ เข็นรถเข็นเด็กได้ หน้าร้อนมีวัวพันธุ์เด็กซ์เตอร์มากินหญ้า"
+          },
+          "tip": {
+            "en": "Open at all times, best June to September; the boardwalk can be slippery when wet",
+            "th": "เปิดตลอดเวลา ช่วงที่ดีที่สุดคือมิถุนายนถึงกันยายน ทางเดินไม้ลื่นได้ตอนเปียก"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Askham Bog Nature Reserve, Askham Bryan, York, UK",
+          "ok": "2026-11",
+          "src": "https://www.ywt.org.uk/node/7432"
+        },
+        {
+          "name": {
+            "en": "Back Park play area",
+            "th": "สนามเด็กเล่นแบ็กพาร์ก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Balfour Street, Holgate",
+            "th": "Balfour Street โฮลเกต"
+          },
+          "what": {
+            "en": "A council play area with 10 play units, a bike track and ramps, and a ball-game unit",
+            "th": "สนามเด็กเล่นของเมือง มีเครื่องเล่น 10 ชิ้น ลู่จักรยานกับทางลาด และโซนเล่นบอล"
+          },
+          "why": {
+            "en": "Made for bigger children, with a bike track and ramps to try",
+            "th": "ทำไว้สำหรับเด็กโต มีลู่จักรยานและทางลาดให้ลอง"
+          },
+          "tip": {
+            "en": "Its own age range is 8 to 13; open at all times",
+            "th": "ช่วงอายุที่กำหนดไว้คือ 8–13 ปี เปิดตลอดเวลา"
+          },
+          "ages": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Back Park, Balfour Street, Holgate, York, UK",
+          "ok": "2026-11",
+          "src": "https://www.york.gov.uk/directory-record/2747/back-park-play-area"
         }
       ]
     }

@@ -4614,6 +4614,87 @@
           "book": "none",
           "q": "Ponte Vecchio, Florence, Italy",
           "src": "https://www.wanderluststorytellers.com/things-to-do-in-florence-with-kids/"
+        },
+        {
+          "name": {
+            "en": "Palaghiaccio Giglio Bianco",
+            "th": "ปาลากีอัชโช จีลีโอ เบียงโก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Lungarno Aldo Moro, Florence",
+            "th": "Lungarno Aldo Moro ฟลอเรนซ์"
+          },
+          "what": {
+            "en": "An indoor ice rink, home of the Giglio Bianco figure-skating school, with lessons for all ages and levels",
+            "th": "ลานสเกตน้ำแข็งในร่ม บ้านของโรงเรียนสเกตลีลาจีลีโอเบียงโก มีคลาสทุกวัยทุกระดับ"
+          },
+          "why": {
+            "en": "Children can start from their very first steps on the ice",
+            "th": "เด็กๆ เริ่มจากก้าวแรกบนน้ำแข็งได้"
+          },
+          "tip": {
+            "en": "Check this season's public sessions before you go",
+            "th": "เช็กรอบเปิดให้คนทั่วไปของฤดูนี้ก่อนไป"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Palaghiaccio Giglio Bianco, Lungarno Aldo Moro 7, Florence, Italy",
+          "ok": "2026-11",
+          "src": "https://www.gonews.it/2025/11/15/palaghiaccio-giglio-bianco-il-pattinaggio-artistico-ritorna-a-firenze/"
+        },
+        {
+          "name": {
+            "en": "Medici Riccardi Palace",
+            "th": "ปาลาซโซเมดีชีริกการ์ดี"
+          },
+          "local": "Palazzo Medici Riccardi",
+          "kind": "museum",
+          "area": {
+            "en": "Via Cavour, Florence",
+            "th": "Via Cavour ฟลอเรนซ์"
+          },
+          "what": {
+            "en": "The Medici palace, seen stop by stop through the courtyard, the frescoed rooms, a hidden passage and the libraries",
+            "th": "วังของตระกูลเมดีชี ชมทีละจุดตั้งแต่ลานกลาง ห้องภาพเฟรสโก ทางลับ และห้องสมุด"
+          },
+          "why": {
+            "en": "Children are curious about the courtyard, the hidden passage and the painted rooms",
+            "th": "เด็กๆ ตื่นเต้นกับลานกลาง ทางลับ และห้องที่มีภาพวาดบนผนัง"
+          },
+          "tip": {
+            "en": "Plan the visit around naps and meals, and tell the children it goes room by room",
+            "th": "วางเวลาไปให้ไม่ชนเวลานอนกลางวันและมื้ออาหาร และบอกเด็กๆ ว่าจะชมทีละห้อง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Palazzo Medici Riccardi, Via Cavour 3, Florence, Italy",
+          "ok": "2026-11",
+          "src": "https://www.pianetamamma.it/il-bambino/trasporto-e-viaggi/firenze-con-i-bambini-nel-palazzo-dei-medici-alla-scoperta-del-passaggio-segreto.html"
         }
     ]
     },
@@ -10578,6 +10659,47 @@
           "q": "Spiaggia del Bacan, Via dei Forti 26, 30141 Venezia, Italy",
           "ok": "2026-11",
           "src": "https://www.islands.com/1927086/sant-erasmo-venice-italy-least-visited-islands-uncrowded-lagoon-views"
+        },
+        {
+          "name": {
+            "en": "Creature di Gomma – Venice Vintage Toys",
+            "th": "เครอาตูเรดีกอมมา พิพิธภัณฑ์ของเล่นยางเวนิส"
+          },
+          "local": "Museo Creature di Gomma",
+          "kind": "museumkid",
+          "area": {
+            "en": "San Polo, by Campo San Stin",
+            "th": "ซานโปโล ใกล้ Campo San Stin"
+          },
+          "what": {
+            "en": "A small private museum of more than 6,000 vintage Italian rubber toys from the 1960s to the 1990s",
+            "th": "พิพิธภัณฑ์เอกชนเล็กๆ มีของเล่นยางอิตาลีรุ่นเก่ากว่า 6,000 ชิ้น จากยุค 1960 ถึง 1990"
+          },
+          "why": {
+            "en": "Pop-culture toys, and the museum runs workshops for little ones",
+            "th": "ของเล่นป๊อปคัลเจอร์ และพิพิธภัณฑ์จัดเวิร์กช็อปให้เด็กเล็ก"
+          },
+          "tip": {
+            "en": "Check the opening days on its own site before you go",
+            "th": "เช็กวันเปิดในเว็บของที่นั่นก่อนไป"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Creature di Gomma, Calle de la Vida 2390a, San Polo, Venice, Italy",
+          "ok": "2026-11",
+          "src": "https://www.genteveneta.it/venezia/creature-di-gomma-oltre-6000-i-visitatori/"
         }
     ]
     }

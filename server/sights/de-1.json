@@ -6499,6 +6499,87 @@
           "book": "none",
           "q": "Miramar, Waidallee 100, 69469 Weinheim, Germany",
           "src": "https://www.schwaebische.de/regional/baden-wuerttemberg/was-die-gaeste-mit-der-thermeneroeffnung-im-miramar-erwartet-4678611"
+        },
+        {
+          "name": {
+            "en": "Sprungbude Heidelberg",
+            "th": "ชพรุงบูเดอ ไฮเดลแบร์ก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Harbigweg, Kirchheim",
+            "th": "Harbigweg เคียร์ชไฮม์"
+          },
+          "what": {
+            "en": "An indoor trampoline and obstacle-course hall where children can let off steam in bad weather",
+            "th": "ฮอลล์แทรมโพลีนและด่านอุปสรรคในร่ม ให้เด็กได้วิ่งเล่นเต็มที่ตอนอากาศไม่ดี"
+          },
+          "why": {
+            "en": "Trampolines and an obstacle course train skill and balance, and grown-ups can join in",
+            "th": "แทรมโพลีนและด่านอุปสรรคช่วยฝึกความคล่องและการทรงตัว ผู้ใหญ่เล่นด้วยได้"
+          },
+          "tip": {
+            "en": "Check the opening days on its own site before you go",
+            "th": "เช็กวันเปิดในเว็บของที่นั่นก่อนไป"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Sprungbude Heidelberg, Harbigweg 1-3, Kirchheim, Heidelberg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.heidelberg24.de/region/tipps-fuer-sommerferien-beliebte-indoor-ausflugsziele-mit-kindern-spielplatz-familie-umgebung-regen-93847667.html"
+        },
+        {
+          "name": {
+            "en": "alla hopp Heidelberg",
+            "th": "อัลลา ฮ็อพ ไฮเดลแบร์ก"
+          },
+          "local": "alla hopp-Anlage Kirchheim",
+          "kind": "play",
+          "area": {
+            "en": "Harbigweg, Kirchheim",
+            "th": "Harbigweg เคียร์ชไฮม์"
+          },
+          "what": {
+            "en": "A free outdoor play area where children climb, hang, balance and run on equipment of different difficulty",
+            "th": "ลานเล่นกลางแจ้งฟรี เด็กปีน โหน ทรงตัว และวิ่งเล่นบนเครื่องเล่นหลายระดับความยาก"
+          },
+          "why": {
+            "en": "Equipment at several levels, so children of every age and their parents can play",
+            "th": "เครื่องเล่นมีหลายระดับ เด็กทุกวัยและพ่อแม่เล่นด้วยกันได้"
+          },
+          "tip": {
+            "en": "Check the weather before you go",
+            "th": "เช็กสภาพอากาศก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "alla hopp Heidelberg, Harbigweg 11, Kirchheim, Heidelberg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.heidelberg24.de/region/beliebte-ausflugsziele-mit-kindern-heidelberg-sommerferien-geheimtipp-tagesausflug-outdoor-freibad-93846717.html"
         }
       ]
     },
