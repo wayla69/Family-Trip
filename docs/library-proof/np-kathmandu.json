@@ -108,6 +108,55 @@
         }
       ],
       "estimates": "Ages and visit hours are placeholders; prices and opening notes are the pages' own."
+    },
+    {
+      "town": "np-kathmandu",
+      "kind": "sights",
+      "title": "Things to do — the Nepal Tourism Board's own pages, Google Maps only",
+      "checked": "2026-11-30",
+      "rule": "An official page (ntb.gov.np, the Nepal Tourism Board: Travel with Children, Nagarkot Sunrise and Sunset, Museums in Nepal), then Google Maps in the owner's Chrome, reviews sorted by newest: kept only when not marked closed with a review from the last six months.",
+      "added": [
+        {
+          "name": "Nagarkot view tower",
+          "src": "https://ntb.gov.np/en/nagarkot-sunrise-and-sunset",
+          "map": "Google Maps: Nagarkot Geodetic Survey Tower, a review 2 hours ago"
+        },
+        {
+          "name": "Changu Narayan Temple",
+          "src": "https://ntb.gov.np/en/nagarkot-sunrise-and-sunset",
+          "map": "Google Maps: Changu Narayan Temple, a review 3 hours ago"
+        },
+        {
+          "name": "National Museum of Nepal",
+          "src": "https://ntb.gov.np/en/national-museum-of-nepal",
+          "map": "Google Maps: National Museum of Nepal, a review 6 hours ago"
+        },
+        {
+          "name": "International Mountain Museum (Pokhara)",
+          "src": "https://ntb.gov.np/en/international-mountain-museum",
+          "map": "Google Maps: International Mountain Museum, a review 43 minutes ago"
+        },
+        {
+          "name": "Boating on Phewa Lake (Pokhara)",
+          "src": "https://ntb.gov.np/en/plan-your-trip/trip-ideas/travel-with-children",
+          "map": "Google Maps: Phewa Taal Boating, a review 2 days ago"
+        },
+        {
+          "name": "Devi's Falls (Pokhara)",
+          "src": "https://ntb.gov.np/en/plan-your-trip/trip-ideas/travel-with-children",
+          "map": "Google Maps: Devi's Fall Pokhara, a review 4 hours ago"
+        }
+      ],
+      "left_out": [
+        {
+          "name": "Underground caves and the robot museum near the World Peace Stupa",
+          "why": "the page names neither"
+        },
+        {
+          "name": "Paragliding and microlights, Pokhara",
+          "why": "age limits set by each company; no operator named"
+        }
+      ]
     }
   ]
 }
