@@ -3,7 +3,6 @@
   "towns": [
     {
       "place": "np-kathmandu",
-      "thin": true,
       "sights": [
         {
           "name": { "en": "Garden of Dreams", "th": "การ์เดนออฟดรีมส์" },
@@ -275,6 +274,252 @@
           },
           "q": "World Peace Pagoda, Pokhara",
           "ok": "2026-11"
+        },
+        {
+          "local": "Nagarkot",
+          "ok": "2026-11",
+          "name": {
+            "th": "หอชมวิวนาการ์โกต",
+            "en": "Nagarkot view tower"
+          },
+          "kind": "views",
+          "area": {
+            "th": "นาการ์โกต ห่างกาฐมาณฑุ 32 กม.",
+            "en": "Nagarkot, 32 km from Kathmandu"
+          },
+          "what": {
+            "th": "เนินเขาห่างกาฐมาณฑุ 32 กม. คนท้องถิ่นและนักท่องเที่ยวมาดูพระอาทิตย์ขึ้น ตก และวิวภูเขากว้าง ๆ จากหอชมวิว",
+            "en": "Hills 32 km from Kathmandu, popular with locals and visitors for sunrise, sunset and panoramic mountain views from the view tower"
+          },
+          "why": {
+            "th": "ดูพระอาทิตย์ขึ้นเหนือภูเขา",
+            "en": "Watch the sun come up over the mountains"
+          },
+          "tip": {
+            "th": "เดินไม่ไกลก็ถึงวัดชางกุนารายัน",
+            "en": "Changu Narayan is a short hike away"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Nagarkot Geodetic Survey Tower",
+          "src": "https://ntb.gov.np/en/nagarkot-sunrise-and-sunset"
+        },
+        {
+          "local": "Changu Narayan",
+          "ok": "2026-11",
+          "name": {
+            "th": "วัดชางกุนารายัน",
+            "en": "Changu Narayan Temple"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "ชางกุนารายัน เดินจากนาการ์โกตไม่ไกล",
+            "en": "Changunarayan, a short hike from Nagarkot"
+          },
+          "what": {
+            "th": "หนึ่งในวัดเก่าแก่ที่สุด เป็นมรดกโลกยูเนสโก รายล้อมด้วยต้นไม้เขียวขจี",
+            "en": "One of the oldest temples, a UNESCO World Heritage Site, surrounded by greenery"
+          },
+          "why": {
+            "th": "เดินผ่านเนินเขาเขียว ๆ ไปวัดเก่า",
+            "en": "A walk through green hills to an old temple"
+          },
+          "tip": {
+            "th": "เหมาะกับคนชอบเดินป่าและปั่นจักรยานภูเขา",
+            "en": "Good for hikers and mountain bikers too"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Changu Narayan Temple",
+          "src": "https://ntb.gov.np/en/nagarkot-sunrise-and-sunset"
+        },
+        {
+          "local": "Rastriya Sangrahalaya",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์แห่งชาติเนปาล",
+            "en": "National Museum of Nepal"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ชเฮานี ใกล้สวยัมภู",
+            "en": "Chhauni, near Swayambhu"
+          },
+          "what": {
+            "th": "พิพิธภัณฑ์ใหญ่ที่สุดของเนปาล อายุกว่าร้อยปี มีหอศิลป์ หอศิลป์พุทธ และพิพิธภัณฑ์ธรรมชาติวิทยา จัดแสดงอาวุธเก่า ชุดออกรบ และปืนใหญ่หนัง",
+            "en": "Nepal's largest museum, over a century old: an art gallery, a Buddhist art gallery and a natural history museum, with old weapons, battle costumes and a leather cannon"
+          },
+          "why": {
+            "th": "ชุดเกราะ ดาบ และปืนใหญ่ทำจากหนัง",
+            "en": "Old armour, swords and a cannon made of leather"
+          },
+          "tip": {
+            "th": "ส่วนธรรมชาติวิทยาอยู่ทางขวาเมื่อเข้าไป",
+            "en": "Natural history is on the right as you enter"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "National Museum of Nepal, Chhauni",
+          "src": "https://ntb.gov.np/en/national-museum-of-nepal"
+        },
+        {
+          "local": "International Mountain Museum",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์ภูเขานานาชาติ (โปขระ)",
+            "en": "International Mountain Museum (Pokhara)"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "โปขระ",
+            "en": "Pokhara"
+          },
+          "what": {
+            "th": "สมาคมนักปีนเขาเนปาลจัดตั้งในธีม \"คน ภูเขา และกิจกรรมบนภูเขา\" มีห้องจัดแสดงเรื่องชาวเขา ภูเขาทั่วโลก และการปีนเขา",
+            "en": "Set up by the Nepal Mountaineering Association on 'Man, Mountain and Mountain Activities', with halls on mountain people, the world's mountains and mountaineering"
+          },
+          "why": {
+            "th": "คนปีนภูเขาที่สูงที่สุดได้อย่างไร",
+            "en": "How people climb the highest mountains"
+          },
+          "tip": {
+            "th": "ตัวอาคารด้านนอกก็สวยสะดุดตา",
+            "en": "A striking building from outside too"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "International Mountain Museum, Pokhara",
+          "src": "https://ntb.gov.np/en/international-mountain-museum"
+        },
+        {
+          "local": "Phewa Tal",
+          "ok": "2026-11",
+          "name": {
+            "th": "พายเรือในทะเลสาบเพวา (โปขระ)",
+            "en": "Boating on Phewa Lake (Pokhara)"
+          },
+          "kind": "ride",
+          "area": {
+            "th": "เลคไซด์ โปขระ",
+            "en": "Lakeside, Pokhara"
+          },
+          "what": {
+            "th": "พายเรือบนน้ำนิ่งอย่างปลอดภัย นั่งเรือข้ามทะเลสาบสั้น ๆ แล้วเดินขึ้นเจดีย์สันติภาพโลก",
+            "en": "Safe boating on calm water; a short boat ride across the lake starts the hike up to the World Peace Stupa"
+          },
+          "why": {
+            "th": "นั่งเรือเงียบ ๆ มีภูเขาเป็นฉากหลัง",
+            "en": "A calm boat trip with the mountains behind"
+          },
+          "tip": {
+            "th": "เช้าหรือบ่ายเดินเล่นหรือขี่ม้ารอบทะเลสาบได้",
+            "en": "Walks or pony rides round the lake in the morning or afternoon"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Phewa Taal Boating, Pokhara",
+          "src": "https://ntb.gov.np/en/plan-your-trip/trip-ideas/travel-with-children"
+        },
+        {
+          "local": "Devi's Fall",
+          "ok": "2026-11",
+          "name": {
+            "th": "น้ำตกเดวี (โปขระ)",
+            "en": "Devi's Falls (Pokhara)"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "โปขระ ใต้เจดีย์สันติภาพโลก",
+            "en": "Pokhara, below the World Peace Stupa"
+          },
+          "what": {
+            "th": "น้ำตกบนทางลงอีกฝั่งของเจดีย์สันติภาพโลก ใกล้ถ้ำใต้ดิน",
+            "en": "A waterfall on the way down the far side from the World Peace Stupa, near the underground caves"
+          },
+          "why": {
+            "th": "น้ำตกปิดท้ายทางเดินจากเจดีย์",
+            "en": "A waterfall at the end of the stupa walk"
+          },
+          "tip": {
+            "th": "ไปต่อจากการเดินขึ้นเจดีย์",
+            "en": "Pair it with the stupa hike"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Devi's Fall, Pokhara",
+          "src": "https://ntb.gov.np/en/plan-your-trip/trip-ideas/travel-with-children"
         }
       ]
     }
