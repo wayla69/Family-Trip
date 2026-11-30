@@ -687,6 +687,416 @@
           },
           "q": "The Joy of Toys, Clarke Quay Central, 6 Eu Tong Sen Street, Singapore",
           "ok": "2026-11"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนน้ำแอดเวนเจอร์โคฟ",
+            "en": "Adventure Cove Waterpark"
+          },
+          "kind": "play",
+          "area": {
+            "th": "รีสอร์ตส์เวิลด์ เซ็นโตซ่า",
+            "en": "Resorts World Sentosa"
+          },
+          "what": {
+            "th": "สวนน้ำบนเกาะเซ็นโตซ่า มีสไลเดอร์ ดำน้ำตื้นดูปลา และแม่น้ำไหลเอื่อย",
+            "en": "A water park on Sentosa with water slides, snorkelling among fish and a lazy river"
+          },
+          "why": {
+            "th": "สไลเดอร์ ดูปลา และล่องแม่น้ำช้า ๆ ในวันเดียว",
+            "en": "Slides, fish and a gentle river ride in one day"
+          },
+          "tip": {
+            "th": "พกชุดว่ายน้ำและครีมกันแดด เช็กเกณฑ์ส่วนสูงของสไลเดอร์ใหญ่",
+            "en": "Bring swimwear and sun cream; check the height rules for the big slides"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 4,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "Adventure Cove Waterpark, Sentosa, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/family-fun/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "ไวลด์ไวลด์เว็ต",
+            "en": "Wild Wild Wet"
+          },
+          "kind": "play",
+          "area": {
+            "th": "ปาซีร์ริส",
+            "en": "Pasir Ris"
+          },
+          "what": {
+            "th": "สวนน้ำที่มีสไลเดอร์และโซนเล่นน้ำสำหรับทั้งครอบครัว",
+            "en": "A water park of slides and splash zones for the whole family"
+          },
+          "why": {
+            "th": "วันเล่นน้ำสนุก ๆ ฝั่งตะวันออก",
+            "en": "A big splash day out east"
+          },
+          "tip": {
+            "th": "อยู่ที่ปาซีร์ริส ฝั่งตะวันออกของเกาะ",
+            "en": "In Pasir Ris, in the east of the island"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 4,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "Wild Wild Wet, Downtown East, Pasir Ris, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/family-fun/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "ศูนย์ดิสคัฟเวอรีสิงคโปร์",
+            "en": "Singapore Discovery Centre"
+          },
+          "kind": "museumkid",
+          "area": {
+            "th": "จูรงเวสต์",
+            "en": "Jurong West"
+          },
+          "what": {
+            "th": "นิทรรศการแบบโต้ตอบเรื่องสิงคโปร์สำหรับทั้งครอบครัว เรียนรู้ผ่านหลายประสาทสัมผัส",
+            "en": "Interactive exhibits about Singapore for the whole family, a multi-sensory place to learn"
+          },
+          "why": {
+            "th": "มีของให้ลองเล่นสำหรับวันฝนตก",
+            "en": "Hands-on exhibits for a rainy day"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Singapore Discovery Centre, 510 Upper Jurong Road, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/family-fun/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "ซูเปอร์ทรีโกรฟ การ์เดนส์บายเดอะเบย์",
+            "en": "Supertree Grove, Gardens by the Bay"
+          },
+          "kind": "park",
+          "area": {
+            "th": "มารีน่าเบย์",
+            "en": "Marina Bay"
+          },
+          "what": {
+            "th": "ต้นไม้ยักษ์ของการ์เดนส์บายเดอะเบย์ ที่เมืองกับธรรมชาติมาเจอกัน",
+            "en": "The giant tree-like towers of Gardens by the Bay, where city and greenery meet"
+          },
+          "why": {
+            "th": "ต้นไม้ยักษ์ให้แหงนมอง",
+            "en": "Huge trees to look up at"
+          },
+          "tip": {
+            "th": "โดมทั้งสองอยู่ในคลังแล้วในชื่อ Flower Dome and Cloud Forest",
+            "en": "The domes are already in the library as Flower Dome and Cloud Forest"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Supertree Grove, Gardens by the Bay, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/city-in-nature/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "สวนฟอร์ตแคนนิง",
+            "en": "Fort Canning Park"
+          },
+          "kind": "park",
+          "area": {
+            "th": "โดบีกอต",
+            "en": "Dhoby Ghaut"
+          },
+          "what": {
+            "th": "สวนบนเนินกลางเมือง มีโบราณสถานและสวนประวัติศาสตร์ บางครั้งมีคอนเสิร์ต",
+            "en": "A hilltop park in the city of old relics and historic gardens, with the occasional concert"
+          },
+          "why": {
+            "th": "พื้นที่สีเขียวใจกลางเมือง",
+            "en": "Green space in the middle of the city"
+          },
+          "tip": {
+            "th": "ทางเดินบนเนินมีทางลาดและบันได",
+            "en": "Paths on the hill have slopes and steps"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Fort Canning Park, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/city-in-nature/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "เกาะปูเลาอูบิน",
+            "en": "Pulau Ubin"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "สิงคโปร์ตะวันออกเฉียงเหนือ",
+            "en": "North-east Singapore"
+          },
+          "what": {
+            "th": "เกาะที่มีเส้นทางปั่นจักรยาน พายเรือคายัก และบรรยากาศหมู่บ้านแบบเก่า",
+            "en": "An island with cycling trails, kayaking and an old village charm"
+          },
+          "why": {
+            "th": "ปั่นจักรยานผ่านสิงคโปร์แบบเก่าที่เงียบกว่า",
+            "en": "A bike ride through a quieter, older Singapore"
+          },
+          "tip": {
+            "th": "ต้องนั่งเรือไป เช็กการเดินทางก่อนไป",
+            "en": "Reached by boat; check the crossing before going"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 4,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Pulau Ubin, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/city-in-nature/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "สะพานเฮนเดอร์สันเวฟส์และเซาเทิร์นริดจ์",
+            "en": "Henderson Waves and the Southern Ridges"
+          },
+          "kind": "views",
+          "area": {
+            "th": "เซาเทิร์นริดจ์",
+            "en": "Southern Ridges"
+          },
+          "what": {
+            "th": "สะพานคนเดินที่สูงที่สุดของสิงคโปร์ รูปทรงเหมือนคลื่น บนเส้นทางเดินผ่านยอดไม้และวิวเมือง",
+            "en": "Singapore's highest pedestrian bridge, with its wave-like shape, on a walk of treetop paths and city views"
+          },
+          "why": {
+            "th": "เดินท่ามกลางยอดไม้ มีสะพานโค้งให้ข้าม",
+            "en": "A walk in the trees with a curvy bridge to cross"
+          },
+          "tip": {
+            "th": "ไปตอนเช้าหรือบ่ายแก่ ๆ ตอนเที่ยงร้อนมาก",
+            "en": "Go in the morning or late afternoon; it is hot at midday"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Henderson Waves, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/city-in-nature/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "ชิงช้าสวรรค์สิงคโปร์ฟลายเออร์",
+            "en": "Singapore Flyer"
+          },
+          "kind": "ride",
+          "area": {
+            "th": "มารีน่าเบย์",
+            "en": "Marina Bay"
+          },
+          "what": {
+            "th": "ชิงช้าสวรรค์ใหญ่ที่สุดในเอเชีย เห็นวิวมารีน่าเบย์กว้างไกล",
+            "en": "Asia's largest observation wheel, with wide views over Marina Bay"
+          },
+          "why": {
+            "th": "นั่งช้า ๆ ขึ้นไปสูงเหนืออ่าว",
+            "en": "A slow ride high above the bay"
+          },
+          "tip": {
+            "th": "ช่วงคนเยอะควรจองล่วงหน้า",
+            "en": "Book ahead at busy times"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "Singapore Flyer, 30 Raffles Avenue, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/iconic-architecture/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์เปอรานากัน",
+            "en": "Peranakan Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "ถนนอาร์เมเนียน",
+            "en": "Armenian Street"
+          },
+          "what": {
+            "th": "พิพิธภัณฑ์วัฒนธรรมเปอรานากัน มีศิลปะและข้าวของแบบดั้งเดิม",
+            "en": "A museum of Peranakan culture, with traditional art and objects"
+          },
+          "why": {
+            "th": "มีศิลปะและข้าวของเปอรานากันแบบดั้งเดิมให้ดู",
+            "en": "Traditional Peranakan art and objects to look at"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Peranakan Museum, 39 Armenian Street, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/culture-heritage/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "name": {
+            "th": "คาตองและจูเชียต บ้านเปอรานากัน",
+            "en": "Katong and Joo Chiat (Peranakan Houses)"
+          },
+          "kind": "oldtown",
+          "area": {
+            "th": "ถนนคุนเส็ง จูเชียต",
+            "en": "Koon Seng Road, Joo Chiat"
+          },
+          "what": {
+            "th": "ย่านมรดกเปอรานากัน มีตึกแถวสีสันสดใสและร้านบูติก",
+            "en": "A neighbourhood of Peranakan heritage, colourful shophouses and boutiques"
+          },
+          "why": {
+            "th": "บ้านสีพาสเทลเรียงกันให้เดินดูและถ่ายรูป",
+            "en": "Rows of pastel houses to walk past and photograph"
+          },
+          "tip": {
+            "th": "บ้านเปอรานากันอยู่บนถนนคุนเส็ง",
+            "en": "The Peranakan houses are on Koon Seng Road"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Peranakan Houses, Koon Seng Road, Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/culture-heritage/"
         }
       ]
     }

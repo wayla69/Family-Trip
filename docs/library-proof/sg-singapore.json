@@ -1,86 +1,163 @@
 {
   "town": "sg-singapore",
-  "kind": "eats + sights",
-  "checked": "2026-11-23",
-  "rule": "library-check.cjs, then the Google Maps Reviews tab sorted by newest: ok only when not marked closed, with a review from the last six months, and the map's name matching the page's.",
-  "agents": "one Haiku agent; 10 rows from Little Day Out (Jan 2025, Jul 2026) and Bykido (Sep 2026) passed library-check.cjs, all 10 went in",
-  "added": [
+  "rounds": [
     {
-      "name": "Small Batch (Botanic Gardens)",
-      "page_name": "Small Batch",
-      "src": "https://www.littledayout.com/amazing-list-kid-friendly-cafes-restaurants-with-playgrounds-play-spaces/",
-      "date": "2026-07",
-      "map": "Google Maps 'Small Batch @ Botanic Gardens', 821 reviews, newest shown '15 days ago'"
+      "kind": "eats + sights",
+      "checked": "2026-11-23",
+      "rule": "library-check.cjs, then the Google Maps Reviews tab sorted by newest: ok only when not marked closed, with a review from the last six months, and the map's name matching the page's.",
+      "agents": "one Haiku agent; 10 rows from Little Day Out (Jan 2025, Jul 2026) and Bykido (Sep 2026) passed library-check.cjs, all 10 went in",
+      "added": [
+        {
+          "name": "Small Batch (Botanic Gardens)",
+          "page_name": "Small Batch",
+          "src": "https://www.littledayout.com/amazing-list-kid-friendly-cafes-restaurants-with-playgrounds-play-spaces/",
+          "date": "2026-07",
+          "map": "Google Maps 'Small Batch @ Botanic Gardens', 821 reviews, newest shown '15 days ago'"
+        },
+        {
+          "name": "Park Side (Botanic Gardens)",
+          "page_name": "Park Side",
+          "src": "https://www.littledayout.com/amazing-list-kid-friendly-cafes-restaurants-with-playgrounds-play-spaces/",
+          "date": "2026-07",
+          "map": "Google Maps 484 reviews, newest shown '2 days ago'"
+        },
+        {
+          "name": "Food Republic (313@Somerset)",
+          "page_name": "Food Republic at 313 @ Somerset",
+          "src": "https://www.littledayout.com/amazing-list-kid-friendly-cafes-restaurants-with-playgrounds-play-spaces/",
+          "date": "2026-07",
+          "map": "Google Maps 'Food Republic 313@somerset', 2,495 reviews, newest shown '2 days ago'"
+        },
+        {
+          "name": "Wildseed Café (The Garage, Botanic Gardens)",
+          "page_name": "Wildseed Cafe",
+          "src": "https://www.littledayout.com/amazing-list-kid-friendly-cafes-restaurants-with-playgrounds-play-spaces/",
+          "date": "2026-07",
+          "map": "Google Maps 'Wildseed Cafe At The Garage', 1,995 reviews, newest shown '2 days ago'"
+        },
+        {
+          "name": "Gyukatsu Kyoto Katsugyu (Parkway Parade)",
+          "page_name": "Gyukatsu Kyoto Katsugyu, Parkway Parade",
+          "src": "https://www.littledayout.com/kids-eat-free-promotions-deals-singapore/",
+          "date": "2025-01",
+          "map": "Google Maps 59 reviews, newest shown '11 hours ago'"
+        },
+        {
+          "name": "Papi's Tacos (Jalan Besar)",
+          "page_name": "Papi’s Jalan Besar",
+          "src": "https://www.littledayout.com/kids-eat-free-promotions-deals-singapore/",
+          "date": "2025-01",
+          "map": "Google Maps 'Papi's Tacos Jalan Besar', 173 reviews, newest shown '10 hours ago'"
+        },
+        {
+          "name": "WonderGround at The Artground",
+          "page_name": "WonderGround @ The Artground One Holland Village",
+          "src": "https://www.bykido.com/blogs/playgrounds-and-more/list-of-indoor-playgrounds-in-singapore-to-bring-your-kid-out-wip",
+          "date": "2026-09",
+          "map": "Google Maps 'The Artground @ OHV', 127 reviews, newest shown '8 days ago'"
+        },
+        {
+          "name": "Splash@Kidz Amaze (SAFRA Punggol)",
+          "page_name": "Splash@Kidz Amaze",
+          "src": "https://www.bykido.com/blogs/playgrounds-and-more/list-of-indoor-playgrounds-in-singapore-to-bring-your-kid-out-wip",
+          "date": "2026-09",
+          "map": "Google Maps 'SAFRA Splash @ Kidz Amaze Water Playground (SAFRA Punggol)', 688 reviews, newest shown '1 day ago'"
+        },
+        {
+          "name": "T-Play Khatib",
+          "page_name": "T-Play at HomeTeamNS Khatib",
+          "src": "https://www.bykido.com/blogs/playgrounds-and-more/list-of-indoor-playgrounds-in-singapore-to-bring-your-kid-out-wip",
+          "date": "2026-09",
+          "map": "Google Maps 'T-Play Khatib', 1,584 reviews, newest shown '20 days ago'"
+        },
+        {
+          "name": "The Joy of Toys",
+          "page_name": "The Joy of Toys",
+          "src": "https://www.bykido.com/blogs/playgrounds-and-more/list-of-indoor-playgrounds-in-singapore-to-bring-your-kid-out-wip",
+          "date": "2026-09",
+          "map": "Google Maps 275 reviews, newest shown 'last month'"
+        }
+      ],
+      "left_out": [
+        {
+          "name": "Little Steps Asia pages",
+          "why": "blocked, not read"
+        }
+      ],
+      "estimates": "Ages and visit hours are placeholders; prices and opening notes are the pages' own."
     },
     {
-      "name": "Park Side (Botanic Gardens)",
-      "page_name": "Park Side",
-      "src": "https://www.littledayout.com/amazing-list-kid-friendly-cafes-restaurants-with-playgrounds-play-spaces/",
-      "date": "2026-07",
-      "map": "Google Maps 484 reviews, newest shown '2 days ago'"
-    },
-    {
-      "name": "Food Republic (313@Somerset)",
-      "page_name": "Food Republic at 313 @ Somerset",
-      "src": "https://www.littledayout.com/amazing-list-kid-friendly-cafes-restaurants-with-playgrounds-play-spaces/",
-      "date": "2026-07",
-      "map": "Google Maps 'Food Republic 313@somerset', 2,495 reviews, newest shown '2 days ago'"
-    },
-    {
-      "name": "Wildseed Café (The Garage, Botanic Gardens)",
-      "page_name": "Wildseed Cafe",
-      "src": "https://www.littledayout.com/amazing-list-kid-friendly-cafes-restaurants-with-playgrounds-play-spaces/",
-      "date": "2026-07",
-      "map": "Google Maps 'Wildseed Cafe At The Garage', 1,995 reviews, newest shown '2 days ago'"
-    },
-    {
-      "name": "Gyukatsu Kyoto Katsugyu (Parkway Parade)",
-      "page_name": "Gyukatsu Kyoto Katsugyu, Parkway Parade",
-      "src": "https://www.littledayout.com/kids-eat-free-promotions-deals-singapore/",
-      "date": "2025-01",
-      "map": "Google Maps 59 reviews, newest shown '11 hours ago'"
-    },
-    {
-      "name": "Papi's Tacos (Jalan Besar)",
-      "page_name": "Papi’s Jalan Besar",
-      "src": "https://www.littledayout.com/kids-eat-free-promotions-deals-singapore/",
-      "date": "2025-01",
-      "map": "Google Maps 'Papi's Tacos Jalan Besar', 173 reviews, newest shown '10 hours ago'"
-    },
-    {
-      "name": "WonderGround at The Artground",
-      "page_name": "WonderGround @ The Artground One Holland Village",
-      "src": "https://www.bykido.com/blogs/playgrounds-and-more/list-of-indoor-playgrounds-in-singapore-to-bring-your-kid-out-wip",
-      "date": "2026-09",
-      "map": "Google Maps 'The Artground @ OHV', 127 reviews, newest shown '8 days ago'"
-    },
-    {
-      "name": "Splash@Kidz Amaze (SAFRA Punggol)",
-      "page_name": "Splash@Kidz Amaze",
-      "src": "https://www.bykido.com/blogs/playgrounds-and-more/list-of-indoor-playgrounds-in-singapore-to-bring-your-kid-out-wip",
-      "date": "2026-09",
-      "map": "Google Maps 'SAFRA Splash @ Kidz Amaze Water Playground (SAFRA Punggol)', 688 reviews, newest shown '1 day ago'"
-    },
-    {
-      "name": "T-Play Khatib",
-      "page_name": "T-Play at HomeTeamNS Khatib",
-      "src": "https://www.bykido.com/blogs/playgrounds-and-more/list-of-indoor-playgrounds-in-singapore-to-bring-your-kid-out-wip",
-      "date": "2026-09",
-      "map": "Google Maps 'T-Play Khatib', 1,584 reviews, newest shown '20 days ago'"
-    },
-    {
-      "name": "The Joy of Toys",
-      "page_name": "The Joy of Toys",
-      "src": "https://www.bykido.com/blogs/playgrounds-and-more/list-of-indoor-playgrounds-in-singapore-to-bring-your-kid-out-wip",
-      "date": "2026-09",
-      "map": "Google Maps 275 reviews, newest shown 'last month'"
+      "town": "sg-singapore",
+      "kind": "sights",
+      "title": "Things to do — the Singapore Tourism Board's own pages (family fun, city in nature, iconic architecture, culture and heritage), Google Maps only",
+      "checked": "2026-11-30",
+      "rule": "An official page (Visit Singapore, the Singapore Tourism Board), then Google Maps in the owner's Chrome, reviews sorted by newest: kept only when not marked closed with a review from the last six months.",
+      "added": [
+        {
+          "name": "Adventure Cove Waterpark",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/family-fun/",
+          "map": "Google Maps: a review 3 days ago"
+        },
+        {
+          "name": "Wild Wild Wet",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/family-fun/",
+          "map": "Google Maps: a review 3 hours ago"
+        },
+        {
+          "name": "Singapore Discovery Centre",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/family-fun/",
+          "map": "Google Maps: a review 2 hours ago"
+        },
+        {
+          "name": "Supertree Grove, Gardens by the Bay",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/city-in-nature/",
+          "map": "Google Maps: a review a minute ago"
+        },
+        {
+          "name": "Fort Canning Park",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/city-in-nature/",
+          "map": "Google Maps: a review 2 hours ago"
+        },
+        {
+          "name": "Pulau Ubin",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/city-in-nature/",
+          "map": "Google Maps: a review 3 days ago"
+        },
+        {
+          "name": "Henderson Waves and the Southern Ridges",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/city-in-nature/",
+          "map": "Google Maps: Henderson Waves, a review 3 days ago"
+        },
+        {
+          "name": "Singapore Flyer",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/iconic-architecture/",
+          "map": "Google Maps: a review 8 hours ago"
+        },
+        {
+          "name": "Peranakan Museum",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/culture-heritage/",
+          "map": "Google Maps: a review 3 days ago"
+        },
+        {
+          "name": "Katong and Joo Chiat (Peranakan Houses)",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/culture-heritage/",
+          "map": "Google Maps: Peranakan Houses, a review 2 days ago"
+        }
+      ],
+      "left_out": [
+        {
+          "name": "Chinatown, Little India, Kampong Gelam",
+          "why": "Google Maps lists them only as areas, with no reviews to check"
+        },
+        {
+          "name": "Bounce Singapore",
+          "why": "several branches; no single place to point to"
+        },
+        {
+          "name": "ArtScience Laboratory",
+          "why": "inside the ArtScience Museum, already in the library"
+        }
+      ]
     }
-  ],
-  "left_out": [
-    {
-      "name": "Little Steps Asia pages",
-      "why": "blocked, not read"
-    }
-  ],
-  "estimates": "Ages and visit hours are placeholders; prices and opening notes are the pages' own."
+  ]
 }
