@@ -4526,6 +4526,457 @@
           "book": "none",
           "q": "Tin Shui Wai Park, Tin Shui Wai, New Territories",
           "src": "https://www.lcsd.gov.hk/en/parks/tswp/intro.html"
+        },
+        {
+          "local": "淺水灣泳灘",
+          "ok": "2026-11",
+          "kind": "beach",
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "tip": {
+            "th": "ลงน้ำเฉพาะระหว่างธงตอนไลฟ์การ์ดประจำ",
+            "en": "Swim only between the flags when lifeguards are on duty"
+          },
+          "name": {
+            "th": "หาดรีพัลส์เบย์",
+            "en": "Repulse Bay Beach"
+          },
+          "area": {
+            "th": "ถนนบีช รีพัลส์เบย์",
+            "en": "Beach Road, Repulse Bay"
+          },
+          "what": {
+            "th": "หาดยอดนิยมฝั่งใต้ มีร้านอาหาร ร้านของว่าง ห้องเปลี่ยนเสื้อ ฝักบัว และแพลอยน้ำ",
+            "en": "A popular south-side beach with a restaurant, a kiosk, changing rooms, showers and a swimming raft"
+          },
+          "why": {
+            "th": "มีทุกอย่างที่ครอบครัวต้องใช้สำหรับวันชายหาด มีสนามเด็กเล่นข้างหาด",
+            "en": "Everything a family needs for a beach day, with a playground by the sand"
+          },
+          "q": "Repulse Bay Beach, Beach Road, Repulse Bay",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-hk/beach-address-south.html"
+        },
+        {
+          "local": "深水灣泳灘",
+          "ok": "2026-11",
+          "kind": "beach",
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "tip": {
+            "th": "ลงน้ำเฉพาะระหว่างธงตอนไลฟ์การ์ดประจำ",
+            "en": "Swim only between the flags when lifeguards are on duty"
+          },
+          "name": {
+            "th": "หาดดีปวอเตอร์เบย์",
+            "en": "Deep Water Bay Beach"
+          },
+          "area": {
+            "th": "ถนนไอส์แลนด์ ดีปวอเตอร์เบย์",
+            "en": "Island Road, Deep Water Bay"
+          },
+          "what": {
+            "th": "หาดฝั่งใต้ มีร้านอาหารด่วน เตาบาร์บีคิว 35 เตา ห้องเปลี่ยนเสื้อ ฝักบัว และแพลอยน้ำ",
+            "en": "A south-side beach with a fast-food kiosk, 35 barbecue pits, changing rooms, showers and a raft"
+          },
+          "why": {
+            "th": "ว่ายน้ำแล้วปิ้งบาร์บีคิวริมหาด",
+            "en": "Swim, then a barbecue by the sand"
+          },
+          "q": "Deep Water Bay Beach, Island Road, Hong Kong",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-hk/beach-address-south.html"
+        },
+        {
+          "local": "聖士提反灣泳灘",
+          "ok": "2026-11",
+          "kind": "beach",
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "tip": {
+            "th": "ลงน้ำเฉพาะระหว่างธงตอนไลฟ์การ์ดประจำ",
+            "en": "Swim only between the flags when lifeguards are on duty"
+          },
+          "name": {
+            "th": "หาดเซนต์สตีเฟน",
+            "en": "St. Stephen's Beach"
+          },
+          "area": {
+            "th": "ทางหว่องหม่ากก สแตนลีย์",
+            "en": "Wong Ma Kok Path, Stanley"
+          },
+          "what": {
+            "th": "หาดเล็กที่สแตนลีย์ มีร้านของว่าง เตาบาร์บีคิว 14 เตา ห้องเปลี่ยนเสื้อ ฝักบัว และแพลอยน้ำ",
+            "en": "A small Stanley beach with a kiosk, 14 barbecue pits, changing rooms, showers and a raft"
+          },
+          "why": {
+            "th": "หาดเล็กกว่าในสแตนลีย์ มีเตาบาร์บีคิว",
+            "en": "A smaller beach in Stanley with barbecue pits"
+          },
+          "q": "St. Stephen's Beach, Wong Ma Kok Path, Stanley",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-hk/beach-address-south.html"
+        },
+        {
+          "local": "洪聖爺灣泳灘",
+          "ok": "2026-11",
+          "kind": "beach",
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "tip": {
+            "th": "ลงน้ำเฉพาะระหว่างธงตอนไลฟ์การ์ดประจำ",
+            "en": "Swim only between the flags when lifeguards are on duty"
+          },
+          "name": {
+            "th": "หาดหุ่งชิงเย",
+            "en": "Hung Shing Yeh Beach"
+          },
+          "area": {
+            "th": "หยุงชุวาน เกาะลัมมา",
+            "en": "Yung Shue Wan, Lamma Island"
+          },
+          "what": {
+            "th": "หาดที่หยุงชุวานบนเกาะลัมมา มีเตาบาร์บีคิวเก้าเตา ห้องเปลี่ยนเสื้อ และฝักบัว",
+            "en": "A beach at Yung Shue Wan on Lamma, with nine barbecue pits, changing rooms and showers"
+          },
+          "why": {
+            "th": "วันชายหาดบนเกาะลัมมา",
+            "en": "A beach day on Lamma"
+          },
+          "q": "Hung Shing Yeh Beach, Lamma Island",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-nt/beach-address-is.html"
+        },
+        {
+          "local": "長洲東灣泳灘",
+          "ok": "2026-11",
+          "kind": "beach",
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "tip": {
+            "th": "ลงน้ำเฉพาะระหว่างธงตอนไลฟ์การ์ดประจำ",
+            "en": "Swim only between the flags when lifeguards are on duty"
+          },
+          "name": {
+            "th": "หาดตุงวาน เกาะเชิงเชา",
+            "en": "Cheung Chau Tung Wan Beach"
+          },
+          "area": {
+            "th": "ถนนชายหาด เกาะเชิงเชา",
+            "en": "Cheung Chau Beach Road, Cheung Chau"
+          },
+          "what": {
+            "th": "หาดหลักของเกาะเชิงเชา มีห้องเปลี่ยนเสื้อ ฝักบัว และแพลอยน้ำ",
+            "en": "Cheung Chau’s main beach, with changing rooms, showers and a raft"
+          },
+          "why": {
+            "th": "ว่ายน้ำระหว่างวันเที่ยวเกาะเชิงเชา",
+            "en": "A swim on a day out on Cheung Chau"
+          },
+          "q": "Tung Wan Beach, Cheung Chau",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-nt/beach-address-is.html"
+        },
+        {
+          "local": "塘福泳灘",
+          "ok": "2026-11",
+          "kind": "beach",
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "tip": {
+            "th": "ลงน้ำเฉพาะระหว่างธงตอนไลฟ์การ์ดประจำ",
+            "en": "Swim only between the flags when lifeguards are on duty"
+          },
+          "name": {
+            "th": "หาดตองฟุก",
+            "en": "Tong Fuk Beach"
+          },
+          "area": {
+            "th": "ถนนเซาท์ลันเตา เกาะลันเตา",
+            "en": "South Lantau Road, Lantau"
+          },
+          "what": {
+            "th": "หาดบนลันเตาใต้ มีห้องเปลี่ยนเสื้อและฝักบัว",
+            "en": "A South Lantau beach with changing rooms and showers"
+          },
+          "why": {
+            "th": "อีกหาดบนลันเตาใต้ ไปคู่กับเชิงซาได้",
+            "en": "Another South Lantau beach to pair with Cheung Sha"
+          },
+          "q": "Tong Fuk Beach, South Lantau Road, Lantau Island",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-nt/beach-address-is.html"
+        },
+        {
+          "local": "廈門灣泳灘",
+          "ok": "2026-11",
+          "kind": "beach",
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "tip": {
+            "th": "ลงน้ำเฉพาะระหว่างธงตอนไลฟ์การ์ดประจำ",
+            "en": "Swim only between the flags when lifeguards are on duty"
+          },
+          "name": {
+            "th": "หาดทรีโอ",
+            "en": "Trio Beach"
+          },
+          "area": {
+            "th": "ปากซาวาน ไซกง",
+            "en": "Hebe Haven (Pak Sha Wan), Sai Kung"
+          },
+          "what": {
+            "th": "หาดไซกง มีร้านของว่าง เตาบาร์บีคิว 20 เตา ห้องเปลี่ยนเสื้อ ฝักบัว แพลอยน้ำ และสนามเด็กเล่น",
+            "en": "A Sai Kung beach with a kiosk, 20 barbecue pits, changing rooms, showers, a raft and a children’s playground"
+          },
+          "why": {
+            "th": "มีทั้งทราย สนามเด็กเล่น และบาร์บีคิวในที่เดียว",
+            "en": "Sand, a playground and barbecues together"
+          },
+          "q": "Trio Beach, Hebe Haven, Sai Kung",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-nt/beach-address-sk.html"
+        },
+        {
+          "local": "銀線灣泳灘",
+          "ok": "2026-11",
+          "kind": "beach",
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "tip": {
+            "th": "ลงน้ำเฉพาะระหว่างธงตอนไลฟ์การ์ดประจำ",
+            "en": "Swim only between the flags when lifeguards are on duty"
+          },
+          "name": {
+            "th": "หาดซิลเวอร์สแตรนด์",
+            "en": "Silverstrand Beach"
+          },
+          "area": {
+            "th": "ถนนเคลียร์วอเตอร์เบย์ ไซกง",
+            "en": "Clear Water Bay Road, Sai Kung"
+          },
+          "what": {
+            "th": "หาดริมถนนเคลียร์วอเตอร์เบย์ มีร้านของว่าง ห้องเปลี่ยนเสื้อ ฝักบัว ตู้เก็บของ และแพลอยน้ำ",
+            "en": "A beach off Clear Water Bay Road with a kiosk, changing rooms, showers, lockers and a raft"
+          },
+          "why": {
+            "th": "หาดที่ไปง่าย อยู่ใกล้ถนน",
+            "en": "An easy beach close to the road"
+          },
+          "q": "Silverstrand Beach, Clear Water Bay Road, Sai Kung",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-nt/beach-address-sk.html"
+        },
+        {
+          "local": "清水灣第一灣泳灘",
+          "ok": "2026-11",
+          "kind": "beach",
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "tip": {
+            "th": "ลงน้ำเฉพาะระหว่างธงตอนไลฟ์การ์ดประจำ",
+            "en": "Swim only between the flags when lifeguards are on duty"
+          },
+          "name": {
+            "th": "หาดเคลียร์วอเตอร์เบย์ที่หนึ่ง",
+            "en": "Clear Water Bay First Beach"
+          },
+          "area": {
+            "th": "ไท่วานเทา ถนนเคลียร์วอเตอร์เบย์",
+            "en": "Tai Wan Tau, Clear Water Bay Road"
+          },
+          "what": {
+            "th": "หาดเคลียร์วอเตอร์เบย์ มีเตาบาร์บีคิว 15 เตา ห้องเปลี่ยนเสื้อ ฝักบัว ตู้เก็บของ และแพลอยน้ำ",
+            "en": "A Clear Water Bay beach with 15 barbecue pits, changing rooms, showers, lockers and a raft"
+          },
+          "why": {
+            "th": "ปิ้งบาร์บีคิวและว่ายน้ำที่เคลียร์วอเตอร์เบย์",
+            "en": "Barbecues and a swim in Clear Water Bay"
+          },
+          "q": "Clear Water Bay First Beach, Sai Kung",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-nt/beach-address-sk.html"
+        },
+        {
+          "local": "大埔龍尾泳灘",
+          "ok": "2026-11",
+          "kind": "beach",
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "tip": {
+            "th": "ลงน้ำเฉพาะระหว่างธงตอนไลฟ์การ์ดประจำ",
+            "en": "Swim only between the flags when lifeguards are on duty"
+          },
+          "name": {
+            "th": "หาดหลุงเหม่ย",
+            "en": "Lung Mei Beach"
+          },
+          "area": {
+            "th": "168 ถนนติงกก ไท่โป",
+            "en": "168 Ting Kok Road, Tai Po"
+          },
+          "what": {
+            "th": "หาดในไท่โป มีร้านของว่าง ห้องเปลี่ยนเสื้อ ฝักบัว ห้องน้ำสำหรับผู้พิการ และห้องเลี้ยงเด็ก",
+            "en": "A beach in Tai Po with a kiosk, changing rooms, showers, an accessible toilet and a babycare room"
+          },
+          "why": {
+            "th": "มีห้องเลี้ยงเด็กอยู่ที่ชายหาด",
+            "en": "A babycare room right at the beach"
+          },
+          "q": "Lung Mei Beach, Ting Kok Road, Tai Po",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-nt/beach-address-tp.html"
+        },
+        {
+          "local": "馬灣東灣泳灘",
+          "ok": "2026-11",
+          "kind": "beach",
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "tip": {
+            "th": "ลงน้ำเฉพาะระหว่างธงตอนไลฟ์การ์ดประจำ",
+            "en": "Swim only between the flags when lifeguards are on duty"
+          },
+          "name": {
+            "th": "หาดตุงวาน หม่าวาน",
+            "en": "Ma Wan Tung Wan Beach"
+          },
+          "area": {
+            "th": "ถนนปากไล หม่าวาน",
+            "en": "Pak Lai Road, Ma Wan"
+          },
+          "what": {
+            "th": "หาดของหม่าวาน มีห้องเปลี่ยนเสื้อ ตู้เก็บของ และฝักบัว",
+            "en": "Ma Wan’s beach with changing rooms, lockers and showers"
+          },
+          "why": {
+            "th": "ว่ายน้ำได้ ไปคู่กับเรือโนอาห์บนเกาะเดียวกัน",
+            "en": "A swim to pair with Noah’s Ark on the same island"
+          },
+          "q": "Ma Wan Tung Wan Beach, Ma Wan",
+          "src": "https://www.lcsd.gov.hk/en/beach/index/beach-location-nt/beach-address-tw.html"
         }
     ]
     }
