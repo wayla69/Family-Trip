@@ -138,6 +138,72 @@
         "agents": "one Haiku agent; 3 rows from travel.yam.com (Apr 2026), all passed library-check.cjs, 2 went in",
         "rule": "library-check.cjs, then the Google Maps Reviews tab sorted by newest: ok only when not marked closed, with a review from the last six months, and the map's name matching the page's."
       }
+    },
+    {
+      "town": "tw-taipei",
+      "kind": "sights",
+      "title": "Things to do — Taipei Travel's own attraction pages (family activities, outing locations, historic sites, art and cultural centres), Google Maps only",
+      "checked": "2026-11-30",
+      "rule": "An official page (Taipei Travel, the Taipei City Government's tourism site), then Google Maps in the owner's Chrome, reviews sorted by newest: kept only when not marked closed with a review from the last six months.",
+      "added": [
+        {
+          "name": "Xiangshan (Elephant Mountain) trail",
+          "src": "https://www.travel.taipei/en/attraction/details/564",
+          "map": "Google Maps: Elephant Mountain Trail, a review a week ago"
+        },
+        {
+          "name": "National Museum of History",
+          "src": "https://www.travel.taipei/en/attraction/details/442",
+          "map": "Google Maps: a review 2 months ago"
+        },
+        {
+          "name": "Puppetry Art Center of Taipei",
+          "src": "https://www.travel.taipei/en/attraction/details/460",
+          "map": "Google Maps: a review 19 hours ago"
+        },
+        {
+          "name": "Rainbow Riverside Park",
+          "src": "https://www.travel.taipei/en/attraction/details/2013",
+          "map": "Google Maps: a review 5 days ago"
+        },
+        {
+          "name": "Dalongdong Baoan Temple",
+          "src": "https://www.travel.taipei/en/attraction/details/480",
+          "map": "Google Maps: a review 18 hours ago"
+        },
+        {
+          "name": "MAJI Square",
+          "src": "https://www.travel.taipei/en/attraction/details/2227",
+          "map": "Google Maps: a review 16 hours ago"
+        },
+        {
+          "name": "Baishihu (White Stone Lake) farm area",
+          "src": "https://www.travel.taipei/en/attraction/details/2478",
+          "map": "Google Maps: Baishihu Suspension Bridge, a review 18 hours ago"
+        }
+      ],
+      "left_out": [
+        {
+          "name": "Beitou Hot Spring Museum",
+          "why": "Google Maps marks it closed"
+        },
+        {
+          "name": "Fumin Ecological Park",
+          "why": "Google Maps marks it closed"
+        },
+        {
+          "name": "Ximending",
+          "why": "listed only as an area on Google Maps, with no reviews to check"
+        },
+        {
+          "name": "Ciyin Recreational Farm",
+          "why": "not found on Google Maps"
+        },
+        {
+          "name": "LOHAS Park",
+          "why": "a neighbourhood fitness park, little for visiting children"
+        }
+      ]
     }
   ]
 }
