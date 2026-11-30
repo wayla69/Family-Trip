@@ -158,6 +158,90 @@
           "why": "inside the ArtScience Museum, already in the library"
         }
       ]
+    },
+    {
+      "town": "sg-singapore",
+      "kind": "sights",
+      "title": "Things to do round 2 — the Singapore Tourism Board's own pages (museums and galleries, after dark, unique experiences, city in nature), Google Maps only",
+      "checked": "2026-11-30",
+      "rule": "An official page (Visit Singapore, the Singapore Tourism Board), then Google Maps in the owner's Chrome, reviews sorted by newest: kept only when not marked closed with a review from the last six months.",
+      "added": [
+        {
+          "name": "Children's Museum Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/museums-galleries/",
+          "map": "Google Maps: a review a day ago"
+        },
+        {
+          "name": "Lee Kong Chian Natural History Museum",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/museums-galleries/",
+          "map": "Google Maps: a review 3 days ago"
+        },
+        {
+          "name": "MINT Museum of Toys",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/museums-galleries/",
+          "map": "Google Maps: a review 3 days ago"
+        },
+        {
+          "name": "Asian Civilisations Museum",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/museums-galleries/",
+          "map": "Google Maps: a review 3 hours ago"
+        },
+        {
+          "name": "National Gallery Singapore",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/museums-galleries/",
+          "map": "Google Maps: a review a day ago"
+        },
+        {
+          "name": "Singapore Maritime Gallery",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/museums-galleries/",
+          "map": "Google Maps: a review 3 hours ago"
+        },
+        {
+          "name": "Spectra, a light and water show",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/after-dark/",
+          "map": "Google Maps: a review 3 hours ago"
+        },
+        {
+          "name": "Singapore River Cruise",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/after-dark/",
+          "map": "Google Maps: a review a day ago"
+        },
+        {
+          "name": "AltitudeX",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/unique-experiences/",
+          "map": "Google Maps: a review 17 hours ago"
+        },
+        {
+          "name": "Kulnari Mystery Golf",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/unique-experiences/",
+          "map": "Google Maps: a review 5 hours ago"
+        },
+        {
+          "name": "Lazarus Island",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/city-in-nature/",
+          "map": "Google Maps: a review a week ago"
+        },
+        {
+          "name": "St John's Island",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/city-in-nature/",
+          "map": "Google Maps: Saint John's Island, a review 5 months ago"
+        },
+        {
+          "name": "Kranji Marshes",
+          "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/city-in-nature/",
+          "map": "Google Maps: a review 2 weeks ago"
+        }
+      ],
+      "left_out": [
+        {
+          "name": "Bars, nightclubs, forest bathing, sonic waterbed, Hell’s Museum",
+          "why": "not for children"
+        },
+        {
+          "name": "Big Bus night tour, Eastern Coastal Loop night cycling",
+          "why": "a tour or a route, no single place"
+        }
+      ]
     }
   ]
 }
