@@ -1180,6 +1180,207 @@
           "q": "IFS Cloud Cable Car, Greenwich Peninsula, London, UK",
           "ok": "2026-11",
           "src": "https://www.visitgreenwich.org.uk/things-to-do/ifs-cloud-cable-car-p1372331"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Foundling Museum",
+            "th": "พิพิธภัณฑ์ฟาวด์ลิง"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Brunswick Square",
+            "th": "บรันสวิกสแควร์"
+          },
+          "what": {
+            "en": "A museum telling the Foundling Hospital story, with a self-guided Hetty Feather trail",
+            "th": "พิพิธภัณฑ์เล่าเรื่องโรงพยาบาลฟาวด์ลิง มีเส้นทางเดินชมตามเรื่องของเฮตตี้ เฟเธอร์"
+          },
+          "why": {
+            "en": "Prams go through the galleries by the lift, and the trail follows the Hetty Feather story",
+            "th": "รถเข็นเด็กขึ้นลงห้องจัดแสดงด้วยลิฟต์ได้ และเส้นทางเดินชมเล่าตามเรื่องของเฮตตี้ เฟเธอร์"
+          },
+          "tip": {
+            "en": "Family art workshops are for children aged 5 to 12",
+            "th": "เวิร์กช็อปศิลปะครอบครัวสำหรับเด็กอายุ 5 ถึง 12 ปี"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Foundling Museum, 40 Brunswick Square, London WC1N 1AZ, UK",
+          "src": "https://foundlingmuseum.org.uk/visit-us/family-visits/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Golders Hill Park Zoo",
+            "th": "สวนสัตว์โกลเดอร์สฮิลล์พาร์ก"
+          },
+          "kind": "zoo",
+          "area": {
+            "en": "Golders Hill Park, Hampstead Heath",
+            "th": "โกลเดอร์สฮิลล์พาร์ก แฮมป์สเตดฮีธ"
+          },
+          "what": {
+            "en": "A small free zoo in Golders Hill Park, with ring-tailed lemurs and fallow deer",
+            "th": "สวนสัตว์เล็กๆ ที่เข้าฟรีในโกลเดอร์สฮิลล์พาร์ก มีลีเมอร์หางวงแหวนและกวางฟอลโลว์"
+          },
+          "why": {
+            "en": "Free to visit and small enough for little legs",
+            "th": "เข้าชมฟรีและเล็กพอให้เด็กเล็กเดินได้ทั่ว"
+          },
+          "tip": {
+            "en": "The park opens at 07:30 all year and closes at dusk",
+            "th": "สวนเปิด 07:30 ทั้งปี และปิดตอนพลบค่ำ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Golders Hill Park Zoo, North End Way, London NW3 7UL, UK",
+          "src": "https://www.cityoflondon.gov.uk/things-to-do/green-spaces/hampstead-heath/where-to-go-at-hampstead-heath/golders-hill-park-zoo"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "RAF Museum London",
+            "th": "พิพิธภัณฑ์ RAF ลอนดอน"
+          },
+          "local": "Royal Air Force Museum London",
+          "kind": "museumkid",
+          "area": {
+            "en": "Colindale, Grahame Park Way",
+            "th": "โคลินเดล ถนน Grahame Park Way"
+          },
+          "what": {
+            "en": "Six aircraft hangars packed with the history of the Royal Air Force",
+            "th": "โรงเก็บเครื่องบินหกหลังที่เต็มไปด้วยประวัติศาสตร์กองทัพอากาศอังกฤษ"
+          },
+          "why": {
+            "en": "An aviation playground, and children can sit in a Spitfire",
+            "th": "มีสนามเด็กเล่นธีมการบิน และเด็กๆ ได้นั่งในเครื่องบินสปิตไฟร์"
+          },
+          "tip": {
+            "en": "Entry is free, but booking is recommended",
+            "th": "เข้าฟรี แต่แนะนำให้จองก่อน"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "rec",
+          "q": "Royal Air Force Museum London, Grahame Park Way, London NW9 5LL, UK",
+          "src": "https://www.rafmuseum.org.uk/london/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "WWT London Wetland Centre",
+            "th": "ลอนดอนเวตแลนด์เซ็นเตอร์"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Barnes, Queen Elizabeth Walk",
+            "th": "บาร์นส์ ถนน Queen Elizabeth Walk"
+          },
+          "what": {
+            "en": "A wetland in the city with colourful water birds and otters",
+            "th": "พื้นที่ชุ่มน้ำกลางเมือง มีนกน้ำสีสวยและนากให้ดู"
+          },
+          "why": {
+            "en": "A zip wire in the Explore area and a wobbly bridge along the Wild Walk",
+            "th": "มีสลิงโหนในโซน Explore และสะพานโยกเยกตามเส้นทาง Wild Walk"
+          },
+          "tip": {
+            "en": "Check the opening days on its own site before you go",
+            "th": "เช็กวันเปิดในเว็บของที่นั่นก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "WWT London Wetland Centre, Queen Elizabeth Walk, London SW13 9WT, UK",
+          "src": "https://www.wwt.org.uk/wetland-centres/london"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Cutty Sark",
+            "th": "เรือคัตตีซาร์ก"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Greenwich, King William Walk",
+            "th": "กรีนิช ถนน King William Walk"
+          },
+          "what": {
+            "en": "The fastest sailing ship of its time, with talks and tours about the age of sail",
+            "th": "เรือใบที่เร็วที่สุดในยุคของมัน มีการบรรยายและทัวร์เล่าเรื่องยุคเรือใบ"
+          },
+          "why": {
+            "en": "Volunteer explainers are on board through the week to bring the ship’s story to life",
+            "th": "มีอาสาสมัครอยู่บนเรือตลอดสัปดาห์ คอยเล่าเรื่องของเรือให้มีชีวิต"
+          },
+          "tip": {
+            "en": "Booking is recommended",
+            "th": "แนะนำให้จองก่อน"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "≈ £22 adults · ≈ £11 children",
+            "th": "≈ £22 ผู้ใหญ่ · ≈ £11 เด็ก"
+          },
+          "book": "rec",
+          "q": "Cutty Sark, King William Walk, London SE10 9HT, UK",
+          "src": "https://www.rmg.co.uk/cutty-sark"
         }
     ]
     }

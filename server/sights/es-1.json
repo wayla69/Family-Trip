@@ -1792,6 +1792,166 @@
           "book": "none",
           "q": "Jardí Botànic de Barcelona, Montjuïc, Barcelona",
           "src": "https://thisisbarcelona.com/architecture/urban-spaces-and-elements/jardi-botanic-de-barcelona"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Parc de Can Dragó",
+            "th": "ปาร์กเดกันดราโก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Nou Barris",
+            "th": "นอวบาร์ริส"
+          },
+          "what": {
+            "en": "A park with a huge octopus whose tentacles are giant slides, plus swings and games for children",
+            "th": "สวนที่มีปลาหมึกยักษ์ตัวโตซึ่งหนวดเป็นสไลเดอร์ยักษ์ มีชิงช้าและเครื่องเล่นให้เด็กๆ"
+          },
+          "why": {
+            "en": "Giant octopus slides, swings and games made for children",
+            "th": "สไลเดอร์ปลาหมึกยักษ์ ชิงช้า และเครื่องเล่นที่ทำมาเพื่อเด็ก"
+          },
+          "tip": {
+            "en": "It is popular, so expect queues at weekends and leave plenty of time",
+            "th": "คนนิยมมาก วันเสาร์อาทิตย์มักต้องต่อคิว เผื่อเวลาไว้ให้มาก"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            0
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parc de Can Dragó, Nou Barris, 08016 Barcelona, Spain",
+          "src": "https://barcelonahacks.com/barcelona-with-kids/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Parc de l'Estació del Nord",
+            "th": "ปาร์กเดเลสตาซิโอเดลนอร์ด"
+          },
+          "kind": "park",
+          "area": {
+            "en": "By Arc de Triomf metro (Carrer de Nàpols exit)",
+            "th": "ใกล้สถานีรถไฟใต้ดิน Arc de Triomf (ทางออก Carrer de Nàpols)"
+          },
+          "what": {
+            "en": "A central park with slides, swings and a spiral, hill-like structure to run and play on",
+            "th": "สวนกลางเมืองที่มีสไลเดอร์ ชิงช้า และเนินรูปเกลียวให้วิ่งเล่น"
+          },
+          "why": {
+            "en": "Slides, swings and a spiral structure for running about, right by the metro exit",
+            "th": "มีสไลเดอร์ ชิงช้า และเนินเกลียวให้วิ่งเล่น อยู่ติดทางออกรถไฟใต้ดิน"
+          },
+          "tip": {
+            "en": "Check the weather before you go",
+            "th": "เช็กสภาพอากาศก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            0
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parc de l'Estació del Nord, 08018 Barcelona, Spain",
+          "src": "https://barcelonahacks.com/barcelona-with-kids/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Parc de la Pegaso",
+            "th": "ปาร์กเดลาเปกาโซ"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Sant Andreu, Carrer Gran de la Sagrera",
+            "th": "ซันอันเดรว ถนน Carrer Gran de la Sagrera"
+          },
+          "what": {
+            "en": "A park with a giant octopus for children to discover and play on",
+            "th": "สวนที่มีปลาหมึกยักษ์ให้เด็กๆ ไปค้นหาและปีนเล่น"
+          },
+          "why": {
+            "en": "The giant octopus makes a playground small children remember",
+            "th": "ปลาหมึกยักษ์ทำให้เป็นสนามเด็กเล่นที่เด็กเล็กจำได้"
+          },
+          "tip": {
+            "en": "Check the weather before you go",
+            "th": "เช็กสภาพอากาศก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            0
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parc de la Pegaso, Carrer Gran de la Sagrera, Sant Andreu, 08027 Barcelona, Spain",
+          "src": "https://barcelonasecreta.com/en/childrens-vacation-plans/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Parc de Can Batlló",
+            "th": "ปาร์กเดกันบัตโย"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Sants-Montjuïc, Carrer de Parcerisa",
+            "th": "ซันส์-มงจูอิก ถนน Carrer de Parcerisa"
+          },
+          "what": {
+            "en": "A park with a play area of a thousand square metres",
+            "th": "สวนที่มีลานเด็กเล่นกว้างหนึ่งพันตารางเมตร"
+          },
+          "why": {
+            "en": "A large play area with room to run",
+            "th": "ลานเด็กเล่นกว้าง มีที่ให้วิ่งเล่นเต็มที่"
+          },
+          "tip": {
+            "en": "Check the weather before you go",
+            "th": "เช็กสภาพอากาศก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            0
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parc de Can Batlló, Carrer de Parcerisa 32, Sants-Montjuïc, 08014 Barcelona, Spain",
+          "src": "https://barcelonasecreta.com/en/childrens-vacation-plans/"
         }
     ]
     },

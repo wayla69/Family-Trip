@@ -7912,6 +7912,46 @@
           "q": "Kinder- und Jugendfarm Ramersdorf, Görzer Str. 95, Munich, Germany",
           "ok": "2026-11",
           "src": "https://jugendfarm-muenchen.de"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Wildpark Poing",
+            "th": "วิลด์พาร์ก โพอิง"
+          },
+          "kind": "zoo",
+          "area": {
+            "en": "Poing, Wildparkstraße (east of Munich)",
+            "th": "โพอิง ถนน Wildparkstraße (ทางตะวันออกของมิวนิก)"
+          },
+          "what": {
+            "en": "A wildlife park where the animals run free, with a big adventure playground",
+            "th": "สวนสัตว์ป่าที่สัตว์เดินกันอย่างอิสระ มีสนามเด็กเล่นผจญภัยขนาดใหญ่"
+          },
+          "why": {
+            "en": "A big adventure playground and a water playground for children",
+            "th": "มีสนามเด็กเล่นผจญภัยขนาดใหญ่และสนามเด็กเล่นน้ำให้เด็กๆ"
+          },
+          "tip": {
+            "en": "Open all year, 09:00–17:00 (09:00–16:00 in winter); dogs are not allowed",
+            "th": "เปิดทั้งปี 09:00–17:00 (ฤดูหนาว 09:00–16:00) ห้ามนำสุนัขเข้า"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Wildpark Poing, Wildparkstraße 32, 85586 Poing, Germany",
+          "src": "https://www.wildpark-poing.de/"
         }
     ]
     },
