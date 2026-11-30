@@ -3516,6 +3516,293 @@
           "q": "Parque Lineal del Manzanares, Usera, Madrid, Spain",
           "ok": "2026-11",
           "src": "https://www.esmadrid.com/informacion-turistica/parque-lineal-manzanares"
+        },
+        {
+          "local": "Catedral de la Almudena",
+          "ok": "2026-11",
+          "name": {
+            "th": "มหาวิหารอัลมูเดนา",
+            "en": "Almudena Cathedral"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "ข้างพระราชวังหลวง",
+            "en": "Beside the Royal Palace"
+          },
+          "what": {
+            "th": "โบสถ์ใหญ่ที่อยู่คู่กับพระราชวังหลวง เป็นหนึ่งในที่เที่ยวยอดนิยมของมาดริด",
+            "en": "A great church that, with the Royal Palace beside it, is one of the most visited sights in Madrid"
+          },
+          "why": {
+            "th": "ไปต่อพระราชวังหลวงได้ในคราวเดียว",
+            "en": "Easy to pair with the Royal Palace"
+          },
+          "tip": {
+            "th": "ข้างในพูดเบา ๆ",
+            "en": "Keep voices low inside"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Catedral de la Almudena, Calle de Bailén, Madrid",
+          "src": "https://www.esmadrid.com/en/tourist-information/catedral-de-la-almudena"
+        },
+        {
+          "local": "Matadero Madrid",
+          "ok": "2026-11",
+          "name": {
+            "th": "มาตาเดโร มาดริด",
+            "en": "Matadero Madrid"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "มาดริดริโอ อาร์กันซูเอลา",
+            "en": "Madrid Río, Arganzuela"
+          },
+          "what": {
+            "th": "โรงฆ่าสัตว์เก่าของเมืองในสวนมาดริดริโอ ปัจจุบันเป็นศูนย์วัฒนธรรมขนาดใหญ่",
+            "en": "The city's old slaughterhouse in Madrid Río Park, now a large cultural centre"
+          },
+          "why": {
+            "th": "มีนิทรรศการและกิจกรรมข้างสวนริมแม่น้ำ",
+            "en": "Exhibitions and events by the river park"
+          },
+          "tip": {
+            "th": "เช็กกิจกรรมก่อนไป",
+            "en": "Check what is on before going"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Matadero Madrid, Plaza de Legazpi, Madrid",
+          "src": "https://www.esmadrid.com/en/tourist-information/matadero-madrid"
+        },
+        {
+          "local": "Museo de América",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์อเมริกา",
+            "en": "Museum of the Americas"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "มองโกลอา",
+            "en": "Moncloa"
+          },
+          "what": {
+            "th": "ของจากทวีปอเมริกาสมัยก่อนโคลัมบัส ชาติพันธุ์ และยุคอาณานิคม",
+            "en": "Pre-Columbian, ethnographic and colonial pieces from the Americas"
+          },
+          "why": {
+            "th": "สมบัติโบราณจากอีกฟากมหาสมุทร",
+            "en": "Old treasures from across the ocean"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Museo de América, Avenida de los Reyes Católicos, Madrid",
+          "src": "https://www.esmadrid.com/en/tourist-information/museo-de-america"
+        },
+        {
+          "local": "Museo del Traje",
+          "ok": "2026-11",
+          "name": {
+            "th": "พิพิธภัณฑ์เครื่องแต่งกาย",
+            "en": "Garment Museum"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "มองโกลอา",
+            "en": "Moncloa"
+          },
+          "what": {
+            "th": "เดินชมประวัติศาสตร์ผ่านเครื่องแต่งกายของแต่ละยุค",
+            "en": "A walk through history through the clothes of each era"
+          },
+          "why": {
+            "th": "ได้ดูเสื้อผ้าในอดีต",
+            "en": "Clothes from long ago to look at"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Museo del Traje, Avenida de Juan de Herrera, Madrid",
+          "src": "https://www.esmadrid.com/en/tourist-information/museo-del-traje"
+        },
+        {
+          "local": "CentroCentro, Palacio de Cibeles",
+          "ok": "2026-11",
+          "name": {
+            "th": "จุดชมวิวเซนโตรเซนโตร",
+            "en": "CentroCentro viewpoint"
+          },
+          "kind": "views",
+          "area": {
+            "th": "ปลาซาเดซิเบเลส",
+            "en": "Plaza de Cibeles"
+          },
+          "what": {
+            "th": "พื้นที่วัฒนธรรมในพระราชวังซิเบเลส มีวิวที่ดีที่สุดแห่งหนึ่งของมาดริด",
+            "en": "A cultural space in the Cibeles Palace with one of the best views of Madrid"
+          },
+          "why": {
+            "th": "ชมเมืองจากดาดฟ้าพระราชวัง",
+            "en": "The city from a palace rooftop"
+          },
+          "tip": {
+            "th": "จุดชมวิวมีบัตรแยก เช็กก่อนไป",
+            "en": "The viewpoint has its own ticket; check before going"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "both",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Mirador Palacio de Cibeles, Plaza de Cibeles, Madrid",
+          "src": "https://www.esmadrid.com/en/tourist-information/centrocentro"
+        },
+        {
+          "local": "Círculo de Bellas Artes",
+          "ok": "2026-11",
+          "name": {
+            "th": "ดาดฟ้าเซอร์คูโลเดเบยาสอาร์เตส",
+            "en": "Círculo de Bellas Artes rooftop"
+          },
+          "kind": "views",
+          "area": {
+            "th": "ถนนอัลกาลากับกรันเบีย",
+            "en": "Calle Alcalá and Gran Vía"
+          },
+          "what": {
+            "th": "อาคารใหญ่ตรงที่ถนนอัลกาลาบรรจบกรันเบีย มีวิวที่สวยที่สุดแห่งหนึ่งของมาดริด",
+            "en": "A grand building where Calle Alcalá meets Gran Vía, with one of the finest views of Madrid"
+          },
+          "why": {
+            "th": "ดาดฟ้าเหนือหัวมุมที่คึกคักที่สุดของเมือง",
+            "en": "A rooftop over the busiest corner of the city"
+          },
+          "tip": {
+            "th": "จับมือเด็กเล็กไว้ตรงขอบดาดฟ้า",
+            "en": "Hold little hands at the edge"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "both",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Círculo de Bellas Artes, Calle de Alcalá 42, Madrid",
+          "src": "https://www.esmadrid.com/en/tourist-information/circulo-de-bellas-artes"
+        },
+        {
+          "local": "Palacio de Cristal",
+          "ok": "2026-11",
+          "name": {
+            "th": "พระราชวังแก้ว สวนเรตีโร",
+            "en": "Glass Palace, El Retiro"
+          },
+          "kind": "park",
+          "area": {
+            "th": "สวนเรตีโร",
+            "en": "El Retiro Park"
+          },
+          "what": {
+            "th": "พระราชวังเหล็กหล่อและกระจกในสวนเรตีโร เป็นส่วนหนึ่งของมรดกโลกยูเนสโก",
+            "en": "A cast-iron and glass palace in El Retiro Park, part of a UNESCO World Heritage Site"
+          },
+          "why": {
+            "th": "บ้านกระจกริมสระในสวน",
+            "en": "A glass house by a pond in the park"
+          },
+          "tip": {
+            "th": "ไปคู่กับทะเลสาบพายเรือในเรตีโร",
+            "en": "Pair with the Retiro boat lake"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 0.5,
+          "io": "both",
+          "pram": "yes",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Palacio de Cristal, Parque del Retiro, Madrid",
+          "src": "https://www.esmadrid.com/en/tourist-information/palacio-de-cristal"
         }
     ]
     },
