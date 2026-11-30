@@ -6172,6 +6172,326 @@
           "q": "Westbad, Weinbergerstraße 11, 81241 München, Germany",
           "ok": "2026-11",
           "src": "https://www.muenchen.de/freizeit/mbaeder/hallenbaeder-muenchen"
+        },
+        {
+          "name": {
+            "en": "Luitpoldpark",
+            "th": "ลุยท์โพลด์พาร์ก"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Schwabing",
+            "th": "ชวาบิง"
+          },
+          "what": {
+            "en": "A park in the west of Schwabing with a hedge maze, a playground and a view point",
+            "th": "สวนทางตะวันตกของชวาบิง มีเขาวงกตพุ่มไม้ สนามเด็กเล่น และจุดชมวิว"
+          },
+          "why": {
+            "en": "The park has plenty for children: a hedge maze and the Pumuckl playground with the Pumuckl fountain",
+            "th": "สวนมีอะไรให้เด็กเล่นเยอะ ทั้งเขาวงกตพุ่มไม้และสนามเด็กเล่นพูมุคเคิลกับน้ำพุพูมุคเคิล"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Luitpoldpark, Brunnerstraße 2, Schwabing, Munich, Germany",
+          "ok": "2026-11",
+          "src": "https://www.muenchen.de/sehenswuerdigkeiten/parks-und-gaerten/luitpoldpark"
+        },
+        {
+          "name": {
+            "en": "Ostpark",
+            "th": "ออสต์พาร์ก"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Neuperlach and Ramersdorf, south-east Munich",
+            "th": "นอยแปร์ลัคและรามเมอร์สดอร์ฟ ตะวันออกเฉียงใต้ของมิวนิก"
+          },
+          "what": {
+            "en": "Munich's largest park in the south-east, with a 3.5-hectare lake that has an island",
+            "th": "สวนที่ใหญ่ที่สุดของมิวนิกทางตะวันออกเฉียงใต้ มีทะเลสาบ 3.5 เฮกตาร์พร้อมเกาะ"
+          },
+          "why": {
+            "en": "The lake has an island and a winter skating loop; the big Maulwurfhausen adventure playground sits at the park's far east end",
+            "th": "ทะเลสาบมีเกาะและลานสเกตหน้าหนาว สนามผจญภัยใหญ่ Maulwurfhausen อยู่ปลายสวนด้านตะวันออก"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Ostpark, Feichtstraße 19, Munich, Germany",
+          "ok": "2026-11",
+          "src": "https://www.muenchen.de/sehenswuerdigkeiten/parks-und-gaerten/ostpark"
+        },
+        {
+          "name": {
+            "en": "Westpark",
+            "th": "เวสต์พาร์ก"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Westpark, west Munich",
+            "th": "เวสต์พาร์ก ทางตะวันตกของมิวนิก"
+          },
+          "what": {
+            "en": "A family park with six adventure playgrounds and a large rolling ball fountain at the south-east entrance",
+            "th": "สวนสำหรับครอบครัวที่มีสนามผจญภัยหกแห่ง และน้ำพุลูกบอลกลิ้งขนาดใหญ่ที่ทางเข้าด้านตะวันออกเฉียงใต้"
+          },
+          "why": {
+            "en": "Six play areas with slides, swings, seesaws and water play; children can roll the 1.8-tonne ball with little effort",
+            "th": "มีสนามเล่นหกแห่ง มีสไลเดอร์ ชิงช้า กระดานหก และเล่นน้ำ เด็กกลิ้งลูกบอลหนัก 1.8 ตันได้ง่าย ๆ"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Westpark, Sendling-Westpark, Munich, Germany",
+          "ok": "2026-11",
+          "src": "https://www.muenchen.de/sehenswuerdigkeiten/parks-und-gaerten/westpark"
+        },
+        {
+          "name": {
+            "en": "Stadtbibliothek im Gasteig HP8",
+            "th": "ห้องสมุดเมืองมิวนิก ที่กาสไทก์ HP8"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Sendling, Halle E of the HP8 building",
+            "th": "เซนด์ลิง ฮอลล์ E ของอาคาร HP8"
+          },
+          "what": {
+            "en": "The central city library, in the protected Halle E in Sendling while the Gasteig is renovated",
+            "th": "ห้องสมุดกลางของเมือง อยู่ใน Halle E ที่เซนด์ลิงระหว่างที่กาสไทก์ปรับปรุง"
+          },
+          "why": {
+            "en": "It offers programmes for children and families across the city's libraries and opens long hours as an Open Library",
+            "th": "มีกิจกรรมสำหรับเด็กและครอบครัวของห้องสมุดทั่วเมือง และเปิดยาวแบบ Open Library"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Münchner Stadtbibliothek im HP8, Hans-Preißinger-Straße 6, Munich, Germany",
+          "ok": "2026-11",
+          "src": "https://www.muenchen.de/leben/bibliotheken/muenchner-stadtbibliothek"
+        },
+        {
+          "name": {
+            "en": "Stadtbibliothek im Motorama",
+            "th": "ห้องสมุดเมืองมิวนิก ที่โมโตราม่า"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Rosenheimer Straße, Haidhausen",
+            "th": "โรเซนไฮเมอร์ชตราเซอ ไฮด์เฮาเซิน"
+          },
+          "what": {
+            "en": "The second central city library, in the Motorama on Rosenheimer Straße, with extended opening hours",
+            "th": "ห้องสมุดกลางแห่งที่สองของเมือง ที่โมโตราม่าบนถนนโรเซนไฮเมอร์ เปิดเวลายาวกว่าปกติ"
+          },
+          "why": {
+            "en": "Families, gaming and digital learning are its main themes",
+            "th": "จุดเด่นคือครอบครัว เกม และการเรียนรู้ดิจิทัล"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Munich Public Library Motorama, Rosenheimer Straße 30-32, Munich, Germany",
+          "ok": "2026-11",
+          "src": "https://www.muenchen.de/leben/bibliotheken/muenchner-stadtbibliothek"
+        },
+        {
+          "name": {
+            "en": "Botanical Garden Munich-Nymphenburg",
+            "th": "สวนพฤกษศาสตร์มิวนิก-นิมเฟนบูร์ก"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Nymphenburg",
+            "th": "นิมเฟนบูร์ก"
+          },
+          "what": {
+            "en": "Greenhouses with humid tropical, cool tropical mountain and cactus landscapes, and an outdoor garden",
+            "th": "เรือนกระจกที่มีภูมิทัศน์เขตร้อนชื้น ภูเขาเขตร้อนเย็น และแคคตัส พร้อมสวนกลางแจ้ง"
+          },
+          "why": {
+            "en": "Palms, cacti and tropical plants: a short trip to another climate on a wet day, with the outdoor garden for afterwards",
+            "th": "ปาล์ม กระบองเพชร และพืชเขตร้อน เหมือนเดินทางไปอีกภูมิอากาศในวันฝนตก แล้วค่อยเดินสวนกลางแจ้งต่อ"
+          },
+          "tip": {
+            "en": "Check opening hours and admission before you go",
+            "th": "เช็กเวลาเปิดและค่าเข้าก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Botanical Garden Munich-Nymphenburg, Menzinger Straße 65, Munich, Germany",
+          "ok": "2026-11",
+          "src": "https://www.muenchen.de/sehenswuerdigkeiten/muenchen-bei-regen-tipps-fuer-spannende-indoor-aktivitaeten"
+        },
+        {
+          "name": {
+            "en": "SAP Garden ice skating",
+            "th": "ลานสเกตน้ำแข็ง SAP Garden"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Olympiapark",
+            "th": "โอลิมเปียพาร์ก"
+          },
+          "what": {
+            "en": "Indoor ice skating under the roof of the Olympiapark, with skates to hire on site",
+            "th": "สเกตน้ำแข็งในร่มใต้หลังคาของโอลิมเปียพาร์ก มีรองเท้าสเกตให้เช่าในที่"
+          },
+          "why": {
+            "en": "Suits families and groups of friends; with skates to hire, no skates of your own are needed",
+            "th": "เหมาะกับครอบครัวและกลุ่มเพื่อน เช่ารองเท้าสเกตได้ จึงไม่ต้องเอามาเอง"
+          },
+          "tip": {
+            "en": "Book an ice time in the calendar before you go",
+            "th": "จองรอบสเกตในปฏิทินก่อนไป"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "SAP Garden, Toni-Merkens-Weg 4, Munich, Germany",
+          "ok": "2026-11",
+          "src": "https://www.muenchen.de/sehenswuerdigkeiten/muenchen-bei-regen-tipps-fuer-spannende-indoor-aktivitaeten"
+        },
+        {
+          "name": {
+            "en": "Magic Bavaria Museum",
+            "th": "พิพิธภัณฑ์เมจิกบาวาเรีย"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Pelkovenstraße, Munich",
+            "th": "เพลโคเฟนชตราเซอ มิวนิก"
+          },
+          "what": {
+            "en": "An indoor museum of illusions, crooked perspectives and interactive rooms",
+            "th": "พิพิธภัณฑ์ในร่มที่เต็มไปด้วยภาพลวงตา มุมมองบิดเบี้ยว และห้องโต้ตอบ"
+          },
+          "why": {
+            "en": "Amazing illusions and crooked perspectives delight small explorers; a free family quiz turns the visit into a game",
+            "th": "ภาพลวงตาและมุมมองแปลก ๆ ถูกใจนักสำรวจตัวน้อย มีควิซครอบครัวฟรีให้เล่นเป็นเกม"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Magic Bavaria, Pelkovenstraße 145, Munich, Germany",
+          "ok": "2026-11",
+          "src": "https://kindaling.de/magazin/muenchen-bei-regen-mit-kindern"
         }
     ]
     },
@@ -7761,6 +8081,126 @@
           "q": "Forggensee, Füssen, Germany",
           "ok": "2026-11",
           "src": "https://www.familienurlaub-info.com/ausflugsziele/deutschland/allgaeu/forggensee-mit-kindern/"
+        },
+        {
+          "name": {
+            "en": "Pindarplatz and Frauenstein viewpoints",
+            "th": "จุดชมวิวพินดาร์พลาทซ์และเฟราน์สไตน์"
+          },
+          "kind": "views",
+          "area": {
+            "en": "Alpsee, Hohenschwangau",
+            "th": "อัลป์ซี โฮเฮนชวานเกา"
+          },
+          "what": {
+            "en": "Two lookout points by Lake Alpsee with a view of Hohenschwangau and Neuschwanstein castles; the Frauenstein is a short climb into the woods",
+            "th": "จุดชมวิวสองแห่งริมทะเลสาบอัลป์ซี เห็นปราสาทโฮเฮนชวานเกาและนอยชวานสไตน์ ส่วนเฟราน์สไตน์ต้องปีนขึ้นป่าเล็กน้อย"
+          },
+          "why": {
+            "en": "The Pindarplatz is a short walk from the Museum of the Bavarian Kings and gives a fairy-tale view of Neuschwanstein",
+            "th": "พินดาร์พลาทซ์เดินจากพิพิธภัณฑ์กษัตริย์บาวาเรียไม่ไกล เห็นนอยชวานสไตน์สวยเหมือนในนิทาน"
+          },
+          "tip": {
+            "en": "The path to the Frauenstein has no signpost, only a sign saying you walk at your own risk",
+            "th": "ทางไปเฟราน์สไตน์ไม่มีป้ายบอกทาง มีเพียงป้ายเตือนว่าเดินเองโดยรับผิดชอบเอง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Pindarplatz, Schwangau, Germany",
+          "ok": "2026-11",
+          "src": "https://www.familienurlaub-info.com/sommer/deutschland/allgaeu/fuessen/"
+        },
+        {
+          "name": {
+            "en": "Playground at the Halbinsel bathing spot",
+            "th": "สนามเด็กเล่นที่จุดว่ายน้ำฮัลบินเซิล"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Forggensee shore, Rieden",
+            "th": "ริมทะเลสาบฟอร์กเกนเซ รีเดิน"
+          },
+          "what": {
+            "en": "A large playground at the Halbinsel bathing spot on the Forggensee shore, about a kilometre along the lake path from a small water playground by Café Maria",
+            "th": "สนามเด็กเล่นใหญ่ที่จุดว่ายน้ำฮัลบินเซิลริมทะเลสาบฟอร์กเกนเซ ห่างจากที่เล่นน้ำเล็ก ๆ ข้างคาเฟ่มาเรียราว 1 กม. ตามทางริมทะเลสาบ"
+          },
+          "why": {
+            "en": "The walk between the two playgrounds is about a kilometre, which smaller children manage well, with a view across the lake to the castles",
+            "th": "เดินระหว่างสนามเด็กเล่นสองแห่งราว 1 กม. เด็กเล็กเดินไหว ได้วิวทะเลสาบไปถึงปราสาท"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1.5 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Spielplatz Badeplatz Halbinsel, August-Geier-Straße 8, Rieden am Forggensee, Germany",
+          "ok": "2026-11",
+          "src": "https://www.familienurlaub-info.com/sommer/deutschland/allgaeu/fuessen/"
+        },
+        {
+          "name": {
+            "en": "BLZ Arena ice rink",
+            "th": "ลานสเกตน้ำแข็ง BLZ Arena"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Am Eisstadion 1, Füssen",
+            "th": "อัมไอส์สตาดิออน 1 ฟึสเซิน"
+          },
+          "what": {
+            "en": "The ice rink in Füssen, with a well-prepared ice surface for skating with friends or family",
+            "th": "ลานสเกตน้ำแข็งในฟึสเซิน มีพื้นน้ำแข็งเตรียมไว้อย่างดี สเกตกับเพื่อนหรือครอบครัวได้"
+          },
+          "why": {
+            "en": "Ice skating for the whole family; smaller children and beginners can use walking aids on the ice",
+            "th": "สเกตได้ทั้งครอบครัว เด็กเล็กและมือใหม่ใช้อุปกรณ์ช่วยพยุงบนน้ำแข็งได้"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1.5 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "BLZ Arena Füssen, Am Eisstadion 1, Füssen, Germany",
+          "ok": "2026-11",
+          "src": "https://freizeitmonster.de/blog/indoor-aktivitaeten-fuessen"
         }
       ]
     }

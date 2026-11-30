@@ -1642,6 +1642,206 @@
           "book": "none",
           "q": "LS Rainbow Kids, Chaussée de Wavre 1308, Auderghem, Brussels, Belgium",
           "src": "https://bruxellessecrete.com/en/playgrounds-brussels/"
+        },
+        {
+          "name": {
+            "en": "Museum of the City of Brussels (King's House)",
+            "th": "พิพิธภัณฑ์เมืองบรัสเซลส์ (คิงส์เฮาส์)"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Grand-Place, city centre",
+            "th": "กร็องด์-ปลาส ใจกลางเมือง"
+          },
+          "what": {
+            "en": "The city museum in the King's House on the Grand-Place",
+            "th": "พิพิธภัณฑ์เมืองในอาคารคิงส์เฮาส์ ที่จัตุรัสกร็องด์-ปลาส"
+          },
+          "why": {
+            "en": "Free entry on the first Sunday of each month; the next is Sunday 6 December 2026",
+            "th": "เข้าฟรีทุกวันอาทิตย์แรกของเดือน ครั้งต่อไปคือวันอาทิตย์ที่ 6 ธันวาคม 2026"
+          },
+          "tip": {
+            "en": "Free on the first Sunday; guided tours must be booked in advance",
+            "th": "ฟรีวันอาทิตย์แรกของเดือน ส่วนทัวร์นำชมต้องจองล่วงหน้า"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "en": "Free on the first Sunday of the month",
+            "th": "ฟรีทุกวันอาทิตย์แรกของเดือน"
+          },
+          "book": "none",
+          "q": "Brussels City Museum, Grote Markt, Brussels, Belgium",
+          "ok": "2026-11",
+          "src": "https://www.brussels.be/free-entry-first-sunday-month-city-museum"
+        },
+        {
+          "name": {
+            "en": "Porte de Hal playground",
+            "th": "สนามเด็กเล่นปอร์ตเดอัล"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Porte de Hal, Saint-Gilles",
+            "th": "ปอร์ตเดอัล แซ็งต์-ฌีล"
+          },
+          "what": {
+            "en": "A park playground laid out as a medieval village, with a giant castle to climb and hide in",
+            "th": "สนามเด็กเล่นในสวนที่จัดเป็นหมู่บ้านยุคกลาง มีปราสาทยักษ์ให้ปีนและแอบซ่อน"
+          },
+          "why": {
+            "en": "Climbing ropes, castle towers and hiding places for make-believe play",
+            "th": "มีเชือกปีน หอคอยปราสาท และที่ซ่อนตัวสำหรับเล่นสมมติ"
+          },
+          "tip": {
+            "en": "A playground made for dragons and knights",
+            "th": "สนามเด็กเล่นสำหรับเด็กที่ชอบมังกรและอัศวิน"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Halle Gate, Boulevard du Midi 150, Saint-Gilles, Brussels, Belgium",
+          "ok": "2026-11",
+          "src": "https://environnement.brussels/blog-citoyen/sorties-et-actions/6-plaines-de-jeux-insolites-bruxelles-et-si-jouait-dehors"
+        },
+        {
+          "name": {
+            "en": "Parc Malou playground",
+            "th": "สนามเด็กเล่นสวนมาลู"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Chaussée de Stockel, Woluwe-Saint-Lambert",
+            "th": "ถนนโชเซเดอสต็อกเกล โวลูเว-แซ็งต์-ล็องแบร์"
+          },
+          "what": {
+            "en": "A fenced playground in a wooded park, run by the commune",
+            "th": "สนามเด็กเล่นมีรั้วในสวนป่า ดูแลโดยเทศบาล"
+          },
+          "why": {
+            "en": "Wooden climbing play for older children, and slides, swings and rockers for the little ones",
+            "th": "มีโครงไม้ให้เด็กโตปีน ส่วนเด็กเล็กมีสไลเดอร์ ชิงช้า และม้าโยก"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parc Malou, Chaussée de Stockel 45, Woluwe-Saint-Lambert, Brussels, Belgium",
+          "ok": "2026-11",
+          "src": "https://environnement.brussels/blog-citoyen/sorties-et-actions/6-plaines-de-jeux-insolites-bruxelles-et-si-jouait-dehors"
+        },
+        {
+          "name": {
+            "en": "Parc Georges Henri",
+            "th": "สวนฌอร์ฌ อ็องรี"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Woluwe-Saint-Lambert",
+            "th": "โวลูเว-แซ็งต์-ล็องแบร์"
+          },
+          "what": {
+            "en": "A park with a round basin and a big fountain, sand and water play, drinking fountains and shady spots",
+            "th": "สวนที่มีบ่อน้ำกลมและน้ำพุใหญ่ มีมุมเล่นทรายเล่นน้ำ ก๊อกน้ำดื่ม และที่ร่มเงา"
+          },
+          "why": {
+            "en": "Sand and water play and a playground for children on hot days",
+            "th": "มีทรายและน้ำให้เล่น กับสนามเด็กเล่นสำหรับวันอากาศร้อน"
+          },
+          "tip": {
+            "en": "Brussels Environment says it is very busy; go early on hot days",
+            "th": "Brussels Environment บอกว่าคนเยอะมาก วันอากาศร้อนควรไปแต่เช้า"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parc Georges Henri, Woluwe-Saint-Lambert, Brussels, Belgium",
+          "ok": "2026-11",
+          "src": "https://environnement.brussels/blog-citoyen/sorties-et-actions/chaleur-11-idees-de-sorties-pour-les-enfants-avec-points-deau-bruxelles"
+        },
+        {
+          "name": {
+            "en": "Parc Roi Baudouin",
+            "th": "สวนกษัตริย์โบดวง"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Jette, along the Molenbeek valley",
+            "th": "เฌต ตามหุบเขาโมเลนเบก"
+          },
+          "what": {
+            "en": "A large green park with lawns, ponds, woods and a fountain near the entrance, and a rope course and slides in a dry valley",
+            "th": "สวนกว้างมีสนามหญ้า บ่อน้ำ ป่าไม้ และน้ำพุใกล้ทางเข้า มีทางเชือกปีนและสไลเดอร์ในหุบแห้ง"
+          },
+          "why": {
+            "en": "A rope climbing course and slides, a playground and a play forest, with lawns for a picnic",
+            "th": "มีทางเชือกปีน สไลเดอร์ สนามเด็กเล่น และป่าเล่น กับสนามหญ้าสำหรับปิกนิก"
+          },
+          "tip": {
+            "en": "Brussels Environment calls the first part a cool stop on a hot day; allow a couple of hours",
+            "th": "Brussels Environment บอกว่าช่วงแรกเย็นสบายในวันร้อน เผื่อเวลาสัก 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parc Roi Baudouin, Jette, Brussels, Belgium",
+          "ok": "2026-11",
+          "src": "https://environnement.brussels/blog-citoyen/sorties-et-actions/chaleur-11-idees-de-sorties-pour-les-enfants-avec-points-deau-bruxelles"
         }
     ]
     }

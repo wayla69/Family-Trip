@@ -1259,6 +1259,88 @@
           "book": "none",
           "q": "Can Cadena, Carrer de Menorca 25, Sant Martí, Barcelona, Spain",
           "src": "https://ajuntament.barcelona.cat/espaisverds/en/news/barcelonas-urban-farms-have-been-renovated-and-now-feature-educational-trails-1529801"
+        },
+        {
+          "name": {
+            "en": "Las Golondrinas boat trips",
+            "th": "ล่องเรือลาสโกลอนดรินาส"
+          },
+          "local": "Las Golondrinas",
+          "kind": "ride",
+          "area": {
+            "en": "Port of Barcelona",
+            "th": "ท่าเรือบาร์เซโลนา"
+          },
+          "what": {
+            "en": "Catamaran trips around the port and coast: a 60-minute Port i Litoral trip or a 40-minute Port Barcelona trip",
+            "th": "ล่องเรือคาตามารันรอบท่าเรือและชายฝั่ง ทริปพอร์ตอีลิโตรัล 60 นาที หรือทริปพอร์ตบาร์เซโลนา 40 นาที"
+          },
+          "why": {
+            "en": "A boat ride on the water, and the same ticket can pair the trip with the aquarium or the Maritime Museum",
+            "th": "นั่งเรือบนผืนน้ำ และใช้ตั๋วเดียวกันจับคู่กับอควาเรียมหรือพิพิธภัณฑ์ทางทะเลได้"
+          },
+          "tip": {
+            "en": "The company's own site pairs the trip with the aquarium, wax museum, Poble Espanyol or Maritime Museum",
+            "th": "เว็บไซต์ของบริษัทมีตั๋วจับคู่กับอควาเรียม พิพิธภัณฑ์หุ่นขี้ผึ้ง โปเบลเอสปันยอล หรือพิพิธภัณฑ์ทางทะเล"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Las Golondrinas Port de Barcelona, Moll de les Drassanes, Barcelona, Spain",
+          "ok": "2026-11",
+          "src": "https://www.lasgolondrinas.com/"
+        },
+        {
+          "name": {
+            "en": "Bernat Picornell Pools, Montjuïc",
+            "th": "สระว่ายน้ำแบร์นัตปิกอร์เนลล์ มงจูอิก"
+          },
+          "local": "Piscines Bernat Picornell",
+          "kind": "play",
+          "area": {
+            "en": "Montjuïc",
+            "th": "มงจูอิก"
+          },
+          "what": {
+            "en": "Municipal swimming centre on Montjuïc with an indoor pool and outdoor pools",
+            "th": "ศูนย์ว่ายน้ำของเทศบาลบนมงจูอิก มีสระในร่มและสระกลางแจ้ง"
+          },
+          "why": {
+            "en": "Each outdoor pool has its own features, such as children's areas and green zones",
+            "th": "สระกลางแจ้งแต่ละสระมีจุดเด่นของตัวเอง เช่น โซนเด็กและพื้นที่สีเขียว"
+          },
+          "tip": {
+            "en": "The city's June 2026 notice lists it among the outdoor pools that open for the summer",
+            "th": "ประกาศของเมืองเดือนมิถุนายน 2026 ระบุว่าเป็นหนึ่งในสระกลางแจ้งที่เปิดช่วงฤดูร้อน"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Piscines Bernat Picornell, Av. de l'Estadi 30, Barcelona, Spain",
+          "ok": "2026-11",
+          "src": "https://www.barcelona.cat/infobarcelona/es/abren-15-piscinas-municipales-al-aire-libre-para-la-temporada-de-verano_1640558.html"
         }
     ]
     },
@@ -2942,6 +3024,47 @@
           "book": "req",
           "q": "Centro de Información y Educación Ambiental Casa de Campo, P.º del Embarcadero 6, Moncloa-Aravaca, Madrid, Spain",
           "src": "https://www.miteco.gob.es/es/ceneam/formacion-ambiental/congresos/actividades-en-familia---cea-casa-de-campo.html"
+        },
+        {
+          "name": {
+            "en": "Manzanares Linear Park",
+            "th": "สวนเส้นตรงมันซานาเรส"
+          },
+          "local": "Parque Lineal del Manzanares",
+          "kind": "park",
+          "area": {
+            "en": "Usera, Madrid",
+            "th": "อูเซรา มาดริด"
+          },
+          "what": {
+            "en": "A long riverside park by the Manzanares, designed by Ricardo Bofill, with a big lawn and water-play fountains",
+            "th": "สวนยาวริมแม่น้ำมันซานาเรส ออกแบบโดยริคาร์โด โบฟิล มีสนามหญ้ากว้างและน้ำพุให้เล่นน้ำ"
+          },
+          "why": {
+            "en": "Two fountains with water play on the Paseo de los Sentidos, and a large lawn for running",
+            "th": "มีน้ำพุเล่นน้ำสองแห่งบนทางเดิน Paseo de los Sentidos และสนามหญ้ากว้างให้วิ่งเล่น"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parque Lineal del Manzanares, Usera, Madrid, Spain",
+          "ok": "2026-11",
+          "src": "https://www.esmadrid.com/informacion-turistica/parque-lineal-manzanares"
         }
     ]
     },

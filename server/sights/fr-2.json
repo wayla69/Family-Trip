@@ -3044,6 +3044,206 @@
           "q": "Plage du Minihic, 35400 Saint-Malo, France",
           "ok": "2026-11",
           "src": "https://www.tourismebretagne.com/offres/plage-du-minihic-saint-malo-fr-2012826/"
+        },
+        {
+          "name": {
+            "en": "Plage du Prieuré",
+            "th": "หาดปรีเยอเร"
+          },
+          "kind": "beach",
+          "area": {
+            "en": "Prieuré beach, Dinard",
+            "th": "หาดปรีเยอเร ดีนาร์"
+          },
+          "what": {
+            "en": "A sandy beach with a seawall path and an open-air pool that opens at low tide",
+            "th": "หาดทรายมีทางเดินริมกำแพงกันคลื่น และสระน้ำกลางแจ้งที่เปิดตอนน้ำลง"
+          },
+          "why": {
+            "en": "Recommended for families because the slope is very gentle, with a kids' club on the beach",
+            "th": "แนะนำสำหรับครอบครัวเพราะชายหาดลาดเอียงน้อยมาก มีคิดส์คลับบนหาด"
+          },
+          "tip": {
+            "en": "Lifeguards in July and August; free parking on Rue de l'Isle Celée",
+            "th": "มีไลฟ์การ์ดเดือนกรกฎาคมและสิงหาคม จอดรถฟรีที่ Rue de l'Isle Celée"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Plage du Prieuré, Avenue de la Vicomte, Dinard, France",
+          "ok": "2026-11",
+          "src": "https://www.dinardemeraudetourisme.com/en/fiche/plage-du-prieure-5FS0006R"
+        },
+        {
+          "name": {
+            "en": "Promenade du Clair de Lune",
+            "th": "ทางเดินแกลร์เดอลูน"
+          },
+          "kind": "views",
+          "area": {
+            "en": "Dinard, between Pointe du Moulinet and Prieuré beach",
+            "th": "ดีนาร์ ระหว่างปวงต์ดูมูลีเนกับหาดปรีเยอเร"
+          },
+          "what": {
+            "en": "A seaside walk of about 1 km lined with Art Deco villas, a palm garden and views over the bay of Saint-Malo",
+            "th": "ทางเดินริมทะเลราว 1 กม. เรียงรายด้วยวิลลาอาร์ตเดโค สวนปาล์ม และวิวอ่าวแซ็งต์-มาโล"
+          },
+          "why": {
+            "en": "Easy and good for families, sheltered from the wind",
+            "th": "เดินง่าย เหมาะกับครอบครัว และบังลม"
+          },
+          "tip": {
+            "en": "On foot only; allow 30 to 40 minutes round trip",
+            "th": "เดินเท้าเท่านั้น ไป-กลับใช้เวลา 30–40 นาที"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 0.75,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Promenade du Clair de Lune, Dinard, France",
+          "ok": "2026-11",
+          "src": "https://www.dinardemeraudetourisme.com/en/unmissables/dinard-clair-de-lune-promenade/"
+        },
+        {
+          "name": {
+            "en": "Port Breton Park",
+            "th": "สวนปอร์ตเบรอตง"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Above Prieuré beach, Dinard",
+            "th": "เหนือหาดปรีเยอเร ดีนาร์"
+          },
+          "what": {
+            "en": "A park above the Prieuré beach with children's games, a sports course and a petting zoo",
+            "th": "สวนเหนือหาดปรีเยอเร มีเครื่องเล่นเด็ก ลู่ออกกำลังกาย และสวนสัตว์เปิดให้ลูบสัมผัส"
+          },
+          "why": {
+            "en": "The page calls it the perfect meeting place for families: children's games and a petting zoo",
+            "th": "เว็บไซต์ท่องเที่ยวเรียกว่าจุดนัดพบของครอบครัว มีเครื่องเล่นเด็กและสวนสัตว์เปิดให้สัมผัส"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1.5 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parc de Port Breton, Dinard, France",
+          "ok": "2026-11",
+          "src": "https://www.dinardemeraudetourisme.com/en/explore/8-emerald-paradises/discover-dinard/"
+        },
+        {
+          "name": {
+            "en": "La Pointe du Grouin",
+            "th": "ปวงต์ดูกรูแอง"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Cancale, towards Saint-Malo",
+            "th": "กองกาล ทางไปแซ็งต์-มาโล"
+          },
+          "what": {
+            "en": "A rocky headland at the edge of the Mont-Saint-Michel bay, reached on foot from Cancale over gorse and pine paths",
+            "th": "แหลมหินที่ขอบอ่าวมงต์-แซ็งต์-มีเชล เดินจากกองกาลผ่านทางที่มีพุ่มหนามและต้นสน"
+          },
+          "why": {
+            "en": "One of the widest views in Ille-et-Vilaine, at the end of a walk of about 7 km from Cancale",
+            "th": "วิวกว้างที่สุดแห่งหนึ่งของอีล-เอ-วีแลน ปลายทางเดินราว 7 กม. จากกองกาล"
+          },
+          "tip": {
+            "en": "About 7 km one way from Cancale; the regional listing gives a 15.5 km loop of about 4 h 30 min",
+            "th": "จากกองกาลราว 7 กม. ขาเดียว รายการของภูมิภาคมีเส้นทางวนยาว 15.5 กม. ราว 4 ชม. 30 นาที"
+          },
+          "ages": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "hrs": 4.5,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Pointe du Grouin, Cancale, France",
+          "ok": "2026-11",
+          "src": "https://www.tourismebretagne.com/destinations/les-10-destinations/cap-frehel-saint-malo-baie-du-mont-saint-michel/la-pointe-du-grouin/"
+        },
+        {
+          "name": {
+            "en": "AquaMalo",
+            "th": "อความาโล"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Avenue Atalante, Saint-Jouan-des-Guérets",
+            "th": "อเวนิวอาตาล็องต์ แซ็งต์-ฌูอ็อง-เดส์-เกเรต์"
+          },
+          "what": {
+            "en": "A swimming centre with three areas: the pool, wellness and an outdoor space",
+            "th": "ศูนย์ว่ายน้ำสามโซน คือสระว่ายน้ำ โซนเวลเนส และพื้นที่กลางแจ้ง"
+          },
+          "why": {
+            "en": "Baby swimming classes (Bébés Nageurs) and a family pool, open seven days a week",
+            "th": "มีคลาสว่ายน้ำสำหรับทารก (Bébés Nageurs) และสระครอบครัว เปิดทุกวัน"
+          },
+          "tip": {
+            "en": "Open seven days a week",
+            "th": "เปิดทุกวัน"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Aquamalo, Avenue Atalante, Saint-Jouan-des-Guérets, Saint-Malo, France",
+          "ok": "2026-11",
+          "src": "https://www.aquamalo.com/"
         }
       ]
     },
@@ -7003,6 +7203,46 @@
           "book": "none",
           "q": "Le Nautil, RD 21 La Mare au Coq, Pontault-Combault, France",
           "src": "https://www.ville-torcy.fr/wp-content/uploads/2025/07/Doc-PISCINES_CAPVM.pdf"
+        },
+        {
+          "name": {
+            "en": "La Ferme du Buisson",
+            "th": "ลาแฟร์มดูบุยซง"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Noisiel",
+            "th": "นัวซีเยล"
+          },
+          "what": {
+            "en": "A cultural venue in Noisiel where theatre, cinema, contemporary art, music and a restaurant share a rebuilt farm",
+            "th": "ศูนย์วัฒนธรรมในนัวซีเยล ที่โรงละคร โรงหนัง ศิลปะร่วมสมัย ดนตรี และร้านอาหารอยู่ร่วมกันในฟาร์มที่สร้างขึ้นใหม่"
+          },
+          "why": {
+            "en": "Families come for its comic strip workshops, besides exhibitions and gigs",
+            "th": "ครอบครัวมาร่วมเวิร์กชอปการ์ตูนช่อง นอกจากนิทรรศการและคอนเสิร์ต"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "La Ferme du Buisson, Allée de la Ferme, Noisiel, France",
+          "ok": "2026-11",
+          "src": "https://www.visitparisregion.com/en/la-ferme-du-buisson"
         }
       ]
     }

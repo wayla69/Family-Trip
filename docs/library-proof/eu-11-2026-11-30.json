@@ -1,0 +1,452 @@
+{
+  "town": "eu (Europe round 11: things to do in Paris, Munich, Copenhagen, Brussels, Mont-Saint-Michel and Dinard, Florence and Fiesole, the Amalfi Coast and Capri, Edinburgh, Neuschwanstein and Füssen, Barcelona, Rome and Ostia, Madrid, around Disneyland Paris; places to eat in Madrid, Milan, Berlin and Potsdam, Stockholm, Paris)",
+  "kind": "added",
+  "checked": "2026-11-30",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs (official city pages with no printed date taken as official; Falstaff's 2026 guide dated by its title) -> every place opened on Google Maps on 30 Nov 2026 by checker agents, kept only when open, the same name and in the town; kept by hand: well-known parks, headlands and walkways Maps listed without one page (Fiordo di Furore, Punta Carena, Konditaget Lüders, the Promenade du Clair de Lune, Parc de Port Breton, the Pointe du Grouin, Parc Roi Baudouin) and Füssen's ice rink under its official name -> Thai and English by writer agents to docs/STYLE.md.",
+  "towns": {
+    "de-berlin": {
+      "eat": [
+        {
+          "name": "Remi",
+          "src": "https://www.hogapage.de/nachrichten/wirtschaft/gastronomie/guide-michelin-2025-15-neue-bib-gourmand-restaurants-in-deutschland/"
+        },
+        {
+          "name": "Anhalt",
+          "src": "https://technikmuseum.berlin/en/visit/food-drink/"
+        },
+        {
+          "name": "Tor Eins",
+          "src": "https://technikmuseum.berlin/en/visit/food-drink/"
+        },
+        {
+          "name": "Café Guam",
+          "src": "https://www.potsdamtourismus.de/en/gastro/cafe-guam"
+        },
+        {
+          "name": "Poffertjes en Pannekoeken",
+          "src": "https://www.potsdamtourismus.de/en/gastro/cafe-poffertjes-en-pannekoeken"
+        },
+        {
+          "name": "Sommer-Café Wiesel",
+          "src": "https://www.potsdamtourismus.de/en/gastro/sommercafe-wiesel"
+        }
+      ]
+    },
+    "es-madrid": {
+      "eat": [
+        {
+          "name": "Ragazzi Gelato",
+          "src": "https://www.hola.com/cocina/noticias/20260713911136/mejores-heladerias-de-madrid/"
+        },
+        {
+          "name": "Heladería Los Alpes",
+          "src": "https://www.eldebate.com/espana/madrid/20260726/sabores-clasicos-hasta-exoticos-ruta-mejores-heladerias-madrid_442037.html"
+        },
+        {
+          "name": "Mercado de San Ildefonso",
+          "src": "https://www.esmadrid.com/compras/mercado-de-san-ildefonso"
+        },
+        {
+          "name": "El Horno de San Onofre",
+          "src": "https://www.merca2.es/2026/09/07/mejores-3-obradores-madrid-2450021/"
+        },
+        {
+          "name": "Horchatería Alboraya",
+          "src": "https://www.esmadrid.com/heladerias-artesanas-madrid"
+        },
+        {
+          "name": "Heladería Sienna Narváez",
+          "src": "https://www.esmadrid.com/heladerias-artesanas-madrid"
+        },
+        {
+          "name": "Maison Glacée",
+          "src": "https://www.esmadrid.com/heladerias-artesanas-madrid"
+        }
+      ],
+      "do": [
+        {
+          "name": "Manzanares Linear Park",
+          "src": "https://www.esmadrid.com/informacion-turistica/parque-lineal-manzanares"
+        }
+      ]
+    },
+    "fr-paris": {
+      "eat": [
+        {
+          "name": "laCrèma",
+          "src": "https://fr.gaultmillau.com/news/les-meilleurs-glaciers-artisanaux-de-paris-en-2026"
+        },
+        {
+          "name": "Isotope",
+          "src": "https://fr.gaultmillau.com/news/les-meilleurs-glaciers-artisanaux-de-paris-en-2026"
+        },
+        {
+          "name": "Enzo & Lily",
+          "src": "https://fr.gaultmillau.com/news/les-meilleurs-glaciers-artisanaux-de-paris-en-2026"
+        },
+        {
+          "name": "Le Petit Ney",
+          "src": "https://www.sortiraparis.com/en/where-to-eat-in-paris/brunch-cafe-tea-time/guides/39182-cafes-and-coffee-shops-for-families-in-paris-our-best-picks-with-kids"
+        }
+      ],
+      "do": [
+        {
+          "name": "Parc des Buttes-Chaumont",
+          "src": "https://www.paris.fr/lieux/parc-des-buttes-chaumont-1757"
+        },
+        {
+          "name": "Parc de Bercy",
+          "src": "https://www.paris.fr/lieux/parc-des-buttes-chaumont-1757"
+        },
+        {
+          "name": "Bibliothèque Jeunesse Diderot",
+          "src": "https://www.paris.fr/lieux/parc-des-buttes-chaumont-1757"
+        },
+        {
+          "name": "Square Boucicaut play area",
+          "src": "https://www.paris.fr/lieux/parc-des-buttes-chaumont-1757"
+        },
+        {
+          "name": "Square Félix Desruelles play area",
+          "src": "https://www.paris.fr/lieux/parc-des-buttes-chaumont-1757"
+        },
+        {
+          "name": "Jardin Tino Rossi play area",
+          "src": "https://www.paris.fr/lieux/parc-des-buttes-chaumont-1757"
+        },
+        {
+          "name": "Square Marcel Pagnol play area",
+          "src": "https://www.paris.fr/lieux/parc-des-buttes-chaumont-1757"
+        },
+        {
+          "name": "Square Édith Girard play area",
+          "src": "https://www.paris.fr/lieux/parc-des-buttes-chaumont-1757"
+        },
+        {
+          "name": "Jardin de la Gare de Reuilly play area",
+          "src": "https://www.paris.fr/lieux/parc-des-buttes-chaumont-1757"
+        }
+      ]
+    },
+    "it-milan": {
+      "eat": [
+        {
+          "name": "Osteria la Semivuota",
+          "src": "https://www.scattidigusto.it/migliori-trattorie-milano-mangi-bene-spendi-poco"
+        },
+        {
+          "name": "Trattoria San Filippo Neri",
+          "src": "https://www.scattidigusto.it/migliori-trattorie-milano-mangi-bene-spendi-poco"
+        },
+        {
+          "name": "Osteria del biliardo",
+          "src": "https://www.scattidigusto.it/migliori-trattorie-milano-mangi-bene-spendi-poco"
+        },
+        {
+          "name": "Ristorante Cascina Bellaria",
+          "src": "https://www.scattidigusto.it/migliori-trattorie-milano-mangi-bene-spendi-poco"
+        },
+        {
+          "name": "Ciacco",
+          "src": "https://www.scattidigusto.it/gelato-artigianale-a-milano-gelaterie-imperdibili"
+        },
+        {
+          "name": "Caffè Dante Restaurant",
+          "src": "https://www.scattidigusto.it/gelato-artigianale-a-milano-gelaterie-imperdibili"
+        },
+        {
+          "name": "Gelateria Umberto 1934 Milano",
+          "src": "https://www.scattidigusto.it/gelato-artigianale-a-milano-gelaterie-imperdibili"
+        }
+      ]
+    },
+    "se-stockholm": {
+      "eat": [
+        {
+          "name": "Arturs Kafé",
+          "src": "https://www.skansen.se/en/see-and-do/food-and-beverages/arturs-kafe/"
+        },
+        {
+          "name": "Fosch Artisan Pâtisserie",
+          "src": "https://www.falstaff.com/en/the-best/falstaff-coffee-guide-nordics-2026-the-best-cafes-in-sweden"
+        },
+        {
+          "name": "A.B.Café",
+          "src": "https://www.falstaff.com/en/the-best/falstaff-coffee-guide-nordics-2026-the-best-cafes-in-sweden"
+        },
+        {
+          "name": "Kaffebar",
+          "src": "https://www.falstaff.com/en/the-best/falstaff-coffee-guide-nordics-2026-the-best-cafes-in-sweden"
+        },
+        {
+          "name": "Tössebageriet",
+          "src": "https://www.falstaff.com/en/the-best/falstaff-coffee-guide-nordics-2026-the-best-cafes-in-sweden"
+        },
+        {
+          "name": "Enskedeparkens Bageri",
+          "src": "https://www.falstaff.com/en/the-best/falstaff-coffee-guide-nordics-2026-the-best-cafes-in-sweden"
+        }
+      ]
+    },
+    "be-brussels": {
+      "do": [
+        {
+          "name": "Museum of the City of Brussels (King's House)",
+          "src": "https://www.brussels.be/free-entry-first-sunday-month-city-museum"
+        },
+        {
+          "name": "Porte de Hal playground",
+          "src": "https://environnement.brussels/blog-citoyen/sorties-et-actions/6-plaines-de-jeux-insolites-bruxelles-et-si-jouait-dehors"
+        },
+        {
+          "name": "Parc Malou playground",
+          "src": "https://environnement.brussels/blog-citoyen/sorties-et-actions/6-plaines-de-jeux-insolites-bruxelles-et-si-jouait-dehors"
+        },
+        {
+          "name": "Parc Georges Henri",
+          "src": "https://environnement.brussels/blog-citoyen/sorties-et-actions/chaleur-11-idees-de-sorties-pour-les-enfants-avec-points-deau-bruxelles"
+        },
+        {
+          "name": "Parc Roi Baudouin",
+          "src": "https://environnement.brussels/blog-citoyen/sorties-et-actions/chaleur-11-idees-de-sorties-pour-les-enfants-avec-points-deau-bruxelles"
+        }
+      ]
+    },
+    "de-munich": {
+      "do": [
+        {
+          "name": "Luitpoldpark",
+          "src": "https://www.muenchen.de/sehenswuerdigkeiten/parks-und-gaerten/luitpoldpark"
+        },
+        {
+          "name": "Ostpark",
+          "src": "https://www.muenchen.de/sehenswuerdigkeiten/parks-und-gaerten/ostpark"
+        },
+        {
+          "name": "Westpark",
+          "src": "https://www.muenchen.de/sehenswuerdigkeiten/parks-und-gaerten/westpark"
+        },
+        {
+          "name": "Stadtbibliothek im Gasteig HP8",
+          "src": "https://www.muenchen.de/leben/bibliotheken/muenchner-stadtbibliothek"
+        },
+        {
+          "name": "Stadtbibliothek im Motorama",
+          "src": "https://www.muenchen.de/leben/bibliotheken/muenchner-stadtbibliothek"
+        },
+        {
+          "name": "Botanical Garden Munich-Nymphenburg",
+          "src": "https://muenchen.de/sehenswuerdigkeiten/muenchen-bei-regen-tipps-fuer-spannende-indoor-aktivitaeten"
+        },
+        {
+          "name": "SAP Garden ice skating",
+          "src": "https://muenchen.de/sehenswuerdigkeiten/muenchen-bei-regen-tipps-fuer-spannende-indoor-aktivitaeten"
+        },
+        {
+          "name": "Magic Bavaria Museum",
+          "src": "https://kindaling.de/magazin/muenchen-bei-regen-mit-kindern"
+        }
+      ]
+    },
+    "dk-copenhagen": {
+      "do": [
+        {
+          "name": "Superkilen park",
+          "src": "https://www.visitcopenhagen.com/copenhagen/planning/superkilen-park-gdk707822"
+        },
+        {
+          "name": "Konditaget Lüders",
+          "src": "https://www.visitcopenhagen.com/copenhagen/planning/konditaget-luders-gdk1091081"
+        },
+        {
+          "name": "Grøndalsparken",
+          "src": "https://visitorservice.kk.dk/en/explore-copenhagen/navigation-frederiksberg/family-time-in-frederiksberg"
+        },
+        {
+          "name": "Kejserinde Dagmars Plads playground",
+          "src": "https://visitorservice.kk.dk/en/explore-copenhagen/navigation-frederiksberg/family-time-in-frederiksberg"
+        },
+        {
+          "name": "Lindevangsparken",
+          "src": "https://visitorservice.kk.dk/en/explore-copenhagen/navigation-frederiksberg/family-time-in-frederiksberg"
+        },
+        {
+          "name": "Flintholm swimming bath",
+          "src": "https://visitorservice.kk.dk/en/explore-copenhagen/navigation-frederiksberg/family-time-in-frederiksberg"
+        },
+        {
+          "name": "KU.BE",
+          "src": "https://visitorservice.kk.dk/en/explore-copenhagen/navigation-frederiksberg/family-time-in-frederiksberg"
+        }
+      ]
+    },
+    "es-barcelona": {
+      "do": [
+        {
+          "name": "Las Golondrinas boat trips",
+          "src": "https://www.lasgolondrinas.com/"
+        },
+        {
+          "name": "Bernat Picornell Pools, Montjuïc",
+          "src": "https://www.barcelona.cat/infobarcelona/es/abren-15-piscinas-municipales-al-aire-libre-para-la-temporada-de-verano_1640558.html"
+        }
+      ]
+    },
+    "fr-montstmichel": {
+      "do": [
+        {
+          "name": "Plage du Prieuré",
+          "src": "https://www.dinardemeraudetourisme.com/en/fiche/plage-du-prieure-5FS0006R"
+        },
+        {
+          "name": "Promenade du Clair de Lune",
+          "src": "https://www.dinardemeraudetourisme.com/en/unmissables/dinard-clair-de-lune-promenade/"
+        },
+        {
+          "name": "Port Breton Park",
+          "src": "https://www.dinardemeraudetourisme.com/en/explore/8-emerald-paradises/discover-dinard/"
+        },
+        {
+          "name": "La Pointe du Grouin",
+          "src": "https://www.tourismebretagne.com/destinations/les-10-destinations/cap-frehel-saint-malo-baie-du-mont-saint-michel/la-pointe-du-grouin/"
+        },
+        {
+          "name": "AquaMalo",
+          "src": "https://www.aquamalo.com/"
+        }
+      ]
+    },
+    "gb-edinburgh": {
+      "do": [
+        {
+          "name": "Water of Leith Visitor Centre",
+          "src": "https://www.waterofleith.org.uk/visitor-centre/"
+        },
+        {
+          "name": "Cramond Island",
+          "src": "https://www.edinburghtourism.org/cramond-island-walk/"
+        },
+        {
+          "name": "Ainslie Park Leisure Centre",
+          "src": "https://www.edinburghleisure.co.uk/venues/ainslie-park-leisure-centre/"
+        }
+      ]
+    },
+    "it-amalfi": {
+      "do": [
+        {
+          "name": "Minori Beach",
+          "src": "https://www.napolike.it/costiera-amalfitana-con-i-bambini"
+        },
+        {
+          "name": "Furore Fjord",
+          "src": "https://www.napolike.it/costiera-amalfitana-con-i-bambini"
+        },
+        {
+          "name": "Monte Solaro chairlift",
+          "src": "https://www.nostrofiglio.it/famiglia/viaggi/capri-con-i-bambini-24-ore-lente-ad-anacapri-tra-mare-seggiovie-e-cene-nel-limoneto"
+        },
+        {
+          "name": "Punta Carena",
+          "src": "https://www.nostrofiglio.it/famiglia/viaggi/capri-con-i-bambini-24-ore-lente-ad-anacapri-tra-mare-seggiovie-e-cene-nel-limoneto"
+        }
+      ]
+    },
+    "it-florence": {
+      "do": [
+        {
+          "name": "Le Pavoniere pool",
+          "src": "https://www.ussitoscana.it/riapre-la-piscina-le-pavoniere-al-via-lestate-2026-nel-cuore-verde-di-firenze/"
+        },
+        {
+          "name": "Fiesole Roman Theatre",
+          "src": "https://www.museidifiesole.it/musei/area-archeologica"
+        },
+        {
+          "name": "Fiesole Civic Archaeological Museum",
+          "src": "https://www.museidifiesole.it/visita/guide/archeoguida-per-ragazzi"
+        },
+        {
+          "name": "BiblioteCaNova Junior",
+          "src": "https://cultura.comune.fi.it/pagina/le-biblioteche-comunali-fiorentine-bibliotecanova-isolotto/bibliotecanova-junior"
+        },
+        {
+          "name": "Santa Croce Children's Library",
+          "src": "https://cultura.comune.fi.it/pagina/bambini-e-ragazzi"
+        }
+      ]
+    },
+    "it-rome": {
+      "do": [
+        {
+          "name": "Casina delle Civette museum",
+          "src": "https://museivillatorlonia.it/en/node/1008759"
+        },
+        {
+          "name": "Ostia Antica archaeological area",
+          "src": "https://www.coopculture.it/en/poi/archaeological-area-of-ostia-antica/"
+        }
+      ]
+    },
+    "p-disney-paris": {
+      "do": [
+        {
+          "name": "La Ferme du Buisson",
+          "src": "https://www.visitparisregion.com/en/la-ferme-du-buisson"
+        }
+      ]
+    },
+    "p-neuschwanstein": {
+      "do": [
+        {
+          "name": "Pindarplatz and Frauenstein viewpoints",
+          "src": "https://www.familienurlaub-info.com/sommer/deutschland/allgaeu/fuessen/"
+        },
+        {
+          "name": "BLZ Arena ice rink",
+          "src": "https://freizeitmonster.de/blog/indoor-aktivitaeten-fuessen"
+        },
+        {
+          "name": "Playground at the Halbinsel bathing spot",
+          "src": "https://www.familienurlaub-info.com/sommer/deutschland/allgaeu/fuessen/"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "closed on Google Maps (30 Nov 2026), most for the winter": [
+      "Andersen Café (for good)",
+      "Mamá Elba (for good)",
+      "Sani Sapori",
+      "Antica Gelateria Sartori",
+      "La Combine",
+      "Glaster",
+      "the Montjuïc pools",
+      "the Tegelberg cable car (maintenance)",
+      "the Christian Dior garden",
+      "The House in the Park (Potsdam)",
+      "the Natural History Museum of Denmark",
+      "the Vietri ceramics museum"
+    ],
+    "not confirmed on Google Maps": [
+      "three Madrid parks and playgrounds",
+      "two Copenhagen playgrounds",
+      "the Dinard market",
+      "Bambin (another place)",
+      "the Alexandrowka garden café"
+    ],
+    "refused source": [
+      "thefoodzilla.it (AI-written, says so itself)",
+      "enprimeurclub.com (a wine merchant)",
+      "madridtourism.org (the paid 'Tourism Guide' network)",
+      "an undated Paris Mômes page",
+      "an undated orienteering-club page"
+    ],
+    "other": [
+      "chains or several shops: Gulli Parc, Badiani, Bastianello, Viel, La Tropicale, Pozzetto, Drop Coffee, Valhallabageriet",
+      "turned down before: Jardín el Torero, the Calle Osa Mayor playground",
+      "not one place: a Füssen town rally booklet, Dinard's Belle Époque villas, two Florence children's bookshops (shops), the Museo Novecento's exhibition workshops",
+      "the Colmar toy museum (already in the library)"
+    ]
+  }
+}
