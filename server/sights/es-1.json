@@ -5029,6 +5029,88 @@
           "q": "Agua Mágica Sevilla, C. José de Gálvez 2, 41092 Sevilla, Spain",
           "ok": "2026-11",
           "src": "https://visitasevilla.es/en/seville-is-experienced-as-a-family/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Infanta Elena Public Library",
+            "th": "ห้องสมุดอินฟันตาเอเลนา"
+          },
+          "local": "Biblioteca Pública Infanta Elena",
+          "kind": "culture",
+          "area": {
+            "en": "Avenida de María Luisa, Casco Antiguo",
+            "th": "Avenida de María Luisa เมืองเก่าเซบียา"
+          },
+          "what": {
+            "en": "A public library with a children's reading room, weekly read-aloud sessions and storytelling for the little ones.",
+            "th": "ห้องสมุดสาธารณะมีห้องอ่านหนังสือเด็ก อ่านนิทานให้ฟังทุกสัปดาห์ และเล่านิทานให้เด็กเล็ก"
+          },
+          "why": {
+            "en": "Story sessions in the children's room and family board-game days.",
+            "th": "มีรอบเล่านิทานในห้องเด็ก และวันเล่นบอร์ดเกมครอบครัว"
+          },
+          "tip": {
+            "en": "Allow about an hour; a quiet indoor stop on a hot day.",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง เป็นที่พักในร่มเงียบ ๆ ในวันที่อากาศร้อน"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Biblioteca Pública Infanta Elena, Avenida de María Luisa 8, Seville, Spain",
+          "src": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/planes/cosas-de-ninos-planes-antiaburrimiento-en-sevilla"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Flamenco Dance Museum",
+            "th": "พิพิธภัณฑ์ระบำฟลาเมงโก"
+          },
+          "local": "Museo del Baile Flamenco",
+          "kind": "culture",
+          "area": {
+            "en": "Calle Manuel Rojas Marcos, Casco Antiguo",
+            "th": "Calle Manuel Rojas Marcos เมืองเก่าเซบียา"
+          },
+          "what": {
+            "en": "A museum of flamenco dance with flamenco shows every day.",
+            "th": "พิพิธภัณฑ์ระบำฟลาเมงโก มีการแสดงทุกวัน"
+          },
+          "why": {
+            "en": "Children aged 6 to 12 have their own show ticket.",
+            "th": "เด็กอายุ 6–12 ปีมีตั๋วชมการแสดงราคาเด็ก"
+          },
+          "tip": {
+            "en": "Museum open 10:00–18:00; shows at 17:00, 19:00 and 20:45.",
+            "th": "พิพิธภัณฑ์เปิด 10:00–18:00 รอบแสดง 17:00, 19:00 และ 20:45"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Museo del Baile Flamenco, Calle Manuel Rojas Marcos 3, Seville, Spain",
+          "src": "https://museodelbaileflamenco.com/en/"
         }
       ]
     }

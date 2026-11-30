@@ -3223,6 +3223,47 @@
           "q": "Kinderwelt Olang, Via Aue, 39030 Valdaora di Sopra, South Tyrol, Italy",
           "ok": "2026-11",
           "src": "https://www.suedtirol.info/en/en/experiences-and-events/plp-experiences/experiences-south-tyrol/pdp-experience.smgpoi79878c19f81714ab571d6bf512aecc36.kids-world-olang-valdaora.valdaora-di-sopra-oberolang"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Furdenan Ski & Fun",
+            "th": "ลานสกีเด็กฟูร์เดนัน"
+          },
+          "local": "Skilift Furdenan",
+          "kind": "play",
+          "area": {
+            "en": "Überwasser, Ortisei",
+            "th": "อือเบอร์วัสเซอร์ ออร์ติเซ"
+          },
+          "what": {
+            "en": "A children's ski slope in Ortisei with games, little obstacles, noises and a big airbag jump.",
+            "th": "ลานสกีสำหรับเด็กในออร์ติเซ มีเกม เครื่องกีดขวางเล็ก ๆ เสียงสนุก ๆ และเบาะลมใหญ่ให้กระโดด"
+          },
+          "why": {
+            "en": "Little skiers can play on the obstacles and time their own slalom run.",
+            "th": "นักสกีตัวน้อยเล่นเครื่องกีดขวางและจับเวลาวิ่งสลาลอมของตัวเองได้"
+          },
+          "tip": {
+            "en": "Open 09:00–16:00 in the ski season.",
+            "th": "เปิด 09:00–16:00 ในฤดูสกี"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            0
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Skilift Furdenan, Überwasser, Ortisei, South Tyrol, Italy",
+          "src": "https://www.valgardena.it/en/addresses/detail/base/poi/st-ulrich-groeden/furdenan-ski-fun/BCE7C1FC3D7DF2A79CFF782F471E6C4D/"
         }
       ]
     },
@@ -4411,6 +4452,87 @@
           "q": "Biblioteca dei Ragazzi, Via Tripoli 34, Florence, Italy",
           "ok": "2026-11",
           "src": "https://cultura.comune.fi.it/pagina/bambini-e-ragazzi"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Giotto's Bell Tower",
+            "th": "หอระฆังจอตโต"
+          },
+          "local": "Campanile di Giotto",
+          "kind": "views",
+          "area": {
+            "en": "Piazza del Duomo",
+            "th": "ปิอัซซาเดลดูโอโม"
+          },
+          "what": {
+            "en": "The bell tower beside the Duomo, which visitors can climb to the top.",
+            "th": "หอระฆังข้างมหาวิหารดูโอโม ปีนขึ้นไปถึงยอดได้"
+          },
+          "why": {
+            "en": "A climb older children enjoy, with the view over Florence at the top.",
+            "th": "เด็กโตสนุกกับการปีน และได้ชมวิวเมืองฟลอเรนซ์จากยอดหอ"
+          },
+          "tip": {
+            "en": "Book ahead; with small children take the first slot of the morning.",
+            "th": "จองตั๋วล่วงหน้า ถ้ามีเด็กเล็กเลือกรอบแรกของตอนเช้า"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Giotto's Bell Tower, Piazza del Duomo, Florence, Italy",
+          "src": "https://www.viaggiapiccoli.com/firenze-con-i-bambini/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Ponte Vecchio",
+            "th": "สะพานปอนเตเวกคิโอ"
+          },
+          "kind": "oldtown",
+          "area": {
+            "en": "Ponte Vecchio, over the Arno",
+            "th": "ปอนเตเวกคิโอ ข้ามแม่น้ำอาร์โน"
+          },
+          "what": {
+            "en": "The old bridge over the Arno, lined with craft workshops.",
+            "th": "สะพานเก่าข้ามแม่น้ำอาร์โน มีร้านงานฝีมือเรียงรายบนสะพาน"
+          },
+          "why": {
+            "en": "A short walk across that every visit to Florence with children includes.",
+            "th": "เดินข้ามแป๊บเดียว เป็นจุดที่มาฟลอเรนซ์กับเด็ก ๆ ไม่ควรพลาด"
+          },
+          "tip": {
+            "en": "Allow about an hour with the river views.",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงรวมชมวิวริมน้ำ"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Ponte Vecchio, Florence, Italy",
+          "src": "https://www.wanderluststorytellers.com/things-to-do-in-florence-with-kids/"
         }
     ]
     },
@@ -10089,6 +10211,47 @@
           "q": "Spiaggia di Sottomarina, Sottomarina, Chioggia, Italy",
           "ok": "2026-11",
           "src": "https://www.visitchioggia.com/en/live/beaches/family-holidays/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Villa Furstenberg Sculpture Park",
+            "th": "สวนประติมากรรมวิลลาเฟิร์สเตนแบร์ก"
+          },
+          "local": "Parco Internazionale di Scultura di Villa Furstenberg",
+          "kind": "park",
+          "area": {
+            "en": "Via Gatta, Mestre",
+            "th": "Via Gatta เมสเตร"
+          },
+          "what": {
+            "en": "An international sculpture park in green grounds in Mestre, away from the busy Venice routes; reopened on 19 April 2026.",
+            "th": "สวนประติมากรรมนานาชาติในพื้นที่สีเขียวที่เมสเตร ห่างจากเส้นทางคนแน่นของเวนิส เปิดใหม่ 19 เม.ย. 2026"
+          },
+          "why": {
+            "en": "Free green space to wander between sculptures, away from the crowds.",
+            "th": "พื้นที่สีเขียวฟรีให้เดินชมประติมากรรม ห่างจากฝูงคน"
+          },
+          "tip": {
+            "en": "Open Sundays 10:00–19:00 and on eight Saturdays in 2026; book the visit in the IFIS Art app.",
+            "th": "เปิดวันอาทิตย์ 10:00–19:00 และวันเสาร์ 8 วันในปี 2026 จองผ่านแอป IFIS Art"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "rec",
+          "q": "Parco Internazionale di Scultura Villa Furstenberg, Via Gatta 11, Mestre, Venice, Italy",
+          "src": "https://www.ilnordest.it/italia-ed-esteri/il-parco-internazionale-di-scultura-di-villa-furstenberg-a-mestre-apre-a-nuovi-percorsi-tra-arte-e-natura-og3pc396"
         }
     ]
     }
