@@ -1630,6 +1630,498 @@
           "book": "none",
           "q": "Kranji Marshes, Singapore",
           "src": "https://www.visitsingapore.com/things-to-do/top-things-to-do/city-in-nature/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "area": {
+            "th": "เซ็นโตซ่า",
+            "en": "Sentosa"
+          },
+          "name": {
+            "th": "สกายไลน์ลูจ สิงคโปร์",
+            "en": "Skyline Luge Singapore"
+          },
+          "kind": "ride",
+          "what": {
+            "th": "แข่งลงเนินด้วยรถเลื่อนที่ไหลด้วยแรงโน้มถ่วง แล้วนั่งกระเช้าสกายไรด์กลับขึ้นไปชมวิว",
+            "en": "Race down in a gravity-powered cart, then ride the Skyride back up for the views"
+          },
+          "why": {
+            "th": "หนึ่งในกิจกรรมครอบครัวยอดนิยมบนเซ็นโตซ่า",
+            "en": "One of the top family things to do on Sentosa"
+          },
+          "tip": {
+            "th": "เช็กเกณฑ์ส่วนสูงสำหรับขี่เองหรือนั่งกับผู้ใหญ่",
+            "en": "Check the height rules for riding alone or with a grown-up"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "Skyline Luge Singapore, Sentosa",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/skyline-luge-singapore/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "area": {
+            "th": "หาดซิโลโซ เซ็นโตซ่า",
+            "en": "Siloso Beach, Sentosa"
+          },
+          "name": {
+            "th": "วิงส์ออฟไทม์",
+            "en": "Wings of Time"
+          },
+          "kind": "show",
+          "what": {
+            "th": "โชว์ดอกไม้ไฟ เลเซอร์ และน้ำทุกคืนแห่งเดียวในสิงคโปร์ เหนือทะเลที่หาดซิโลโซ",
+            "en": "Singapore's only daily fireworks, laser and water show, over the sea at Siloso Beach"
+          },
+          "why": {
+            "th": "ดอกไม้ไฟเหนือทะเลปิดท้ายวันที่เซ็นโตซ่า",
+            "en": "Fireworks over the sea to end a Sentosa day"
+          },
+          "tip": {
+            "th": "โชว์ทุกคืน 19:40 และ 20:40",
+            "en": "Shows nightly at 19:40 and 20:40"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เริ่ม S$22",
+            "en": "From S$22"
+          },
+          "book": "rec",
+          "q": "Wings of Time, Siloso Beach, Sentosa",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/wings-of-time/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "area": {
+            "th": "เซ็นโตซ่า",
+            "en": "Sentosa"
+          },
+          "name": {
+            "th": "ป้อมซิโลโซและสกายวอล์ก",
+            "en": "Fort Siloso and its Skywalk"
+          },
+          "kind": "culture",
+          "what": {
+            "th": "ป้อมสมัยสงครามโลกครั้งที่ 2 แห่งเดียวที่อนุรักษ์ไว้ในสิงคโปร์ มีอุโมงค์ดั้งเดิม ห้องยอมแพ้ และสกายวอล์กฟรี",
+            "en": "Singapore's only preserved Second World War fort, with its original tunnels, the Surrender Chambers and a free Skywalk"
+          },
+          "why": {
+            "th": "อุโมงค์เก่าให้สำรวจและสกายวอล์ก",
+            "en": "Old tunnels to explore and a Skywalk"
+          },
+          "tip": {
+            "th": "เปิดทุกวัน 10:00–18:00 ไม่ต้องจอง",
+            "en": "Open daily 10:00–18:00; no booking needed"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Fort Siloso, Sentosa",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/fort-siloso/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "area": {
+            "th": "เซ็นโตซ่า",
+            "en": "Sentosa"
+          },
+          "name": {
+            "th": "หาดซิโลโซ",
+            "en": "Siloso Beach"
+          },
+          "kind": "beach",
+          "what": {
+            "th": "หาดที่คึกคักของเซ็นโตซ่า มีร้านอาหาร บาร์ริมหาดพร้อมดนตรีสด และกิจกรรมชายหาด",
+            "en": "Sentosa's lively beach of restaurants, a beach bar with live music and beach activities"
+          },
+          "why": {
+            "th": "มีทรายและกิจกรรมทั้งวัน",
+            "en": "Sand and things to do all day"
+          },
+          "tip": {
+            "th": "ตกค่ำมีวิงส์ออฟไทม์ที่หาดนี้",
+            "en": "Wings of Time is on this beach at night"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Siloso Beach, Sentosa",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/siloso-beach/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "area": {
+            "th": "เซ็นโตซ่า",
+            "en": "Sentosa"
+          },
+          "name": {
+            "th": "หาดตันจง",
+            "en": "Tanjong Beach"
+          },
+          "kind": "beach",
+          "what": {
+            "th": "หาดที่เงียบที่สุดของเซ็นโตซ่า น้ำนิ่ง ทรายสีทอง และวิวพระอาทิตย์ตก",
+            "en": "Sentosa's quietest beach: calm water, golden sand and sunset views"
+          },
+          "why": {
+            "th": "น้ำนิ่งให้เด็กเล็กลงเล่น",
+            "en": "Calm water for little ones to paddle"
+          },
+          "tip": {
+            "th": "พาสุนัขมาได้ อาจเจอสุนัขบนหาด",
+            "en": "Dog-friendly, so expect dogs on the sand"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "q": "Tanjong Beach, Sentosa",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/tanjong-beach/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "area": {
+            "th": "เซ็นโตซ่า",
+            "en": "Sentosa"
+          },
+          "name": {
+            "th": "คิดส์ซาเนีย สิงคโปร์",
+            "en": "KidZania Singapore"
+          },
+          "kind": "play",
+          "what": {
+            "th": "เมืองจำลองในร่มที่เด็ก ๆ ได้ลองทำอาชีพและกิจกรรมแบบโลกจริง",
+            "en": "An indoor role-play city where children try real-world jobs and activities"
+          },
+          "why": {
+            "th": "เด็ก ๆ ได้ลองทำงานแบบผู้ใหญ่ด้วยตัวเอง",
+            "en": "Children try grown-up jobs for themselves"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "hrs": 4,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "KidZania Singapore, Sentosa",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/kidzania-singapore/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "area": {
+            "th": "เซ็นโตซ่า",
+            "en": "Sentosa"
+          },
+          "name": {
+            "th": "มาดามทุสโซ สิงคโปร์",
+            "en": "Madame Tussauds Singapore"
+          },
+          "kind": "museum",
+          "what": {
+            "th": "หุ่นขี้ผึ้งดาราและซูเปอร์ฮีโร่มาร์เวล พร้อมนั่งเรือสปิริตออฟสิงคโปร์",
+            "en": "Wax figures of stars and Marvel superheroes, with the Spirit of Singapore boat ride"
+          },
+          "why": {
+            "th": "ถ่ายรูปกับซูเปอร์ฮีโร่ ในร่ม",
+            "en": "Photos with superheroes, indoors"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "Madame Tussauds Singapore, Imbiah Lookout, Sentosa",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/madame-tussauds-singapore/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "area": {
+            "th": "เซ็นโตซ่า",
+            "en": "Sentosa"
+          },
+          "name": {
+            "th": "เมก้าแอดเวนเจอร์พาร์ก",
+            "en": "Mega Adventure Park"
+          },
+          "kind": "play",
+          "what": {
+            "th": "เมก้าซิป ซิปไลน์ยาว 450 เมตรข้ามป่าลงชายหาด พร้อมเมก้าไคลม์ เมก้าจัมป์ และเมก้าบาวน์ซ์",
+            "en": "MegaZip, a 450 m zipline over the jungle to the beach, with MegaClimb, MegaJump and MegaBounce"
+          },
+          "why": {
+            "th": "ความตื่นเต้นใหญ่สำหรับเด็กโต และที่กระโดดสำหรับเด็กเล็ก",
+            "en": "A big thrill for older children, with bouncing for younger ones"
+          },
+          "tip": {
+            "th": "เช็กเกณฑ์อายุ ส่วนสูง และน้ำหนักตอนจอง",
+            "en": "Check the age, height and weight rules when booking"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "Mega Adventure Singapore, Sentosa",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/mega-adventure-park/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "area": {
+            "th": "เซ็นโตซ่า",
+            "en": "Sentosa"
+          },
+          "name": {
+            "th": "สกายฮีลิกซ์ เซ็นโตซ่า",
+            "en": "SkyHelix Sentosa"
+          },
+          "kind": "views",
+          "what": {
+            "th": "เครื่องเล่นชมวิวกลางแจ้งที่สูงที่สุดในสิงคโปร์ ค่อย ๆ หมุนขึ้นให้เห็นวิวเซ็นโตซ่าและตึกในเมืองรอบทิศ",
+            "en": "Singapore's highest open-air panoramic ride, rising gently for 360-degree views of Sentosa and the city skyline"
+          },
+          "why": {
+            "th": "นั่งขึ้นไปช้า ๆ ชมวิวกว้าง",
+            "en": "A gentle ride up for big views"
+          },
+          "tip": {
+            "th": "ช้าและนุ่มนวล เหมาะกับหลายวัย",
+            "en": "Slow and gentle, fine for most ages"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "SkyHelix Sentosa",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/skyhelix-sentosa/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "area": {
+            "th": "หาดปาลาวัน เซ็นโตซ่า",
+            "en": "Palawan Beach, Sentosa"
+          },
+          "name": {
+            "th": "ไฮโดรแดช",
+            "en": "HydroDash"
+          },
+          "kind": "play",
+          "what": {
+            "th": "สวนน้ำลอยน้ำแห่งเดียวในสิงคโปร์ ด่านเป่าลมมีสไลเดอร์ ที่ปีน และที่สาดน้ำ",
+            "en": "Singapore's only floating aqua park: an inflatable obstacle course of slides, climbs and splashes"
+          },
+          "why": {
+            "th": "กระโดดและไถลเล่นบนทะเล",
+            "en": "Bouncing and sliding on the sea"
+          },
+          "tip": {
+            "th": "เช็กเกณฑ์อายุและการว่ายน้ำตอนจอง",
+            "en": "Check the age and swimming rules when booking"
+          },
+          "ages": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "HydroDash, Palawan Beach, Sentosa",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/hydrodash/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "area": {
+            "th": "เซ็นโตซ่า",
+            "en": "Sentosa"
+          },
+          "name": {
+            "th": "เซ็นโตซ่าเนเจอร์ดิสคัฟเวอรี",
+            "en": "Sentosa Nature Discovery"
+          },
+          "kind": "museumkid",
+          "what": {
+            "th": "พิพิธภัณฑ์เล็ก ๆ เรื่องพืชและสัตว์ที่พบบนเกาะเซ็นโตซ่า",
+            "en": "A small museum of the plants and animals found on Sentosa"
+          },
+          "why": {
+            "th": "แวะในร่มเย็น ๆ ระหว่างไปชายหาด",
+            "en": "A cool indoor stop between the beaches"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม เหมาะวันฝนตก",
+            "en": "Indoors, good when it rains"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 0.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Sentosa Nature Discovery, Sentosa",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/sentosa-nature-discovery/"
+        },
+        {
+          "local": "",
+          "ok": "2026-11",
+          "area": {
+            "th": "เซ็นโตซ่า",
+            "en": "Sentosa"
+          },
+          "name": {
+            "th": "แฮร์รี่ พอตเตอร์ วิชั่นส์ออฟเมจิก",
+            "en": "Harry Potter: Visions of Magic"
+          },
+          "kind": "museumkid",
+          "what": {
+            "th": "เดินชมโซนโลกเวทมนตร์และภาพลวงตาแบบดื่มด่ำ",
+            "en": "An immersive walk through wizarding zones and magical illusions"
+          },
+          "why": {
+            "th": "การเดินชมโลกเวทมนตร์สำหรับแฟนตัวน้อย",
+            "en": "A magical walk for young fans"
+          },
+          "tip": {
+            "th": "อยู่ในร่ม จองตั๋วล่วงหน้า",
+            "en": "Indoors; book tickets ahead"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "Harry Potter: Visions of Magic, Sentosa",
+          "src": "https://www.sentosa.com.sg/en/things-to-do/attractions/harry-potter-visions-of-magic/"
         }
       ]
     }
