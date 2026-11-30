@@ -9418,6 +9418,82 @@
           "q": "Burgruine Hohenfreyberg, 87637 Eisenberg (Allgäu), Germany",
           "ok": "2026-11",
           "src": "https://www.fuessen.de/en/culture/castles-museums/castle-region-allgaeu/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Gams Steig marble-run trail",
+            "th": "เส้นทางกัมส์ชไตก์ มีรางลูกแก้ว"
+          },
+          "local": "Gams Steig mit Murmelbahn",
+          "kind": "nature",
+          "area": {
+            "en": "Buchenberg at Buching, Halblech (about 15 km from Füssen)",
+            "th": "เขาบูเคินแบร์กที่บูคิง ฮัลบเลช (ห่างฟึสเซินราว 15 กม.)"
+          },
+          "what": {
+            "en": "A circular trail of about 1 km with a marble run, a balance path and a zip line.",
+            "th": "เส้นทางเดินวงรอบราว 1 กม. มีรางลูกแก้ว ทางทรงตัว และสลิงโหน"
+          },
+          "why": {
+            "en": "Play stations all along a short trail: a marble run, a balance path and a zip line.",
+            "th": "มีจุดเล่นตลอดทางสั้น ๆ ทั้งรางลูกแก้ว ทางทรงตัว และสลิงโหน"
+          },
+          "tip": { "en": "Check the trail is clear of snow before you go in winter", "th": "หน้าหนาวเช็กก่อนว่าทางเดินไม่มีหิมะปิด" },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Gams Steig mit Murmelbahn, Buchenberg, 87642 Halblech, Germany",
+          "src": "https://www.fuessen.de/en/family"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Genusshof Köpf farm playground",
+            "th": "สนามเด็กเล่นฟาร์มเกนุสโฮฟเคิปฟ์"
+          },
+          "local": "Genusshof Köpf",
+          "kind": "play",
+          "area": {
+            "en": "Wiedemen, Hopferau (between Füssen-Weißensee and Hopferau)",
+            "th": "วีเดอเมิน ฮ็อพเฟอราว (ระหว่างฟึสเซิน-ไวเซินเซกับฮ็อพเฟอราว)"
+          },
+          "what": {
+            "en": "A farm with a roomy garden playground and a farm shop that bakes cakes every day.",
+            "th": "ฟาร์มที่มีสนามเด็กเล่นในสวนกว้าง และร้านของฟาร์มที่อบเค้กทุกวัน"
+          },
+          "why": {
+            "en": "Children play in the big garden playground while the grown-ups try the farm shop.",
+            "th": "เด็ก ๆ เล่นในสนามเด็กเล่นสวนกว้าง ระหว่างที่ผู้ใหญ่ชิมของจากร้านในฟาร์ม"
+          },
+          "tip": { "en": "Check the farm's opening days on its own site before you go", "th": "เช็กวันเปิดของฟาร์มในเว็บของฟาร์มก่อนไป" },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Genusshof Köpf, Wiedemen 149, 87659 Hopferau, Germany",
+          "src": "https://www.fuessen.de/en/playing-and-climbing"
         }
       ]
     }

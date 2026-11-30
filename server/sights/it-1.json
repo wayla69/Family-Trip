@@ -1236,6 +1236,46 @@
           "q": "Punta Carena, Anacapri, Capri, Italy",
           "ok": "2026-11",
           "src": "https://www.nostrofiglio.it/famiglia/viaggi/capri-con-i-bambini-24-ore-lente-ad-anacapri-tra-mare-seggiovie-e-cene-nel-limoneto"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Museo Bottega della Tarsia Lignea",
+            "th": "พิพิธภัณฑ์งานไม้ฝัง ตาร์เซียลิญเญอา"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Via San Nicola, old town of Sorrento",
+            "th": "Via San Nicola ย่านเมืองเก่าซอร์เรนโต"
+          },
+          "what": {
+            "en": "A museum of Sorrento's inlaid-wood craft, with old and modern collections and a workshop.",
+            "th": "พิพิธภัณฑ์งานไม้ฝังลายของซอร์เรนโต มีของสะสมเก่าและใหม่ และห้องทำงานช่าง"
+          },
+          "why": {
+            "en": "The workshop shows how the craft is done, a short walk inside the old town.",
+            "th": "ห้องทำงานช่างให้ดูวิธีทำงานไม้ฝัง เดินไม่ไกลในเมืองเก่า"
+          },
+          "tip": {
+            "en": "Open every day 10:00–18:00, last entry 17:00; guided visits can be booked.",
+            "th": "เปิดทุกวัน 10:00–18:00 เข้าได้ถึง 17:00 จองทัวร์นำชมได้"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €10 · under 6 free",
+            "th": "≈ €10 · ต่ำกว่า 6 ขวบฟรี"
+          },
+          "book": "rec",
+          "q": "Museo Bottega della Tarsia Lignea, Via San Nicola 28, 80067 Sorrento, Italy",
+          "src": "https://www.museomuta.it/"
         }
       ]
     },

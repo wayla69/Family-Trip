@@ -1143,6 +1143,83 @@
           "q": "Barn Theatre, 3-5 Beeches Rd, Cirencester GL7 1BN, England",
           "ok": "2026-11",
           "src": "https://www.soglos.com/news/entertainment/cotswolds-leading-theatre-reveals-dazzling-2026-programme/26592/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Fairytale Farm",
+            "th": "แฟรีเทลฟาร์ม"
+          },
+          "kind": "farm",
+          "area": {
+            "en": "Southcombe, Chipping Norton",
+            "th": "เซาท์คูม เมืองชิปปิงนอร์ตัน"
+          },
+          "what": {
+            "en": "A family farm of seven zones with adventure play, friendly animals, a fairytale walk and a valley of moving dinosaurs.",
+            "th": "ฟาร์มครอบครัว 7 โซน มีลานผจญภัย สัตว์เชื่อง ทางเดินเทพนิยาย และหุบเขาไดโนเสาร์ที่ขยับได้"
+          },
+          "why": {
+            "en": "Adventure play, a fairy dell with giant toadstools and animals to meet.",
+            "th": "มีลานเล่นผจญภัย ดงนางฟ้ากับเห็ดยักษ์ และสัตว์ให้ทักทาย"
+          },
+          "tip": { "en": "Check the opening days on the farm's own site before you go in winter", "th": "หน้าหนาวเช็กวันเปิดในเว็บของฟาร์มก่อนไป" },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Fairytale Farm, Southcombe, Chipping Norton OX7 5QH, United Kingdom",
+          "src": "https://www.fairytalefarm.co.uk/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Crocodiles of the World",
+            "th": "คร็อกโคไดล์สออฟเดอะเวิลด์"
+          },
+          "kind": "zoo",
+          "area": {
+            "en": "Burford Road, Brize Norton",
+            "th": "Burford Road หมู่บ้านไบรซ์นอร์ตัน"
+          },
+          "what": {
+            "en": "The UK's only crocodile zoo, with keeper feeding talks for the crocodiles, meerkats and binturong.",
+            "th": "สวนสัตว์จระเข้แห่งเดียวในสหราชอาณาจักร มีผู้ดูแลเล่าเรื่องตอนให้อาหารจระเข้ เมียร์แคต และบินตุรง"
+          },
+          "why": {
+            "en": "Feeding talks through the day and underwater windows onto the crocodiles.",
+            "th": "มีช่วงให้อาหารพร้อมเล่าเรื่องตลอดวัน และดูจระเข้ใต้น้ำผ่านกระจก"
+          },
+          "tip": {
+            "en": "Open every day from 10:00, last entry 15:00; the indoor halls are tropical all year.",
+            "th": "เปิดทุกวันตั้งแต่ 10:00 เข้าได้ถึง 15:00 ในอาคารอากาศร้อนชื้นตลอดปี"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Crocodiles of the World, Burford Road, Brize Norton, Carterton OX18 3NX, United Kingdom",
+          "src": "https://www.crocodilesoftheworld.co.uk/"
         }
       ]
     },
