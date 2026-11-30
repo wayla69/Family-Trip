@@ -832,6 +832,247 @@
           "q": "Atrani beach, Atrani, Italy",
           "ok": "2026-11",
           "src": "https://www.viaggiapiccoli.com/en/amalfi-things-to-do-with-kids/"
+        },
+        {
+          "name": {
+            "en": "Marina di Vietri Beach",
+            "th": "หาดมารินา ดี เวียตรี"
+          },
+          "kind": "beach",
+          "area": {
+            "en": "Marina di Vietri, Vietri sul Mare",
+            "th": "มารินา ดี เวียตรี เวียตรี ซุล มาเร"
+          },
+          "what": {
+            "en": "A beach below Vietri, with a free public part on one side of the Bonea river and beach resorts on the other.",
+            "th": "ชายหาดใต้เมืองเวียตรี ฝั่งหนึ่งของแม่น้ำโบเนอาเป็นหาดสาธารณะฟรี อีกฝั่งเป็นรีสอร์ตริมหาด"
+          },
+          "why": {
+            "en": "A sunny day lets the kids play in the sand and collect small pebbles along the shore.",
+            "th": "วันแดดดีให้เด็กเล่นทรายและเก็บก้อนกรวดเล็กๆ ริมน้ำ"
+          },
+          "tip": {
+            "en": "Beach clubs fill up in summer; the page describes it as freer in winter.",
+            "th": "บีชคลับคนแน่นหน้าร้อน หน้าหนาวโล่งกว่า"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Marina di Vietri, Vietri sul Mare SA, Italy",
+          "ok": "2026-11",
+          "src": "https://www.viaggiapiccoli.com/en/vietri-italy-things-to-do-with-kids/"
+        },
+        {
+          "name": {
+            "en": "Marina di Vietri square and playground",
+            "th": "จัตุรัสและสนามเด็กเล่นมารินา ดี เวียตรี"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Marina di Vietri promenade, Vietri sul Mare",
+            "th": "ทางเดินริมทะเลมารินา ดี เวียตรี"
+          },
+          "what": {
+            "en": "A small square on the Marina di Vietri promenade with a permanent nativity scene and a small playground.",
+            "th": "จัตุรัสเล็กบนทางเดินริมทะเลมารินา ดี เวียตรี มีฉากประสูติถาวรและสนามเด็กเล่นเล็กๆ"
+          },
+          "why": {
+            "en": "A small playground where kids love to stop, on the way down from the town to the sea.",
+            "th": "สนามเด็กเล่นเล็กๆ ที่เด็กชอบแวะ ระหว่างทางลงจากเมืองไปทะเล"
+          },
+          "tip": {
+            "en": "Allow about an hour, on the way to the beach.",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง ระหว่างทางไปหาด"
+          },
+          "ages": [
+            2,
+            2,
+            1,
+            0
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Marina di Vietri, 84019 Vietri sul Mare SA, Italy",
+          "ok": "2026-11",
+          "src": "https://www.viaggiapiccoli.com/en/vietri-italy-things-to-do-with-kids/"
+        },
+        {
+          "name": {
+            "en": "Travelmar ferries",
+            "th": "เรือเฟอร์รีทราเวลมาร์"
+          },
+          "kind": "ride",
+          "area": {
+            "en": "Amalfi ticket office; stops along the coast",
+            "th": "ห้องขายตั๋วอามาลฟี จอดตามชายฝั่ง"
+          },
+          "what": {
+            "en": "Fast ferries on the Amalfi Coast by Travelmar, stopping at Salerno, Positano, Minori, Cetara and Marina di Vietri.",
+            "th": "เรือเร็วชายฝั่งอามาลฟีของทราเวลมาร์ จอดที่ซาแลร์โน โปซีตาโน มีโนรี เชตารา และมารินา ดี เวียตรี"
+          },
+          "why": {
+            "en": "A boat ride along the coast, which the kids can watch from the deck.",
+            "th": "นั่งเรือเลียบชายฝั่ง เด็กดูวิวจากดาดฟ้าได้"
+          },
+          "tip": {
+            "en": "Check the timetable on the operator's site before you go.",
+            "th": "เช็กตารางเดินเรือบนเว็บไซต์ผู้ให้บริการก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Travelmar ticket office, Amalfi port, Amalfi SA, Italy",
+          "ok": "2026-11",
+          "src": "https://www.travelmar.it/en/timetable"
+        },
+        {
+          "name": {
+            "en": "Gardens of Augustus",
+            "th": "สวนออกัสตัส"
+          },
+          "local": "Giardini di Augusto",
+          "kind": "park",
+          "area": {
+            "en": "Capri town",
+            "th": "เมืองคาปรี"
+          },
+          "what": {
+            "en": "Gardens on the Capri cliffs with flowerbeds, statues and terraces over the Faraglioni.",
+            "th": "สวนบนหน้าผาคาปรี มีแปลงดอกไม้ รูปปั้น และระเบียงมองเห็นหินฟาราลโยนี"
+          },
+          "why": {
+            "en": "The path is mostly flat with flowerbeds, statues and sea views, a must-visit for families on Capri.",
+            "th": "ทางเดินส่วนใหญ่ราบ มีแปลงดอกไม้ รูปปั้น และวิวทะเล เป็นที่ที่ครอบครัวไม่ควรพลาดบนคาปรี"
+          },
+          "tip": {
+            "en": "Via Krupp next door is often closed for safety.",
+            "th": "ถนนครุปป์ข้างๆ มักปิดเพื่อความปลอดภัย"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Giardini di Augusto, Via Matteotti 2, 80073 Capri NA, Italy",
+          "ok": "2026-11",
+          "src": "https://www.viaggiapiccoli.com/en/capri-island-italy-with-kids/"
+        },
+        {
+          "name": {
+            "en": "Via Orlandi playground",
+            "th": "สนามเด็กเล่นถนนออร์ลันดี"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Via G. Orlandi, Anacapri",
+            "th": "ถนนออร์ลันดี อานาคาปรี"
+          },
+          "what": {
+            "en": "A playground on Via G. Orlandi, the pedestrian street of Anacapri's main sights.",
+            "th": "สนามเด็กเล่นบนถนนออร์ลันดี ถนนคนเดินที่มีจุดชมหลักของอานาคาปรี"
+          },
+          "why": {
+            "en": "A short break between the cultural visits, ideal for children, on a street without cars.",
+            "th": "พักสั้นๆ ระหว่างเที่ยวชมสถานที่ เหมาะกับเด็ก บนถนนที่ไม่มีรถ"
+          },
+          "tip": {
+            "en": "Allow about an hour for a break between visits.",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงสำหรับพักระหว่างเที่ยว"
+          },
+          "ages": [
+            2,
+            2,
+            1,
+            0
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parco giochi Via Giuseppe Orlandi, 295A, 80071 Anacapri NA, Italy",
+          "ok": "2026-11",
+          "src": "https://www.viaggiapiccoli.com/en/capri-island-italy-with-kids/"
+        },
+        {
+          "name": {
+            "en": "Belvedere di Tragara",
+            "th": "จุดชมวิวเบลเวเดเรดีตรากาญา"
+          },
+          "kind": "views",
+          "area": {
+            "en": "Capri town",
+            "th": "เมืองคาปรี"
+          },
+          "what": {
+            "en": "A panoramic terrace overlooking the Faraglioni, a 15-minute walk from the Piazzetta.",
+            "th": "ระเบียงชมวิวมองเห็นหินฟาราลโยนี เดินจากปิอัซเซตตาราว 15 นาที"
+          },
+          "why": {
+            "en": "A flat, fragrant path up to the terrace, suitable for small children and families with strollers.",
+            "th": "ทางเดินราบและหอมกลิ่นพืช เหมาะกับเด็กเล็กและครอบครัวที่ใช้รถเข็น"
+          },
+          "tip": {
+            "en": "Allow about an hour for the walk and the view.",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงสำหรับเดินและชมวิว"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Belvedere di Tragara, Via Tragara, 80073 Capri NA, Italy",
+          "ok": "2026-11",
+          "src": "https://www.viaggiapiccoli.com/en/capri-island-italy-with-kids/"
         }
       ]
     },
@@ -2289,6 +2530,128 @@
           "q": "Funicolare della Mendola, Sant'Antonio, Caldaro, Italy",
           "ok": "2026-11",
           "src": "https://www.kalterersee.com/en/highlights/mendola-funicular/"
+        },
+        {
+          "name": {
+            "en": "Mar Dolomit",
+            "th": "มาร์ โดโลมิต"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Oltretorrente, Ortisei",
+            "th": "โอลเตรตอร์เรนเต ออร์ติเซย์"
+          },
+          "what": {
+            "en": "An adventure pool with a 65 metre slide, a 32 degree outdoor brine pool and a hot indoor whirlpool.",
+            "th": "สระผจญภัยที่มีสไลเดอร์ 65 เมตร สระน้ำเกลือกลางแจ้ง 32 องศา และอ่างน้ำวนอุ่นในร่ม"
+          },
+          "why": {
+            "en": "A 65 metre adventure slide and a pool for children; the sauna and spa area reopened at the end of July 2026.",
+            "th": "มีสไลเดอร์ผจญภัย 65 เมตรและสระสำหรับเด็ก โซนซาวน่าและสปาเปิดใหม่ปลายเดือนกรกฎาคม 2026"
+          },
+          "tip": {
+            "en": "Maintenance works close it 12 April to 14 May 2027, per the page.",
+            "th": "ปิดซ่อมบำรุง 12 เม.ย.–14 พ.ค. 2027 ตามเว็บไซต์"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "≈ €7.90 children up to 13 (day ticket)",
+            "th": "≈ €7.90 เด็กถึง 13 ปี (ตั๋วทั้งวัน)"
+          },
+          "book": "none",
+          "q": "Mar Dolomit, Oltretorrente, Ortisei, Italy",
+          "ok": "2026-11",
+          "src": "https://www.suedtirolerland.it/en/leisure-activities/wellness/thermal-baths-and-water-worlds/mar-dolomit-val-gardena/"
+        },
+        {
+          "name": {
+            "en": "Museum Gherdëina",
+            "th": "พิพิธภัณฑ์เกร์เดนา"
+          },
+          "local": "Museum Gherdëina",
+          "kind": "museumkid",
+          "area": {
+            "en": "Ortisei",
+            "th": "ออร์ติเซย์"
+          },
+          "what": {
+            "en": "A local heritage museum with a new wooden playthings exhibition and children's activities.",
+            "th": "พิพิธภัณฑ์ท้องถิ่นที่มีนิทรรศการของเล่นไม้ชุดใหม่และกิจกรรมสำหรับเด็ก"
+          },
+          "why": {
+            "en": "A programme of workshops and interactive activities for families.",
+            "th": "มีเวิร์กชอปและกิจกรรมโต้ตอบสำหรับครอบครัว"
+          },
+          "tip": {
+            "en": "Hours and fees change by season; the museum's own site lists them.",
+            "th": "เวลาเปิดและค่าเข้าเปลี่ยนตามฤดูกาล ดูได้จากเว็บไซต์ของพิพิธภัณฑ์"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Museum Gherdëina, Ortisei, Italy",
+          "ok": "2026-11",
+          "src": "https://museumgherdeina.it/en/4272"
+        },
+        {
+          "name": {
+            "en": "Ursus ladinicus",
+            "th": "เออร์ซุส ลาดีนิคุส"
+          },
+          "local": "Ursus ladinicus",
+          "kind": "museum",
+          "area": {
+            "en": "San Cassiano",
+            "th": "ซานคัสเซียโน"
+          },
+          "what": {
+            "en": "A museum in the highest cave in the world where remains of bears and mountain lions have been found.",
+            "th": "พิพิธภัณฑ์ในถ้ำที่สูงที่สุดในโลก ซึ่งพบซากหมีและสิงโตภูเขา"
+          },
+          "why": {
+            "en": "A real cave where the remains of bears and mountain lions were found.",
+            "th": "ถ้ำจริงที่พบซากหมีและสิงโตภูเขา"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half.",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "MUS LA Museum Ladin - Ursus ladinicus, San Cassiano, Italy",
+          "ok": "2026-11",
+          "src": "https://www.altabadia.org/en/ladin/ladin-culture/museums"
         }
       ]
     },

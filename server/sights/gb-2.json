@@ -1747,6 +1747,326 @@
           "q": "Lauriston Castle, 2a Cramond Road South, Edinburgh EH4 6AD, UK",
           "ok": "2026-11",
           "src": "https://cultureedinburgh.com/our-venues/lauriston-castle"
+        },
+        {
+          "name": {
+            "en": "Five Sisters Zoo",
+            "th": "สวนสัตว์ไฟฟ์ซิสเตอร์ส"
+          },
+          "kind": "zoo",
+          "area": {
+            "en": "Gavieside, West Calder (about 30 km west)",
+            "th": "กาวีไซด์ เวสต์คาลเดอร์ (ห่างไปทางตะวันตกราว 30 กม.)"
+          },
+          "what": {
+            "en": "A family zoo with over 160 species, a cheetah, rescued brown bears and an indoor reptile house.",
+            "th": "สวนสัตว์สำหรับครอบครัว มีมากกว่า 160 สายพันธุ์ เสือชีตาห์ หมีสีน้ำตาลที่ช่วยมา และบ้านสัตว์เลื้อยคลานในร่ม"
+          },
+          "why": {
+            "en": "A play park and indoor soft play on site, with a restaurant to make a day of it.",
+            "th": "มีสวนเด็กเล่นและโซนเล่นนุ่มในร่ม พร้อมร้านอาหารให้อยู่ได้ทั้งวัน"
+          },
+          "tip": {
+            "en": "Open all year except Christmas Day and 1 January; check the seasonal hours.",
+            "th": "เปิดตลอดปี ยกเว้นวันคริสต์มาสและ 1 มกราคม เช็กเวลาตามฤดูกาล"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Five Sisters Zoo, Gavieside, West Calder EH55 8PT, UK",
+          "ok": "2026-11",
+          "src": "https://fivesisterszoo.co.uk"
+        },
+        {
+          "name": {
+            "en": "Princes Street Gardens playground",
+            "th": "สนามเด็กเล่นพรินเซสสตรีทการ์เดนส์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "West Princes Street Gardens",
+            "th": "เวสต์พรินเซสสตรีทการ์เดนส์"
+          },
+          "what": {
+            "en": "A fenced castle-themed play unit with slides, swings and a sandpit, under Edinburgh Castle.",
+            "th": "ชุดเครื่องเล่นธีมปราสาทมีรั้วกั้น มีสไลเดอร์ ชิงช้า และบ่อทราย ใต้ปราสาทเอดินบะระ"
+          },
+          "why": {
+            "en": "Baby swings and a sandpit for the little ones, with lawns around for running and picnics.",
+            "th": "มีชิงช้าเด็กเล็กและบ่อทราย รอบๆ มีสนามหญ้าให้วิ่งและปิกนิก"
+          },
+          "tip": {
+            "en": "Avoid summer weekends for a quieter visit; the Ross Bandstand café is two minutes away.",
+            "th": "เลี่ยงวันหยุดสุดสัปดาห์หน้าร้อนถ้าอยากให้เงียบ คาเฟ่ Ross Bandstand เดินสองนาที"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Princes Street Gardens Playground, Edinburgh EH2 3AA, UK",
+          "ok": "2026-11",
+          "src": "https://www.edinburghtourism.org/edinburgh-parks-playgrounds/"
+        },
+        {
+          "name": {
+            "en": "The Meadows",
+            "th": "เดอะมีโดวส์"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Between the Old Town and Marchmont",
+            "th": "ระหว่างย่านเมืองเก่าและมาร์ชมอนต์"
+          },
+          "what": {
+            "en": "A 25-hectare park with broad lawns and playgrounds at both its east and west ends.",
+            "th": "สวนสาธารณะ 25 เฮกตาร์ มีสนามหญ้ากว้างและสนามเด็กเล่นทั้งปลายตะวันออกและตะวันตก"
+          },
+          "why": {
+            "en": "The east playground has a sandpit with diggers, baby swings, junior swings and a zip line.",
+            "th": "สนามเด็กเล่นฝั่งตะวันออกมีบ่อทรายพร้อมรถตัก ชิงช้าเด็กเล็ก ชิงช้าเด็กโต และสายสลิง"
+          },
+          "tip": {
+            "en": "A public toilet block stands just outside the east playground gate.",
+            "th": "มีห้องน้ำสาธารณะอยู่นอกประตูสนามเด็กเล่นฝั่งตะวันออก"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "The Meadows, Melville Dr, Edinburgh EH9 1ND, UK",
+          "ok": "2026-11",
+          "src": "https://www.edinburghtourism.org/edinburgh-parks-playgrounds/"
+        },
+        {
+          "name": {
+            "en": "Inverleith Park",
+            "th": "อินเวอร์ลีธพาร์ก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Inverleith, beside the Royal Botanic Garden",
+            "th": "อินเวอร์ลีธ ข้างสวนพฤกษศาสตร์หลวง"
+          },
+          "what": {
+            "en": "A 54-acre neighbourhood park with a modern playground and a separate toddler area.",
+            "th": "สวนชุมชน 54 เอเคอร์ มีสนามเด็กเล่นทันสมัยและโซนเด็กเล็กแยกต่างหาก"
+          },
+          "why": {
+            "en": "A play area for toddlers and juniors, plus a duck pond and space to run.",
+            "th": "มีที่เล่นสำหรับเด็กเล็กและเด็กโต พร้อมบ่อเป็ดและที่โล่งให้วิ่ง"
+          },
+          "tip": {
+            "en": "Public toilets are on site; a sledging hill is popular in winter.",
+            "th": "มีห้องน้ำสาธารณะในสวน หน้าหนาวเนินเลื่อนหิมะได้รับความนิยม"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Inverleith Park, Inverleith, Edinburgh, UK",
+          "ok": "2026-11",
+          "src": "https://www.edinburghtourism.org/edinburgh-parks-playgrounds/"
+        },
+        {
+          "name": {
+            "en": "Leith Links",
+            "th": "ลีธลิงก์ส"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Leith",
+            "th": "ลีธ"
+          },
+          "what": {
+            "en": "Two play areas, one for toddlers and juniors and one with a big climbing net.",
+            "th": "สนามเด็กเล่นสองแห่ง แห่งหนึ่งสำหรับเด็กเล็กและเด็กโต อีกแห่งมีตาข่ายปีนขนาดใหญ่"
+          },
+          "why": {
+            "en": "A toddler area, and a climbing net for the older children.",
+            "th": "มีโซนเด็กเล็ก และตาข่ายปีนสำหรับเด็กโต"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half.",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Leith Links, 4 Links Gardens, Leith, Edinburgh EH6 8HR, UK",
+          "ok": "2026-11",
+          "src": "https://www.edinburgh.gov.uk/directory-record/1099182/leith-links"
+        },
+        {
+          "name": {
+            "en": "Portobello Swim Centre",
+            "th": "ศูนย์ว่ายน้ำพอร์โตเบลโล"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Portobello",
+            "th": "พอร์โตเบลโล"
+          },
+          "what": {
+            "en": "A Victorian swim centre with seaside views, a main pool, a small pool and a family pool.",
+            "th": "ศูนย์ว่ายน้ำสไตล์วิกตอเรียนมองเห็นทะเล มีสระหลัก สระเล็ก และสระครอบครัว"
+          },
+          "why": {
+            "en": "A family pool in a Victorian building with seaside views.",
+            "th": "สระครอบครัวในอาคารวิกตอเรียนที่มองเห็นทะเล"
+          },
+          "tip": {
+            "en": "The Turkish Bath remains closed; the main pool and small pool are open.",
+            "th": "ห้องอบไอน้ำแบบตุรกียังปิดอยู่ สระหลักและสระเล็กเปิดให้บริการ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Portobello Swim Centre, 57 The Promenade, Edinburgh EH15 2BS, UK",
+          "ok": "2026-11",
+          "src": "https://www.edinburghleisure.co.uk/venues/portobello-swim-centre"
+        },
+        {
+          "name": {
+            "en": "Saughton Park",
+            "th": "ซอตันพาร์ก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Balgreen Road",
+            "th": "ถนนบัลกรีน"
+          },
+          "what": {
+            "en": "A reopened park with a large modern playground, formal gardens and a café.",
+            "th": "สวนที่เปิดใหม่ มีสนามเด็กเล่นทันสมัยขนาดใหญ่ สวนแบบทางการ และคาเฟ่"
+          },
+          "why": {
+            "en": "Baby swings, junior swings, a zip line, a climbing tower and a sandpit for all ages.",
+            "th": "มีชิงช้าเด็กเล็ก ชิงช้าเด็กโต สายสลิง หอปีน และบ่อทราย เหมาะกับทุกวัย"
+          },
+          "tip": {
+            "en": "Toilets are free and a family café is on site; about 20 minutes by bus from the centre.",
+            "th": "ห้องน้ำฟรีและมีคาเฟ่ครอบครัวในสวน นั่งรถบัสจากใจกลางเมืองราว 20 นาที"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Saughton Park, Balgreen Road, Edinburgh, UK",
+          "ok": "2026-11",
+          "src": "https://www.edinburghtourism.org/edinburgh-parks-playgrounds/"
+        },
+        {
+          "name": {
+            "en": "Hermitage of Braid",
+            "th": "เฮอร์มิเทจออฟเบรด"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "South Edinburgh, near Blackford Hill",
+            "th": "ทางใต้ของเอดินบะระ ใกล้แบล็กฟอร์ดฮิลล์"
+          },
+          "what": {
+            "en": "A woodland reserve with trails beside the Braid Burn, where otters and roe deer are seen.",
+            "th": "เขตสงวนป่าไม้มีเส้นทางเดินริมลำธารเบรด พบนากและกวางโรได้"
+          },
+          "why": {
+            "en": "Woodland trails and wood play equipment for the children.",
+            "th": "มีเส้นทางเดินในป่าและเครื่องเล่นไม้สำหรับเด็ก"
+          },
+          "tip": {
+            "en": "Trails and wood play equipment are the family draw in this park.",
+            "th": "เส้นทางเดินและเครื่องเล่นไม้คือจุดเด่นสำหรับครอบครัว"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Hermitage of Braid, Edinburgh, UK",
+          "ok": "2026-11",
+          "src": "https://www.edinburghtourism.org/edinburgh-parks-playgrounds/"
         }
       ]
     },

@@ -3722,6 +3722,169 @@
           "q": "Alameda de Hércules, Macarena, Seville, Spain",
           "ok": "2026-11",
           "src": "https://www.ouigo.com/es/planes-con-ninos-sevilla-actividades-familia"
+        },
+        {
+          "name": {
+            "en": "Ciudad de los Niños",
+            "th": "ซิวดัดเดโลสนีโญส"
+          },
+          "local": "Parque Ciudad de los Niños",
+          "kind": "play",
+          "area": {
+            "en": "Prado de San Sebastián, Seville",
+            "th": "ปราโดเดซานเซบัสเตียน เซบียา"
+          },
+          "what": {
+            "en": "A new 1,164 m² children's playground on the Prado de San Sebastián, with a giant replica of the old Feria footbridge and mini fair booths to climb in.",
+            "th": "สนามเด็กเล่นใหม่ 1,164 ตร.ม. บนปราโดเดซานเซบัสเตียน มีสะพานลอยเฟเรียจำลองขนาดยักษ์และบูธงานเฟเรียจำลองให้ปีนเล่น"
+          },
+          "why": {
+            "en": "Zip lines, giant slides, climbing walls, climbing nets and sensory games, plus slides and play bars inside the fair booths.",
+            "th": "มีสายสลิง สไลเดอร์ยักษ์ กำแพงปีน ตาข่ายปีน และเกมประสาทสัมผัส รวมทั้งสไลเดอร์และราวเล่นในบูธ"
+          },
+          "tip": {
+            "en": "Metro, tram and bus stops are close, the article says.",
+            "th": "บทความระบุว่ามีป้ายรถไฟใต้ดิน รถราง และรถบัสอยู่ใกล้"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parque Ciudad de los Niños, C/ Infanta Luisa de Orleans, 41004 Sevilla, Spain",
+          "ok": "2026-11",
+          "src": "https://sevillasecreta.co/pasarela-feria-vuelve-al-prado-nuevo-parque-infantil-fiestas-mini-casetas-capirotes-ciudad-de-los-ninos/"
+        },
+        {
+          "name": {
+            "en": "Exploraterra and the Nao Victoria replica",
+            "th": "เอกซ์พลอราเตอร์รา และเรือนาโอวิกตอเรียจำลอง"
+          },
+          "local": "Espacio Exploraterra · Centro Nao Victoria",
+          "kind": "museum",
+          "area": {
+            "en": "Next to the Torre del Oro, Seville",
+            "th": "ข้างหอคอยทองคำ เซบียา"
+          },
+          "what": {
+            "en": "A museum on the great voyages of exploration, with a replica of the Nao Victoria ship.",
+            "th": "พิพิธภัณฑ์เรื่องการเดินทางสำรวจครั้งยิ่งใหญ่ มีเรือนาโอวิกตอเรียจำลอง"
+          },
+          "why": {
+            "en": "Open to all audiences; it shows the great explorations of history.",
+            "th": "เปิดต้อนรับทุกกลุ่มผู้ชม แสดงการสำรวจครั้งยิ่งใหญ่ของประวัติศาสตร์"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half.",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Espacio Exploraterra, Paseo Alcalde Marqués del Contadero, Sevilla, Spain",
+          "ok": "2026-11",
+          "src": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/planes/cosas-de-ninos-planes-antiaburrimiento-en-sevilla"
+        },
+        {
+          "name": {
+            "en": "García Lorca Park",
+            "th": "สวนการ์เซีย ลอร์กา"
+          },
+          "local": "Parque Federico García Lorca",
+          "kind": "park",
+          "area": {
+            "en": "Granada",
+            "th": "กรานาดา"
+          },
+          "what": {
+            "en": "Granada's largest park, opened in 1992 on the grounds of the old García Lorca family house.",
+            "th": "สวนที่ใหญ่ที่สุดของกรานาดา เปิดเมื่อ ค.ศ. 1992 บนที่ดินบ้านเก่าของครอบครัวการ์เซีย ลอร์กา"
+          },
+          "why": {
+            "en": "A play area with swings and zip lines, a small lake with ducks, and puppet festivals in summer.",
+            "th": "มีสนามเด็กเล่นพร้อมชิงช้าและสายสลิง ทะเลสาบเล็กมีเป็ด และเทศกาลหุ่นกระบอกหน้าร้อน"
+          },
+          "tip": {
+            "en": "The Lorca house, now a museum, suits bigger children.",
+            "th": "บ้านลอร์กาที่เป็นพิพิธภัณฑ์แล้วเหมาะกับเด็กโต"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parque Federico García Lorca, Granada, Spain",
+          "ok": "2026-11",
+          "src": "https://www.granadadirect.com/guias/granada-con-ninos/"
+        },
+        {
+          "name": {
+            "en": "Baboo Park",
+            "th": "บาบูพาร์ก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Alhsur shopping centre, La Zubia (Granada)",
+            "th": "ศูนย์การค้าอัลซูร์ ลา ซูเบีย (กรานาดา)"
+          },
+          "what": {
+            "en": "A large indoor play centre in the Alhsur shopping centre on the road to La Zubia.",
+            "th": "ศูนย์เล่นในร่มขนาดใหญ่ในศูนย์การค้าอัลซูร์ บนถนนไปลา ซูเบีย"
+          },
+          "why": {
+            "en": "Children aged 4 to 11 play there, with a ball pool, bouncy castles and slides; a café lets parents watch.",
+            "th": "เด็กอายุ 4–11 ปีเล่นได้ มีบ่อบอล ปราสาทเป่าลม และสไลเดอร์ มีคาเฟ่ให้พ่อแม่นั่งดู"
+          },
+          "tip": {
+            "en": "Check it is open and book ahead; the under-3 area opens only for birthday parties.",
+            "th": "เช็กว่าเปิดและจองล่วงหน้า โซนต่ำกว่า 3 ปีเปิดเฉพาะงานวันเกิด"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Baboo Park Alhsur, La Zubia, Granada, Spain",
+          "ok": "2026-11",
+          "src": "https://www.granadadirect.com/guias/granada-con-ninos/"
         }
       ]
     }

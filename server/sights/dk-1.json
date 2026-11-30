@@ -726,6 +726,293 @@
           "q": "Statens Museum for Kunst, Copenhagen, Denmark",
           "ok": "2026-11",
           "src": "https://bornibyen.dk/articles/10-child-friendly-museums"
+        },
+        {
+          "name": {
+            "en": "Nature Playground, Valbyparken",
+            "th": "สนามเด็กเล่นธรรมชาติ วัลบีปาร์เคน"
+          },
+          "local": "Naturlegepladsen",
+          "kind": "play",
+          "area": {
+            "en": "Valbyparken, Valby",
+            "th": "วัลบีปาร์เคน วัลบี"
+          },
+          "what": {
+            "en": "A 20,000 m2 nature playground in Valby Park with willow houses, wildflowers, sand, climbing grounds, ropes and a snail-shaped earthwork.",
+            "th": "สนามเด็กเล่นธรรมชาติ 20,000 ตร.ม. ในสวนวัลบี มีบ้านต้นหลิว ดอกไม้ป่า ทราย ที่ปีนป่าย เชือก และเนินดินรูปหอยทาก"
+          },
+          "why": {
+            "en": "Children climb, run and build in a wild outdoor setting; the page calls it the largest natural playground in the country.",
+            "th": "เด็กปีน วิ่ง และก่อสร้างกลางธรรมชาติ เว็บไซต์เรียกว่าสนามเด็กเล่นธรรมชาติที่ใหญ่ที่สุดในประเทศ"
+          },
+          "tip": {
+            "en": "Outdoors on low hills and paths, so dress for mud and wind.",
+            "th": "อยู่กลางแจ้งบนเนินเตี้ยและทางเดิน แต่งตัวรับโคลนและลม"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Naturlegepladsen, Valbyparken, København, Denmark",
+          "ok": "2026-11",
+          "src": "https://www.visitcopenhagen.com/copenhagen/planning/nature-playground-gdk493825"
+        },
+        {
+          "name": {
+            "en": "Skydebanehaven playground",
+            "th": "สนามเด็กเล่นสกือเดอบาเนฮาเวน"
+          },
+          "local": "Legepladsen i Skydebanehaven",
+          "kind": "play",
+          "area": {
+            "en": "Istedgade, Vesterbro",
+            "th": "อิสเตดเกด เวสเตอบรอ"
+          },
+          "what": {
+            "en": "A park and staffed playground behind a 20 m brick wall on Istedgade, with a toddler's pool on hot summer days and bikes and scooters to borrow.",
+            "th": "สวนและสนามเด็กเล่นที่มีเจ้าหน้าที่ หลังกำแพงอิฐสูง 20 ม. บนอิสเตดเกด มีสระเด็กเล็กวันร้อนฤดูร้อน และจักรยานกับสกูตเตอร์ให้ยืม"
+          },
+          "why": {
+            "en": "Benches by the toddler's pool let parents sit while the little ones play.",
+            "th": "มีม้านั่งข้างสระเด็กเล็กให้พ่อแม่นั่งดูลูกเล่น"
+          },
+          "tip": {
+            "en": "Put the borrowed bikes and scooters back after use; no dogs or glass bottles.",
+            "th": "เล่นเสร็จคืนจักรยานและสกูตเตอร์ด้วย ห้ามนำสุนัขและขวดแก้ว"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Skydebanehaven, Istedgade, Vesterbro, København, Denmark",
+          "ok": "2026-11",
+          "src": "https://www.visitcopenhagen.com/copenhagen/planning/skydebanehaven-gdk833958"
+        },
+        {
+          "name": {
+            "en": "Nature Centre Amager",
+            "th": "ศูนย์ธรรมชาติอามาเกอร์"
+          },
+          "local": "Naturcenter Amager",
+          "kind": "nature",
+          "area": {
+            "en": "Kalvebod Fælled, Amager",
+            "th": "กัลเวอบอ แฟลเลด อามาเกอร์"
+          },
+          "what": {
+            "en": "A nature centre in a 20 square kilometre reserve on Amager, where rangers give ideas and equipment can be rented to learn about plants and animals.",
+            "th": "ศูนย์ธรรมชาติในเขตสงวน 20 ตร.กม. บนอามาเกอร์ เจ้าหน้าที่แนะนำกิจกรรมและมีอุปกรณ์ให้เช่าเพื่อเรียนรู้พืชและสัตว์"
+          },
+          "why": {
+            "en": "The reserve has its own nature playground built around the four elements, and deer, horses, sheep and cows live in the area.",
+            "th": "เขตสงวนมีสนามเด็กเล่นธรรมชาติตามธาตุทั้งสี่ และมีกวาง ม้า แกะ และวัวอยู่ในพื้นที่"
+          },
+          "tip": {
+            "en": "Café Traktørstedet Vestamager sits right beside the nature centre.",
+            "th": "คาเฟ่ Traktørstedet Vestamager อยู่ติดศูนย์ธรรมชาติ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Naturcenter Amager, Kalvebod Fælled, Amager, København, Denmark",
+          "ok": "2026-11",
+          "src": "https://www.visitcopenhagen.com/copenhagen/planning/nature-centre-amager-gdk412713"
+        },
+        {
+          "name": {
+            "en": "DGI-byen swim centre",
+            "th": "ศูนย์ว่ายน้ำ DGI-byen"
+          },
+          "local": "DGI-byen Svømmehal",
+          "kind": "play",
+          "area": {
+            "en": "DGI-byen, near Central Station",
+            "th": "DGI-byen ใกล้สถานีกลาง"
+          },
+          "what": {
+            "en": "A swimming centre near Central Station, with a big pool, a diving pool and a separate children's basin with a fountain.",
+            "th": "ศูนย์ว่ายน้ำใกล้สถานีกลาง มีสระใหญ่ สระกระโดดน้ำ และสระเด็กแยกต่างหากที่มีน้ำพุ"
+          },
+          "why": {
+            "en": "The children's basin has low, warmer water, and there is an extra warm basin for babies.",
+            "th": "สระเด็กน้ำตื้นและอุ่นกว่า และมีสระน้ำอุ่นพิเศษสำหรับทารก"
+          },
+          "tip": {
+            "en": "Open all year.",
+            "th": "เปิดตลอดปี"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ DKK 55–65 child, student or senior · adults 70–90",
+            "th": "≈ DKK 55–65 เด็ก นักเรียน หรือผู้สูงอายุ · ผู้ใหญ่ 70–90"
+          },
+          "book": "none",
+          "q": "DGI-byen Aquatic Centre, Tietgensgade 65, 1704 København, Denmark",
+          "ok": "2026-11",
+          "src": "https://www.visitcopenhagen.com/copenhagen/planning/swim-centre-dgi-gdk429259"
+        },
+        {
+          "name": {
+            "en": "Bellahøj Swimming Stadium",
+            "th": "สระว่ายน้ำเบลลาเฮย"
+          },
+          "local": "Bellahøj Svømmestadion",
+          "kind": "play",
+          "area": {
+            "en": "Bellahøj, north-west Copenhagen",
+            "th": "เบลลาเฮย ตะวันตกเฉียงเหนือของโคเปนเฮเกน"
+          },
+          "what": {
+            "en": "A modern indoor and outdoor swimming stadium in the former Bellahøj Bath, with two 25-metre pools that are 0.7 m and 0.9 m deep.",
+            "th": "สระว่ายน้ำทันสมัยทั้งในร่มและกลางแจ้งในอาคารอาบน้ำเบลลาเฮยเดิม มีสระ 25 เมตรสองสระ ลึก 0.7 ม. และ 0.9 ม."
+          },
+          "why": {
+            "en": "Two shallow 25-metre pools, and the page lists a children price.",
+            "th": "สระ 25 เมตรน้ำตื้นสองสระ และเว็บไซต์ระบุราคาสำหรับเด็ก"
+          },
+          "tip": {
+            "en": "Open all year on the Visit Copenhagen page; check the day's hours before you go.",
+            "th": "เปิดตลอดปีตามเว็บไซต์ Visit Copenhagen เช็กเวลาเปิดของวันก่อนไป"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ DKK up to 15 for children",
+            "th": "≈ DKK ไม่เกิน 15 สำหรับเด็ก"
+          },
+          "book": "none",
+          "q": "Bellahøj Svømmestadion, Bellahøj, København, Denmark",
+          "ok": "2026-11",
+          "src": "https://www.visitcopenhagen.com/copenhagen/planning/bellahoj-swimming-stadium-gdk1001818"
+        },
+        {
+          "name": {
+            "en": "Toddler's pool in Fælledparken",
+            "th": "สระเด็กเล็กในเฟลเลดปาร์เคน"
+          },
+          "local": "Vandlegepladsen",
+          "kind": "beach",
+          "area": {
+            "en": "Fælledparken, Østerbro",
+            "th": "เฟลเลดปาร์เคน เอิสเตอบรอ"
+          },
+          "what": {
+            "en": "A large toddler's pool in a corner of Fælledparken, where 2 to 6-year-olds romp around on hot days.",
+            "th": "สระเด็กเล็กขนาดใหญ่ในมุมหนึ่งของเฟลเลดปาร์เคน เด็กอายุ 2–6 ขวบเล่นน้ำกันในวันที่อากาศร้อน"
+          },
+          "why": {
+            "en": "Local families with children come on hot days, and a small kiosk in the area sells refreshments.",
+            "th": "ครอบครัวท้องถิ่นพาลูกมาในวันร้อน และมีร้านเล็กๆ ขายเครื่องดื่มในบริเวณนี้"
+          },
+          "tip": {
+            "en": "Children must bathe in swimming costumes, not clothes; open on hot days.",
+            "th": "เด็กต้องใส่ชุดว่ายน้ำ ไม่ใช่เสื้อผ้าธรรมดา เปิดในวันที่อากาศร้อน"
+          },
+          "ages": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Vandlegepladsen, Fælledparken, 2100 København, Denmark",
+          "ok": "2026-11",
+          "src": "https://www.visitcopenhagen.com/copenhagen/planning/the-toddlers-pool-in-the-faelledparken-park-gdk965116"
+        },
+        {
+          "name": {
+            "en": "Kids' Workers Museum",
+            "th": "พิพิธภัณฑ์คนงานสำหรับเด็ก"
+          },
+          "local": "Arbejdermuseet",
+          "kind": "museumkid",
+          "area": {
+            "en": "Workers' Museum, city centre",
+            "th": "พิพิธภัณฑ์คนงาน ใจกลางเมือง"
+          },
+          "what": {
+            "en": "A children's section of the Workers' Museum where kids live a 1930s working-class childhood: an old kitchen, a grocery shop, a delivery bicycle, dress-up clothes.",
+            "th": "ส่วนเด็กของพิพิธภัณฑ์คนงาน ให้เด็กสัมผัสวัยเด็กแบบชนชั้นแรงงานยุค 1930 มีครัวเก่า ร้านขายของชำ จักรยานส่งของ และชุดให้แต่ง"
+          },
+          "why": {
+            "en": "Children are free to play with everything in the exhibition; the target group is three to 12-year-olds.",
+            "th": "เด็กเล่นทุกอย่างในนิทรรศการได้อย่างอิสระ กลุ่มเป้าหมายคืออายุ 3–12 ปี"
+          },
+          "tip": {
+            "en": "In summer the historical backyard has games and everyday scenes.",
+            "th": "หน้าร้อนลานหลังบ้านย้อนยุคมีเกมและฉากชีวิตประจำวัน"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Free for under-18s · adults: check the price",
+            "th": "ต่ำกว่า 18 ปีฟรี · ผู้ใหญ่เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Arbejdermuseet, Rømersgade 22, København, Denmark",
+          "ok": "2026-11",
+          "src": "https://www.visitcopenhagen.com/copenhagen/kids-workers-museum-gdk577940"
         }
     ]
     }

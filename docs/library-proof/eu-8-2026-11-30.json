@@ -1,0 +1,360 @@
+{
+  "town": "eu (Europe round 8: places to eat in Cologne, Hamburg, Munich, Copenhagen, Lyon, Saint-Malo and Cancale, Aix-en-Provence, Ireland (Dublin, Cork, Killarney), Venice, around Disneyland Paris; things to do in Bruges, Copenhagen, Seville and Granada, Annecy, Strasbourg and Brumath, Edinburgh, the Amalfi Coast, Vietri and Capri, the Dolomites)",
+  "kind": "added",
+  "checked": "2026-11-30",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs; rows that failed only because the live page differed from the agent's saved copy were checked against the saved copy (the CitizenKid Lyon article is marked 'mis à jour le 17 mars 2026'; the Cologne Mit Vergnügen article is in its /2025/ folder) -> every place opened on Google Maps on 30 Nov 2026 by checker agents, kept only when open, the same name and in the town; the unclear ones opened again by hand -> Thai and English by writer agents to docs/STYLE.md.",
+  "towns": {
+    "de-cologne": {
+      "eat": [
+        {
+          "name": "Café Bo Zollstock",
+          "src": "https://koeln.mitvergnuegen.com/2025/cafes-eltern-mit-kind/"
+        }
+      ]
+    },
+    "de-hamburg": {
+      "eat": [
+        {
+          "name": "Kinder Glück - SpieleCafé",
+          "src": "https://www.kindaling.de/magazin/die-schoensten-kindercafes-und-familiencafes-in-hamburg"
+        },
+        {
+          "name": "Waldcafé Corell",
+          "src": "https://www.hamburg.de/freizeit/essen-trinken/restaurant/kinderfreundlich"
+        }
+      ]
+    },
+    "de-munich": {
+      "eat": [
+        {
+          "name": "Galerie-Café Seebauer",
+          "src": "https://www.in-muenchen.de/?p=748140"
+        },
+        {
+          "name": "Gans Woanders",
+          "src": "https://www.in-muenchen.de/?p=748140"
+        }
+      ]
+    },
+    "dk-copenhagen": {
+      "eat": [
+        {
+          "name": "Børneboblen",
+          "src": "https://www.thelocal.dk/20260722/things-to-do-while-on-parental-leave-in-copenhagen"
+        },
+        {
+          "name": "Bette Carlsberg Byen",
+          "src": "https://www.thelocal.dk/20260722/things-to-do-while-on-parental-leave-in-copenhagen"
+        },
+        {
+          "name": "Seaside Toldboden",
+          "src": "https://www.mummytravels.com/six-places-to-eat-with-kids-in-copenhagen/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Nature Playground, Valbyparken",
+          "src": "https://www.visitcopenhagen.com/copenhagen/planning/nature-playground-gdk493825"
+        },
+        {
+          "name": "Skydebanehaven playground",
+          "src": "https://www.visitcopenhagen.com/copenhagen/planning/skydebanehaven-gdk833958"
+        },
+        {
+          "name": "Nature Centre Amager",
+          "src": "https://www.visitcopenhagen.com/copenhagen/planning/nature-centre-amager-gdk412713"
+        },
+        {
+          "name": "Bellahøj Swimming Stadium",
+          "src": "https://www.visitcopenhagen.com/copenhagen/planning/bellahoj-swimming-stadium-gdk1001818"
+        },
+        {
+          "name": "Toddler's pool in Fælledparken",
+          "src": "https://www.visitcopenhagen.com/copenhagen/planning/the-toddlers-pool-in-the-faelledparken-park-gdk965116"
+        },
+        {
+          "name": "Kids' Workers Museum",
+          "src": "https://www.visitcopenhagen.com/copenhagen/kids-workers-museum-gdk577940"
+        },
+        {
+          "name": "DGI-byen swim centre",
+          "src": "https://www.visitcopenhagen.com/copenhagen/planning/swim-centre-dgi-gdk429259"
+        }
+      ]
+    },
+    "fr-lyon": {
+      "eat": [
+        {
+          "name": "Jojo’s Dough",
+          "src": "https://www.citizenkid.com/article/10-adresses-gourmandes-pour-enfants-lyon-a1070922"
+        },
+        {
+          "name": "Mary’s Popcorn Shop",
+          "src": "https://www.citizenkid.com/article/10-adresses-gourmandes-pour-enfants-lyon-a1070922"
+        },
+        {
+          "name": "Dreams Donuts",
+          "src": "https://www.citizenkid.com/article/10-adresses-gourmandes-pour-enfants-lyon-a1070922"
+        },
+        {
+          "name": "Ikône",
+          "src": "https://www.citizenkid.com/article/10-adresses-gourmandes-pour-enfants-lyon-a1070922"
+        },
+        {
+          "name": "Miss Madeleine",
+          "src": "https://www.citizenkid.com/article/10-adresses-gourmandes-pour-enfants-lyon-a1070922"
+        }
+      ]
+    },
+    "fr-montstmichel": {
+      "eat": [
+        {
+          "name": "Crêperie des Lutins",
+          "src": "https://www.ille-et-vilaine-tourisme.bzh/sejourner/restaurants/la-creperie-des-lutins-saint-malo-fr-2721800/"
+        },
+        {
+          "name": "Histoire de Crêpes",
+          "src": "https://fr.gaultmillau.com/en/restaurants/histoire-de-crepes-35400"
+        },
+        {
+          "name": "L’Atelier de l’Huître",
+          "src": "https://www.cancale-tourisme.fr/latelier-de-lhuitre-cancale/"
+        }
+      ]
+    },
+    "fr-provence": {
+      "eat": [
+        {
+          "name": "Chez Charlotte",
+          "src": "https://provence-alpes-cotedazur.com/sejourner/restaurants/tous-les-restaurants/chez-charlotte-aix-en-provence-fr-3994018/"
+        },
+        {
+          "name": "Le Miollis",
+          "src": "https://provence-alpes-cotedazur.com/sejourner/restaurants/tous-les-restaurants/le-miollis-aix-en-provence-fr-5396526/"
+        },
+        {
+          "name": "La Tomate Verte",
+          "src": "https://fr.gaultmillau.com/fr/restaurants/la-tomate-verte"
+        }
+      ]
+    },
+    "ie-ireland": {
+      "eat": [
+        {
+          "name": "Good Day Deli",
+          "src": "https://www.irishtimes.com/special-reports/2025/06/19/eight-great-places-to-eat-out-with-all-the-family-this-summer/"
+        },
+        {
+          "name": "Market Lane",
+          "src": "https://www.irishtimes.com/food/2025/08/09/fifteen-restaurants-where-adults-and-kids-will-eat-happily-and-well"
+        },
+        {
+          "name": "Salvadors & Robertinos Killarney",
+          "src": "https://www.discoverireland.ie/kerry/salvadors-robertinos-restaurant"
+        },
+        {
+          "name": "Clement & Pekoe",
+          "src": "https://www.dublintown.ie/stories-guides/family-friendly-coffee-shops-in-dublin/"
+        },
+        {
+          "name": "Beanhive Coffee Dawson Street",
+          "src": "https://www.dublintown.ie/stories-guides/family-friendly-coffee-shops-in-dublin/"
+        }
+      ]
+    },
+    "it-venice": {
+      "eat": [
+        {
+          "name": "Bar All’Arco",
+          "src": "https://mominitaly.com/where-to-eat-in-venice-with-kids/"
+        },
+        {
+          "name": "La Mela Verde",
+          "src": "https://eatingarounditaly.com/?p=10689"
+        },
+        {
+          "name": "Gelateria il Doge",
+          "src": "https://eatingarounditaly.com/?p=10689"
+        }
+      ]
+    },
+    "p-disney-paris": {
+      "eat": [
+        {
+          "name": "Le Dragon d’Europe",
+          "src": "https://val-d-europe-en.klepierre.fr/stores-restaurants/le-dragon-d-europe"
+        },
+        {
+          "name": "Wonderwoods",
+          "src": "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/316012-wonderwoods-immersive-restaurant-foret-enchantee-val-europe-77"
+        }
+      ]
+    },
+    "be-bruges": {
+      "do": [
+        {
+          "name": "LAGO Brugge Olympia",
+          "src": "https://www.lagobrugge.be/"
+        },
+        {
+          "name": "Lumina Domestica lamp museum",
+          "src": "https://www.luminadomestica.be/"
+        }
+      ]
+    },
+    "es-seville": {
+      "do": [
+        {
+          "name": "Ciudad de los Niños",
+          "src": "https://sevillasecreta.co/pasarela-feria-vuelve-al-prado-nuevo-parque-infantil-fiestas-mini-casetas-capirotes-ciudad-de-los-ninos/"
+        },
+        {
+          "name": "Exploraterra and the Nao Victoria replica",
+          "src": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/planes/cosas-de-ninos-planes-antiaburrimiento-en-sevilla"
+        },
+        {
+          "name": "García Lorca Park",
+          "src": "https://www.granadadirect.com/guias/granada-con-ninos/"
+        },
+        {
+          "name": "Baboo Park",
+          "src": "https://www.granadadirect.com/guias/granada-con-ninos/"
+        }
+      ]
+    },
+    "fr-alps": {
+      "do": [
+        {
+          "name": "Piscine Jean Régis",
+          "src": "https://en.lac-annecy.com/equipment/1/157669-piscine-jean-regis.html"
+        }
+      ]
+    },
+    "fr-strasbourg": {
+      "do": [
+        {
+          "name": "Parc des Romains",
+          "src": "https://en.lebonbon.fr/strasbourg/news/new-park-5-5-hectares-playground-400-trees"
+        },
+        {
+          "name": "Hardt Lake, Brumath",
+          "src": "https://en.lebonbon.fr/strasbourg/tops-spots/spots-to-swim-in/"
+        }
+      ]
+    },
+    "gb-edinburgh": {
+      "do": [
+        {
+          "name": "Five Sisters Zoo",
+          "src": "https://fivesisterszoo.co.uk"
+        },
+        {
+          "name": "Princes Street Gardens playground",
+          "src": "https://www.edinburghtourism.org/edinburgh-parks-playgrounds/"
+        },
+        {
+          "name": "The Meadows",
+          "src": "https://www.edinburghtourism.org/edinburgh-parks-playgrounds/"
+        },
+        {
+          "name": "Inverleith Park",
+          "src": "https://www.edinburghtourism.org/edinburgh-parks-playgrounds/"
+        },
+        {
+          "name": "Leith Links",
+          "src": "https://www.edinburgh.gov.uk/directory-record/1099182/leith-links"
+        },
+        {
+          "name": "Portobello Swim Centre",
+          "src": "https://www.edinburghleisure.co.uk/venues/portobello-swim-centre"
+        },
+        {
+          "name": "Saughton Park",
+          "src": "https://www.edinburghtourism.org/edinburgh-parks-playgrounds/"
+        },
+        {
+          "name": "Hermitage of Braid",
+          "src": "https://www.edinburghtourism.org/edinburgh-parks-playgrounds/"
+        }
+      ]
+    },
+    "it-amalfi": {
+      "do": [
+        {
+          "name": "Marina di Vietri Beach",
+          "src": "https://www.viaggiapiccoli.com/en/vietri-italy-things-to-do-with-kids/"
+        },
+        {
+          "name": "Marina di Vietri square and playground",
+          "src": "https://www.viaggiapiccoli.com/en/vietri-italy-things-to-do-with-kids/"
+        },
+        {
+          "name": "Travelmar ferries",
+          "src": "https://www.travelmar.it/en/timetable"
+        },
+        {
+          "name": "Gardens of Augustus",
+          "src": "https://www.viaggiapiccoli.com/en/capri-island-italy-with-kids/"
+        },
+        {
+          "name": "Via Orlandi playground",
+          "src": "https://www.viaggiapiccoli.com/en/capri-island-italy-with-kids/"
+        },
+        {
+          "name": "Belvedere di Tragara",
+          "src": "https://www.viaggiapiccoli.com/en/capri-island-italy-with-kids/"
+        }
+      ]
+    },
+    "it-dolomites": {
+      "do": [
+        {
+          "name": "Mar Dolomit",
+          "src": "https://www.suedtirolerland.it/en/leisure-activities/wellness/thermal-baths-and-water-worlds/mar-dolomit-val-gardena/"
+        },
+        {
+          "name": "Museum Gherdëina",
+          "src": "https://museumgherdeina.it/en/4272"
+        },
+        {
+          "name": "Ursus ladinicus",
+          "src": "https://www.altabadia.org/en/ladin/ladin-culture/museums"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "closed on Google Maps (30 Nov 2026), most for the winter": [
+      "Reffen",
+      "Kinderplanet",
+      "Restaurant SULT (for good)",
+      "Small's & Talk's (for good)",
+      "KIKAKU Kinderkaffeekuchen (for good)",
+      "Café Mini and Me",
+      "Le Troquet (Cancale)",
+      "Il Paradiso Perduto",
+      "NaturOparC",
+      "the Villa Guariglia ceramics museum",
+      "Preysinggarten (for good)"
+    ],
+    "not confirmed on Google Maps": [
+      "Annecy's animated-film museum",
+      "the Tiberio playground on Capri",
+      "Sporvejen"
+    ],
+    "refused source": [
+      "Al Grill (a food-tour seller's page)",
+      "La Rosa dei Venti (a machine-written list)",
+      "Interbad (a renovation-project document)",
+      "The Old New Inn (an inn with rooms, page undated)"
+    ],
+    "other": [
+      "chains or several shops: Yaoz, Ristorante Del Arte, Farini, Gelato di Natura, Les Éclaireurs, Póg, The Laundromat Café, Marcel Café (Boulangerie Marcel)",
+      "Dolomites Farm (alpaca walks)",
+      "Vietri's ceramics shops (not one place)",
+      "Sorrento's Villa Comunale lift (part of an existing row)",
+      "Heidelberg and the Cotswolds: no dated source found this round",
+      "dublintourism.org: same paid 'Tourism Guide' network as munichtourism.org"
+    ]
+  }
+}
