@@ -4803,6 +4803,127 @@
           "q": "Yearsley Swimming Pool, Haley's Terrace, York, UK",
           "ok": "2026-11",
           "src": "https://www.better.org.uk/leisure-centre/york/yearsley-pool"
+        },
+        {
+          "name": {
+            "en": "Yorkshire Air Museum",
+            "th": "พิพิธภัณฑ์การบินยอร์กเชอร์"
+          },
+          "local": "Yorkshire Air Museum and Allied Air Forces Memorial",
+          "kind": "museum",
+          "area": {
+            "en": "Halifax Way, Elvington",
+            "th": "Halifax Way เอลวิงตัน"
+          },
+          "what": {
+            "en": "Two hangars of aircraft and several exhibition buildings, with open-cockpit events and re-enactment days",
+            "th": "โรงเก็บเครื่องบินสองหลังและอาคารนิทรรศการหลายหลัง มีวันเปิดห้องนักบินให้ขึ้นนั่งและวันจำลองเหตุการณ์"
+          },
+          "why": {
+            "en": "A playground, a café and picnic tables outside for breaks between the planes",
+            "th": "มีสนามเด็กเล่น คาเฟ่ และโต๊ะปิกนิกด้านนอกให้พักระหว่างดูเครื่องบิน"
+          },
+          "tip": {
+            "en": "Winter hours 10:00–16:00, last entry 15:00; closed on Wednesdays in winter",
+            "th": "ช่วงหนาวเปิด 10:00–16:00 เข้าครั้งสุดท้าย 15:00 ปิดวันพุธในช่วงหนาว"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "≈ £17 adults · £7 children 4–17 · under 4 free",
+            "th": "≈ £17 ผู้ใหญ่ · £7 เด็ก 4–17 ปี · ต่ำกว่า 4 ปีฟรี"
+          },
+          "book": "none",
+          "q": "Yorkshire Air Museum, Halifax Way, Elvington, York, UK",
+          "ok": "2026-11",
+          "src": "https://yorkshireairmuseum.org/plan-your-visit"
+        },
+        {
+          "name": {
+            "en": "Skelf Island adventure playground",
+            "th": "สนามเด็กเล่นสเกลฟ์ไอแลนด์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Castle Howard, Coneysthorpe",
+            "th": "คาสเซิลฮาวเวิร์ด โคนีย์สธอร์ป"
+          },
+          "what": {
+            "en": "Castle Howard's award-winning adventure playground, built around bird's nests high in the trees",
+            "th": "สนามเด็กเล่นผจญภัยที่ได้รางวัลของคาสเซิลฮาวเวิร์ด ออกแบบเป็นรังนกสูงบนต้นไม้"
+          },
+          "why": {
+            "en": "Children climb up to nests in the canopy, where the story's Skelves live",
+            "th": "เด็กๆ ปีนขึ้นไปยังรังนกบนยอดไม้ บ้านของเหล่าสเกลฟ์ในเรื่องเล่า"
+          },
+          "tip": {
+            "en": "Included with Gardens tickets and open daily",
+            "th": "รวมอยู่ในตั๋วชมสวน เปิดทุกวัน"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Skelf Island Children's Playground, Castle Howard, Coneysthorpe, York, UK",
+          "ok": "2026-11",
+          "src": "https://www.castlehoward.co.uk/visit/visitor-information/skelf-island"
+        },
+        {
+          "name": {
+            "en": "York Art Gallery",
+            "th": "หอศิลป์ยอร์ก"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Exhibition Square, York",
+            "th": "เอ็กซิบิชันสแควร์ ยอร์ก"
+          },
+          "what": {
+            "en": "The city's art gallery, with family workshops and crafting in the school holidays",
+            "th": "หอศิลป์ของเมือง มีเวิร์กช็อปครอบครัวและกิจกรรมงานฝีมือช่วงปิดเทอม"
+          },
+          "why": {
+            "en": "Hands-on workshops and crafting for the whole family",
+            "th": "มีเวิร์กช็อปลงมือทำและงานฝีมือให้ทำด้วยกันทั้งครอบครัว"
+          },
+          "tip": {
+            "en": "Half-term workshops were included in admission, bar one paid session; check the holiday programme",
+            "th": "เวิร์กช็อปช่วงปิดเทอมรวมในค่าเข้าชม ยกเว้นบางรอบที่เสียเงินเพิ่ม เช็กโปรแกรมช่วงปิดเทอมก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "York Art Gallery, Exhibition Square, York, UK",
+          "ok": "2026-11",
+          "src": "https://yorkmuseumstrust.org.uk/?p=48889"
         }
       ]
     }

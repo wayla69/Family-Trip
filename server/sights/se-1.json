@@ -628,6 +628,208 @@
           "q": "Medelhavsmuseet, Fredsgatan 2, Stockholm, Sweden",
           "ok": "2026-11",
           "src": "https://www.varldskulturmuseerna.se/medelhavsmuseet/"
+        },
+        {
+          "name": {
+            "en": "Tenstadalen",
+            "th": "เทนสตาดาเลน"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Tensta, northern Stockholm",
+            "th": "เทนสตา สตอกโฮล์มตอนเหนือ"
+          },
+          "what": {
+            "en": "A playground and activity park opened in autumn 2022, with jungle gyms, picnic and barbecue areas and a parkour track",
+            "th": "สนามเด็กเล่นและสวนกิจกรรมที่เปิดเมื่อฤดูใบไม้ร่วง 2022 มีเครื่องเล่นปีนป่าย ที่ปิกนิก ที่ปิ้งย่าง และลานพาร์คัวร์"
+          },
+          "why": {
+            "en": "Several jungle gyms to climb, and picnic spots to stop at between games",
+            "th": "มีเครื่องเล่นปีนป่ายหลายชุด และที่ปิกนิกให้พักระหว่างเล่น"
+          },
+          "tip": {
+            "en": "Pack a picnic: the park has picnic and barbecue areas",
+            "th": "เตรียมของกินไปปิกนิก ในสวนมีที่ปิกนิกและที่ปิ้งย่าง"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Tenstadalen, Tensta, Stockholm, Sweden",
+          "ok": "2026-11",
+          "src": "https://www.visitstockholm.com/guides/stockholm-for-kids"
+        },
+        {
+          "name": {
+            "en": "Wisdome Stockholm",
+            "th": "วิสโดม สตอกโฮล์ม"
+          },
+          "kind": "show",
+          "area": {
+            "en": "Museivägen, Norra Djurgården",
+            "th": "Museivägen นอร์ราเยอร์กัวร์เดน"
+          },
+          "what": {
+            "en": "A 360-degree dome cinema for learning, built mostly of wood in 2023, in the grounds of Tekniska museet",
+            "th": "โรงภาพยนตร์โดม 360 องศาเพื่อการเรียนรู้ สร้างจากไม้เป็นส่วนใหญ่เมื่อปี 2023 ในบริเวณพิพิธภัณฑ์เทคนิสกา"
+          },
+          "why": {
+            "en": "A dome show indoors, a rainy-day add-on to a visit to Tekniska museet",
+            "th": "ชมโชว์ในโดมในร่ม เพิ่มต่อจากการเที่ยวพิพิธภัณฑ์เทคนิสกาในวันฝนตกได้"
+          },
+          "tip": {
+            "en": "Show times and tickets are not on the page; check before you go",
+            "th": "เว็บไซต์ไม่ได้บอกรอบฉายและตั๋ว เช็กก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Wisdome Stockholm, Museivägen 7, Stockholm, Sweden",
+          "ok": "2026-11",
+          "src": "https://www.visitstockholm.com/guides/stockholm-for-kids"
+        },
+        {
+          "name": {
+            "en": "Elfvik farm",
+            "th": "ฟาร์มเอลฟ์วีก"
+          },
+          "local": "Elfviks gård",
+          "kind": "farm",
+          "area": {
+            "en": "Elfviks Uddväg, Lidingö",
+            "th": "Elfviks Uddväg ลีดิงเออ"
+          },
+          "what": {
+            "en": "A farm on Lidingö with sheep, rabbits, chickens, horses and pigs, a farm shop and a bistro and café",
+            "th": "ฟาร์มบนเกาะลีดิงเออ มีแกะ กระต่าย ไก่ ม้า และหมู พร้อมร้านขายของฟาร์ม บิสโทร และคาเฟ่"
+          },
+          "why": {
+            "en": "Children meet farm animals, and the café on the farm serves fika, lunch or dinner",
+            "th": "เด็กๆ ได้เจอสัตว์ในฟาร์ม และมีคาเฟ่ในฟาร์มให้พักกินขนม มื้อกลางวัน หรือมื้อเย็น"
+          },
+          "tip": {
+            "en": "The farm shop sells local cheese and soap",
+            "th": "ร้านในฟาร์มขายชีสและสบู่ท้องถิ่น"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Elfviks gård, Elfviks Uddväg 2, Lidingö, Sweden",
+          "ok": "2026-11",
+          "src": "https://www.visitstockholm.com/guides/stockholm-for-kids"
+        },
+        {
+          "name": {
+            "en": "Ängbybadet",
+            "th": "หาดเอ็งบือบาเด็ต"
+          },
+          "kind": "beach",
+          "area": {
+            "en": "Ängby, Bromma",
+            "th": "เอ็งบือ บรมมา"
+          },
+          "what": {
+            "en": "A public beach in Bromma known for its water quality, with changing rooms and a small coffee and ice-cream shop",
+            "th": "หาดสาธารณะในบรมมา ขึ้นชื่อเรื่องน้ำสะอาด มีห้องเปลี่ยนเสื้อผ้าและร้านกาแฟกับไอศกรีมเล็กๆ"
+          },
+          "why": {
+            "en": "About 10 minutes' walk from Ängbyplan metro station, with ice cream for a break",
+            "th": "เดินจากสถานีรถไฟใต้ดิน Ängbyplan ราว 10 นาที มีไอศกรีมให้พัก"
+          },
+          "tip": {
+            "en": "The beach has been modernised for visitors with accessibility needs",
+            "th": "หาดปรับปรุงให้คนที่ต้องการสิ่งอำนวยความสะดวกพิเศษใช้ได้"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Ängbybadet, Tyska Bottens väg 95, Bromma, Sweden",
+          "ok": "2026-11",
+          "src": "https://www.visitstockholm.com/guides/stockholm-for-kids"
+        },
+        {
+          "name": {
+            "en": "Tumba Paper Mill Museum",
+            "th": "พิพิธภัณฑ์โรงกระดาษทุมบา"
+          },
+          "local": "Tumba bruksmuseum",
+          "kind": "museum",
+          "area": {
+            "en": "Sven Palmes väg, Tumba",
+            "th": "Sven Palmes väg ทุมบา"
+          },
+          "what": {
+            "en": "An 18th-century paper mill that made banknote paper for over 250 years; you walk through its real workplaces",
+            "th": "โรงกระดาษจากศตวรรษที่ 18 ที่ผลิตกระดาษธนบัตรมากว่า 250 ปี เดินชมสถานที่ทำงานจริง"
+          },
+          "why": {
+            "en": "Children can try making paper in the workshop, and the grounds make a peaceful walk",
+            "th": "เด็กๆ ลองทำกระดาษเองได้ในเวิร์กช็อป และรอบๆ เดินเล่นได้สงบ"
+          },
+          "tip": {
+            "en": "The Brukscafé serves coffee it roasts itself",
+            "th": "คาเฟ่ Brukscafé เสิร์ฟกาแฟที่คั่วเอง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Tumba bruksmuseum, Sven Palmes väg 2, Tumba, Sweden",
+          "ok": "2026-11",
+          "src": "https://www.visitstockholm.com/guides/stockholm-for-kids"
         }
     ]
     }

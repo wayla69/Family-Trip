@@ -1508,6 +1508,167 @@
           "q": "Kennedy Park Playground, Eyre Square, Galway, Ireland",
           "ok": "2026-11",
           "src": "https://trips.ie/articles/galway-with-kids/"
+        },
+        {
+          "name": {
+            "en": "Blackrock Castle Observatory",
+            "th": "หอดูดาวปราสาทแบล็กร็อก คอร์ก"
+          },
+          "kind": "museumkid",
+          "area": {
+            "en": "Castle Road, Blackrock, Cork",
+            "th": "Castle Road แบล็กร็อก คอร์ก"
+          },
+          "what": {
+            "en": "A 16th-century castle on Cork Harbour, now a science centre and observatory with a planetarium star show and hands-on exhibits",
+            "th": "ปราสาทศตวรรษที่ 16 ริมอ่าวคอร์ก ปัจจุบันเป็นศูนย์วิทยาศาสตร์และหอดูดาว มีโชว์ดวงดาวในท้องฟ้าจำลองและของจัดแสดงให้ลงมือเล่น"
+          },
+          "why": {
+            "en": "Hands-on space exhibits and a star show indoors, with views over the harbour from the castle",
+            "th": "มีนิทรรศการอวกาศให้ลงมือเล่นและโชว์ดวงดาวในร่ม มองเห็นวิวอ่าวจากปราสาท"
+          },
+          "tip": {
+            "en": "Open daily 10:00–18:00, last entry 17:00; no booking needed",
+            "th": "เปิดทุกวัน 10:00–18:00 เข้าได้ถึง 17:00 ไม่ต้องจอง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €11 adults · €7 children · under 5 free · family (2+2) €32",
+            "th": "≈ €11 ผู้ใหญ่ · €7 เด็ก · ต่ำกว่า 5 ขวบฟรี · ตั๋วครอบครัว (ผู้ใหญ่ 2 เด็ก 2) €32"
+          },
+          "book": "none",
+          "q": "Blackrock Castle Observatory, Castle Rd, Blackrock, Cork T12 YW52, Ireland",
+          "ok": "2026-11",
+          "src": "https://www.bco.ie/"
+        },
+        {
+          "name": {
+            "en": "Muckross House, Gardens and Traditional Farms",
+            "th": "บ้านมักครอส สวน และฟาร์มดั้งเดิม"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Muckross, Killarney National Park",
+            "th": "มักครอส อุทยานแห่งชาติคิลลาร์นีย์"
+          },
+          "what": {
+            "en": "A 19th-century house in Killarney National Park with gardens, craft workshops and working traditional farms",
+            "th": "คฤหาสน์ศตวรรษที่ 19 ในอุทยานแห่งชาติคิลลาร์นีย์ มีสวน โรงงานงานฝีมือ และฟาร์มดั้งเดิมที่ยังทำงานอยู่"
+          },
+          "why": {
+            "en": "A petting farm and a woodland playground, with the house and gardens beside Muckross Lake",
+            "th": "มีฟาร์มให้ลูบสัตว์และสนามเด็กเล่นในป่า ตัวบ้านและสวนอยู่ริมทะเลสาบมักครอส"
+          },
+          "tip": {
+            "en": "Allow a half day; the Torc Waterfall loop starts here",
+            "th": "เผื่อเวลาครึ่งวัน เส้นทางเดินไปน้ำตกทอร์กเริ่มจากที่นี่"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Muckross House, Muckross, Killarney, Co. Kerry, Ireland",
+          "ok": "2026-11",
+          "src": "https://www.muckross-house.ie/"
+        },
+        {
+          "name": {
+            "en": "Torc Waterfall",
+            "th": "น้ำตกทอร์ก"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Torc, Killarney National Park",
+            "th": "ทอร์ก อุทยานแห่งชาติคิลลาร์นีย์"
+          },
+          "what": {
+            "en": "An 18-metre waterfall in the woods of Killarney National Park, on a loop trail from Muckross House",
+            "th": "น้ำตกสูง 18 เมตรในป่าของอุทยานแห่งชาติคิลลาร์นีย์ อยู่บนเส้นทางเดินวงรอบจากบ้านมักครอส"
+          },
+          "why": {
+            "en": "A short walk down steps to a viewpoint of a big waterfall; not for a pushchair",
+            "th": "เดินลงบันไดไม่ไกลถึงจุดชมน้ำตกใหญ่ เข็นรถเข็นเด็กไม่ได้"
+          },
+          "tip": {
+            "en": "The loop starts at Muckross House and comes back along the Lake Loop",
+            "th": "เส้นทางเริ่มที่บ้านมักครอสและวนกลับทางเส้นทางริมทะเลสาบ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Torc Waterfall, Torc, Killarney, Co. Kerry, Ireland",
+          "ok": "2026-11",
+          "src": "https://www.discoverireland.ie/kerry/muckross-lake-loop-and-torc-waterfall"
+        },
+        {
+          "name": {
+            "en": "Explorium",
+            "th": "เอ็กซ์พลอเรียม ดับลิน"
+          },
+          "local": "Explorium – National Sport & Science Centre",
+          "kind": "museumkid",
+          "area": {
+            "en": "Sandyford, Dublin 18",
+            "th": "แซนดีฟอร์ด ดับลิน 18"
+          },
+          "what": {
+            "en": "Ireland's national science centre, with hands-on science, a junior area for 2–7 year olds, climbing and VR",
+            "th": "ศูนย์วิทยาศาสตร์แห่งชาติของไอร์แลนด์ มีวิทยาศาสตร์ให้ลงมือเล่น โซนเด็กเล็ก 2–7 ขวบ ปีนผนัง และวีอาร์"
+          },
+          "why": {
+            "en": "Hands-on science rooms made for little children, in a junior area for ages 2 to 7",
+            "th": "มีห้องวิทยาศาสตร์ให้ลงมือเล่นสำหรับเด็กเล็ก ในโซนจูเนียร์สำหรับ 2–7 ขวบ"
+          },
+          "tip": {
+            "en": "Junior Science runs daily 09:30–17:00; the 8+ science area opens Saturday and Sunday 10:00–17:30",
+            "th": "โซนจูเนียร์เปิดทุกวัน 09:30–17:00 โซนวิทยาศาสตร์สำหรับ 8 ขวบขึ้นไปเปิดเสาร์อาทิตย์ 10:00–17:30"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Explorium, Blackglen Rd, Sandyford, Dublin 18, D18 N1F2, Ireland",
+          "ok": "2026-11",
+          "src": "https://explorium.ie/"
         }
       ]
     }

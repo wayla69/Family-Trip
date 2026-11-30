@@ -1,0 +1,444 @@
+{
+  "town": "eu (Europe round 13: places to eat in Mont-Saint-Michel and Granville, Nice and the hills, Provence, Strasbourg, Amalfi and Sorrento, the Dolomites, Sicily, around Disneyland Paris; things to do in Berlin, Cologne and Bonn, Rothenburg, York, Ireland, the Dolomites, Milan, Sicily, the Venice lagoon, Amsterdam, Stockholm)",
+  "kind": "added",
+  "checked": "2026-11-30",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs (rows that failed only because a quote was split by the page's HTML or the date sat outside the checker's reach checked against the saved copy) -> every place opened on Google Maps on 30 Nov 2026 by checker agents, kept only when open, the same name and in the town; kept by hand: the Concordia 360 path on the Kronplatz summit, York Art Gallery, Atelier 116 in the Halle du Marché Gare, Chioggia's fish market and Bar Vabres (one address in a short list); names taken from Maps: Rifugio Plan de Corones, Rifugio Corones, Cafè Peter, IGA-Seilbahn -> Thai and English by writer agents to docs/STYLE.md.",
+  "towns": {
+    "fr-montstmichel": {
+      "eat": [
+        {
+          "name": "Restaurant Petit Bleu",
+          "src": "https://www.dinardemeraudetourisme.com/en/fiche/petit-bleu-5FS000IC"
+        },
+        {
+          "name": "Le Glacier",
+          "src": "https://www.dinardemeraudetourisme.com/en//fiche/le-glacier-51000266"
+        },
+        {
+          "name": "Le Dauphin",
+          "src": "https://www.dinardemeraudetourisme.com/en/fiche/creperie-le-dauphin-5V50VEGG/"
+        },
+        {
+          "name": "L'écluse Dinard",
+          "src": "https://www.dinardemeraudetourisme.com/en/fiche/lecluse-5V502J3J/"
+        },
+        {
+          "name": "Le Vauban",
+          "src": "https://en.tourisme-granville-terre-mer.com/offers/le-vauban-granville-en-5434990"
+        },
+        {
+          "name": "Le Borsalino",
+          "src": "https://en.tourisme-granville-terre-mer.com/offers/le-borsalino-granville-en-4310166"
+        },
+        {
+          "name": "La Régate",
+          "src": "https://en.tourisme-granville-terre-mer.com/offers/la-regate-granville-en-6218447/"
+        }
+      ]
+    },
+    "fr-nice": {
+      "eat": [
+        {
+          "name": "Chez Davia",
+          "src": "https://www.explorenicecotedazur.com/restaurant/restaurant-chez-davia/"
+        },
+        {
+          "name": "Olive&Artichaut",
+          "src": "https://www.explorenicecotedazur.com/restaurant/restaurant-olive-artichaut/"
+        },
+        {
+          "name": "Café des Musiciens",
+          "src": "https://www.explorenicecotedazur.com/restaurant/cafe-des-musiciens/"
+        },
+        {
+          "name": "L'Alchimie restaurant Nice",
+          "src": "https://www.explorenicecotedazur.com/restaurant/restaurant-lalchimie/"
+        },
+        {
+          "name": "Restaurant Les Petits Tabliers",
+          "src": "https://provence-alpes-cotedazur.com/en/plan-your-stay/restaurants/all-restaurants/restaurant-les-petits-tabliers-vence-en-2885617"
+        }
+      ]
+    },
+    "fr-provence": {
+      "eat": [
+        {
+          "name": "L'Aire d'Arles",
+          "src": "https://provence-alpes-cotedazur.com/en/plan-your-stay/restaurants/all-restaurants/laire-darles-limage-et-le-gout-arles-en-3965469"
+        },
+        {
+          "name": "Youpi !",
+          "src": "https://provence-alpes-cotedazur.com/sejourner/restaurants/tous-les-restaurants/youpi-avignon-fr-4121291/"
+        },
+        {
+          "name": "Affogatino",
+          "src": "https://avignon-tourisme.com/en/offres/affogatino-avignon-en-6159184/"
+        }
+      ]
+    },
+    "fr-strasbourg": {
+      "eat": [
+        {
+          "name": "L'Atelier 116",
+          "src": "https://halledumarchegare.fr/"
+        },
+        {
+          "name": "Le Petit Glacier",
+          "src": "https://www.citizenkid.com/article/top-glaciers-famille-strasbourg-a1054082"
+        },
+        {
+          "name": "Pâtisserie Ôjourd'hui",
+          "src": "https://www.citizenkid.com/article/top-salon-de-the-kids-friendly-gouter-famille-strasbourg-a1054601"
+        },
+        {
+          "name": "Midori - Art de vivre Japonais",
+          "src": "https://www.citizenkid.com/article/top-salon-de-the-kids-friendly-gouter-famille-strasbourg-a1054601"
+        }
+      ]
+    },
+    "it-amalfi": {
+      "eat": [
+        {
+          "name": "Inn Bufalito",
+          "src": "https://www.napolike.it/dove-mangiare-sorrento-ristoranti"
+        },
+        {
+          "name": "La Cantinaccia del Popolo",
+          "src": "https://www.napolike.it/dove-mangiare-sorrento-ristoranti"
+        },
+        {
+          "name": "Divina Vietri Pizzeria Marinara",
+          "src": "https://www.scattidigusto.it/costiera-amalfitana-migliori-trattorie-ristoranti"
+        },
+        {
+          "name": "Ristorante Evu'",
+          "src": "https://www.scattidigusto.it/costiera-amalfitana-migliori-trattorie-ristoranti"
+        }
+      ]
+    },
+    "it-dolomites": {
+      "eat": [
+        {
+          "name": "Kron",
+          "src": "https://www.bruneck.com/en/info/kron-restaurant-bar_202374"
+        },
+        {
+          "name": "Rifugio Plan de Corones",
+          "src": "https://suedtirol.live/en/gastronomy/cai-kronplatzhutte-bruneck-p9448"
+        },
+        {
+          "name": "Rifugio Corones",
+          "src": "https://suedtirol.live/en/gastronomy/corones-hutte-bruneck-p8621"
+        },
+        {
+          "name": "Restaurant Pizzeria Wiesenheim",
+          "src": "https://www.suedtirol.com/familie/kinderfreundliche-restaurants"
+        },
+        {
+          "name": "Cafè Peter",
+          "src": "https://suedtirol.live/it/negozio/pasticceria-peter-bolzano-p7296"
+        }
+      ],
+      "do": [
+        {
+          "name": "Piz de Plaies adventure trail",
+          "src": "https://www.suedtirol.info/en/en/experiences-and-events/plp-experiences/experiences-south-tyrol/pdp-experience.smgpoi9b1a203190da7d76136d47d5a1a841a1.adventure-hike-piz-de-plaies.pieve-di-marebbe-enneberg-pfarre"
+        },
+        {
+          "name": "Tyrol Castle",
+          "src": "https://www.schlosstirol.it/en/visitor-information/"
+        },
+        {
+          "name": "Diana playground, Bruneck",
+          "src": "https://www.suedtirol.info/en/en/experiences-and-events/plp-experiences/experiences-south-tyrol/pdp-experience.smgpoi0b18278d3f6cbac517d5cb5d23a0b580.playground-diana.brunico-citta-bruneck-stadt"
+        },
+        {
+          "name": "Kids World Olang",
+          "src": "https://www.suedtirol.info/en/en/experiences-and-events/plp-experiences/experiences-south-tyrol/pdp-experience.smgpoi79878c19f81714ab571d6bf512aecc36.kids-world-olang-valdaora.valdaora-di-sopra-oberolang"
+        },
+        {
+          "name": "Concordia 360° panoramic path",
+          "src": "https://www.suedtirol.info/en/en/experiences-and-events/plp-experiences/experiences-south-tyrol/pdp-experience.smgpoi8abfb40f4c78aa85e234ec52885516af.panoramic-path-concordia-360.riscone-reischach"
+        }
+      ]
+    },
+    "it-sicily": {
+      "eat": [
+        {
+          "name": "Trattoria del Buongustaio",
+          "src": "https://www.italia.it/it/sicilia/siracusa/dove-mangiare/trattoria-del-buongustaio"
+        },
+        {
+          "name": "Bisso Bistrot",
+          "src": "https://italysegreta.com/it/palermo-a-tavola-i-migliori-ristoranti-di-palermo/"
+        },
+        {
+          "name": "Trattoria da Pino",
+          "src": "https://italysegreta.com/it/palermo-a-tavola-i-migliori-ristoranti-di-palermo/"
+        },
+        {
+          "name": "Bar Vabres",
+          "src": "https://italysegreta.com/it/palermo-a-tavola-i-migliori-ristoranti-di-palermo/"
+        },
+        {
+          "name": "Panificio Graziano",
+          "src": "https://italysegreta.com/it/palermo-a-tavola-i-migliori-ristoranti-di-palermo/"
+        },
+        {
+          "name": "Pasticceria Quaranta",
+          "src": "https://specialitaly.com/tips/sicily/a-sicilian-sweet-tooth-exploring-catanias-best-pasticcerie/"
+        },
+        {
+          "name": "Insigne Cafè",
+          "src": "https://specialitaly.com/tips/sicily/a-sicilian-sweet-tooth-exploring-catanias-best-pasticcerie/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Syracuse Puppet Museum",
+          "src": "https://www.familygo.eu/vacanze-con-bambini/viaggi/siracusa/sicilia_siracusa_mare_bambini_viaggio/"
+        },
+        {
+          "name": "Ursino Castle",
+          "src": "https://www.viaggiapiccoli.com/catania-con-i-bambini-e-gite-nei-dintorni/"
+        },
+        {
+          "name": "Benedictine Monastery of San Nicolò l'Arena",
+          "src": "https://www.viaggiapiccoli.com/catania-con-i-bambini-e-gite-nei-dintorni/"
+        },
+        {
+          "name": "MiniMupa children's museum",
+          "src": "https://www.viaggiapiccoli.com/minimupa-museo-bambini-palermo/"
+        },
+        {
+          "name": "Ciane River and Syracuse Salt Pans reserve",
+          "src": "https://www.familygo.eu/vacanze-con-bambini/viaggi/siracusa/sicilia_siracusa_mare_bambini_viaggio/"
+        },
+        {
+          "name": "Corrado Basile Papyrus Museum",
+          "src": "https://www.familygo.eu/vacanze-con-bambini/viaggi/siracusa/sicilia_siracusa_mare_bambini_viaggio/"
+        },
+        {
+          "name": "Paolo Orsi Archaeological Museum",
+          "src": "https://www.familygo.eu/vacanze-con-bambini/viaggi/siracusa/sicilia_siracusa_mare_bambini_viaggio/"
+        }
+      ]
+    },
+    "p-disney-paris": {
+      "eat": [
+        {
+          "name": "La Grange - Billy Bob's Country Western Saloon",
+          "src": "https://www.parc-attraction-loisirs.fr/disneyland-paris/disney-village"
+        },
+        {
+          "name": "Petite Rosalie",
+          "src": "https://www.parc-attraction-loisirs.fr/disneyland-paris/disney-village"
+        }
+      ]
+    },
+    "de-berlin": {
+      "do": [
+        {
+          "name": "Volkspark Friedrichshain",
+          "src": "https://www.visitberlin.de/de/volkspark-friedrichshain"
+        },
+        {
+          "name": "Cable car at the Gardens of the World",
+          "src": "https://www.berlin.de/sehenswuerdigkeiten/5094238-3558930-seilbahn-an-den-gaerten-der-welt.html"
+        },
+        {
+          "name": "Britzer Garten",
+          "src": "https://www.berlin.de/tourismus-neukoelln/erleben/artikel.1154066.php"
+        },
+        {
+          "name": "NANO science centre, Potsdam",
+          "src": "https://www.top10berlin.de/de/cat/familie-275/indoor-aktivitaeten-fuer-kinder-1524/extavium-1011"
+        },
+        {
+          "name": "Biosphäre Potsdam",
+          "src": "https://www.biosphaere-potsdam.de/die-tropenwelt/"
+        }
+      ]
+    },
+    "de-cologne": {
+      "do": [
+        {
+          "name": "Museum Ludwig",
+          "src": "https://museenkoeln.de/portal/Museum-Ludwig-EN"
+        },
+        {
+          "name": "Bonn Botanic Gardens",
+          "src": "https://www.botgart.uni-bonn.de/en/your-visit/opening-hours"
+        }
+      ]
+    },
+    "de-rothenburg": {
+      "do": [
+        {
+          "name": "Haus der Geschichte, Dinkelsbühl",
+          "src": "https://www.tourismus-dinkelsbuehl.de/freizeit-kultur/kinderhighlights"
+        },
+        {
+          "name": "Papilonia butterfly house",
+          "src": "https://www.tourismus-dinkelsbuehl.de/freizeit-kultur/schmetterlingshaus-papilonia"
+        },
+        {
+          "name": "Franconian Museum, Feuchtwangen",
+          "src": "https://www.feuchtwangen.de/museen/"
+        }
+      ]
+    },
+    "gb-york": {
+      "do": [
+        {
+          "name": "Yorkshire Air Museum",
+          "src": "https://yorkshireairmuseum.org/plan-your-visit"
+        },
+        {
+          "name": "Skelf Island adventure playground",
+          "src": "https://www.castlehoward.co.uk/visit/visitor-information/skelf-island"
+        },
+        {
+          "name": "York Art Gallery",
+          "src": "https://yorkmuseumstrust.org.uk/?p=48889"
+        }
+      ]
+    },
+    "ie-ireland": {
+      "do": [
+        {
+          "name": "Blackrock Castle Observatory",
+          "src": "https://www.bco.ie/"
+        },
+        {
+          "name": "Muckross House, Gardens and Traditional Farms",
+          "src": "https://www.muckross-house.ie/"
+        },
+        {
+          "name": "Torc Waterfall",
+          "src": "https://www.discoverireland.ie/kerry/muckross-lake-loop-and-torc-waterfall"
+        },
+        {
+          "name": "Explorium",
+          "src": "https://explorium.ie/"
+        }
+      ]
+    },
+    "it-milan": {
+      "do": [
+        {
+          "name": "Parco delle Cave",
+          "src": "https://www.milanofree.it/milano/bambini/parco-delle-cave-verde-in-zona-ovest-di-milano.html"
+        },
+        {
+          "name": "Cascina Caldera",
+          "src": "https://www.milanofree.it/milano/bambini/parco-delle-cave-verde-in-zona-ovest-di-milano.html"
+        },
+        {
+          "name": "Parco Forlanini",
+          "src": "https://www.milanofree.it/milano/bambini/parco-forlanini-a-milano-lago-e-relax.html"
+        },
+        {
+          "name": "Monza Park",
+          "src": "https://www.milanofree.it/milano/bambini/parco-della-regina-di-monza-il-polmone-verde-di-monza.html"
+        }
+      ]
+    },
+    "it-venice": {
+      "do": [
+        {
+          "name": "Chioggia fish market",
+          "src": "https://www.visitchioggia.com/en/discover/chioggia-a-unique-city/the-fish-market/"
+        },
+        {
+          "name": "Sottomarina beach",
+          "src": "https://www.visitchioggia.com/en/live/beaches/family-holidays/"
+        }
+      ]
+    },
+    "nl-amsterdam": {
+      "do": [
+        {
+          "name": "Teylers Museum",
+          "src": "https://www.iamsterdam.com/en/explore/area/regional-art-and-culture/family-and-kids"
+        },
+        {
+          "name": "ABC Architecture Centre Haarlem",
+          "src": "https://www.iamsterdam.com/en/explore/area/regional-art-and-culture/family-and-kids"
+        },
+        {
+          "name": "Zaanse Schans",
+          "src": "https://www.zaanseschans.nl/"
+        },
+        {
+          "name": "Het Twiske recreation area",
+          "src": "https://www.iamsterdam.com/nl/zien-en-doen/parken-en-natuur/natuurgebieden/recreatiegebied-het-twiske"
+        }
+      ]
+    },
+    "se-stockholm": {
+      "do": [
+        {
+          "name": "Tenstadalen",
+          "src": "https://www.visitstockholm.com/guides/stockholm-for-kids"
+        },
+        {
+          "name": "Wisdome Stockholm",
+          "src": "https://www.visitstockholm.com/guides/stockholm-for-kids"
+        },
+        {
+          "name": "Elfvik farm",
+          "src": "https://www.visitstockholm.com/guides/stockholm-for-kids"
+        },
+        {
+          "name": "Ängbybadet",
+          "src": "https://www.visitstockholm.com/guides/stockholm-for-kids"
+        },
+        {
+          "name": "Tumba Paper Mill Museum",
+          "src": "https://www.visitstockholm.com/guides/stockholm-for-kids"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "closed on Google Maps (30 Nov 2026), most for the winter": [
+      "La Fenice",
+      "Ristorante Da Teresa",
+      "Trattoria Da Armandino",
+      "Altes Gasthaus am Weiher",
+      "Messner Mountain Museum Ripa",
+      "Kisté Easy Gourmet",
+      "Crêperie Grain Noir",
+      "Mallard Patisserie",
+      "The Toy Museum (Stockholm)"
+    ],
+    "not confirmed on Google Maps": [
+      "Chez Marie",
+      "Le Comptoir de la Halle",
+      "Winstub Le Schlossberg",
+      "Sottomarina amusement park",
+      "Caffetteria Rizzuto (now another name)",
+      "Handwerkerstuben",
+      "Acquario di Ortigia",
+      "Tessinparken – Den lilla staden"
+    ],
+    "refused source": [
+      "Parco Nord Milano (only a summer-camp rules PDF)"
+    ],
+    "other": [
+      "Aida in Bolzano (already in the library)",
+      "La Citadelle (upscale)",
+      "Ross Castle (closed until 2027)",
+      "Ocean Bus (a tour seller)",
+      "a children's town walk in Rothenburg (a tour, not a place)",
+      "The Royal Pub (a pub)",
+      "The Regal View (upscale)",
+      "hotel restaurants: La Vallée, La Table du Cantemerle, Château Le Cagnard",
+      "Fairfax House (its children's trail ended in September)",
+      "Märchenbrunnen (inside the Volkspark Friedrichshain row)",
+      "Killarney National Park (overlaps the rows already there)",
+      "Seville places to eat: nothing dated and open found this round"
+    ]
+  }
+}

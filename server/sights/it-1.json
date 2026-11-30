@@ -2979,6 +2979,209 @@
           "q": "Lago di Misurina, Misurina, Auronzo di Cadore, Italy",
           "ok": "2026-11",
           "src": "https://www.volpidelvajolet.it/2026/07/lago-di-misurina-come-arrivare.html"
+        },
+        {
+          "name": {
+            "en": "Concordia 360° panoramic path",
+            "th": "เส้นทางชมวิวคอนคอร์เดีย 360°"
+          },
+          "kind": "views",
+          "area": {
+            "en": "Kronplatz summit, Marebbe",
+            "th": "ยอดโครนพลัทซ์ มาเรบเบ"
+          },
+          "what": {
+            "en": "An easy circular trail round the Kronplatz plateau at 2,275 metres, with viewpoints over the Dolomites and the Alps",
+            "th": "ทางเดินวงกลมเดินง่ายรอบที่ราบยอดโครนพลัทซ์ สูง 2,275 เมตร มีจุดชมวิวโดโลไมต์และเทือกเขาแอลป์"
+          },
+          "why": {
+            "en": "Family-friendly and pushchair-accessible, with the Concordia 2000 peace bell, a giant swing and children's activities on the way",
+            "th": "เหมาะกับครอบครัว เข็นรถเข็นเด็กได้ ระหว่างทางมีระฆังสันติภาพคอนคอร์เดีย 2000 ชิงช้ายักษ์ และกิจกรรมสำหรับเด็ก"
+          },
+          "tip": {
+            "en": "Take the lift up from Riscone, Olang or Passo Furcia; mountain weather changes fast, so bring warm layers and sturdy shoes",
+            "th": "ขึ้นกระเช้าจากริสโคเน โอลัง หรือปัสโซฟูร์เชีย อากาศบนเขาเปลี่ยนเร็ว พกเสื้อกันหนาวและใส่รองเท้าดีๆ"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Concordia 2000, Kronplatz, 39030 Marebbe, South Tyrol, Italy",
+          "ok": "2026-11",
+          "src": "https://www.suedtirol.info/en/en/experiences-and-events/plp-experiences/experiences-south-tyrol/pdp-experience.smgpoi8abfb40f4c78aa85e234ec52885516af.panoramic-path-concordia-360.riscone-reischach"
+        },
+        {
+          "name": {
+            "en": "Piz de Plaies adventure trail",
+            "th": "เส้นทางผจญภัยปิซ เด ปลาเยส"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Str. Ju, above San Vigilio di Marebbe",
+            "th": "Str. Ju เหนือซานวิจิลิโอ ดิ มาเรบเบ"
+          },
+          "what": {
+            "en": "A trail to the top of Piz de Plaies with game stations, a labyrinth, seats and a panoramic viewpoint",
+            "th": "ทางเดินขึ้นยอดปิซ เด ปลาเยส มีจุดเล่นเกม เขาวงกต ที่นั่งพัก และจุดชมวิวพาโนรามา"
+          },
+          "why": {
+            "en": "A very easy trail with play areas and picnic spots along the way",
+            "th": "ทางเดินง่ายมาก มีมุมเล่นและจุดปิกนิกตลอดทาง"
+          },
+          "tip": {
+            "en": "Starts at the top of the Piz de Plaies lift from San Vigilio, which runs in summer and winter; about 45 minutes one way",
+            "th": "เริ่มที่สถานีบนของกระเช้าปิซ เด ปลาเยสจากซานวิจิลิโอ เปิดทั้งหน้าร้อนและหน้าหนาว เดินขาเดียวราว 45 นาที"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Piz de Plaies, Str. Ju, 39030 San Martino in Badia, South Tyrol, Italy",
+          "ok": "2026-11",
+          "src": "https://www.suedtirol.info/en/en/experiences-and-events/plp-experiences/experiences-south-tyrol/pdp-experience.smgpoi9b1a203190da7d76136d47d5a1a841a1.adventure-hike-piz-de-plaies.pieve-di-marebbe-enneberg-pfarre"
+        },
+        {
+          "name": {
+            "en": "Tyrol Castle",
+            "th": "ปราสาททีโรล"
+          },
+          "local": "Castel Tirolo · Schloss Tirol",
+          "kind": "museum",
+          "area": {
+            "en": "Via del Castello, Tirolo, near Merano",
+            "th": "Via del Castello ตีโรโล ใกล้เมราโน"
+          },
+          "what": {
+            "en": "A castle holding the South Tyrolean Museum of Culture and Provincial History, with an inn on the site",
+            "th": "ปราสาทที่เป็นพิพิธภัณฑ์วัฒนธรรมและประวัติศาสตร์เซาท์ทีโรล มีร้านอาหารแบบโรงเตี๊ยมในบริเวณ"
+          },
+          "why": {
+            "en": "An aviary and bird care centre sits on the same site as the museum",
+            "th": "มีกรงนกใหญ่และศูนย์ดูแลนกอยู่ในบริเวณเดียวกับพิพิธภัณฑ์"
+          },
+          "tip": {
+            "en": "Seasonal: in 2026 open 15 March to 8 November, 10:00–17:00, closed on Mondays and shut for the winter",
+            "th": "เปิดตามฤดูกาล ปี 2026 เปิด 15 มีนาคมถึง 8 พฤศจิกายน 10:00–17:00 ปิดวันจันทร์ และปิดช่วงหน้าหนาว"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "≈ €10 single · family (2 adults with children under 16) €20",
+            "th": "≈ €10 ต่อคน · ตั๋วครอบครัว (ผู้ใหญ่ 2 คนกับเด็กต่ำกว่า 16 ปี) €20"
+          },
+          "book": "none",
+          "q": "Castel Tirolo, Via del Castello 24, 39019 Tirolo, South Tyrol, Italy",
+          "ok": "2026-11",
+          "src": "https://www.schlosstirol.it/en/visitor-information/"
+        },
+        {
+          "name": {
+            "en": "Diana playground, Bruneck",
+            "th": "สนามเด็กเล่นเดียนา บรูเน็ค"
+          },
+          "local": "Diana Park",
+          "kind": "play",
+          "area": {
+            "en": "Town centre, Bruneck",
+            "th": "ใจกลางเมืองบรูเน็ค"
+          },
+          "what": {
+            "en": "A large children's playground in the middle of Bruneck, with a small football pitch beside it",
+            "th": "สนามเด็กเล่นใหญ่กลางเมืองบรูเน็ค มีสนามฟุตบอลเล็กๆ อยู่ข้างกัน"
+          },
+          "why": {
+            "en": "A big playground right in town, easy to fit in between other plans",
+            "th": "สนามเด็กเล่นใหญ่ในตัวเมือง แวะเล่นระหว่างวันได้ง่าย"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Diana Park, 39031 Bruneck, South Tyrol, Italy",
+          "ok": "2026-11",
+          "src": "https://www.suedtirol.info/en/en/experiences-and-events/plp-experiences/experiences-south-tyrol/pdp-experience.smgpoi0b18278d3f6cbac517d5cb5d23a0b580.playground-diana.brunico-citta-bruneck-stadt"
+        },
+        {
+          "name": {
+            "en": "Kids World Olang",
+            "th": "คิดส์เวิลด์ โอลัง"
+          },
+          "local": "Kinderwelt Olang",
+          "kind": "play",
+          "area": {
+            "en": "Via Aue, Valdaora di Sopra",
+            "th": "Via Aue วัลดาโอรา ดิ โซปรา"
+          },
+          "what": {
+            "en": "Four play areas by age: a playground for 1–4 year olds, a forest playground with a tree-house path, a water world and a balance course",
+            "th": "ลานเล่นสี่โซนตามวัย สนามเด็กเล่นสำหรับ 1–4 ขวบ สนามเด็กเล่นในป่ามีทางเดินบ้านต้นไม้ โลกน้ำ และลานฝึกทรงตัว"
+          },
+          "why": {
+            "en": "A playground for the little ones, and a 56-metre super slide, the longest in South Tyrol",
+            "th": "มีสนามเด็กเล่นสำหรับเด็กเล็ก และสไลเดอร์ยาว 56 เมตร ยาวที่สุดในเซาท์ทีโรล"
+          },
+          "tip": {
+            "en": "It sits right on the Pustertal cycle path; the balance course is for 8–14 year olds",
+            "th": "อยู่ติดเส้นทางจักรยานปุสเทอร์ทาล ลานฝึกทรงตัวสำหรับเด็ก 8–14 ขวบ"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Kinderwelt Olang, Via Aue, 39030 Valdaora di Sopra, South Tyrol, Italy",
+          "ok": "2026-11",
+          "src": "https://www.suedtirol.info/en/en/experiences-and-events/plp-experiences/experiences-south-tyrol/pdp-experience.smgpoi79878c19f81714ab571d6bf512aecc36.kids-world-olang-valdaora.valdaora-di-sopra-oberolang"
         }
       ]
     },
@@ -5417,6 +5620,167 @@
           "q": "Milanosport Sant’Abbondio, Via Sant’Abbondio 12, Milano, Italy",
           "ok": "2026-11",
           "src": "https://www.mentelocale.it/milano/126641-piscine-aperte-a-milano-e-dintorni-nell-estate-2026-la-guida-con-orari-e-prezzi.htm"
+        },
+        {
+          "name": {
+            "en": "Parco delle Cave",
+            "th": "ปาร์โก เดลเล กาเว"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Via Cancano, west Milan",
+            "th": "Via Cancano มิลานฝั่งตะวันตก"
+          },
+          "what": {
+            "en": "A large park in west Milan with lakes, farmhouses and paths, on land once dug for sand and gravel",
+            "th": "สวนใหญ่ฝั่งตะวันตกของมิลาน มีทะเลสาบ บ้านไร่ และทางเดิน บนพื้นที่ที่เคยเป็นบ่อขุดทรายและกรวด"
+          },
+          "why": {
+            "en": "Wide paths and open meadows for a picnic, with room for children to run along the lakes",
+            "th": "ทางเดินกว้างและทุ่งหญ้าโล่งเหมาะปิกนิก เด็กวิ่งเล่นริมทะเลสาบได้"
+          },
+          "tip": {
+            "en": "Allow about two hours; Cascina Caldera's farm is in the north of the park",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง ฟาร์มกัสชีนา กัลเดราอยู่ทางเหนือของสวน"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parco delle Cave, Via Cancano 5, 20152 Milano, Italy",
+          "ok": "2026-11",
+          "src": "https://www.milanofree.it/milano/bambini/parco-delle-cave-verde-in-zona-ovest-di-milano.html"
+        },
+        {
+          "name": {
+            "en": "Cascina Caldera",
+            "th": "กัสชีนา กัลเดรา"
+          },
+          "kind": "farm",
+          "area": {
+            "en": "Via Caldera, Parco delle Cave, Milan",
+            "th": "Via Caldera ปาร์โก เดลเล กาเว มิลาน"
+          },
+          "what": {
+            "en": "A working farmhouse in the north of Parco delle Cave, where cows and poultry can sometimes be seen",
+            "th": "บ้านไร่ที่ยังทำการเกษตรทางเหนือของปาร์โก เดลเล กาเว บางครั้งได้เห็นวัวและสัตว์ปีก"
+          },
+          "why": {
+            "en": "A farm stop on a half-day walk with children, then a picnic on the lawn",
+            "th": "แวะดูฟาร์มระหว่างเดินเล่นครึ่งวันกับเด็กๆ แล้วปิกนิกบนสนามหญ้า"
+          },
+          "tip": {
+            "en": "The farm animals are not there every day, so check before you go",
+            "th": "สัตว์ในฟาร์มไม่ได้อยู่ทุกวัน เช็กก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Cascina Caldera, Via Caldera 65, 20153 Milano, Italy",
+          "ok": "2026-11",
+          "src": "https://www.milanofree.it/milano/bambini/parco-delle-cave-verde-in-zona-ovest-di-milano.html"
+        },
+        {
+          "name": {
+            "en": "Parco Forlanini",
+            "th": "ปาร์โก ฟอร์ลานีนี"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Via Cavriana, east Milan, facing Linate",
+            "th": "Via Cavriana มิลานฝั่งตะวันออก ตรงข้ามลินาเต"
+          },
+          "what": {
+            "en": "A long park in east Milan with meadows, tree-lined paths, old farmhouses and the Laghetto Salesina pond",
+            "th": "สวนยาวฝั่งตะวันออกของมิลาน มีทุ่งหญ้า ทางเดินร่มไม้ บ้านไร่เก่า และบ่อน้ำลาเกตโต ซาเลซีนา"
+          },
+          "why": {
+            "en": "Easy paths and room to run, and from the benches children can watch planes coming and going overhead",
+            "th": "ทางเดินง่ายและมีที่ให้วิ่งเล่น นั่งม้านั่งดูเครื่องบินขึ้นลงเหนือหัวได้"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parco Forlanini, Via Cavriana, 20134 Milano, Italy",
+          "ok": "2026-11",
+          "src": "https://www.milanofree.it/milano/bambini/parco-forlanini-a-milano-lago-e-relax.html"
+        },
+        {
+          "name": {
+            "en": "Monza Park",
+            "th": "สวนมอนซา"
+          },
+          "local": "Parco di Monza",
+          "kind": "park",
+          "area": {
+            "en": "Monza, north of Milan",
+            "th": "มอนซา ทางเหนือของมิลาน"
+          },
+          "what": {
+            "en": "A huge royal park with long tree-lined avenues, woods, meadows and views over the Lambro river",
+            "th": "สวนหลวงขนาดใหญ่ มีถนนร่มไม้ยาว ป่า ทุ่งหญ้า และวิวแม่น้ำลัมโบร"
+          },
+          "why": {
+            "en": "Plenty of room to move about and rest, with areas ideal for a picnic",
+            "th": "มีพื้นที่กว้างให้เดินเล่นและนั่งพัก มีมุมเหมาะสำหรับปิกนิก"
+          },
+          "tip": {
+            "en": "Allow a half day; Monza is a day trip from Milan",
+            "th": "เผื่อเวลาครึ่งวัน มอนซาไปเช้าเย็นกลับจากมิลานได้"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parco di Monza, Monza, Italy",
+          "ok": "2026-11",
+          "src": "https://www.milanofree.it/milano/bambini/parco-della-regina-di-monza-il-polmone-verde-di-monza.html"
         }
     ]
     },
@@ -7906,6 +8270,293 @@
           "q": "EcoCampus Casaboli, Località Piano di Casaboli, Monreale, Italy",
           "ok": "2026-11",
           "src": "https://www.visitsicily.info/en/holiday-in-palermo-with-children-and-teenagers/"
+        },
+        {
+          "name": {
+            "en": "Syracuse Puppet Museum",
+            "th": "พิพิธภัณฑ์หุ่นเชิด ซีรากูซา"
+          },
+          "local": "Museo dei Pupi di Siracusa",
+          "kind": "museum",
+          "area": {
+            "en": "Via della Giudecca, Ortigia, Syracuse",
+            "th": "Via della Giudecca ออร์ติเจีย ซีรากูซา"
+          },
+          "what": {
+            "en": "Italy's first museum devoted only to puppets, with a craft workshop inside",
+            "th": "พิพิธภัณฑ์แห่งแรกของอิตาลีที่เล่าเรื่องหุ่นเชิดล้วนๆ มีโรงงานช่างฝีมืออยู่ข้างใน"
+          },
+          "why": {
+            "en": "A real artisan workshop where children can see puppets being made",
+            "th": "เป็นโรงงานช่างฝีมือจริง เด็กๆ ได้เห็นการทำหุ่นเชิด"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Museo dei Pupi, Via della Giudecca 78, Siracusa, Italy",
+          "ok": "2026-11",
+          "src": "https://www.familygo.eu/vacanze-con-bambini/viaggi/siracusa/sicilia_siracusa_mare_bambini_viaggio/"
+        },
+        {
+          "name": {
+            "en": "Ursino Castle",
+            "th": "ปราสาทอูร์ซีโน"
+          },
+          "local": "Castello Ursino",
+          "kind": "museum",
+          "area": {
+            "en": "Piazza Federico di Svevia, Catania",
+            "th": "Piazza Federico di Svevia กาตาเนีย"
+          },
+          "what": {
+            "en": "A medieval castle in Catania that houses the Civic Museum, with archaeology and works of art",
+            "th": "ปราสาทยุคกลางในกาตาเนีย ข้างในเป็นพิพิธภัณฑ์เมือง มีโบราณวัตถุและงานศิลปะ"
+          },
+          "why": {
+            "en": "Thick walls, towers and a moat look like a real castle; the visit suits older children most",
+            "th": "กำแพงหนา หอคอย และคูน้ำเหมือนปราสาทจริง แต่ข้างในเหมาะกับเด็กโตมากกว่า"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราวชั่วโมงครึ่ง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Castello Ursino, Piazza Federico di Svevia 21, Catania, Italy",
+          "ok": "2026-11",
+          "src": "https://www.viaggiapiccoli.com/catania-con-i-bambini-e-gite-nei-dintorni/"
+        },
+        {
+          "name": {
+            "en": "Benedictine Monastery of San Nicolò l'Arena",
+            "th": "อารามเบเนดิกตินซานนิโกโลลาเรนา"
+          },
+          "local": "Monastero dei Benedettini di San Nicolò l'Arena",
+          "kind": "culture",
+          "area": {
+            "en": "Piazza Dante, Catania",
+            "th": "Piazza Dante กาตาเนีย"
+          },
+          "what": {
+            "en": "A huge former monastery in Catania with courtyards, stairs and underground rooms, best seen with a guide",
+            "th": "อารามเก่าขนาดใหญ่ในกาตาเนีย มีลานกลาง บันได และห้องใต้ดิน ชมกับไกด์ดีที่สุด"
+          },
+          "why": {
+            "en": "The big spaces and underground rooms spark curiosity, and some days bring children's activities and workshops",
+            "th": "พื้นที่กว้างและห้องใต้ดินชวนให้อยากรู้ บางวันมีกิจกรรมและเวิร์กช็อปสำหรับเด็ก"
+          },
+          "tip": {
+            "en": "A guided visit is recommended and runs longer than most",
+            "th": "แนะนำให้ชมกับไกด์ ใช้เวลานานกว่าที่อื่น"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Monastero dei Benedettini, Piazza Dante Alighieri 32, Catania, Italy",
+          "ok": "2026-11",
+          "src": "https://www.viaggiapiccoli.com/catania-con-i-bambini-e-gite-nei-dintorni/"
+        },
+        {
+          "name": {
+            "en": "MiniMupa children's museum",
+            "th": "พิพิธภัณฑ์เด็กมินิมูปา"
+          },
+          "local": "Giardino MiniMUPA",
+          "kind": "museumkid",
+          "area": {
+            "en": "Via Atenasio, Palermo",
+            "th": "Via Atenasio ปาแลร์โม"
+          },
+          "what": {
+            "en": "An interactive children's museum telling Sicily's history through multimedia stations, a climbing wall, a cave and role-play",
+            "th": "พิพิธภัณฑ์เด็กแบบลงมือเล่น เล่าประวัติศาสตร์ซิซิลีผ่านจุดมัลติมีเดีย ผนังปีนป่าย ถ้ำ และเกมสวมบทบาท"
+          },
+          "why": {
+            "en": "Made for children of about 4 to 10, and the visit takes about an hour",
+            "th": "ออกแบบมาสำหรับเด็กราว 4–10 ปี ใช้เวลาชมราว 1 ชั่วโมง"
+          },
+          "tip": {
+            "en": "Booking is advised; check times and tickets on the museum's site",
+            "th": "ควรจองก่อน เช็กเวลาและตั๋วในเว็บไซต์พิพิธภัณฑ์"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Giardino MiniMUPA, Via Atenasio 20, Palermo, Italy",
+          "ok": "2026-11",
+          "src": "https://www.viaggiapiccoli.com/minimupa-museo-bambini-palermo/"
+        },
+        {
+          "name": {
+            "en": "Ciane River and Syracuse Salt Pans reserve",
+            "th": "เขตอนุรักษ์แม่น้ำเชียเนและนาเกลือซีรากูซา"
+          },
+          "local": "Riserva Naturale Orientata Fiume Ciane e Saline di Siracusa",
+          "kind": "nature",
+          "area": {
+            "en": "Traversa Caderini, Syracuse",
+            "th": "Traversa Caderini ซีรากูซา"
+          },
+          "what": {
+            "en": "A nature reserve on the Ciane river and salt pans near Syracuse, where papyrus grows wild",
+            "th": "เขตอนุรักษ์ธรรมชาติริมแม่น้ำเชียเนและนาเกลือใกล้ซีรากูซา มีต้นปาปิรัสขึ้นเองตามธรรมชาติ"
+          },
+          "why": {
+            "en": "Children can touch wild papyrus, found here and on the banks of the Nile",
+            "th": "เด็กๆ ได้จับต้นปาปิรัสจริง ซึ่งขึ้นเองที่นี่และริมแม่น้ำไนล์"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Riserva Naturale Fiume Ciane e Saline di Siracusa, Traversa Caderini, Siracusa, Italy",
+          "ok": "2026-11",
+          "src": "https://www.familygo.eu/vacanze-con-bambini/viaggi/siracusa/sicilia_siracusa_mare_bambini_viaggio/"
+        },
+        {
+          "name": {
+            "en": "Corrado Basile Papyrus Museum",
+            "th": "พิพิธภัณฑ์ปาปิรัสกอร์ราโดบาซีเล"
+          },
+          "local": "Museo del Papiro \"Corrado Basile\"",
+          "kind": "museum",
+          "area": {
+            "en": "Via Nizza, Ortigia, Syracuse",
+            "th": "Via Nizza ออร์ติเจีย ซีรากูซา"
+          },
+          "what": {
+            "en": "A museum that traces the history of papyrus and its many uses",
+            "th": "พิพิธภัณฑ์ที่เล่าประวัติและการใช้งานหลากหลายของปาปิรัส"
+          },
+          "why": {
+            "en": "Papyrus grows near Syracuse, and the museum shows how it was used",
+            "th": "ปาปิรัสขึ้นอยู่ใกล้ซีรากูซา และพิพิธภัณฑ์นี้แสดงว่าคนใช้มันทำอะไร"
+          },
+          "tip": {
+            "en": "Pairs well with the Ciane river reserve, where the papyrus grows",
+            "th": "ไปคู่กับเขตอนุรักษ์แม่น้ำเชียเนที่มีต้นปาปิรัสขึ้น"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Museo del Papiro Corrado Basile, Via Nizza 14, Siracusa, Italy",
+          "ok": "2026-11",
+          "src": "https://www.familygo.eu/vacanze-con-bambini/viaggi/siracusa/sicilia_siracusa_mare_bambini_viaggio/"
+        },
+        {
+          "name": {
+            "en": "Paolo Orsi Archaeological Museum",
+            "th": "พิพิธภัณฑ์โบราณคดีเปาโลออร์ซี"
+          },
+          "local": "Museo Archeologico Regionale Paolo Orsi",
+          "kind": "museum",
+          "area": {
+            "en": "Viale Teocrito, Syracuse",
+            "th": "Viale Teocrito ซีรากูซา"
+          },
+          "what": {
+            "en": "Syracuse's archaeology museum, with finds from prehistory onwards",
+            "th": "พิพิธภัณฑ์โบราณคดีของซีรากูซา มีโบราณวัตถุตั้งแต่ยุคก่อนประวัติศาสตร์"
+          },
+          "why": {
+            "en": "A long run of finds under one roof, best for older children",
+            "th": "โบราณวัตถุหลายยุคในที่เดียว เหมาะกับเด็กโต"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราวชั่วโมงครึ่ง"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Museo Archeologico Paolo Orsi, Viale Teocrito 66, Siracusa, Italy",
+          "ok": "2026-11",
+          "src": "https://www.familygo.eu/vacanze-con-bambini/viaggi/siracusa/sicilia_siracusa_mare_bambini_viaggio/"
         }
       ]
     },
@@ -8946,6 +9597,88 @@
           "q": "Museo di Torcello, Piazza Torcello, Isola di Torcello, Venice, Italy",
           "ok": "2026-11",
           "src": "https://torcello.visitmuve.it/en/?p=1196"
+        },
+        {
+          "name": {
+            "en": "Chioggia fish market",
+            "th": "ตลาดปลาคีโอจจา"
+          },
+          "local": "Mercato del Pesce",
+          "kind": "market",
+          "area": {
+            "en": "Calle Doria, Chioggia",
+            "th": "Calle Doria คีโอจจา"
+          },
+          "what": {
+            "en": "One of Chioggia's oldest institutions, a fish market with about 30 stalls of seafood",
+            "th": "หนึ่งในสถานที่เก่าแก่ที่สุดของคีโอจจา ตลาดปลาราว 30 แผงขายอาหารทะเล"
+          },
+          "why": {
+            "en": "A lively, colourful tradition, with fish, prawns and crabs of every kind on display",
+            "th": "ตลาดดั้งเดิมคึกคักและสีสันสดใส มีปลา กุ้ง และปูทุกชนิดวางให้ดู"
+          },
+          "tip": {
+            "en": "Early risers can see the fishing boats come back at four in the morning",
+            "th": "ถ้าตื่นเช้ามาก จะเห็นเรือประมงกลับเข้าฝั่งตอนตี 4"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Mercato del Pesce, Calle Doria 953, Chioggia, Italy",
+          "ok": "2026-11",
+          "src": "https://www.visitchioggia.com/en/discover/chioggia-a-unique-city/the-fish-market/"
+        },
+        {
+          "name": {
+            "en": "Sottomarina beach",
+            "th": "หาดซตโตมารีนา"
+          },
+          "local": "Spiaggia di Sottomarina",
+          "kind": "beach",
+          "area": {
+            "en": "Sottomarina, Chioggia",
+            "th": "ซตโตมารีนา คีโอจจา"
+          },
+          "what": {
+            "en": "Ten kilometres of beach, with activities for all ages run by the bathing establishments",
+            "th": "ชายหาดยาว 10 กิโลเมตร มีกิจกรรมสำหรับทุกวัยที่จัดโดยสถานบริการชายหาด"
+          },
+          "why": {
+            "en": "A very calm, shallow sea and fine sand for first steps and sandcastles, with playgrounds and water parks nearby",
+            "th": "ทะเลสงบมากและตื้น ทรายละเอียดให้หัดเดินและก่อปราสาททราย ใกล้ๆ มีสนามเด็กเล่นและสวนน้ำ"
+          },
+          "tip": {
+            "en": "Plan on half a day",
+            "th": "เผื่อเวลาราวครึ่งวัน"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 4,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Spiaggia di Sottomarina, Sottomarina, Chioggia, Italy",
+          "ok": "2026-11",
+          "src": "https://www.visitchioggia.com/en/live/beaches/family-holidays/"
         }
     ]
     }
