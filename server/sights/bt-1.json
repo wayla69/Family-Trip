@@ -3,7 +3,6 @@
   "towns": [
     {
       "place": "bt-paro",
-      "thin": true,
       "sights": [
         {
           "name": { "en": "National Museum of Bhutan", "th": "พิพิธภัณฑ์แห่งชาติภูฏาน" },
@@ -224,6 +223,252 @@
           },
           "q": "Simply Bhutan, Genyen Lam, Thimphu",
           "ok": "2026-11"
+        },
+        {
+          "local": "Dochu La",
+          "ok": "2026-11",
+          "name": {
+            "th": "ช่องเขาโดชูลา",
+            "en": "Dochula Pass"
+          },
+          "kind": "views",
+          "area": {
+            "th": "ระหว่างทิมพูกับปูนาคา",
+            "en": "Between Thimphu and Punakha"
+          },
+          "what": {
+            "th": "ช่องเขาสูงกว่า 3,000 ม. มีเจดีย์ 108 องค์และธงมนต์ วันฟ้าใสมองเห็นเทือกเขาหิมาลัยที่มีหิมะ",
+            "en": "A pass over 3,000 m with 108 memorial chortens and prayer flags; on a clear day the snow-capped Himalayas show"
+          },
+          "why": {
+            "th": "หน้าหนาวมีหิมะให้เล่น และมีที่โล่งให้เดินเล่นสั้น ๆ",
+            "en": "Snow to play in during winter and open space for a short walk"
+          },
+          "tip": {
+            "th": "แวะกาแฟที่คาเฟ่ชมวิว",
+            "en": "A coffee in the café with the view"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Dochula Pass, Bhutan",
+          "src": "https://bhutan.travel/journal/editorial/bhutan-is-family-friendly"
+        },
+        {
+          "local": "Punakha Dzong",
+          "ok": "2026-11",
+          "name": {
+            "th": "ซองปูนาคาและสะพานบาซัม",
+            "en": "Punakha Dzong and the Bazam bridge"
+          },
+          "kind": "culture",
+          "area": {
+            "th": "ปูนาคา ห่างทิมพูราว 2 ชม. ครึ่ง",
+            "en": "Punakha, about 2.5 h from Thimphu"
+          },
+          "what": {
+            "th": "ซองเก่าแก่อันดับสองของภูฏาน ที่กษัตริย์ทุกพระองค์ขึ้นครองราชย์ มีภาพเขียนบนผนังด้านใน และสะพานไม้มีหลังคาบาซัมอยู่ข้าง ๆ",
+            "en": "Bhutan's second-oldest dzong, where every king has been crowned, with murals inside and the covered Bazam bridge beside it"
+          },
+          "why": {
+            "th": "ชะโงกดูฝูงปลาตัวใหญ่ในแม่น้ำจากบนสะพาน",
+            "en": "Look over the bridge for big schools of fish in the river"
+          },
+          "tip": {
+            "th": "ให้อาหารปลาจากบนสะพานได้",
+            "en": "The fish can be fed from the bridge"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Punakha Dzong",
+          "src": "https://bhutan.travel/journal/editorial/bhutan-is-family-friendly"
+        },
+        {
+          "local": "Khamsum Yulley Namgyal Chorten",
+          "ok": "2026-11",
+          "name": {
+            "th": "เดินขึ้นเจดีย์คามซุมยูลเลนัมเกล",
+            "en": "Khamsum Yulley Namgyal Chorten hike"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "ปูนาคา ห่างซอง 25 นาที",
+            "en": "Punakha, 25 min from the dzong"
+          },
+          "what": {
+            "th": "ข้ามสะพานแขวนสั้น ๆ เดินผ่านนาขั้นบันได แล้วเดินขึ้นไม่เกินชั่วโมงถึงเจดีย์ ชมวิวกว้างจากดาดฟ้า",
+            "en": "Cross a short suspension bridge, walk past terraced rice paddies and climb for up to an hour to a chorten with wide views from its roof"
+          },
+          "why": {
+            "th": "ระหว่างทางเห็นชาวนาไถนาด้วยวัว",
+            "en": "Farmers ploughing with oxen along the way"
+          },
+          "tip": {
+            "th": "บันไดขึ้นดาดฟ้าชัน ใช้เป้อุ้มดีกว่ารถเข็น",
+            "en": "Steep stairs to the roof; a carrier beats a pram"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Khamsum Yulley Namgyal Chorten, Punakha",
+          "src": "https://bhutan.travel/journal/editorial/bhutan-is-family-friendly"
+        },
+        {
+          "local": "Buddha Dordenma",
+          "ok": "2026-11",
+          "name": {
+            "th": "พุทธะดอร์เดนมา",
+            "en": "Buddha Dordenma"
+          },
+          "kind": "views",
+          "area": {
+            "th": "บนเนินเหนือทิมพู",
+            "en": "Hilltop above Thimphu"
+          },
+          "what": {
+            "th": "องค์ใหญ่สูง 51.5 ม. บนเนินมองลงไปเห็นหุบเขาทิมพู ภายในมีองค์เล็ก 125,000 องค์ จุดที่คนมาที่สุดในทิมพู",
+            "en": "A 51.5 m statue on a hilltop over the Thimphu valley, filled with 125,000 small statues; the most visited sight in Thimphu"
+          },
+          "why": {
+            "th": "องค์ทองยักษ์ และวิวหุบเขาทั้งหุบ",
+            "en": "A giant golden figure and the whole valley below"
+          },
+          "tip": {
+            "th": "ลานกว้างบนยอดเนิน",
+            "en": "Wide open terrace on the hilltop"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "both",
+          "pram": "yes",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Buddha Dordenma, Thimphu",
+          "src": "https://bhutan.travel/journal/editorial/bhutan-is-family-friendly"
+        },
+        {
+          "local": "Voluntary Artists Studio Thimphu",
+          "ok": "2026-11",
+          "name": {
+            "th": "สตูดิโอศิลปะ VAST ทิมพู",
+            "en": "VAST art studio, Thimphu"
+          },
+          "kind": "play",
+          "area": {
+            "th": "ทิมพู",
+            "en": "Thimphu"
+          },
+          "what": {
+            "th": "สตูดิโอศิลปะร่วมสมัยแห่งแรกของภูฏาน มีคลาสศิลปะวันหยุดสุดสัปดาห์สอนโดยศิลปินรุ่นพี่ เริ่มจากวาดเส้น แล้วสีอะคริลิก สีชอล์กน้ำมัน และสีน้ำ",
+            "en": "Bhutan's first contemporary art studio, with weekend art classes led by senior artists: drawing, then acrylics, oil pastels and watercolours"
+          },
+          "why": {
+            "th": "วาดรูปไปกับศิลปินภูฏาน",
+            "en": "Paint alongside Bhutanese artists"
+          },
+          "tip": {
+            "th": "คลาสมีวันเสาร์อาทิตย์",
+            "en": "Classes are at the weekend"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "rec",
+          "q": "VAST Bhutan, Thimphu",
+          "src": "https://bhutan.travel/journal/editorial/bhutan-is-family-friendly"
+        },
+        {
+          "local": "Black-necked Crane Visitor Centre",
+          "ok": "2026-11",
+          "name": {
+            "th": "ศูนย์นกกระเรียนคอดำ",
+            "en": "Black-necked Crane Visitor Centre"
+          },
+          "kind": "nature",
+          "area": {
+            "th": "หุบเขาพอบจิคา (กังเต) ไกลจากปูนาคาเกือบวัน",
+            "en": "Phobjikha (Gangtey) valley, a long day from Punakha"
+          },
+          "what": {
+            "th": "นกกระเรียนคอดำ สูงราว 1.2 ม. หัวมีจุดแดง มาอยู่หุบเขากังเตช่วงพฤศจิกายนถึงกลางกุมภาพันธ์",
+            "en": "Black-necked cranes, four feet tall with a red crown, winter in the Gangtey valley from November to mid-February"
+          },
+          "why": {
+            "th": "นกกระเรียนตัวสูงในหุบเขากว้าง",
+            "en": "Tall cranes in a wide valley"
+          },
+          "tip": {
+            "th": "เฉพาะพฤศจิกายนถึงกลางกุมภาพันธ์ มีเทศกาลต้อนรับนกด้วย",
+            "en": "November to mid-February only; a few festivals welcome the cranes"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "th": "เช็กราคาก่อนไป",
+            "en": "Check the price"
+          },
+          "book": "none",
+          "q": "Black-necked Crane Visitor Centre, Phobjikha",
+          "src": "https://bhutan.travel/journal/editorial/bhutan-is-family-friendly"
         }
       ]
     }

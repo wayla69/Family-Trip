@@ -77,6 +77,59 @@
         }
       ],
       "estimates": "Ages and visit hours are placeholders; prices and opening notes are the pages' own."
+    },
+    {
+      "town": "bt-paro",
+      "kind": "sights",
+      "title": "Things to do — Bhutan's Department of Tourism family page, Google Maps only",
+      "checked": "2026-11-30",
+      "rule": "An official page (bhutan.travel, the Department of Tourism: \"Family-Friendly Activities to enjoy in Bhutan\"), then Google Maps in the owner's Chrome, reviews sorted by newest: kept only when not marked closed with a review from the last six months.",
+      "added": [
+        {
+          "name": "Dochula Pass",
+          "src": "https://bhutan.travel/journal/editorial/bhutan-is-family-friendly",
+          "map": "Google Maps: Dochula Pass, a review a day ago"
+        },
+        {
+          "name": "Punakha Dzong and the Bazam bridge",
+          "src": "https://bhutan.travel/journal/editorial/bhutan-is-family-friendly",
+          "map": "Google Maps: Punakha Dzong, a review a day ago"
+        },
+        {
+          "name": "Khamsum Yulley Namgyal Chorten hike",
+          "src": "https://bhutan.travel/journal/editorial/bhutan-is-family-friendly",
+          "map": "Google Maps: Khamsum Yulley Namgyal Chörten, a review 16 days ago"
+        },
+        {
+          "name": "Buddha Dordenma",
+          "src": "https://bhutan.travel/journal/editorial/bhutan-is-family-friendly",
+          "map": "Google Maps: Buddha Dordenma, a review a day ago"
+        },
+        {
+          "name": "VAST art studio, Thimphu",
+          "src": "https://bhutan.travel/journal/editorial/bhutan-is-family-friendly",
+          "map": "Google Maps: VAST Bhutan, a review a month ago"
+        },
+        {
+          "name": "Black-necked Crane Visitor Centre",
+          "src": "https://bhutan.travel/journal/editorial/bhutan-is-family-friendly",
+          "map": "Google Maps: Black-necked Crane Visitor Centre, Phobjikha, a review 2 weeks ago"
+        }
+      ],
+      "left_out": [
+        {
+          "name": "Rafting on the Mo Chhu",
+          "why": "the page names no operator to check"
+        },
+        {
+          "name": "Royal Bhutan Helicopter Services rides",
+          "why": "private hire, no visiting details"
+        },
+        {
+          "name": "Zorig chusum craft classes",
+          "why": "the page names no place"
+        }
+      ]
     }
   ]
 }
