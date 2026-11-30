@@ -2584,6 +2584,46 @@
           "book": "none",
           "q": "Almond Valley, 37 Millfield, Livingston EH54 7AR, UK",
           "src": "https://www.almondvalley.co.uk/the-farm/"
+        },
+        {
+          "name": {
+            "en": "Midlothian Snowsports Centre, Hillend",
+            "th": "ศูนย์กีฬาหิมะมิดโลเธียน ฮิลเอนด์"
+          },
+          "kind": "ride",
+          "area": {
+            "en": "Hillend, Biggar Road",
+            "th": "ฮิลเอนด์ ถนน Biggar Road"
+          },
+          "what": {
+            "en": "A hillside centre where families slide down on inflatable tubes in 45-minute sessions and ride the Alpine Coaster",
+            "th": "ศูนย์บนเนินเขา ไถลลงเนินบนห่วงยางเป็นรอบละ 45 นาที และนั่งรถรางอัลไพน์โคสเตอร์"
+          },
+          "why": {
+            "en": "Tubing is fun for the whole family, and on the coaster a child can ride as the passenger of a grown-up driver",
+            "th": "ไถลห่วงยางสนุกได้ทั้งครอบครัว และเด็กนั่งโคสเตอร์คู่กับผู้ใหญ่ที่เป็นคนขับได้"
+          },
+          "tip": {
+            "en": "Tubing runs Friday to Sunday; coaster slots open up to 8 weeks ahead and are booked online, not by phone",
+            "th": "ห่วงยางเปิดศุกร์ถึงอาทิตย์ รอบโคสเตอร์จองล่วงหน้าได้ถึง 8 สัปดาห์ จองออนไลน์เท่านั้น ไม่รับทางโทรศัพท์"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Tubing ≈ £13 adults · £10.50 ages 4–17 · coaster ≈ £8 a ride off peak",
+            "th": "ห่วงยาง ≈ £13 ผู้ใหญ่ · £10.50 อายุ 4–17 ปี · โคสเตอร์ ≈ £8 ต่อรอบช่วงคนน้อย"
+          },
+          "book": "req",
+          "q": "Midlothian Snowsports Centre, Biggar Road, Edinburgh EH10 7DU, UK",
+          "ok": "2026-11",
+          "src": "https://www.midlothian.gov.uk/info/200281/snowsports_centre/915/tubing"
         }
       ]
     },
@@ -5241,6 +5281,46 @@
           "q": "York Art Gallery, Exhibition Square, York, UK",
           "ok": "2026-11",
           "src": "https://yorkmuseumstrust.org.uk/?p=48889"
+        },
+        {
+          "name": {
+            "en": "Piglets Adventure Farm",
+            "th": "ฟาร์มผจญภัยพิกเล็ตส์"
+          },
+          "kind": "farm",
+          "area": {
+            "en": "Towthorpe, York",
+            "th": "ทาวธอร์ป ยอร์ก"
+          },
+          "what": {
+            "en": "A family farm with animals to meet and play areas, about 15 minutes by car from York centre",
+            "th": "ฟาร์มสำหรับครอบครัว มีสัตว์ให้ทักทายและที่เล่น ขับรถจากใจกลางยอร์กราว 15 นาที"
+          },
+          "why": {
+            "en": "Adventurous play, animals to meet and special events",
+            "th": "มีที่เล่นแบบผจญภัย สัตว์ให้ทักทาย และกิจกรรมพิเศษ"
+          },
+          "tip": {
+            "en": "Open on selected dates only, with hours that change by day and season",
+            "th": "เปิดเฉพาะบางวัน เวลาเปิดเปลี่ยนตามวันและฤดู"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Piglets Adventure Farm, Towthorpe Moor Lane, York YO32 9ST, UK",
+          "ok": "2026-11",
+          "src": "https://pigletsadventurefarm.com/"
         }
       ]
     }
