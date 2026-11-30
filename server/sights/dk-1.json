@@ -1013,6 +1013,286 @@
           "q": "Arbejdermuseet, Rømersgade 22, København, Denmark",
           "ok": "2026-11",
           "src": "https://www.visitcopenhagen.com/copenhagen/kids-workers-museum-gdk577940"
+        },
+        {
+          "name": {
+            "en": "Superkilen park",
+            "th": "สวนซูเปอร์คิเลน"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Nørrebro",
+            "th": "เนอร์เรอโบร"
+          },
+          "what": {
+            "en": "A public space in Nørrebro designed by Bjarke Ingels Group, Superflex and Topotek1",
+            "th": "พื้นที่สาธารณะในเนอร์เรอโบร ออกแบบโดย Bjarke Ingels Group, Superflex และ Topotek1"
+          },
+          "why": {
+            "en": "Popular with families, so children have room to run around in the open",
+            "th": "ครอบครัวนิยมมา เด็กมีที่โล่งให้วิ่งเล่น"
+          },
+          "tip": {
+            "en": "Open all year; check the page for changes before you go",
+            "th": "เปิดตลอดปี เช็กหน้าเว็บก่อนไปเผื่อมีการเปลี่ยนแปลง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Superkilen Park, Nørrebrogade 210, Nørrebro, Copenhagen, Denmark",
+          "ok": "2026-11",
+          "src": "https://www.visitcopenhagen.com/copenhagen/planning/superkilen-park-gdk707822"
+        },
+        {
+          "name": {
+            "en": "Konditaget Lüders",
+            "th": "คอนดิตาเกต ลือเดอร์ส"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Nordhavn",
+            "th": "นอร์ดฮาฟน์"
+          },
+          "what": {
+            "en": "An activity park 24 metres above the ground in Nordhavn",
+            "th": "สวนกิจกรรมสูงจากพื้น 24 เมตรในนอร์ดฮาฟน์"
+          },
+          "why": {
+            "en": "An active outing for the kids, with room for many kinds of training",
+            "th": "พาเด็กมาออกกำลังกายได้ มีที่ให้ฝึกหลายแบบ"
+          },
+          "tip": {
+            "en": "Opening hours are on the page; check the day's hours before you go",
+            "th": "เวลาเปิดอยู่ในหน้าเว็บ เช็กเวลาของวันนั้นก่อนไป"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Konditaget Lüders, Nordhavn, Copenhagen, Denmark",
+          "ok": "2026-11",
+          "src": "https://www.visitcopenhagen.com/copenhagen/planning/konditaget-luders-gdk1091081"
+        },
+        {
+          "name": {
+            "en": "Grøndalsparken",
+            "th": "กรอนดัลส์ปาร์เคน"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Frederiksberg",
+            "th": "เฟรเดอริกส์แบร์ก"
+          },
+          "what": {
+            "en": "A park with a train-themed playground where children can drive a mini train and climb, with real S-trains passing behind",
+            "th": "สวนที่มีสนามเด็กเล่นธีมรถไฟ เด็กขับรถไฟจิ๋วและปีนเล่นได้ มีรถไฟ S-train ตัวจริงวิ่งผ่านด้านหลัง"
+          },
+          "why": {
+            "en": "A train-themed playground for children and railway fans",
+            "th": "สนามเด็กเล่นธีมรถไฟสำหรับเด็กและคนชอบรถไฟ"
+          },
+          "tip": {
+            "en": "Check the opening times on the Frederiksberg pages before you go",
+            "th": "เช็กเวลาเปิดในหน้าเว็บของเฟรเดอริกส์แบร์กก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Grøndalsparken, Frederiksberg, Copenhagen, Denmark",
+          "ok": "2026-11",
+          "src": "https://visitorservice.kk.dk/en/explore-copenhagen/navigation-frederiksberg/family-time-in-frederiksberg"
+        },
+        {
+          "name": {
+            "en": "Kejserinde Dagmars Plads playground",
+            "th": "สนามเด็กเล่นเคย์เซอรินเดอ ดักมาร์ส พลาส"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Frederiksberg",
+            "th": "เฟรเดอริกส์แบร์ก"
+          },
+          "what": {
+            "en": "A royal-themed playground with a castle to climb, swings, balance equipment and carousels",
+            "th": "สนามเด็กเล่นธีมราชวงศ์ มีปราสาทให้ปีน ชิงช้า อุปกรณ์ฝึกทรงตัว และม้าหมุน"
+          },
+          "why": {
+            "en": "Play mixed with history, and it suits children of all ages",
+            "th": "เล่นไปพร้อมเรื่องราวประวัติศาสตร์ เหมาะกับเด็กทุกวัย"
+          },
+          "tip": {
+            "en": "Outdoors, so best on a dry day",
+            "th": "เล่นกลางแจ้ง วันที่ฝนไม่ตกจะดีที่สุด"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Kejserinde Dagmars Plads, Falkoner Allé 28B, Frederiksberg, Copenhagen, Denmark",
+          "ok": "2026-11",
+          "src": "https://visitorservice.kk.dk/en/explore-copenhagen/navigation-frederiksberg/family-time-in-frederiksberg"
+        },
+        {
+          "name": {
+            "en": "Lindevangsparken",
+            "th": "ลินเดอวังส์ปาร์เคน"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Frederiksberg",
+            "th": "เฟรเดอริกส์แบร์ก"
+          },
+          "what": {
+            "en": "A park with green lawns, secret paths and playgrounds",
+            "th": "สวนที่มีสนามหญ้าเขียว ทางเดินลับ และสนามเด็กเล่น"
+          },
+          "why": {
+            "en": "A large wading pool and an electronic water playground, good for a family picnic",
+            "th": "มีสระเด็กลุยน้ำใหญ่และที่เล่นน้ำอิเล็กทรอนิกส์ เหมาะกับปิกนิกทั้งครอบครัว"
+          },
+          "tip": {
+            "en": "Bring a change of clothes for the water",
+            "th": "เตรียมเสื้อผ้าสำรองไว้เปลี่ยนหลังเล่นน้ำ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Lindevangsparken, Frederiksberg, Copenhagen, Denmark",
+          "ok": "2026-11",
+          "src": "https://visitorservice.kk.dk/en/explore-copenhagen/navigation-frederiksberg/family-time-in-frederiksberg"
+        },
+        {
+          "name": {
+            "en": "Flintholm swimming bath",
+            "th": "สระว่ายน้ำฟลินท์โฮล์ม"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Frederiksberg",
+            "th": "เฟรเดอริกส์แบร์ก"
+          },
+          "what": {
+            "en": "A swimming bath with child-friendly pools, water slides and play-and-learn areas",
+            "th": "สระว่ายน้ำในร่มมีสระเหมาะกับเด็ก สไลเดอร์น้ำ และโซนเล่นแบบเรียนรู้"
+          },
+          "why": {
+            "en": "Child-friendly pools and water slides for children who love water",
+            "th": "มีสระสำหรับเด็กและสไลเดอร์น้ำ เหมาะกับเด็กที่ชอบน้ำ"
+          },
+          "tip": {
+            "en": "Check the opening times before you go",
+            "th": "เช็กเวลาเปิดก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Flintholm Svømmehal, Bernhard Bangs Allé 41, Frederiksberg, Copenhagen, Denmark",
+          "ok": "2026-11",
+          "src": "https://visitorservice.kk.dk/en/explore-copenhagen/navigation-frederiksberg/family-time-in-frederiksberg"
+        },
+        {
+          "name": {
+            "en": "KU.BE",
+            "th": "คูเบ"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Frederiksberg",
+            "th": "เฟรเดอริกส์แบร์ก"
+          },
+          "what": {
+            "en": "A cultural centre with creative workshops and physical activity for body and mind",
+            "th": "ศูนย์วัฒนธรรมที่มีเวิร์กชอปสร้างสรรค์และกิจกรรมออกกำลังกายสำหรับกายและใจ"
+          },
+          "why": {
+            "en": "A world of play and learning for children and adults, indoors",
+            "th": "โลกของการเล่นและการเรียนรู้สำหรับเด็กและผู้ใหญ่ ในร่ม"
+          },
+          "tip": {
+            "en": "Check the programme before you go",
+            "th": "เช็กโปรแกรมก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "KU.BE, Dirch Passers Allé 8A, Frederiksberg, Copenhagen, Denmark",
+          "ok": "2026-11",
+          "src": "https://visitorservice.kk.dk/en/explore-copenhagen/navigation-frederiksberg/family-time-in-frederiksberg"
         }
     ]
     }

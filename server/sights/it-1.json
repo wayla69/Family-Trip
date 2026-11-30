@@ -1073,6 +1073,169 @@
           "q": "Belvedere di Tragara, Via Tragara, 80073 Capri NA, Italy",
           "ok": "2026-11",
           "src": "https://www.viaggiapiccoli.com/en/capri-island-italy-with-kids/"
+        },
+        {
+          "name": {
+            "en": "Minori Beach",
+            "th": "หาดมีโนรี"
+          },
+          "local": "Spiaggia di Minori",
+          "kind": "beach",
+          "area": {
+            "en": "Minori",
+            "th": "มีโนรี"
+          },
+          "what": {
+            "en": "A sandy and pebbly beach in Minori, with beach clubs that offer games for little ones",
+            "th": "หาดทรายปนกรวดในมีโนรี มีบีชคลับที่จัดเกมให้เด็กเล็ก"
+          },
+          "why": {
+            "en": "The beach clubs offer games and activities for the youngest children, and the town and its harbour front are flat and walkable",
+            "th": "บีชคลับมีเกมและกิจกรรมสำหรับเด็กเล็ก และตัวเมืองกับริมท่าเรือเป็นทางราบเดินสบาย"
+          },
+          "tip": {
+            "en": "The page says the beach is small and fills up quickly in high season",
+            "th": "เว็บไซต์ระบุว่าหาดเล็กและคนเต็มเร็วในช่วงฤดูท่องเที่ยว"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Minori Beach, Via Roma, Minori, Italy",
+          "ok": "2026-11",
+          "src": "https://www.napolike.it/costiera-amalfitana-con-i-bambini"
+        },
+        {
+          "name": {
+            "en": "Furore Fjord",
+            "th": "ฟยอร์ดฟูโรเร"
+          },
+          "local": "Fiordo di Furore",
+          "kind": "nature",
+          "area": {
+            "en": "Furore",
+            "th": "ฟูโรเร"
+          },
+          "what": {
+            "en": "A narrow inlet between rock walls, with a small pebble beach under the motorway bridge, reached by a steep stairway",
+            "th": "อ่าวแคบระหว่างผาหิน มีหาดกรวดเล็กๆ ใต้สะพานทางหลวง ต้องเดินลงบันไดชัน"
+          },
+          "why": {
+            "en": "A very photogenic family stop with clean, sheltered water and a bus stop on the SS163 nearby",
+            "th": "จุดแวะถ่ายรูปสวยสำหรับครอบครัว น้ำใสและอยู่ในที่กำบัง มีป้ายรถบัสบนถนน SS163 ใกล้ๆ"
+          },
+          "tip": {
+            "en": "The page says the steep stairway is not advised with a pushchair or small children",
+            "th": "เว็บไซต์ระบุว่าไม่แนะนำให้เดินบันไดชันกับรถเข็นเด็กหรือเด็กเล็ก"
+          },
+          "ages": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Fiordo di Furore, Furore, Italy",
+          "ok": "2026-11",
+          "src": "https://www.napolike.it/costiera-amalfitana-con-i-bambini"
+        },
+        {
+          "name": {
+            "en": "Monte Solaro chairlift",
+            "th": "ลิฟต์เก้าอี้ขึ้นมอนเตโซลาโร"
+          },
+          "local": "Monte Solaro",
+          "kind": "ride",
+          "area": {
+            "en": "Anacapri, Capri",
+            "th": "อานาคาปรี คาปรี"
+          },
+          "what": {
+            "en": "A historic chairlift from Anacapri up Monte Solaro, with views over the island, the Faraglioni and the Gulf of Naples",
+            "th": "ลิฟต์เก้าอี้เก่าแก่จากอานาคาปรีขึ้นมอนเตโซลาโร ชมวิวเกาะ ฟารากลิโอนี และอ่าวเนเปิลส์"
+          },
+          "why": {
+            "en": "The ride passes gardens, pergolas and lemon groves, with a wide view from the top",
+            "th": "ระหว่างทางผ่านสวน ซุ้มไม้เลื้อย และสวนมะนาว และมีวิวกว้างจากยอดเขา"
+          },
+          "tip": {
+            "en": "The page gives a return fare of about €15; it prints no age limit or closing day",
+            "th": "เว็บไซต์ระบุค่าโดยสารไป-กลับราว €15 ไม่ระบุอายุขั้นต่ำหรือวันปิด"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "≈ €15 return",
+            "th": "≈ €15 ไป-กลับ"
+          },
+          "book": "none",
+          "q": "Monte Solaro, Anacapri, Capri, Italy",
+          "ok": "2026-11",
+          "src": "https://www.nostrofiglio.it/famiglia/viaggi/capri-con-i-bambini-24-ore-lente-ad-anacapri-tra-mare-seggiovie-e-cene-nel-limoneto"
+        },
+        {
+          "name": {
+            "en": "Punta Carena",
+            "th": "ปุนตากาเรนา"
+          },
+          "kind": "beach",
+          "area": {
+            "en": "Anacapri, Capri",
+            "th": "อานาคาปรี คาปรี"
+          },
+          "what": {
+            "en": "The sea at Punta Carena, below the lighthouse, with large natural rock platforms over turquoise water",
+            "th": "ทะเลที่ปุนตากาเรนาใต้ประภาคาร มีแท่นหินธรรมชาติใหญ่เหนือน้ำสีฟ้าเทอร์ควอยซ์"
+          },
+          "why": {
+            "en": "No sand beaches, so it suits families who like jumping in from rocks, clear water and a very scenic setting",
+            "th": "ไม่มีหาดทราย เหมาะกับครอบครัวที่ชอบกระโดดน้ำจากโขดหิน น้ำใส และวิวสวยมาก"
+          },
+          "tip": {
+            "en": "The page suggests short swims with children, alternating with shade and rest breaks",
+            "th": "เว็บไซต์แนะนำให้ว่ายน้ำสั้นๆ กับเด็ก สลับกับพักในร่มเงา"
+          },
+          "ages": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Punta Carena, Anacapri, Capri, Italy",
+          "ok": "2026-11",
+          "src": "https://www.nostrofiglio.it/famiglia/viaggi/capri-con-i-bambini-24-ore-lente-ad-anacapri-tra-mare-seggiovie-e-cene-nel-limoneto"
         }
       ]
     },
@@ -3800,6 +3963,210 @@
           "q": "Ludoteca La Tana dell'Orso, Viale Edmondo De Amicis 21, 50137 Firenze, Italy",
           "ok": "2026-11",
           "src": "https://educazione.comune.firenze.it/system/files/2026-08/Tana%20dell%27Orso%20settembre%202026-1_compressed.pdf"
+        },
+        {
+          "name": {
+            "en": "Le Pavoniere pool",
+            "th": "สระว่ายน้ำเลปาโวนีเอเร"
+          },
+          "local": "Piscina Le Pavoniere",
+          "kind": "play",
+          "area": {
+            "en": "Cascine Park",
+            "th": "สวนกาชีเน"
+          },
+          "what": {
+            "en": "Outdoor pool in the Parco delle Cascine with a big pool and a linked pool for the little ones; free swimming and UISP summer multisport camps for children",
+            "th": "สระกลางแจ้งในสวนกาชีเน มีสระใหญ่และสระเล็กเชื่อมกันสำหรับเด็กเล็ก มีว่ายน้ำฟรีและแคมป์กีฬาฤดูร้อน UISP สำหรับเด็ก"
+          },
+          "why": {
+            "en": "A pool for the little ones linked to the big one; children aged 0 to 4 enter free",
+            "th": "มีสระสำหรับเด็กเล็กเชื่อมกับสระใหญ่ เด็กอายุ 0–4 ปีเข้าฟรี"
+          },
+          "tip": {
+            "en": "A summer pool: the 2026 season ran to 6 September; weekdays 09:30–18:30, weekends and holidays 09:00–19:00",
+            "th": "สระฤดูร้อน ฤดูกาล 2026 เปิดถึง 6 กันยายน วันธรรมดา 09:30–18:30 สุดสัปดาห์และวันหยุด 09:00–19:00"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "≈ €10 weekdays · €12 holidays · ages 0–4 free",
+            "th": "≈ €10 วันธรรมดา · €12 วันหยุด · อายุ 0–4 ปีฟรี"
+          },
+          "book": "none",
+          "q": "Piscine Le Pavoniere, Viale della Catena 2, Florence, Italy",
+          "ok": "2026-11",
+          "src": "https://www.ussitoscana.it/riapre-la-piscina-le-pavoniere-al-via-lestate-2026-nel-cuore-verde-di-firenze/"
+        },
+        {
+          "name": {
+            "en": "Fiesole Roman Theatre",
+            "th": "โรงละครโรมันฟีเอโซเล"
+          },
+          "local": "Teatro romano di Fiesole",
+          "kind": "culture",
+          "area": {
+            "en": "Fiesole",
+            "th": "ฟีเอโซเล"
+          },
+          "what": {
+            "en": "The Roman theatre, built between the first century BC and the first century AD, in the archaeological area of Fiesole",
+            "th": "โรงละครโรมันสร้างระหว่างศตวรรษที่ 1 ก่อนคริสตกาลถึงศตวรรษที่ 1 อยู่ในพื้นที่โบราณคดีของฟีเอโซเล"
+          },
+          "why": {
+            "en": "Its seating steps face the Fiesole countryside, an outdoor site to walk round together",
+            "th": "ขั้นที่นั่งหันหน้าสู่ชนบทฟีเอโซเล เป็นแหล่งกลางแจ้งที่เดินชมไปด้วยกันได้"
+          },
+          "tip": {
+            "en": "Part of the Fiesole archaeological area; allow about an hour and a half",
+            "th": "เป็นส่วนหนึ่งของพื้นที่โบราณคดีฟีเอโซเล เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "≈ €7 full · €5 reduced · children up to 6 free",
+            "th": "≈ €7 เต็มราคา · €5 ลดราคา · เด็กถึง 6 ปีฟรี"
+          },
+          "book": "none",
+          "q": "Teatro romano, Via Fernando Farulli 1, Fiesole, Italy",
+          "ok": "2026-11",
+          "src": "https://www.museidifiesole.it/musei/area-archeologica"
+        },
+        {
+          "name": {
+            "en": "Fiesole Civic Archaeological Museum",
+            "th": "พิพิธภัณฑ์โบราณคดีเทศบาลฟีเอโซเล"
+          },
+          "local": "Museo Civico Archeologico",
+          "kind": "museumkid",
+          "area": {
+            "en": "Fiesole",
+            "th": "ฟีเอโซเล"
+          },
+          "what": {
+            "en": "The archaeology museum in Fiesole, visited with the Archeoguida per ragazzi: eight stops of pictures and games for children",
+            "th": "พิพิธภัณฑ์โบราณคดีในฟีเอโซเล เดินชมกับ Archeoguida per ragazzi มีแปดจุดที่มีภาพและเกมสำหรับเด็ก"
+          },
+          "why": {
+            "en": "The guide is built from pictures and games for children to follow the visit",
+            "th": "คู่มือทำจากภาพและเกมให้เด็กตามดูระหว่างเดินชม"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Museo Civico Archeologico, Largo Fernando Farulli 1, Fiesole, Italy",
+          "ok": "2026-11",
+          "src": "https://www.museidifiesole.it/visita/guide/archeoguida-per-ragazzi"
+        },
+        {
+          "name": {
+            "en": "BiblioteCaNova Junior",
+            "th": "ห้องสมุดเด็กบิบลิโอเตกาโนวา จูเนียร์"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Isolotto",
+            "th": "อิโซโลตโต"
+          },
+          "what": {
+            "en": "Children's and teens' section of the Isolotto library for ages up to 14, with a reading room and a corner for the youngest",
+            "th": "ส่วนเด็กและวัยรุ่นของห้องสมุดอิโซโลตโตสำหรับอายุไม่เกิน 14 ปี มีห้องอ่านหนังสือและมุมสำหรับเด็กเล็ก"
+          },
+          "why": {
+            "en": "A corner for ages 0 to 7 with board books, pop-ups and first readers",
+            "th": "มีมุมสำหรับอายุ 0–7 ปี มีหนังสือเด็กเล่มหนา หนังสือป๊อปอัป และหนังสือหัดอ่าน"
+          },
+          "tip": {
+            "en": "Mon 14:00–20:00, Tue/Wed/Fri 09:00–20:00, Thu 09:00–23:00, Sat 10:00–20:00 (Sep–Jun); Sat 09:00–13:00 in Jul–Aug",
+            "th": "จ. 14:00–20:00 อ./พ./ศ. 09:00–20:00 พฤ. 09:00–23:00 ส. 10:00–20:00 (ก.ย.–มิ.ย.) ส. 09:00–13:00 ใน ก.ค.–ส.ค."
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "BiblioteCaNova, Via Chiusi, Florence, Italy",
+          "ok": "2026-11",
+          "src": "https://cultura.comune.fi.it/pagina/le-biblioteche-comunali-fiorentine-bibliotecanova-isolotto/bibliotecanova-junior"
+        },
+        {
+          "name": {
+            "en": "Santa Croce Children's Library",
+            "th": "ห้องสมุดเด็กซานตาโครเช"
+          },
+          "local": "Biblioteca dei Ragazzi",
+          "kind": "culture",
+          "area": {
+            "en": "Santa Croce",
+            "th": "ซานตาโครเช"
+          },
+          "what": {
+            "en": "Children's library in the Santa Croce district for children and teens aged 2 to 16",
+            "th": "ห้องสมุดเด็กในย่านซานตาโครเช สำหรับเด็กและวัยรุ่นอายุ 2–16 ปี"
+          },
+          "why": {
+            "en": "Its age range starts at two years old, so the youngest readers have their own library",
+            "th": "ช่วงอายุเริ่มที่สองขวบ นักอ่านตัวเล็กจึงมีห้องสมุดของตัวเอง"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Biblioteca dei Ragazzi, Via Tripoli 34, Florence, Italy",
+          "ok": "2026-11",
+          "src": "https://cultura.comune.fi.it/pagina/bambini-e-ragazzi"
         }
     ]
     },
@@ -6118,6 +6485,87 @@
           "q": "Circolo Arca, Via degli Angeli 146, 00176 Roma, Italy",
           "ok": "2026-11",
           "src": "https://www.viaggiapiccoli.com/piscine-roma-all-aperto-bambini/"
+        },
+        {
+          "name": {
+            "en": "Casina delle Civette museum",
+            "th": "พิพิธภัณฑ์กาซีนาเดลเลชีเวตเต"
+          },
+          "local": "Casina delle Civette",
+          "kind": "museumkid",
+          "area": {
+            "en": "Villa Torlonia",
+            "th": "วิลล่าตอร์โลเนีย"
+          },
+          "what": {
+            "en": "A small house museum in Villa Torlonia, decorated with owls and other animal motifs",
+            "th": "พิพิธภัณฑ์บ้านหลังเล็กในวิลล่าตอร์โลเนีย ตกแต่งด้วยลายนกฮูกและลวดลายสัตว์อื่นๆ"
+          },
+          "why": {
+            "en": "A children's trail follows the symbolic animals of the house, and the story is built for younger children",
+            "th": "มีเส้นทางสำหรับเด็กตามหาสัตว์สัญลักษณ์ในบ้าน และเรื่องเล่าทำมาสำหรับเด็กเล็ก"
+          },
+          "tip": {
+            "en": "The children's trail is a set of illustrations with a story, and children are invited to draw what they see",
+            "th": "เส้นทางสำหรับเด็กเป็นชุดภาพประกอบพร้อมเรื่องเล่า และชวนให้เด็กวาดสิ่งที่เห็น"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Casina delle Civette, Villa Torlonia, Via Nomentana 70, Rome, Italy",
+          "ok": "2026-11",
+          "src": "https://museivillatorlonia.it/en/node/1008759"
+        },
+        {
+          "name": {
+            "en": "Ostia Antica archaeological area",
+            "th": "แหล่งโบราณคดีโอสเตีย อันติกา"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Ostia Antica, south-west of Rome",
+            "th": "โอสเตีย อันติกา ทางตะวันตกเฉียงใต้ของโรม"
+          },
+          "what": {
+            "en": "The Roman port town of Ostia Antica, a fortified camp built to guard the mouth of the Tiber, now an archaeological park",
+            "th": "เมืองท่าโรมันโอสเตีย อันติกา ค่ายป้อมที่สร้างเฝ้าปากแม่น้ำไทเบอร์ ปัจจุบันเป็นอุทยานโบราณคดี"
+          },
+          "why": {
+            "en": "A kids' audio guide is on offer, and the ruins are big enough to explore on foot",
+            "th": "มีไกด์เสียงสำหรับเด็ก และซากเมืองกว้างพอให้เดินสำรวจ"
+          },
+          "tip": {
+            "en": "Wear comfortable shoes, because the walking paths are rough. Opening hours change by season, so check the official site before you go",
+            "th": "ใส่รองเท้าเดินสบาย เพราะทางเดินขรุขระ เวลาเปิดเปลี่ยนตามฤดูกาล เช็กเว็บไซต์ทางการก่อนไป"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Ostia Antica, Viale dei Romagnoli 717, Rome, Italy",
+          "ok": "2026-11",
+          "src": "https://www.coopculture.it/en/poi/archaeological-area-of-ostia-antica/"
         }
     ]
     },

@@ -2107,6 +2107,126 @@
           "q": "Hermitage of Braid, Edinburgh, UK",
           "ok": "2026-11",
           "src": "https://www.edinburghtourism.org/edinburgh-parks-playgrounds/"
+        },
+        {
+          "name": {
+            "en": "Water of Leith Visitor Centre",
+            "th": "ศูนย์ผู้เยี่ยมชมวอเตอร์ออฟลีธ"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Slateford, Lanark Road",
+            "th": "สเลตฟอร์ด ถนนแลนาร์ก"
+          },
+          "what": {
+            "en": "A free exhibition in a renovated schoolhouse by the river, with a volunteer-run community cafe",
+            "th": "นิทรรศการเข้าฟรีในอาคารโรงเรียนเก่าที่ปรับปรุงริมแม่น้ำ มีคาเฟ่ชุมชนที่อาสาสมัครดูแล"
+          },
+          "why": {
+            "en": "Families with young children are well catered for; the exhibition invites hands-on exploring",
+            "th": "รองรับครอบครัวที่มีเด็กเล็กได้ดี นิทรรศการให้เด็กลงมือสัมผัสได้"
+          },
+          "tip": {
+            "en": "Open daily 10:00–16:00; buses 20, 34, 36 and 44 stop outside",
+            "th": "เปิดทุกวัน 10:00–16:00 รถเมล์สาย 20, 34, 36 และ 44 จอดหน้าศูนย์"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "en": "Free exhibition",
+            "th": "ชมนิทรรศการฟรี"
+          },
+          "book": "none",
+          "q": "Water of Leith Visitor Centre and Cafe, 24 Lanark Road, Edinburgh, Scotland",
+          "ok": "2026-11",
+          "src": "https://www.waterofleith.org.uk/visitor-centre/"
+        },
+        {
+          "name": {
+            "en": "Cramond Island",
+            "th": "เกาะแครมอนด์"
+          },
+          "kind": "beach",
+          "area": {
+            "en": "Cramond, Firth of Forth",
+            "th": "แครมอนด์ อ่าวเฟิร์ธออฟฟอร์ธ"
+          },
+          "what": {
+            "en": "A paved causeway about a mile long across the Drum Sands to a small uninhabited island, lined with concrete wartime pylons",
+            "th": "ทางเดินปูพื้นยาวราวหนึ่งไมล์ข้ามหาดทรายดรัมไปยังเกาะเล็กไม่มีคนอาศัย มีเสาคอนกรีตสมัยสงครามเรียงรายข้างทาง"
+          },
+          "why": {
+            "en": "A walk out over the sands to an island with old wartime pylons to explore",
+            "th": "เดินข้ามหาดทรายไปเกาะที่มีเสาสมัยสงครามให้สำรวจ"
+          },
+          "tip": {
+            "en": "Cross only within about two hours either side of low tide; read the tide board at the landward end, never wade or swim if cut off, and call 999 for the Coastguard",
+            "th": "ข้ามได้เฉพาะช่วงราว 2 ชั่วโมงก่อนและหลังน้ำลงต่ำสุด อ่านป้ายตารางน้ำที่ต้นทาง ห้ามลุยหรือว่ายน้ำหากถูกน้ำตัดทาง และโทร 999 ขอหน่วยยามฝั่ง"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Cramond Island, Cramond, Edinburgh EH4 6NU, Scotland",
+          "ok": "2026-11",
+          "src": "https://www.edinburghtourism.org/cramond-island-walk/"
+        },
+        {
+          "name": {
+            "en": "Ainslie Park Leisure Centre",
+            "th": "ศูนย์กีฬาเอนสลีปาร์ก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Pilton, north Edinburgh",
+            "th": "พิลตัน ทางเหนือของเอดินบะระ"
+          },
+          "what": {
+            "en": "A public leisure centre with a 25 m, 8-lane pool and a separate baby and toddler teaching pool",
+            "th": "ศูนย์กีฬาสาธารณะที่มีสระ 25 เมตร 8 ลู่ และสระสอนว่ายน้ำสำหรับทารกและเด็กวัยหัดเดินแยกต่างหาก"
+          },
+          "why": {
+            "en": "A baby and toddler teaching pool for the little ones and a full-length pool for older children",
+            "th": "มีสระสอนว่ายน้ำสำหรับเด็กเล็กและสระเต็มความยาวสำหรับเด็กโต"
+          },
+          "tip": {
+            "en": "Cashless (card or contactless); check the Edinburgh Leisure timetable for family sessions",
+            "th": "ไม่รับเงินสด (บัตรหรือแตะจ่าย) เช็กตารางของ Edinburgh Leisure สำหรับรอบครอบครัว"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Ainslie Park Leisure Centre, 92 Pilton Drive, Edinburgh EH5 2HF, Scotland",
+          "ok": "2026-11",
+          "src": "https://www.edinburghleisure.co.uk/venues/ainslie-park-leisure-centre/"
         }
       ]
     },

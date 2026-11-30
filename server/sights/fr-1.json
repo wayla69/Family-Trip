@@ -1269,6 +1269,366 @@
           "q": "Cinémathèque française, 51 Rue de Bercy, 75012 Paris, France",
           "ok": "2026-11",
           "src": "https://www.paris.fr/pages/ces-lieux-dedies-aux-enfants-dans-les-musees-parisiens-26543"
+        },
+        {
+          "name": {
+            "en": "Parc des Buttes-Chaumont",
+            "th": "สวนบูต-โชมงต์"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Place Armand-Carrel, 19th",
+            "th": "ปลัสอาร์มอง-การ์แรล เขต 19"
+          },
+          "what": {
+            "en": "A big hill park with a play area, sandpits, swings, roundabouts, drinking water and a baby relay point",
+            "th": "สวนบนเนินใหญ่ มีสนามเด็กเล่น บ่อทราย ชิงช้า ม้าหมุน น้ำดื่ม และจุดดูแลทารก"
+          },
+          "why": {
+            "en": "Play equipment for all ages, and a children's orientation trail made for the little ones",
+            "th": "มีเครื่องเล่นสำหรับทุกวัย และเส้นทางสำรวจสำหรับเด็กเล็ก"
+          },
+          "tip": {
+            "en": "Open 07:00–21:00 on weekdays and weekends; check the page before going",
+            "th": "เปิด 07:00–21:00 ทั้งวันธรรมดาและสุดสัปดาห์ เช็กหน้าเว็บก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Parc des Buttes-Chaumont, Place Armand-Carrel, 75019 Paris, France",
+          "ok": "2026-11",
+          "src": "https://www.paris.fr/lieux/parc-des-buttes-chaumont-1757"
+        },
+        {
+          "name": {
+            "en": "Parc de Bercy",
+            "th": "สวนแบร์ซี"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Quai de Bercy, 12th",
+            "th": "แกแบร์ซี เขต 12"
+          },
+          "what": {
+            "en": "A large park by the Seine with a play area, big lawns and walking paths",
+            "th": "สวนใหญ่ริมแม่น้ำแซน มีสนามเด็กเล่น สนามหญ้ากว้าง และทางเดิน"
+          },
+          "why": {
+            "en": "Listed by the regional tourism board as a family park with a play area and public toilets",
+            "th": "คณะกรรมการท่องเที่ยวภูมิภาคจัดเป็นสวนสำหรับครอบครัว มีสนามเด็กเล่นและห้องน้ำสาธารณะ"
+          },
+          "tip": {
+            "en": "Open all year, every day; the play area is inside the park",
+            "th": "เปิดทุกวันตลอดปี สนามเด็กเล่นอยู่ในสวน"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Parc de Bercy, 128 Quai de Bercy, 75012 Paris, France",
+          "ok": "2026-11",
+          "src": "https://pro.visitparisregion.com/conseil-et-accompagnement/accessibilite/lieux-de-visites-accessibles/parc-de-bercy"
+        },
+        {
+          "name": {
+            "en": "Bibliothèque Jeunesse Diderot",
+            "th": "ห้องสมุดเยาวชนดีดโรต์"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Avenue Daumesnil, 12th",
+            "th": "อเวนิวโดเมสนีล เขต 12"
+          },
+          "what": {
+            "en": "The youth branch of the Paris city libraries, with a little-children area, a picture-book corner and a manga space",
+            "th": "สาขาเยาวชนของห้องสมุดเมืองปารีส มีโซนเด็กเล็ก มุมหนังสือภาพ และมุมมังงะ"
+          },
+          "why": {
+            "en": "Story time for toddlers and an area for little children; a quiet indoor hour on a rainy day",
+            "th": "มีชั่วโมงเล่านิทานสำหรับเด็กวัยหัดเดินและโซนเด็กเล็ก เป็นที่สงบในร่มวันฝนตก"
+          },
+          "tip": {
+            "en": "Closed on Mondays and Sundays, afternoon hours on most other days (hours shown for 3 Nov to 19 Dec 2026)",
+            "th": "ปิดวันจันทร์และวันอาทิตย์ วันอื่นส่วนใหญ่เปิดช่วงบ่าย (เวลาที่แสดงใช้ 3 พ.ย.–19 ธ.ค. 2026)"
+          },
+          "ages": [
+            2,
+            2,
+            1,
+            0
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Bibliothèque Jeunesse Diderot, 42 Avenue Daumesnil, 75012 Paris, France",
+          "ok": "2026-11",
+          "src": "https://www.paris.fr/lieux/bibliotheque-jeunesse-diderot-1727"
+        },
+        {
+          "name": {
+            "en": "Square Boucicaut play area",
+            "th": "สนามเด็กเล่นสแควร์บูซิโก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Rue de Babylone, 7th",
+            "th": "ปลัสเดอบาบิโลน เขต 7"
+          },
+          "what": {
+            "en": "An inclusive play area in Square Boucicaut, rated level 3 by the city",
+            "th": "สนามเด็กเล่นแบบเล่นร่วมกันได้ในสแควร์บูซิโก ได้ระดับ 3 จากเมือง"
+          },
+          "why": {
+            "en": "A play area made for the little ones, with inclusive games",
+            "th": "สนามเด็กเล่นสำหรับเด็กเล็ก มีเครื่องเล่นแบบเล่นร่วมกันได้"
+          },
+          "tip": {
+            "en": "Rated level 3 by the city: more than half of the games are inclusive",
+            "th": "เมืองให้ระดับ 3 คือเครื่องเล่นเกินครึ่งเป็นแบบเล่นร่วมกันได้ทุกคน"
+          },
+          "ages": [
+            2,
+            2,
+            1,
+            0
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Square Boucicaut, 1 Rue de Babylone, 75007 Paris, France",
+          "ok": "2026-11",
+          "src": "https://www.paris.fr/pages/aires-de-jeux-inclusives-dans-les-jardins-de-la-ville-27894"
+        },
+        {
+          "name": {
+            "en": "Square Félix Desruelles play area",
+            "th": "สนามเด็กเล่นสแควร์เฟลิกซ์ เดอริเอล"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Boulevard Saint-Germain, 6th",
+            "th": "บูลวาร์แซ็งต์-แฌร์แม็ง เขต 6"
+          },
+          "what": {
+            "en": "An inclusive play area for the little ones in Square Félix Desruelles, rated level 3 by the city",
+            "th": "สนามเด็กเล่นแบบเล่นร่วมกันได้สำหรับเด็กเล็กในสแควร์เฟลิกซ์ เดอริเอล ได้ระดับ 3 จากเมือง"
+          },
+          "why": {
+            "en": "More than half of its games are inclusive, so the youngest can all join in",
+            "th": "เครื่องเล่นเกินครึ่งเป็นแบบเล่นร่วมกันได้ เด็กเล็กเล่นด้วยกันได้ทุกคน"
+          },
+          "tip": {
+            "en": "Rated level 3 by the city: more than half of the games are inclusive",
+            "th": "เมืองให้ระดับ 3 คือเครื่องเล่นเกินครึ่งเป็นแบบเล่นร่วมกันได้ทุกคน"
+          },
+          "ages": [
+            2,
+            2,
+            1,
+            0
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Square Félix Desruelles, 168 bis Boulevard Saint-Germain, 75006 Paris, France",
+          "ok": "2026-11",
+          "src": "https://www.paris.fr/pages/aires-de-jeux-inclusives-dans-les-jardins-de-la-ville-27894"
+        },
+        {
+          "name": {
+            "en": "Jardin Tino Rossi play area",
+            "th": "สนามเด็กเล่นสวนตีโน รอสซี"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Quai Saint-Bernard, by the Seine, 5th",
+            "th": "แกแซ็งต์-แบร์นาร์ ริมแม่น้ำแซน เขต 5"
+          },
+          "what": {
+            "en": "An inclusive play area for all ages in the Seine-side Tino Rossi garden, rated level 3 by the city",
+            "th": "สนามเด็กเล่นแบบเล่นร่วมกันได้สำหรับทุกวัยในสวนตีโน รอสซีริมแม่น้ำแซน ได้ระดับ 3 จากเมือง"
+          },
+          "why": {
+            "en": "Inclusive games for children of every age in one play area",
+            "th": "เครื่องเล่นแบบเล่นร่วมกันได้สำหรับเด็กทุกวัยในที่เดียว"
+          },
+          "tip": {
+            "en": "Rated level 3 by the city: more than half of the games are inclusive",
+            "th": "เมืองให้ระดับ 3 คือเครื่องเล่นเกินครึ่งเป็นแบบเล่นร่วมกันได้ทุกคน"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Tino Rossi Garden, 2 Quai Saint-Bernard, 75005 Paris, France",
+          "ok": "2026-11",
+          "src": "https://www.paris.fr/pages/aires-de-jeux-inclusives-dans-les-jardins-de-la-ville-27894"
+        },
+        {
+          "name": {
+            "en": "Square Marcel Pagnol play area",
+            "th": "สนามเด็กเล่นสแควร์มาร์แซล ปานโยล"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Rue de Laborde, 8th",
+            "th": "รูเดอลาบอร์ด เขต 8"
+          },
+          "what": {
+            "en": "An inclusive play area for all ages in Square Marcel Pagnol, rated level 3 by the city",
+            "th": "สนามเด็กเล่นแบบเล่นร่วมกันได้สำหรับทุกวัยในสแควร์มาร์แซล ปานโยล ได้ระดับ 3 จากเมือง"
+          },
+          "why": {
+            "en": "Inclusive games that suit children of every age",
+            "th": "เครื่องเล่นแบบเล่นร่วมกันได้ เหมาะกับเด็กทุกวัย"
+          },
+          "tip": {
+            "en": "Rated level 3 by the city: more than half of the games are inclusive",
+            "th": "เมืองให้ระดับ 3 คือเครื่องเล่นเกินครึ่งเป็นแบบเล่นร่วมกันได้ทุกคน"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Square Marcel Pagnol, 12 Rue de Laborde, 75008 Paris, France",
+          "ok": "2026-11",
+          "src": "https://www.paris.fr/pages/aires-de-jeux-inclusives-dans-les-jardins-de-la-ville-27894"
+        },
+        {
+          "name": {
+            "en": "Square Édith Girard play area",
+            "th": "สนามเด็กเล่นสแควร์เอดิธ ฌีราร์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Quai de la Loire, 19th",
+            "th": "แกเดอลาลัวร์ เขต 19"
+          },
+          "what": {
+            "en": "An inclusive play area for all ages in Square Édith Girard, rated level 3 by the city",
+            "th": "สนามเด็กเล่นแบบเล่นร่วมกันได้สำหรับทุกวัยในสแควร์เอดิธ ฌีราร์ ได้ระดับ 3 จากเมือง"
+          },
+          "why": {
+            "en": "Inclusive games with something for children of every age",
+            "th": "เครื่องเล่นแบบเล่นร่วมกันได้ มีให้เด็กทุกวัย"
+          },
+          "tip": {
+            "en": "Rated level 3 by the city: more than half of the games are inclusive",
+            "th": "เมืองให้ระดับ 3 คือเครื่องเล่นเกินครึ่งเป็นแบบเล่นร่วมกันได้ทุกคน"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Square Édith Girard, 31 Quai de la Loire, 75019 Paris, France",
+          "ok": "2026-11",
+          "src": "https://www.paris.fr/pages/aires-de-jeux-inclusives-dans-les-jardins-de-la-ville-27894"
+        },
+        {
+          "name": {
+            "en": "Jardin de la Gare de Reuilly play area",
+            "th": "สนามเด็กเล่นสวนสถานีเรอยี"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Rue Paul Dukas, 12th",
+            "th": "รูปอลดูกาส เขต 12"
+          },
+          "what": {
+            "en": "An inclusive play area for the little ones in the Jardin de la Gare de Reuilly, rated level 3 by the city",
+            "th": "สนามเด็กเล่นแบบเล่นร่วมกันได้สำหรับเด็กเล็กในสวนสถานีเรอยี ได้ระดับ 3 จากเมือง"
+          },
+          "why": {
+            "en": "More than half of its games are inclusive, so the youngest can all join in",
+            "th": "เครื่องเล่นเกินครึ่งเป็นแบบเล่นร่วมกันได้ เด็กเล็กเล่นด้วยกันได้ทุกคน"
+          },
+          "tip": {
+            "en": "Rated level 3 by the city: more than half of the games are inclusive",
+            "th": "เมืองให้ระดับ 3 คือเครื่องเล่นเกินครึ่งเป็นแบบเล่นร่วมกันได้ทุกคน"
+          },
+          "ages": [
+            2,
+            2,
+            1,
+            0
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Jardin de la Gare de Reuilly, 6 Rue Paul Dukas, 75012 Paris, France",
+          "ok": "2026-11",
+          "src": "https://www.paris.fr/pages/aires-de-jeux-inclusives-dans-les-jardins-de-la-ville-27894"
         }
     ]
     }
