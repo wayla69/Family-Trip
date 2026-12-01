@@ -1276,6 +1276,47 @@
           "book": "rec",
           "q": "Museo Bottega della Tarsia Lignea, Via San Nicola 28, 80067 Sorrento, Italy",
           "src": "https://www.museomuta.it/"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Villa Comunale, Vietri sul Mare",
+            "th": "วิลลาโกมูนาเล เวียตรีซุลมาเร"
+          },
+          "local": "Villa Comunale Vietri sul Mare",
+          "kind": "park",
+          "area": {
+            "en": "Vietri sul Mare, Via Enrico de Marinis",
+            "th": "เวียตรีซุลมาเร ถนน Via Enrico de Marinis"
+          },
+          "what": {
+            "en": "A public park opened in 2007, with a view over the Gulf of Salerno",
+            "th": "สวนสาธารณะที่เปิดเมื่อปี 2007 มองเห็นอ่าวซาแลร์โน"
+          },
+          "why": {
+            "en": "Room to run about after the steep old town, with a wide view of the gulf",
+            "th": "มีที่ให้วิ่งเล่นหลังเดินเมืองเก่าที่ชัน และเห็นวิวอ่าวกว้าง"
+          },
+          "tip": {
+            "en": "Walk straight on from the historic centre; the park is on your right",
+            "th": "เดินตรงไปจากย่านเมืองเก่า สวนอยู่ทางขวามือ"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Villa Comunale Vietri sul Mare, Via Enrico de Marinis, 84019 Vietri sul Mare SA, Italy",
+          "src": "https://www.viaggiapiccoli.com/cosa-vedere-a-vietri-sul-mare-con-i-bambini/"
         }
       ]
     },
@@ -3345,6 +3386,47 @@
           "q": "Hallenschwimmbad Piscina Comunale, Strada Ninz 9, 39030 La Villa, Italy",
           "ok": "2026-11",
           "src": "https://www.altabadia.org/en/poi/what-to-do-in-alta-badia/detail/poi/swimming-pool-la-villa"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Corvara ice stadium",
+            "th": "ลานสเกตน้ำแข็งกอร์วารา"
+          },
+          "local": "Stadio del Ghiaccio Albert Pezzei",
+          "kind": "play",
+          "area": {
+            "en": "Corvara, Alta Badia",
+            "th": "กอร์วารา อัลตาบาเดีย"
+          },
+          "what": {
+            "en": "A public ice rink in Corvara with skate hire, a bar and a pizzeria",
+            "th": "ลานสเกตน้ำแข็งสาธารณะในกอร์วารา มีรองเท้าสเกตให้เช่า บาร์ และร้านพิซซ่า"
+          },
+          "why": {
+            "en": "Skates can be hired on site, so children need not bring their own",
+            "th": "เช่ารองเท้าสเกตได้ที่ลาน เด็กๆ ไม่ต้องพกมาเอง"
+          },
+          "tip": {
+            "en": "The winter hours are not on the page and change with team training and events; check before you go",
+            "th": "เวลาเปิดช่วงฤดูหนาวไม่มีในหน้าเว็บ และเปลี่ยนตามการซ้อมของทีมและงานต่างๆ เช็กก่อนไป"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "≈ €5.50 adults (€10 with skate hire) · ≈ €3.50 children up to 12 (€7 with skate hire)",
+            "th": "≈ €5.50 ผู้ใหญ่ (รวมเช่ารองเท้าสเกต €10) · ≈ €3.50 เด็กถึง 12 ปี (รวมเช่ารองเท้าสเกต €7)"
+          },
+          "book": "none",
+          "q": "Stadio del Ghiaccio Albert Pezzei, Strada Burjé 3, 39033 Corvara in Badia, Italy",
+          "src": "https://www.altabadia.org/en/poi/what-to-do-in-alta-badia/detail/poi/ice-skating-ice-stadium-corvara"
         }
       ]
     },
@@ -7747,6 +7829,248 @@
           "book": "none",
           "q": "Hydromania, Rome",
           "src": "https://www.turismoroma.it/en/places/hydromania"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Eden Park",
+            "th": "อีเดนพาร์ก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Boccea, Via Mattia Battistini",
+            "th": "บ็อกเชอา ถนน Via Mattia Battistini"
+          },
+          "what": {
+            "en": "A children’s park in the Boccea district with several attractions and an equipped play area",
+            "th": "สวนสำหรับเด็กในย่านบ็อกเชอา มีเครื่องเล่นหลายอย่างและลานเด็กเล่น"
+          },
+          "why": {
+            "en": "The park holds events and themed days for children",
+            "th": "สวนจัดกิจกรรมและวันธีมพิเศษสำหรับเด็ก"
+          },
+          "tip": {
+            "en": "Opening times are not on the page; check them before you go",
+            "th": "หน้าเว็บไม่ได้บอกเวลาเปิด เช็กก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Eden Park, Via Mattia Battistini 55, 00168 Roma, Italy",
+          "src": "https://www.turismoroma.it/it/luoghi/eden-park"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Oasi Park",
+            "th": "โออาซีพาร์ก"
+          },
+          "kind": "themepark",
+          "area": {
+            "en": "Cinecittà, Via Tarquinio Collatino",
+            "th": "ชิเนชิตตา ถนน Via Tarquinio Collatino"
+          },
+          "what": {
+            "en": "A children’s amusement park of about 5,000 square metres with a roller coaster, small bumper cars, a carousel and a playground",
+            "th": "สวนสนุกสำหรับเด็กราว 5,000 ตารางเมตร มีรถไฟเหาะ รถบั๊มพ์คันเล็ก ม้าหมุน และสนามเด็กเล่น"
+          },
+          "why": {
+            "en": "A train ride, a games room and a playground for the youngest, plus free shows",
+            "th": "มีรถไฟให้นั่ง ห้องเกม สนามเด็กเล่นสำหรับเด็กเล็ก และการแสดงฟรี"
+          },
+          "tip": {
+            "en": "Open all year round",
+            "th": "เปิดทั้งปี"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Oasi Park, Via Tarquinio Collatino 56, 00175 Roma, Italy",
+          "src": "https://www.turismoroma.it/it/luoghi/oasi-park"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Giokificio Happy Ranch",
+            "th": "โจกิฟีโช แฮปปี้แรนช์"
+          },
+          "local": "Giokificio",
+          "kind": "play",
+          "area": {
+            "en": "Tor di Quinto, Via Federico Caprilli",
+            "th": "ตอร์ดีกวินโต ถนน Via Federico Caprilli"
+          },
+          "what": {
+            "en": "A family play park in a green space, with adventure routes in a Wild West setting",
+            "th": "สวนเด็กเล่นสำหรับครอบครัวในพื้นที่สีเขียว มีเส้นทางผจญภัยในบรรยากาศคาวบอยตะวันตก"
+          },
+          "why": {
+            "en": "Children climb the adventure routes and build confidence, with parents close by",
+            "th": "เด็กๆ ได้ปีนเส้นทางผจญภัยและฝึกความมั่นใจ โดยมีพ่อแม่อยู่ใกล้ๆ"
+          },
+          "tip": {
+            "en": "Made for families with children up to 10",
+            "th": "ทำมาสำหรับครอบครัวที่มีเด็กอายุไม่เกิน 10 ปี"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            0
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Giokificio, Via Federico Caprilli 26, 00188 Roma, Italy",
+          "src": "https://www.turismoroma.it/it/luoghi/giokificio-happy-ranch"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "La Fattorietta",
+            "th": "ลาฟัตโตรีเอ็ตตา"
+          },
+          "kind": "farm",
+          "area": {
+            "en": "Parco Piccolomini, Vicolo del Gelsomino",
+            "th": "ปาร์โกปิกโกโลมีนี ถนน Vicolo del Gelsomino"
+          },
+          "what": {
+            "en": "A real farm with olives, vines, goats and a wood-fired oven, for a day in the green",
+            "th": "ฟาร์มจริงที่มีต้นมะกอก ไร่องุ่น แพะ และเตาอบฟืน ให้ใช้เวลาทั้งวันท่ามกลางธรรมชาติ"
+          },
+          "why": {
+            "en": "Children can pick olives, bake bread in the wood oven, milk a goat and make cheese",
+            "th": "เด็กๆ ได้เก็บมะกอก อบขนมปังในเตาฟืน รีดนมแพะ และทำชีส"
+          },
+          "tip": {
+            "en": "A fire in August 2023 destroyed the nursery building in the wood; check it is open before you go",
+            "th": "ไฟไหม้เมื่อสิงหาคม 2023 ทำให้อาคารเนอสเซอรีในป่าเสียหาย เช็กว่าเปิดอยู่ก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 4,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "La Fattorietta, Vicolo del Gelsomino 68, 00165 Roma, Italy",
+          "src": "https://turismoroma.it/en/places/la-fattorietta"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Road-safety park at EUR",
+            "th": "สวนสอนกฎจราจร เอยูอาร์"
+          },
+          "local": "Parco Scuola del Traffico all'Eur",
+          "kind": "play",
+          "area": {
+            "en": "EUR, Piazza Barcellona",
+            "th": "เอยูอาร์ จัตุรัส Piazza Barcellona"
+          },
+          "what": {
+            "en": "A road-safety park where children from 3 to 16 learn the traffic rules on a practice track",
+            "th": "สวนสอนความปลอดภัยบนถนน เด็กอายุ 3 ถึง 16 ปีได้เรียนกฎจราจรบนสนามฝึก"
+          },
+          "why": {
+            "en": "Children learn the rules of the road by doing them, not by reading",
+            "th": "เด็กๆ ได้เรียนกฎจราจรด้วยการลงมือทำจริง"
+          },
+          "tip": {
+            "en": "Entry by booking only; closed on 24 and 26 December and 1 January",
+            "th": "เข้าได้เฉพาะผู้ที่จองไว้ ปิดวันที่ 24 และ 26 ธันวาคม และ 1 มกราคม"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "req",
+          "q": "Parco Scuola del Traffico all'Eur, Piazza Barcellona 10, 00144 Roma, Italy",
+          "src": "https://www.turismoroma.it/it/luoghi/parco-scuola-del-traffico-alleur"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Centrale Montemartini",
+            "th": "เชนตราเล มอนเตมาร์ตีนี"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Ostiense, Via Ostiense",
+            "th": "ออสตีเอนเซ ถนน Via Ostiense"
+          },
+          "what": {
+            "en": "A museum in a former power station, where ancient sculptures stand among the old machines",
+            "th": "พิพิธภัณฑ์ในโรงไฟฟ้าเก่า รูปปั้นโบราณตั้งอยู่ท่ามกลางเครื่องจักรเก่าขนาดใหญ่"
+          },
+          "why": {
+            "en": "Statues beside giant engines make an unusual sight, in an old power station turned museum",
+            "th": "รูปปั้นโบราณข้างเครื่องจักรยักษ์เป็นภาพที่แปลกตา ในโรงไฟฟ้าเก่าที่กลายเป็นพิพิธภัณฑ์"
+          },
+          "tip": {
+            "en": "Open Tuesday to Sunday, 09:00–19:00; last entry one hour before closing",
+            "th": "เปิดวันอังคารถึงอาทิตย์ 09:00–19:00 เข้าได้ถึงหนึ่งชั่วโมงก่อนปิด"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Centrale Montemartini, Via Ostiense 106, 00154 Roma, Italy",
+          "src": "https://www.turismoroma.it/it/luoghi/centrale-montemartini"
         }
     ]
     },

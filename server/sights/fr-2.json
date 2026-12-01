@@ -1204,6 +1204,47 @@
           "q": "Espace luge Pattes, 918 Route du Jaillet, 74120 Megève, France",
           "ok": "2026-11",
           "src": "https://www.montsdugenevois.com/en/offers/sledging-areas-pattes-megeve-en-5312664"
+        },
+        {
+          "ok": "2026-11",
+          "name": {
+            "en": "Saint-Gervais thermal baths, family session",
+            "th": "บ่อน้ำแร่แซงต์-แชร์แว มงบล็อง (รอบครอบครัว)"
+          },
+          "local": "Les Thermes de Saint-Gervais Mont Blanc",
+          "kind": "onsen",
+          "area": {
+            "en": "Le Fayet, Saint-Gervais-les-Bains",
+            "th": "เลอฟาเย แซงต์-แชร์แว-เลแบ็ง"
+          },
+          "what": {
+            "en": "A family session at the baths: naturally warm thermal pools, a salt cave and an alpine garden, indoors and outdoors",
+            "th": "รอบครอบครัวของบ่อน้ำแร่ มีสระน้ำแร่อุ่นตามธรรมชาติ ถ้ำเกลือ และสวนแบบเทือกเขาแอลป์ ทั้งในร่มและกลางแจ้ง"
+          },
+          "why": {
+            "en": "Children are introduced to the thermal spa ritual, and there is a tea room for little foodies",
+            "th": "เด็กๆ ได้ลองแช่น้ำแร่แบบผู้ใหญ่ และมีร้านน้ำชาให้นักชิมตัวน้อย"
+          },
+          "tip": {
+            "en": "Booking needed; bring clean plastic sandals and a coin for the lockers; saunas and steam rooms are closed in family sessions",
+            "th": "ต้องจองก่อน พกรองเท้าแตะพลาสติกที่สะอาดและเหรียญสำหรับตู้ล็อกเกอร์ ซาวน่าและห้องอบไอน้ำปิดในรอบครอบครัว"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "≈ €35 adults · ≈ €17 children (10 Oct–18 Dec 2026)",
+            "th": "≈ €35 ผู้ใหญ่ · ≈ €17 เด็ก (10 ต.ค.–18 ธ.ค. 2026)"
+          },
+          "book": "req",
+          "q": "Les Thermes de Saint-Gervais Mont Blanc, 355 Allée du Dr Lépinay, 74170 Saint-Gervais-les-Bains, France",
+          "src": "https://tourism.saintgervais.com/offers/accueil-familles-aux-bains-du-mont-blanc-saint-gervais-les-bains-en-4402867"
         }
       ]
     },

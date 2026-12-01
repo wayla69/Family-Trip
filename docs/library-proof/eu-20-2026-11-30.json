@@ -1,0 +1,289 @@
+{
+  "town": "eu (Europe round 20: places to eat in Sicily, York, Barcelona, Edinburgh, Strasbourg, Amalfi, the Dolomites, Copenhagen, Dublin; things to do in Rome, London, Barcelona, Munich, the Alps, Amalfi, the Dolomites)",
+  "kind": "added",
+  "checked": "2026-11-30",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs (rows the checker could not read checked against the agent's saved copy) -> every place opened on Google Maps on 30 Nov 2026 by checker agents, kept only when open, the same name and in the town -> Thai and English by writer agents to docs/STYLE.md.",
+  "towns": {
+    "dk-copenhagen": {
+      "eat": [
+        {
+          "name": "Cafe Wilder",
+          "src": "https://www.visitcopenhagen.com/copenhagen/planning/cafe-wilder-gdk412411"
+        }
+      ]
+    },
+    "es-barcelona": {
+      "eat": [
+        {
+          "name": "Conesa Entrepans",
+          "src": "https://www.bcn.travel/es/?p=254242"
+        },
+        {
+          "name": "Bardeni-Caldeni",
+          "src": "https://www.barcelonaobertura.com/2025/11/a-journey-through-barcelonas-new-michelin-stars/"
+        },
+        {
+          "name": "Oníric",
+          "src": "https://www.barcelonaobertura.com/2025/11/a-journey-through-barcelonas-new-michelin-stars/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Parc de Can Dragó",
+          "src": "https://barcelonahacks.com/barcelona-with-kids/"
+        },
+        {
+          "name": "Parc de l'Estació del Nord",
+          "src": "https://barcelonahacks.com/barcelona-with-kids/"
+        },
+        {
+          "name": "Parc de la Pegaso",
+          "src": "https://barcelonasecreta.com/en/childrens-vacation-plans/"
+        },
+        {
+          "name": "Parc de Can Batlló",
+          "src": "https://barcelonasecreta.com/en/childrens-vacation-plans/"
+        }
+      ]
+    },
+    "fr-strasbourg": {
+      "eat": [
+        {
+          "name": "La Fignette Petite France",
+          "src": "https://www.lebonbon.fr/strasbourg/les-tops-food-et-drink/top-adresses-flammekueche-strasbourg/"
+        },
+        {
+          "name": "Mama Bubbele",
+          "src": "https://www.lebonbon.fr/strasbourg/les-tops-food-et-drink/top-adresses-flammekueche-strasbourg/"
+        }
+      ]
+    },
+    "gb-edinburgh": {
+      "eat": [
+        {
+          "name": "Noto",
+          "src": "https://www.timeout.com/edinburgh/restaurants/the-best-restaurants-in-edinburgh"
+        },
+        {
+          "name": "Barry Fish",
+          "src": "https://www.timeout.com/edinburgh/restaurants/the-best-restaurants-in-edinburgh"
+        },
+        {
+          "name": "Moss",
+          "src": "https://www.timeout.com/edinburgh/restaurants/the-best-restaurants-in-edinburgh"
+        }
+      ]
+    },
+    "gb-york": {
+      "eat": [
+        {
+          "name": "Black Wheat Club",
+          "src": "https://www.thegoodfoodguide.co.uk/restaurant/black-wheat-club/id/83266"
+        },
+        {
+          "name": "Cafe No.8 Bistro",
+          "src": "https://www.thegoodfoodguide.co.uk/restaurant/cafe-no-8/id/94226"
+        },
+        {
+          "name": "Laughing Llama",
+          "src": "https://little-vikings.co.uk/eat-drink/"
+        },
+        {
+          "name": "Heppni Bakeri",
+          "src": "https://little-vikings.co.uk/eat-drink/"
+        },
+        {
+          "name": "The Dark Horse Espresso Bar",
+          "src": "https://little-vikings.co.uk/eat-drink/"
+        },
+        {
+          "name": "Hungate Reading Cafe",
+          "src": "https://little-vikings.co.uk/eat-drink/"
+        }
+      ]
+    },
+    "ie-ireland": {
+      "eat": [
+        {
+          "name": "Gaillot et Gray",
+          "src": "https://www.allthefood.ie/single-post/where-to-eat-in-dublin-with-children"
+        }
+      ]
+    },
+    "it-amalfi": {
+      "eat": [
+        {
+          "name": "Lido Azzurro",
+          "src": "https://www.scattidigusto.it/costiera-amalfitana-migliori-trattorie-ristoranti"
+        },
+        {
+          "name": "Pineta 1903",
+          "src": "https://www.scattidigusto.it/costiera-amalfitana-migliori-trattorie-ristoranti"
+        }
+      ],
+      "do": [
+        {
+          "name": "Villa Comunale, Vietri sul Mare",
+          "src": "https://www.viaggiapiccoli.com/cosa-vedere-a-vietri-sul-mare-con-i-bambini/"
+        }
+      ]
+    },
+    "it-dolomites": {
+      "eat": [
+        {
+          "name": "Rifugio Juac",
+          "src": "https://www.val-gardena.com/it/indirizzi/dettaglio/base/company/selva-di-val-gardena/rifugio-juac/D5AE019FE93711D3A09D006097A8F6AC/"
+        },
+        {
+          "name": "Rifugio Carlo Valentini",
+          "src": "https://www.valgardena.it/it/indirizzi/dettagli-gastronomia/base/company/canazei/rifugio-carlo-valentini/F937E9F9594170E507D105BE965C7DAF/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Corvara ice stadium",
+          "src": "https://www.altabadia.org/en/poi/what-to-do-in-alta-badia/detail/poi/ice-skating-ice-stadium-corvara"
+        }
+      ]
+    },
+    "it-sicily": {
+      "eat": [
+        {
+          "name": "Ristorante Jobi",
+          "src": "https://www.amsterdamfoodie.nl/2025/ortigia-restaurants/"
+        },
+        {
+          "name": "ColaPasta",
+          "src": "https://www.amsterdamfoodie.nl/2025/ortigia-restaurants/"
+        },
+        {
+          "name": "Ristorante La Medusa",
+          "src": "https://www.amsterdamfoodie.nl/2025/ortigia-restaurants/"
+        },
+        {
+          "name": "Trattoria Spizzuliamu",
+          "src": "https://www.amsterdamfoodie.nl/2025/ortigia-restaurants/"
+        },
+        {
+          "name": "Voglia Matta",
+          "src": "https://destinationeatdrink.com/ortigia-sicily/"
+        },
+        {
+          "name": "Ristorante Retroscena",
+          "src": "https://destinationeatdrink.com/ortigia-sicily/"
+        },
+        {
+          "name": "Trattoria da Nicolò e Figli",
+          "src": "https://www.italia.it/en/sicilia/palermo/where-to-eat/ristorante-da-nicolo-e-figli"
+        }
+      ]
+    },
+    "de-munich": {
+      "do": [
+        {
+          "name": "Wildpark Poing",
+          "src": "https://www.wildpark-poing.de/"
+        }
+      ]
+    },
+    "fr-alps": {
+      "do": [
+        {
+          "name": "Saint-Gervais thermal baths, family session",
+          "src": "https://tourism.saintgervais.com/offers/accueil-familles-aux-bains-du-mont-blanc-saint-gervais-les-bains-en-4402867"
+        }
+      ]
+    },
+    "gb-london": {
+      "do": [
+        {
+          "name": "Foundling Museum",
+          "src": "https://foundlingmuseum.org.uk/visit-us/family-visits/"
+        },
+        {
+          "name": "Golders Hill Park Zoo",
+          "src": "https://www.cityoflondon.gov.uk/things-to-do/green-spaces/hampstead-heath/where-to-go-at-hampstead-heath/golders-hill-park-zoo"
+        },
+        {
+          "name": "RAF Museum London",
+          "src": "https://www.rafmuseum.org.uk/london/"
+        },
+        {
+          "name": "WWT London Wetland Centre",
+          "src": "https://www.wwt.org.uk/wetland-centres/london"
+        },
+        {
+          "name": "Cutty Sark",
+          "src": "https://www.rmg.co.uk/cutty-sark"
+        }
+      ]
+    },
+    "it-rome": {
+      "do": [
+        {
+          "name": "Eden Park",
+          "src": "https://www.turismoroma.it/it/luoghi/eden-park"
+        },
+        {
+          "name": "Oasi Park",
+          "src": "https://www.turismoroma.it/it/luoghi/oasi-park"
+        },
+        {
+          "name": "Giokificio Happy Ranch",
+          "src": "https://www.turismoroma.it/it/luoghi/giokificio-happy-ranch"
+        },
+        {
+          "name": "La Fattorietta",
+          "src": "https://turismoroma.it/en/places/la-fattorietta"
+        },
+        {
+          "name": "Road-safety park at EUR",
+          "src": "https://www.turismoroma.it/it/luoghi/parco-scuola-del-traffico-alleur"
+        },
+        {
+          "name": "Centrale Montemartini",
+          "src": "https://www.turismoroma.it/it/luoghi/centrale-montemartini"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "refused by the rules or by the checks": [
+      "Tablao Los Gallos (source is a train seller's blog (Ouigo); evening flamenco show)",
+      "Tablao El Palacio Andaluz (source is a train seller's blog (Ouigo); evening flamenco show)",
+      "Mother India's Café (has branches in Glasgow and Edinburgh)",
+      "Vinette (wine bar)",
+      "Bodega Quimet (a bodega about vermouth (bar))",
+      "Il Giardiniello (source is positano.com, a commercial booking listing)",
+      "La Cantina da Gemma (the wine cellar of Da Gemma, already in the library)",
+      "Binchstub Gayot (flammekueche place with branches)",
+      "Binchstub Broglie (flammekueche place with branches)",
+      "Salon de Thé Grand'Rue (source is a user-made mapstr page)",
+      "fabbrica di ceramica artistica Solimene (a ceramics factory shop)",
+      "Museo vivo dedicato alla ceramica (source articles flagged as machine-written)",
+      "Kindermuseum München (already in the library (Children's Museum Munich))",
+      "Westbad (Freibad) (outdoor pool, summer only)",
+      "Schyrenbad (outdoor pool, summer only)",
+      "Caribou (a bar that serves food)",
+      "Chimac (Korean fried chicken with several branches)",
+      "Piano B (listed in the source's wine section)",
+      "Mother India’s Café (already in the library)",
+      "Cannoli Del Re (Maps: permanently closed)",
+      "Pizzeria Schiticchio (two branches)",
+      "PEACH Café Afro, Grillades et Brunch (Maps shows a different place at the address)",
+      "The Bar Convent Cafe York (the café has no Maps page of its own)",
+      "Pomelo (Maps: temporarily closed)",
+      "Parco Barone Rampante (not on Maps at the page's address)",
+      "Toboggan run \"Tru dla liösa Foram\" in San Cassiano (no Maps page for the run)",
+      "Armatore (Maps: temporarily closed)",
+      "Museo provinciale della Ceramica (Maps: temporarily closed)",
+      "Osteria Rispoli (Maps shows another name at the address)",
+      "Plaça de Vicenç Martorell (not found on Maps)",
+      "Toboggan run Rasciesa (no Maps page for the run)",
+      "Glug (Maps address differs from the page)",
+      "Indoor pool (inside Le Palais Megève, already in the library)",
+      "BuJo (burger place with branches)",
+      "Spielzeugmuseum München (already in the library (Toy Museum Munich))"
+    ]
+  }
+}
