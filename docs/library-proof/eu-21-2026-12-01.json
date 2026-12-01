@@ -1,0 +1,248 @@
+{
+  "town": "eu (Europe round 21: places to eat in Munich, Florence, Seville, Brussels, Heidelberg, the Alps, Barcelona, Lyon, Milan; things to do in Seville, Lyon, Bruges, Madrid, Stockholm)",
+  "kind": "added",
+  "checked": "2026-12-01",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs (rows the checker could not read checked against the agent's saved copy) -> every place opened on Google Maps on 1 Dec 2026 by checker agents, kept only when open, the same name and in the town -> Thai and English by writer agents to docs/STYLE.md.",
+  "towns": {
+    "be-brussels": {
+      "eat": [
+        {
+          "name": "Cappuccino",
+          "src": "https://www.brusselstimes.com/1549095/best-in-town-where-to-find-the-best-pancakes-in-brussels"
+        },
+        {
+          "name": "Mondday",
+          "src": "https://www.brusselstimes.com/1549095/best-in-town-where-to-find-the-best-pancakes-in-brussels"
+        },
+        {
+          "name": "Cup 28°",
+          "src": "https://www.brusselstimes.com/1549095/best-in-town-where-to-find-the-best-pancakes-in-brussels"
+        },
+        {
+          "name": "Pepe's",
+          "src": "https://www.brusselstimes.com/2054452/best-ice-cream-in-belgium-found-in-new-ixelles-location-and-it-is-bee-yond"
+        }
+      ]
+    },
+    "de-heidelberg": {
+      "eat": [
+        {
+          "name": "Konditorei Zimmermann",
+          "src": "https://stadtleben.de/heidelberg/guide/fruehstuecken-und-brunchen/"
+        },
+        {
+          "name": "River Café",
+          "src": "https://stadtleben.de/heidelberg/guide/fruehstuecken-und-brunchen/"
+        },
+        {
+          "name": "Die Beckerei",
+          "src": "https://stadtleben.de/heidelberg/guide/fruehstuecken-und-brunchen/"
+        }
+      ]
+    },
+    "de-munich": {
+      "eat": [
+        {
+          "name": "Kaiser Otto",
+          "src": "https://kaiserotto.de"
+        },
+        {
+          "name": "LottiEck",
+          "src": "https://muenchen.mitvergnuegen.com/2026/21-orte-zum-fruehstuecken-in-muenchen/"
+        },
+        {
+          "name": "Poppi Farmer",
+          "src": "https://muenchen.mitvergnuegen.com/2026/21-orte-zum-fruehstuecken-in-muenchen/"
+        },
+        {
+          "name": "Gartensalon",
+          "src": "https://muenchen.mitvergnuegen.com/2026/21-orte-zum-fruehstuecken-in-muenchen/"
+        },
+        {
+          "name": "Café Jasmin",
+          "src": "https://muenchen.mitvergnuegen.com/2026/21-orte-zum-fruehstuecken-in-muenchen/"
+        },
+        {
+          "name": "Caffè Conte Tagesbar",
+          "src": "https://muenchen.mitvergnuegen.com/2026/21-orte-zum-fruehstuecken-in-muenchen/"
+        },
+        {
+          "name": "Cafe Glockenspiel",
+          "src": "https://muenchen.mitvergnuegen.com/2026/21-orte-zum-fruehstuecken-in-muenchen/"
+        }
+      ]
+    },
+    "es-barcelona": {
+      "eat": [
+        {
+          "name": "Carmen Atelier de Churros",
+          "src": "https://www.timeout.com/time-out-market-barcelona/bars-and-pubs/carmen-atelier-de-churros"
+        }
+      ]
+    },
+    "es-seville": {
+      "eat": [
+        {
+          "name": "Bar Casa Ruperto",
+          "src": "https://planomato.com/es/sevilla/n/casa-ruperto"
+        },
+        {
+          "name": "Blanca Paloma",
+          "src": "https://planomato.com/es/sevilla/n/blanca-paloma"
+        },
+        {
+          "name": "DON JORGE Tasca Fina Tapas",
+          "src": "https://www.planomato.com/es/sevilla/n/don-jorge-tasca-fina"
+        },
+        {
+          "name": "Alboréa",
+          "src": "https://sevillasecreta.co/la-tradicion-y-la-innovacion-los-mejores-bares-de-triana/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Rowing boats at Plaza de España",
+          "src": "https://visitasevilla.es/en/seville-is-experienced-as-a-family/"
+        },
+        {
+          "name": "Murillo Gardens",
+          "src": "https://www.idealista.com/en/news/lifestyle-in-spain/2025/12/04/875321-best-things-to-do-in-seville"
+        }
+      ]
+    },
+    "fr-alps": {
+      "eat": [
+        {
+          "name": "Olivier Pauriche Pâtisserie Chocolaterie",
+          "src": "https://hautesavoiemontblanc-tourisme.com/offres/olivier-pauriche-patisserie-chocolaterie-annecy-fr-5866662/"
+        },
+        {
+          "name": "Le Ptiot Monchu",
+          "src": "https://en.chamonix.com/objet_touristique/6880"
+        }
+      ]
+    },
+    "fr-lyon": {
+      "eat": [
+        {
+          "name": "Crêperie Bigoudène",
+          "src": "https://lyonsecret.com/en/top-5-best-chandeleur-crepes-in-lyon/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Henri Malartre Car Museum",
+          "src": "https://www.musee-malartre.com/"
+        },
+        {
+          "name": "Resistance and Deportation History Centre",
+          "src": "https://www.chrd.lyon.fr/chrd/agenda-musee/vacances-dhiver-activites-en-famille"
+        }
+      ]
+    },
+    "it-florence": {
+      "eat": [
+        {
+          "name": "Forno Ghibellina",
+          "src": "https://eatingarounditaly.com/where-to-eat-with-kids-in-florence/"
+        },
+        {
+          "name": "Il Gatto e la Volpe",
+          "src": "https://eatingarounditaly.com/where-to-eat-with-kids-in-florence/"
+        },
+        {
+          "name": "Trattoria da Rocco",
+          "src": "https://eatingarounditaly.com/where-to-eat-with-kids-in-florence/"
+        },
+        {
+          "name": "Serre Torrigiani",
+          "src": "https://eatingarounditaly.com/where-to-eat-with-kids-in-florence/"
+        }
+      ]
+    },
+    "it-milan": {
+      "eat": [
+        {
+          "name": "Gelato Giusto",
+          "src": "https://www.dissapore.com/locali/le-15-migliori-gelaterie-artigianali-di-milano-del-2025/"
+        }
+      ]
+    },
+    "be-bruges": {
+      "do": [
+        {
+          "name": "De Lustige Velodroom, Blankenberge",
+          "src": "https://www.seebeautifulplaces.com/2025/11/lustige-velodroom.html"
+        }
+      ]
+    },
+    "es-madrid": {
+      "do": [
+        {
+          "name": "José Luis Sampedro Gardens",
+          "src": "https://www.esmadrid.com/areas-de-juego-infantiles-madrid"
+        }
+      ]
+    },
+    "se-stockholm": {
+      "do": [
+        {
+          "name": "Bryggartäppan playground",
+          "src": "https://www.visitstockholm.com/see-do/activities/stockholm-for-kids/"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "refused by the rules or by the checks": [
+      "Da Zero (pizzeria with branches)",
+      "Backecht (bakery with branches)",
+      "Café Reinhardt (bakery café with branches)",
+      "Finkenwerder Bäcker Körner (bakery with branches)",
+      "Bokslukaren (a shop)",
+      "Ocean Bus (a sightseeing tour)",
+      "Tanto Beach (a summer swimming spot)",
+      "Maison Bouillet (pâtisserie with branches)",
+      "École de botanique (part of the Parc de la Tête d'Or, already in the library)",
+      "Helados Rayas (ice cream with branches)",
+      "Megaplay Dinkelsbühl (more than 30 km from Rothenburg by road)",
+      "Colmberg, Hotel Burg Colmberg: Wildwanderungen (a hotel's guided walk, a programme)",
+      "Preysinggarten (a beer garden)",
+      "Schwarzer Walfisch (café that is also a bar)",
+      "Parco di Villa Demidoff (source sells tours (Viator), and its date is a cache stamp)",
+      "Parco del Boschetto (source sells tours (Viator), and its date is a cache stamp)",
+      "Giardino delle Scuderie Reali (source sells tours (Viator), and its date is a cache stamp)",
+      "Lungarno Santarosa (source sells tours (Viator), and its date is a cache stamp)",
+      "Giardini Caponnetto (source sells tours (Viator), and its date is a cache stamp)",
+      "Parco di Villa Fabbricotti (source sells tours (Viator), and its date is a cache stamp)",
+      "Lungomare D'Annunzio park (source sells skip-the-line tickets, reads machine-written)",
+      "Planetarium of Venice (source sells skip-the-line tickets, reads machine-written)",
+      "Dune degli Alberoni (source sells skip-the-line tickets, reads machine-written)",
+      "Paradise Beach (source sells skip-the-line tickets, reads machine-written)",
+      "Parc de la Citadelle (source (an app maker's blog) reads machine-written)",
+      "Ferme éducative de la Ganzau (source (an app maker's blog) reads machine-written)",
+      "Les Secrets du Chocolat (source (an app maker's blog) reads machine-written)",
+      "Heid's Grill & Restaurant (only source is a directory listing)",
+      "Kafei (three locations (branches))",
+      "Pop's pancakes (Maps: permanently closed)",
+      "Coffee Nerd (Maps address differs from the page)",
+      "Hospital de los Venerables (Maps: temporarily closed)",
+      "parque del Barrio de Orcasitas (no Maps page under that name)",
+      "plaza de Santa Ana (Maps could not find it)",
+      "Crosta (several branches on Maps)",
+      "Viel (several branches on Maps)",
+      "KIKAKU (Maps: permanently closed)",
+      "Le Marélie (Maps only has a branch at another address)",
+      "Madamann (Maps: only a closed place by that name)",
+      "La Piazza - Pizzeria (not found on Maps)",
+      "Café Mini and Me (not found on Maps)",
+      "9 de Julio (a market stall with no Maps page of its own)",
+      "La Barra del Port (a market stall with no Maps page of its own)",
+      "Äventyrsbanan Stockholm (ropes course closed in winter)",
+      "Trokson (a bar-restaurant)",
+      "Cascina Battivacco (the source only gives a Christmas day camp, a programme)",
+      "Umberto 1934 (already in the library)",
+      "Ciacco Lab (already in the library (Ciacco))"
+    ]
+  }
+}

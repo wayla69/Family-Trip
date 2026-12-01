@@ -3963,6 +3963,47 @@
           "book": "none",
           "q": "Palacio de Cristal, Parque del Retiro, Madrid",
           "src": "https://www.esmadrid.com/en/tourist-information/palacio-de-cristal"
+        },
+        {
+          "name": {
+            "en": "José Luis Sampedro Gardens",
+            "th": "สวนโคเซ ลุยส์ ซัมเปโดร"
+          },
+          "local": "Jardines de José Luis Sampedro",
+          "kind": "park",
+          "area": {
+            "en": "Chamberí",
+            "th": "ชัมเบรี"
+          },
+          "what": {
+            "en": "Gardens beside the Galileo cultural centre with a small children's bike circuit",
+            "th": "สวนข้างศูนย์วัฒนธรรมกาลิเลโอ มีลานปั่นจักรยานเล็ก ๆ สำหรับเด็ก"
+          },
+          "why": {
+            "en": "The circuit has separate zones for ages 3–6 and 6–12, so a child rides a track of their own size",
+            "th": "ลานแบ่งโซนสำหรับเด็ก 3–6 ขวบ และ 6–12 ขวบ เด็กได้ปั่นในลานที่เหมาะกับวัย"
+          },
+          "tip": {
+            "en": "Check the weather before you go",
+            "th": "เช็กสภาพอากาศก่อนไป"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Jose Luís Sampedro Park, C. de Galileo 33, Chamberí, 28015 Madrid, Spain",
+          "ok": "2026-11",
+          "src": "https://www.esmadrid.com/areas-de-juego-infantiles-madrid"
         }
     ]
     },
@@ -5391,6 +5432,88 @@
           "q": "Parque de Ocio Pionino, Calle Nivel 11, 41008 Sevilla, Spain",
           "ok": "2026-11",
           "src": "https://www.salir.com/parques-infantiles-en-sevilla-441.html"
+        },
+        {
+          "name": {
+            "en": "Rowing boats at Plaza de España",
+            "th": "เรือพายที่ปลาซาเดเอสปัญญา"
+          },
+          "local": "Barquitas de la Plaza de España",
+          "kind": "ride",
+          "area": {
+            "en": "Plaza de España, María Luisa Park",
+            "th": "ปลาซาเดเอสปัญญา สวนมาเรียลุยซา"
+          },
+          "what": {
+            "en": "The traditional little boats you row on the water at Plaza de España",
+            "th": "เรือลำเล็กแบบดั้งเดิมให้พายเล่นในคลองของปลาซาเดเอสปัญญา"
+          },
+          "why": {
+            "en": "A cool, fun thing to do on the water",
+            "th": "ได้พายเรือเล่นน้ำ เย็นสบายและสนุก"
+          },
+          "tip": {
+            "en": "Check the weather before you go",
+            "th": "เช็กสภาพอากาศก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Barquitas, Plaza de España, 41013 Sevilla, Spain",
+          "ok": "2026-11",
+          "src": "https://visitasevilla.es/en/seville-is-experienced-as-a-family/"
+        },
+        {
+          "name": {
+            "en": "Murillo Gardens",
+            "th": "สวนมูรีโย"
+          },
+          "local": "Jardines de Murillo",
+          "kind": "park",
+          "area": {
+            "en": "Casco Antiguo",
+            "th": "กัสโกอันติกวา (เมืองเก่า)"
+          },
+          "what": {
+            "en": "A garden in the old town that links the big sights",
+            "th": "สวนในเมืองเก่าที่เชื่อมระหว่างสถานที่สำคัญ"
+          },
+          "why": {
+            "en": "A calm green stop between the big sights when the children need a rest",
+            "th": "จุดพักสีเขียวที่สงบระหว่างเที่ยว เหมาะตอนเด็ก ๆ อยากพัก"
+          },
+          "tip": {
+            "en": "Check the weather before you go",
+            "th": "เช็กสภาพอากาศก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Murillo Gardens, Av. de Menéndez Pelayo, Casco Antiguo, 41004 Sevilla, Spain",
+          "ok": "2026-11",
+          "src": "https://www.idealista.com/en/news/lifestyle-in-spain/2025/12/04/875321-best-things-to-do-in-seville"
         }
       ]
     }
