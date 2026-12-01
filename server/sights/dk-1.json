@@ -1456,6 +1456,126 @@
           "q": "Copenhagen Botanical Garden, Gothersgade 128, Copenhagen, Denmark",
           "ok": "2026-11",
           "src": "https://kbhmuseer.dk/en/museum/the-museum-of-natural-history-palm-house-and-botanical-gardens/"
+        },
+        {
+          "name": {
+            "en": "LÆS, the children's floor at the Main Library",
+            "th": "ชั้นเด็ก LÆS ห้องสมุดกลางโคเปนเฮเกน"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Krystalgade, near Nørreport",
+            "th": "Krystalgade ใกล้นอร์เรปอร์ต"
+          },
+          "what": {
+            "en": "A children's floor at Copenhagen Main Library with ten activity zones for exploring letters and books",
+            "th": "ชั้นสำหรับเด็กในห้องสมุดกลางโคเปนเฮเกน มี 10 โซนกิจกรรมให้สนุกกับตัวอักษรและหนังสือ"
+          },
+          "why": {
+            "en": "Children play with letters and books, and one zone has books in English and other languages",
+            "th": "เด็กได้เล่นกับตัวอักษรและหนังสือ มีโซนหนังสือภาษาอังกฤษและภาษาอื่นด้วย"
+          },
+          "tip": {
+            "en": "Open Mon–Fri 09:00–17:00, Sat–Sun 09:00–15:00; prams stay on the ground floor, coats and bags in the cloakroom",
+            "th": "เปิดจันทร์–ศุกร์ 09:00–17:00 เสาร์–อาทิตย์ 09:00–15:00 จอดรถเข็นไว้ชั้นล่าง ฝากเสื้อและกระเป๋าที่ห้องฝากของ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Copenhagen Main Library, Krystalgade 15, Copenhagen, Denmark",
+          "ok": "2026-11",
+          "src": "https://bibliotek.kk.dk/node/481"
+        },
+        {
+          "name": {
+            "en": "Danish Architecture Center",
+            "th": "ศูนย์สถาปัตยกรรมเดนมาร์ก (DAC)"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Bryghuspladsen, inner harbour",
+            "th": "บรึกฮุสแพลดเซิน ริมท่าเรือชั้นใน"
+          },
+          "what": {
+            "en": "A museum of Danish architecture with exhibitions and events, and a café looking over the inner harbour",
+            "th": "พิพิธภัณฑ์สถาปัตยกรรมเดนมาร์ก มีนิทรรศการและกิจกรรม พร้อมคาเฟ่วิวท่าเรือชั้นใน"
+          },
+          "why": {
+            "en": "Children's trails at child height in the exhibitions, and a family workshop to build and experiment",
+            "th": "มีเส้นทางเดินชมสำหรับเด็กในระดับสายตาเด็ก และเวิร์กช็อปครอบครัวให้ลองสร้างและทดลอง"
+          },
+          "tip": {
+            "en": "Family workshops run at weekends and in school holidays",
+            "th": "เวิร์กช็อปครอบครัวจัดวันเสาร์–อาทิตย์และช่วงปิดเทอม"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ DKK 135 adults · under 18 free",
+            "th": "≈ DKK 135 ผู้ใหญ่ · อายุต่ำกว่า 18 ปีฟรี"
+          },
+          "book": "none",
+          "q": "Danish Architecture Center, Bryghuspladsen 10, Copenhagen, Denmark",
+          "ok": "2026-11",
+          "src": "https://www.visitcopenhagen.com/copenhagen/planning/danish-architecture-center-gdk414885"
+        },
+        {
+          "name": {
+            "en": "ARKEN Museum of Contemporary Art",
+            "th": "พิพิธภัณฑ์ศิลปะร่วมสมัยอาร์เคิน"
+          },
+          "kind": "museumkid",
+          "area": {
+            "en": "Ishøj, south of Copenhagen",
+            "th": "อิสเฮย ทางใต้ของโคเปนเฮเกน"
+          },
+          "what": {
+            "en": "A modern art museum with a Studio where children make sea creatures and a Troll Workshop where they build a troll from recycled things",
+            "th": "พิพิธภัณฑ์ศิลปะสมัยใหม่ มีสตูดิโอให้เด็กทำสัตว์ทะเล และเวิร์กช็อปทำโทรลล์จากของรีไซเคิล"
+          },
+          "why": {
+            "en": "Children get in free, and the workshop is open all through the museum's hours",
+            "th": "เด็กเข้าฟรี และเวิร์กช็อปเปิดตลอดเวลาทำการของพิพิธภัณฑ์"
+          },
+          "tip": {
+            "en": "Check the day's hours on arken.dk before you go",
+            "th": "เช็กเวลาเปิดของวันนั้นใน arken.dk ก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ DKK 145 adults · children free",
+            "th": "≈ DKK 145 ผู้ใหญ่ · เด็กฟรี"
+          },
+          "book": "none",
+          "q": "ARKEN Museum of Contemporary Art, Skovvej 100, Ishøj, Denmark",
+          "ok": "2026-11",
+          "src": "https://www.arken.dk/en/for-kids"
         }
     ]
     }
