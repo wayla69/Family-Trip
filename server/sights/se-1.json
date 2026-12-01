@@ -1112,6 +1112,47 @@
           "q": "Historiska museet, Narvavägen 17, Stockholm, Sweden",
           "ok": "2026-11",
           "src": "https://historiska.se/en/visit/children-and-families/winter-break-at-the-swedish-history-museum"
+        },
+        {
+          "name": {
+            "en": "Bryggartäppan playground",
+            "th": "สนามเด็กเล่นบรึกการ์เทปปัน"
+          },
+          "local": "Bryggartäppan",
+          "kind": "play",
+          "area": {
+            "en": "Södermalm",
+            "th": "เซอเดอร์มาล์ม"
+          },
+          "what": {
+            "en": "A public playground of wooden copies of old Stockholm workers' houses, with a workshop, a smithy and a factory",
+            "th": "สนามเด็กเล่นสาธารณะที่จำลองบ้านคนงานไม้ของสตอกโฮล์มสมัยก่อน มีโรงช่าง โรงตีเหล็ก และโรงงาน"
+          },
+          "why": {
+            "en": "A one-of-a-kind place for children to explore, with a café selling waffles and ice cream in summer",
+            "th": "เป็นที่ให้เด็กสำรวจที่ไม่เหมือนใคร หน้าร้อนมีคาเฟ่ขายวาฟเฟิลและไอศกรีม"
+          },
+          "tip": {
+            "en": "The café is open in summer only",
+            "th": "คาเฟ่เปิดเฉพาะหน้าร้อน"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Bryggartäppan, Bjurholmsgatan 1A, 116 38 Stockholm, Sweden",
+          "ok": "2026-11",
+          "src": "https://www.visitstockholm.com/see-do/activities/stockholm-for-kids/"
         }
     ]
     }

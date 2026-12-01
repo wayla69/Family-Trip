@@ -1014,6 +1014,47 @@
           "book": "none",
           "q": "Uilenspiegelmuseum, Jacob van Maerlantstraat 3, 8340 Damme, Belgium",
           "src": "https://www.visitdamme.be/uilenspiegelmuseum"
+        },
+        {
+          "name": {
+            "en": "De Lustige Velodroom, Blankenberge",
+            "th": "เดอ ลุสติเคอ เฟโลดรูม บลังเคินแบร์เคอ"
+          },
+          "local": "De Lustige Velodroom",
+          "kind": "play",
+          "area": {
+            "en": "Blankenberge seafront",
+            "th": "ริมทะเลบลังเคินแบร์เคอ"
+          },
+          "what": {
+            "en": "A historic wooden cycling track by the beach with about 70 funny bikes: wobbly ones, square wheels and bikes for several riders",
+            "th": "ลานปั่นจักรยานไม้เก่าแก่ริมหาด มีจักรยานแปลก ๆ ราว 70 คัน ทั้งคันโยกเยก ล้อสี่เหลี่ยม และคันที่ปั่นได้หลายคน"
+          },
+          "why": {
+            "en": "Children love the chaos of trying new bikes, and parents often have even more fun",
+            "th": "เด็ก ๆ สนุกกับการลองจักรยานแปลก ๆ และพ่อแม่มักสนุกยิ่งกว่า"
+          },
+          "tip": {
+            "en": "Open from the Easter holidays to mid-September, weather permitting",
+            "th": "เปิดตั้งแต่ช่วงปิดเทอมอีสเตอร์ถึงกลางเดือนกันยายน ถ้าอากาศดี"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "De Lustige Velodroom, Zeedijk 171, 8370 Blankenberge, Belgium",
+          "ok": "2026-11",
+          "src": "https://www.seebeautifulplaces.com/2025/11/lustige-velodroom.html"
         }
       ]
     },

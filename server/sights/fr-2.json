@@ -2943,6 +2943,88 @@
           "q": "La Ferme de Charly, 1232 Route de Saint-Abdon, Charly, France",
           "ok": "2026-11",
           "src": "https://www.fermedecharly.fr/"
+        },
+        {
+          "name": {
+            "en": "Henri Malartre Car Museum",
+            "th": "พิพิธภัณฑ์รถยนต์อองรี มาลาร์ตร์"
+          },
+          "local": "Musée de l'automobile Henri Malartre",
+          "kind": "museum",
+          "area": {
+            "en": "Rochetaillée-sur-Saône",
+            "th": "โรชตายเย-ซูร์-โซน"
+          },
+          "what": {
+            "en": "A car museum north of Lyon with old and unusual vehicles, some you can climb into",
+            "th": "พิพิธภัณฑ์รถยนต์ทางเหนือของลียง มีรถเก่าและรถแปลก ๆ บางคันขึ้นไปนั่งได้"
+          },
+          "why": {
+            "en": "Children's workshops are in the programme, such as making their own candle lighthouse",
+            "th": "มีเวิร์กช็อปสำหรับเด็ก เช่น ทำประภาคารเทียนของตัวเอง"
+          },
+          "tip": {
+            "en": "Open Wednesday to Sunday 10:30–18:00, last tickets 17:00; not air-conditioned, and only the château is open during works",
+            "th": "เปิดวันพุธถึงอาทิตย์ 10:30–18:00 ขายตั๋วถึง 17:00 ไม่มีแอร์ และช่วงปรับปรุงเปิดเฉพาะตัวปราสาท"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "≈ €4 reduced rate (château only)",
+            "th": "≈ €4 ราคาลด (เฉพาะตัวปราสาท)"
+          },
+          "book": "none",
+          "q": "Musée de l'automobile Henri Malartre, 645 Rue du Musée, 69270 Rochetaillée-sur-Saône, France",
+          "ok": "2026-11",
+          "src": "https://www.musee-malartre.com/"
+        },
+        {
+          "name": {
+            "en": "Resistance and Deportation History Centre",
+            "th": "ศูนย์ประวัติศาสตร์การต่อต้านและการเนรเทศ ลียง"
+          },
+          "local": "Centre d'Histoire de la Résistance et de la Déportation",
+          "kind": "museum",
+          "area": {
+            "en": "Lyon 7",
+            "th": "ลียง เขต 7"
+          },
+          "what": {
+            "en": "A history museum of the Resistance and deportation, with the exhibition 'Lyon dans la guerre, 1939–1945'",
+            "th": "พิพิธภัณฑ์ประวัติศาสตร์ขบวนการต่อต้านและการเนรเทศ มีนิทรรศการหลัก 'Lyon dans la guerre, 1939–1945'"
+          },
+          "why": {
+            "en": "Holiday activities are made for children from 7, such as a visit that follows Jean, a young resistance fighter",
+            "th": "ช่วงปิดเทอมมีกิจกรรมสำหรับเด็กตั้งแต่ 7 ขวบ เช่น ชมตามเรื่องของฌอง นักต่อต้านวัยหนุ่ม"
+          },
+          "tip": {
+            "en": "Family activities run in the school holidays; check the programme for dates and times",
+            "th": "กิจกรรมครอบครัวมีช่วงปิดเทอม เช็กวันและเวลาในโปรแกรมก่อนไป"
+          },
+          "ages": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Centre d'Histoire de la Résistance et de la Déportation, 14 Av. Berthelot, 69007 Lyon, France",
+          "ok": "2026-11",
+          "src": "https://www.chrd.lyon.fr/chrd/agenda-musee/vacances-dhiver-activites-en-famille"
         }
       ]
     },
