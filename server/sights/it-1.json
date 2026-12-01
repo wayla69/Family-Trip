@@ -2230,6 +2230,88 @@
           "q": "Santuario di Nostra Signora di Montenero, 19017 Riomaggiore, La Spezia, Italy",
           "ok": "2026-11",
           "src": "https://www.familygo.eu/vacanze-con-bambini/viaggi/liguria/visitare-cinque-terre-con-bambini-sentieri-spiagge"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Chiesa di San Pietro",
+            "th": "โบสถ์ซานปีเอโตร"
+          },
+          "local": "Chiesa di San Pietro",
+          "kind": "views",
+          "area": {
+            "en": "Portovenere, on its rocky point above the seafront",
+            "th": "ปอร์โตเวเนเร บนแหลมหินเหนือริมทะเล"
+          },
+          "what": {
+            "en": "A church built on a rock spur above the harbour, with a sea view from its inside windows",
+            "th": "โบสถ์บนแหลมหินเหนือท่าเรือ มองเห็นทะเลจากหน้าต่างด้านใน"
+          },
+          "why": {
+            "en": "The inside windows frame the water like pictures, which children notice easily",
+            "th": "หน้าต่างด้านในกรอบน้ำทะเลเหมือนภาพ เด็กๆ สังเกตเห็นได้ง่าย"
+          },
+          "tip": {
+            "en": "A few minutes' climb from the seafront; plan a quiet stop there",
+            "th": "ปีนขึ้นจากริมทะเลไม่กี่นาที ควรวางแผนแวะเงียบๆ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "q": "Chiesa di San Pietro, Piazza Lazzaro Spallanzani, 19121 Portovenere, Italy",
+          "src": "https://www.nostrofiglio.it/famiglia/viaggi/portovenere-con-i-bambini-tra-castelli-di-cavalieri-e-grotte-da-piccoli-esploratori"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Varignano Roman Villa",
+            "th": "วิลลาโรมันวาริญาโน"
+          },
+          "local": "Villa Romana del Varignano",
+          "kind": "culture",
+          "area": {
+            "en": "Via Varignano Vecchio, Le Grazie, near Portovenere",
+            "th": "Via Varignano Vecchio เลอกราซีเย ใกล้ปอร์โตเวเนเร"
+          },
+          "what": {
+            "en": "Remains of a first-century BC Roman seaside villa, with oil presses and mosaics among olive trees and dry-stone walls",
+            "th": "ซากวิลลาโรมันริมทะเลจากศตวรรษที่ 1 ก่อนคริสตกาล มีเครื่องบีบน้ำมันและโมเสกท่ามกลางต้นมะกอกและกำแพงหินแห้ง"
+          },
+          "why": {
+            "en": "A simple way to show children how farm work was organised along the coast in Roman times",
+            "th": "วิธีง่ายๆ ที่จะให้เด็กๆ เห็นว่าสมัยโรมันทำงานฟาร์มริมชายฝั่งกันอย่างไร"
+          },
+          "tip": {
+            "en": "Opening days are few; check before you go",
+            "th": "เปิดเพียงบางวัน เช็กก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "q": "Varignano Roman Villa, Via Varignano Vecchio, 19025 Le Grazie, Portovenere, Italy",
+          "src": "https://www.nostrofiglio.it/famiglia/viaggi/portovenere-con-i-bambini-tra-castelli-di-cavalieri-e-grotte-da-piccoli-esploratori"
         }
       ]
     },
