@@ -2704,6 +2704,206 @@
           "q": "Scrambles Soft Play, EICA, South Platt Hill, Ratho, Edinburgh, UK",
           "ok": "2026-11",
           "src": "https://www.edinburghleisure.co.uk/activities/soft-play/scrambles"
+        },
+        {
+          "name": {
+            "en": "Pilrig Park",
+            "th": "สวนพิลริก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Pilrig Street",
+            "th": "ถนนพิลริก"
+          },
+          "what": {
+            "en": "Two play areas, one off Pilrig Street and one off Balfour Street, both made for toddlers and juniors",
+            "th": "ลานเด็กเล่นสองแห่ง ฝั่งถนนพิลริกและฝั่งถนนบาลโฟร์ ออกแบบสำหรับเด็กเล็กและเด็กโต"
+          },
+          "why": {
+            "en": "Play equipment for toddlers and bigger children alike, in a city park",
+            "th": "มีเครื่องเล่นทั้งสำหรับเด็กเล็กและเด็กโตในสวนกลางเมือง"
+          },
+          "tip": {
+            "en": "Check the weather before you go",
+            "th": "เช็กสภาพอากาศก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            0
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Pilrig Park, Pilrig Street, Edinburgh EH6 5BA",
+          "ok": "2026-11",
+          "src": "https://www.edinburgh.gov.uk/directory-record/1099218/pilrig-park-"
+        },
+        {
+          "name": {
+            "en": "St Margaret's Park",
+            "th": "สวนเซนต์มาร์กาเร็ต"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Corstorphine",
+            "th": "คอร์สตอร์ฟิน"
+          },
+          "what": {
+            "en": "A play area for toddlers and juniors with swings, a climbing unit with slides, springers and a cableway",
+            "th": "ลานเด็กเล่นสำหรับเด็กเล็กและเด็กโต มีชิงช้า เครื่องปีนกับสไลเดอร์ ม้าสปริง และสลิง"
+          },
+          "why": {
+            "en": "Swings, slides and a cableway, with a part for the little ones as well as the bigger children",
+            "th": "มีชิงช้า สไลเดอร์ และสลิง แบ่งส่วนให้เด็กเล็กและเด็กโต"
+          },
+          "tip": {
+            "en": "Check the weather before you go",
+            "th": "เช็กสภาพอากาศก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            0
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "St Margaret's Park, Corstorphine, Edinburgh EH12 7SX",
+          "ok": "2026-11",
+          "src": "https://www.edinburgh.gov.uk/directory-record/1099239/st-margaret-s-park"
+        },
+        {
+          "name": {
+            "en": "Victoria Park",
+            "th": "สวนวิกตอเรีย"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Newhaven Road, EH6",
+            "th": "ถนนนิวเฮเวน"
+          },
+          "what": {
+            "en": "A large play area and a separate toddler play area",
+            "th": "ลานเด็กเล่นขนาดใหญ่ และลานเด็กเล่นสำหรับเด็กเล็กแยกต่างหาก"
+          },
+          "why": {
+            "en": "A toddler play area of its own as well as the big one",
+            "th": "มีลานของเด็กเล็กแยกจากลานใหญ่"
+          },
+          "tip": {
+            "en": "Check the weather before you go",
+            "th": "เช็กสภาพอากาศก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Victoria Park, 141 Newhaven Road, Edinburgh EH6 4NG",
+          "ok": "2026-11",
+          "src": "https://www.edinburgh.gov.uk/directory-record/1099248/victoria-park-"
+        },
+        {
+          "name": {
+            "en": "Easter Drylaw Park",
+            "th": "สวนอีสเตอร์ดรายลอว์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Easter Drylaw",
+            "th": "อีสเตอร์ดรายลอว์"
+          },
+          "what": {
+            "en": "A toddler and junior play area with a climbing wall and a stunt bike track",
+            "th": "ลานเด็กเล่นสำหรับเด็กเล็กและเด็กโต มีผนังปีนและลู่จักรยานผาดโผน"
+          },
+          "why": {
+            "en": "A climbing wall and a bike track for bigger children, with a toddler area as well",
+            "th": "มีผนังปีนและลู่จักรยานสำหรับเด็กโต และมีมุมของเด็กเล็กด้วย"
+          },
+          "tip": {
+            "en": "Check the weather before you go",
+            "th": "เช็กสภาพอากาศก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Easter Drylaw Park, 102 Easter Drylaw Drive, Edinburgh EH4 2RT",
+          "ok": "2026-11",
+          "src": "https://www.edinburgh.gov.uk/directory-record/1099145/easter-drylaw-park"
+        },
+        {
+          "name": {
+            "en": "Central Children's Library",
+            "th": "ห้องสมุดเด็กกลาง เอดินบะระ"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Cowgate",
+            "th": "คาวเกต"
+          },
+          "what": {
+            "en": "The city's children's library with storytimes and rhymetimes, a Lego Club for ages 6–11 and a Chatterbooks book group",
+            "th": "ห้องสมุดเด็กของเมือง มีรอบเล่านิทานและร้องเพลงกลอน ชมรมเลโก้สำหรับอายุ 6–11 ปี และกลุ่มอ่านหนังสือ Chatterbooks"
+          },
+          "why": {
+            "en": "Story and rhyme sessions for little ones, in a library that is free to use",
+            "th": "มีรอบนิทานและเพลงกลอนสำหรับเด็กเล็ก ใช้ห้องสมุดได้ฟรี"
+          },
+          "tip": {
+            "en": "Open Saturday 10:00–16:00; Chatterbooks is for ages 8–11 on the first Monday of the month, in term time",
+            "th": "วันเสาร์เปิด 10:00–16:00 กลุ่ม Chatterbooks สำหรับอายุ 8–11 ปี จัดวันจันทร์แรกของเดือนช่วงเปิดเทอม"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Central Children's Library, Cowgate, Edinburgh EH1 1EG",
+          "ok": "2026-11",
+          "src": "https://www.edinburgh.gov.uk/directory-record/1229172/central-children-s-library"
         }
       ]
     },
@@ -5481,6 +5681,126 @@
           "q": "Back Park, Balfour Street, Holgate, York, UK",
           "ok": "2026-11",
           "src": "https://www.york.gov.uk/directory-record/2747/back-park-play-area"
+        },
+        {
+          "name": {
+            "en": "Beetle Bank Open Farm",
+            "th": "ฟาร์มบีเทิลแบงก์"
+          },
+          "kind": "farm",
+          "area": {
+            "en": "Moor Lane, Murton",
+            "th": "มัวร์เลน เมอร์ตัน"
+          },
+          "what": {
+            "en": "A working family-run farm with friendly animals, open spaces, hands-on learning and a café serving its own food",
+            "th": "ฟาร์มของครอบครัวที่ยังทำงานจริง มีสัตว์เชื่อง พื้นที่โล่งกว้าง ให้ลงมือเรียนรู้ และคาเฟ่อาหารจากฟาร์ม"
+          },
+          "why": {
+            "en": "Hold and feed the animals, then play on the adventure playground; it suits young children and older ones too",
+            "th": "ได้อุ้มและป้อนอาหารสัตว์ แล้วไปเล่นลานผจญภัยต่อ เหมาะทั้งเด็กเล็กและเด็กโต"
+          },
+          "tip": {
+            "en": "Winter opening hours apply; check the day's hours before you go",
+            "th": "ช่วงหน้าหนาวเวลาเปิดต่างไป เช็กเวลาของวันนั้นก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "≈ under £10 a person",
+            "th": "≈ ไม่ถึง £10 ต่อคน"
+          },
+          "book": "none",
+          "q": "Beetle Bank Farm, Moor Lane, Murton, York YO19 5XD",
+          "ok": "2026-11",
+          "src": "https://www.beetlebankopenfarm.co.uk/"
+        },
+        {
+          "name": {
+            "en": "Stockeld Park",
+            "th": "สต็อกเคลด์พาร์ก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Wetherby, North Yorkshire",
+            "th": "เว็ทเธอร์บี นอร์ทยอร์กเชียร์"
+          },
+          "what": {
+            "en": "Over 40 acres of outdoor adventure play in the Enchanted Forest, plus the Playhive, about 20,000 sq ft of indoor play",
+            "th": "ลานผจญภัยกลางแจ้งกว่า 40 เอเคอร์ในป่า Enchanted Forest และ Playhive ลานเล่นในร่มราว 20,000 ตารางฟุต"
+          },
+          "why": {
+            "en": "Adventure playgrounds in the woods and an indoor Playhive, so there is play in wet weather too",
+            "th": "มีลานผจญภัยในป่าและ Playhive ในร่ม ฝนตกก็ยังเล่นได้"
+          },
+          "tip": {
+            "en": "Open every weekend and in local school holidays; book weekend tickets online",
+            "th": "เปิดทุกเสาร์–อาทิตย์และช่วงปิดเทอมของที่นั่น ตั๋ววันหยุดจองทางเว็บ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Stockeld Park, Wetherby Road, Wetherby LS22 4AN",
+          "ok": "2026-11",
+          "src": "https://stockeldpark.co.uk/"
+        },
+        {
+          "name": {
+            "en": "Dreamery Gardens",
+            "th": "สวนดรีมเมอรี"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Stamford Bridge, near York",
+            "th": "สแตมฟอร์ดบริดจ์ ใกล้ยอร์ก"
+          },
+          "what": {
+            "en": "A woodland garden with England's only Fairy Museum of restored artefacts and a Lost Fairy Garden to explore",
+            "th": "สวนในป่าที่มีพิพิธภัณฑ์นางฟ้าแห่งเดียวในอังกฤษ และสวนนางฟ้าที่หายไปให้เดินสำรวจ"
+          },
+          "why": {
+            "en": "A fairy museum and a fairy garden in the woods, with seasonal events such as Ice Fairy February",
+            "th": "มีพิพิธภัณฑ์และสวนนางฟ้าในป่า และกิจกรรมตามฤดู เช่น Ice Fairy February"
+          },
+          "tip": {
+            "en": "Check the opening times on its own site before you go",
+            "th": "เช็กเวลาเปิดในเว็บของที่นั่นก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Dreamery Gardens and Museum, Stamford Bridge, York YO41 1AP",
+          "ok": "2026-11",
+          "src": "https://dreamerygardens.co.uk/"
         }
       ]
     }

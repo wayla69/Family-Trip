@@ -1669,6 +1669,86 @@
           "q": "Explorium, Blackglen Rd, Sandyford, Dublin 18, D18 N1F2, Ireland",
           "ok": "2026-11",
           "src": "https://explorium.ie/"
+        },
+        {
+          "name": {
+            "en": "Jeanie Johnston Tall Ship",
+            "th": "เรือใบจีนี จอห์นสตัน"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Custom House Quay, Docklands, Dublin",
+            "th": "คัสตอมเฮาส์คีย์ ด็อกแลนด์ส ดับลิน"
+          },
+          "what": {
+            "en": "A replica famine ship that tells the stories of those fleeing the Great Hunger",
+            "th": "เรือจำลองยุคทุพภิกขภัย เล่าเรื่องผู้คนที่หนีความอดอยากครั้งใหญ่ของไอร์แลนด์"
+          },
+          "why": {
+            "en": "Children can step aboard a tall ship",
+            "th": "เด็ก ๆ ได้ขึ้นไปบนเรือใบลำใหญ่จริง ๆ"
+          },
+          "tip": {
+            "en": "Check the opening days and price on its own site before you go",
+            "th": "เช็กวันเปิดและราคาในเว็บของที่นั่นก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "The Jeanie Johnston Tall Ship, Custom House Quay, North Wall, Dublin 1",
+          "ok": "2026-11",
+          "src": "https://www.discoverireland.ie/dublin/fun-family-things-to-do-dublin"
+        },
+        {
+          "name": {
+            "en": "St Patrick's Cathedral",
+            "th": "มหาวิหารเซนต์แพทริก"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "St Patrick's Close, Dublin city centre",
+            "th": "ใจกลางดับลิน"
+          },
+          "what": {
+            "en": "A cathedral where the Choir School's pupils have sung at services since 1432, with a park beside it",
+            "th": "มหาวิหารที่นักเรียนโรงเรียนนักร้องประสานเสียงร้องเพลงในพิธีมาตั้งแต่ปี 1432 มีสวนอยู่ข้าง ๆ"
+          },
+          "why": {
+            "en": "The park next door has a playground, so children can play while you picnic",
+            "th": "สวนข้าง ๆ มีลานเด็กเล่น เด็กได้เล่นขณะที่พ่อแม่นั่งปิกนิก"
+          },
+          "tip": {
+            "en": "Pair the visit with a picnic in the park next door",
+            "th": "เที่ยวมหาวิหารแล้วไปปิกนิกในสวนข้าง ๆ ต่อ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "St Patrick's Cathedral, St Patrick's Close, Dublin 8",
+          "ok": "2026-11",
+          "src": "https://www.discoverireland.ie/dublin/fun-family-things-to-do-dublin"
         }
       ]
     }

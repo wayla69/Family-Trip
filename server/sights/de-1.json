@@ -5042,6 +5042,47 @@
           "q": "Wilhelmsburger Inselpark, Am Inselpark, Wilhelmsburg, Hamburg, Germany",
           "ok": "2026-11",
           "src": "https://www.hamburg-tourism.de/magazin/ausfluege-in-die-natur-mit-kindern/"
+        },
+        {
+          "name": {
+            "en": "Drachenthal playground",
+            "th": "สนามเด็กเล่นดราเคินทาล"
+          },
+          "local": "Spielplatz Drachenthal",
+          "kind": "play",
+          "area": {
+            "en": "Neuwiedenthal, Harburg",
+            "th": "นอยวีเดินทาล ฮาร์บวร์ก"
+          },
+          "what": {
+            "en": "A playground in a green space among high-rise blocks, built around a big coloured wooden dragon to climb",
+            "th": "สนามเด็กเล่นในพื้นที่สีเขียวกลางตึกสูง มีมังกรไม้หลากสีตัวใหญ่ให้ปีนเป็นจุดเด่น"
+          },
+          "why": {
+            "en": "A play area for small children, a trampoline, sound play and a marble run, with the dragon to climb",
+            "th": "มีมุมเล่นของเด็กเล็ก แทรมโพลีน ของเล่นเสียง และรางลูกแก้ว พร้อมมังกรให้ปีน"
+          },
+          "tip": {
+            "en": "Reached by S-Bahn and bus to Neuwiedenthal",
+            "th": "ไปได้ด้วยรถไฟ S-Bahn ต่อรถบัสไปนอยวีเดินทาล"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Drachenthal Spielplatz, Stubbenhof 15, Harburg, Hamburg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bukea/themen/hamburgs-gruen/spielplaetze/drachenthal-279064"
         }
       ]
     },
@@ -6580,6 +6621,129 @@
           "q": "alla hopp Heidelberg, Harbigweg 11, Kirchheim, Heidelberg, Germany",
           "ok": "2026-11",
           "src": "https://www.heidelberg24.de/region/beliebte-ausflugsziele-mit-kindern-heidelberg-sommerferien-geheimtipp-tagesausflug-outdoor-freibad-93846717.html"
+        },
+        {
+          "name": {
+            "en": "Fire brigade playground",
+            "th": "สนามเด็กเล่นรถดับเพลิง บานชตัดท์"
+          },
+          "local": "Spielplatz „Feuerwehr“",
+          "kind": "play",
+          "area": {
+            "en": "Bahnstadt, Schwetzinger Terrasse",
+            "th": "บานชตัดท์ ริม Schwetzinger Terrasse"
+          },
+          "what": {
+            "en": "A playground shaped like a fire engine, with water play and climbing circuits, along the Bahnstadt promenade",
+            "th": "สนามเด็กเล่นรูปรถดับเพลิง มีน้ำให้เล่นและเครื่องปีนป่าย อยู่ริมทางเดินย่านบานชตัดท์"
+          },
+          "why": {
+            "en": "The real fire station is right opposite, and children love it",
+            "th": "สถานีดับเพลิงจริงอยู่ตรงข้ามพอดี เด็ก ๆ ชอบมาก"
+          },
+          "tip": {
+            "en": "Check the weather before you go",
+            "th": "เช็กสภาพอากาศก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Spielplatz Feuerwehr, Schwetzinger Terrasse, Bahnstadt, Heidelberg, Germany",
+          "ok": "2026-11",
+          "src": "https://heidelberg.de/1048144.html"
+        },
+        {
+          "name": {
+            "en": "Baden-Badener Straße playground",
+            "th": "สนามเด็กเล่นถนนบาเดิน-บาเดอเนอร์"
+          },
+          "local": "Kinderspielplatz Baden-Badener Straße",
+          "kind": "play",
+          "area": {
+            "en": "Hasenleiser",
+            "th": "ฮาเซินไลเซอร์"
+          },
+          "what": {
+            "en": "A playground renovated in 2026 with new inclusive play equipment and sand under it instead of bark mulch",
+            "th": "สนามเด็กเล่นที่ปรับปรุงใหม่ปี 2026 มีเครื่องเล่นใหม่ที่ทุกคนเล่นด้วยกันได้ และพื้นทรายแทนเปลือกไม้"
+          },
+          "why": {
+            "en": "New inclusive equipment that children can use together, whatever their abilities",
+            "th": "เครื่องเล่นใหม่ที่เด็กทุกคนเล่นด้วยกันได้ ไม่ว่าจะถนัดแบบไหน"
+          },
+          "tip": {
+            "en": "It reopened after several weeks of work, so check the equipment's current state",
+            "th": "เพิ่งเปิดใหม่หลังปรับปรุงหลายสัปดาห์ เช็กสภาพเครื่องเล่นก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Spielplatz Baden-Badener Straße, Hasenleiser, Heidelberg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.heidelberg.de/HD/Presse/04_08_2026+sanierter+kinderspielplatz+baden-badener+strasse+wiedereroeffnet.html"
+        },
+        {
+          "name": {
+            "en": "Kuchenblech playground",
+            "th": "สนามเด็กเล่นคูเคินเบล็ค"
+          },
+          "local": "Spielplatz Kuchenblech",
+          "kind": "play",
+          "area": {
+            "en": "Ziegelhausen",
+            "th": "ซีเกิลเฮาเซิน"
+          },
+          "what": {
+            "en": "A popular playground with a new climbing frame, a slide, balancing and a sun sail over the sunniest part",
+            "th": "สนามเด็กเล่นยอดนิยม มีเครื่องปีนใหม่ สไลเดอร์ ที่ทรงตัว และผ้าใบบังแดดตรงจุดที่แดดแรงที่สุด"
+          },
+          "why": {
+            "en": "The new play unit can be reached by wheelchair, and the sun sail shades the sunny area",
+            "th": "เครื่องเล่นใหม่เข้าถึงได้ด้วยรถเข็น และมีผ้าใบให้ร่มตรงจุดที่แดดจัด"
+          },
+          "tip": {
+            "en": "The page is from September 2025, so check its current state",
+            "th": "ข้อมูลจากเดือนกันยายน 2025 เช็กสภาพปัจจุบันก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Spielplatz Kuchenblech, Ziegelhausen, Heidelberg, Germany",
+          "ok": "2026-11",
+          "src": "https://www.heidelberg.de/HD/Presse/05_09_2025+neues+spielgeraet+und+sonnensegel+auf+dem+spielplatz+kuchenblech.html"
         }
       ]
     },

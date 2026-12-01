@@ -1,0 +1,313 @@
+{
+  "town": "eu (Europe round 22: places to eat in Edinburgh, Cologne, Nice, Dublin, Copenhagen, Provence, Venice, the Cotswolds, the Dolomites; things to do in Edinburgh, Heidelberg, Copenhagen, Provence, York, Dublin, Disneyland Paris, Hamburg)",
+  "kind": "added",
+  "checked": "2026-12-01",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs (rows the checker could not read checked against the agent's saved copy) -> every place opened on Google Maps on 1 Dec 2026 by checker agents, kept only when open, the same name and in the town -> Thai and English by writer agents to docs/STYLE.md.",
+  "towns": {
+    "de-cologne": {
+      "eat": [
+        {
+          "name": "Hommage Café",
+          "src": "https://koeln.mitvergnuegen.com/2026/gemuetliche-cafes/"
+        },
+        {
+          "name": "Miss Päpki",
+          "src": "https://koeln.mitvergnuegen.com/2026/gemuetliche-cafes/"
+        },
+        {
+          "name": "WALLCZKA",
+          "src": "https://koeln.mitvergnuegen.com/2025/barrierefreie-restaurants/"
+        },
+        {
+          "name": "Tibet Momo Köln",
+          "src": "https://koeln.mitvergnuegen.com/2026/restaurants-belgisches-viertel/"
+        },
+        {
+          "name": "Wen Cheng Köln",
+          "src": "https://koeln.mitvergnuegen.com/2026/restaurants-belgisches-viertel/"
+        },
+        {
+          "name": "C.C. Kowalski",
+          "src": "https://koeln.mitvergnuegen.com/2026/restaurants-belgisches-viertel/"
+        }
+      ]
+    },
+    "dk-copenhagen": {
+      "eat": [
+        {
+          "name": "Darcy’s Kaffe",
+          "src": "https://www.falstaff.com/en/cafes/darcys-kaffe"
+        },
+        {
+          "name": "Ipsen & Co",
+          "src": "https://www.falstaff.com/en/cafes/ipsen-co"
+        },
+        {
+          "name": "Kaf",
+          "src": "https://www.falstaff.com/en/cafes/darcys-kaffe"
+        }
+      ],
+      "do": [
+        {
+          "name": "Danish Architecture Center",
+          "src": "https://www.visitcopenhagen.com/copenhagen/planning/danish-architecture-center-gdk414885"
+        },
+        {
+          "name": "ARKEN Museum of Contemporary Art",
+          "src": "https://www.arken.dk/en/for-kids"
+        },
+        {
+          "name": "LÆS, the children's floor at the Main Library",
+          "src": "https://bibliotek.kk.dk/node/481"
+        }
+      ]
+    },
+    "fr-nice": {
+      "eat": [
+        {
+          "name": "La Piazza",
+          "src": "https://www.explorenicecotedazur.com/restaurant/la-piazza/"
+        },
+        {
+          "name": "La Cantina Cap3000",
+          "src": "https://www.explorenicecotedazur.com/restaurant/la-cantina/"
+        },
+        {
+          "name": "Restaurant L'estragon 06",
+          "src": "https://www.explorenicecotedazur.com/en/restaurant/restaurant-lestragon/"
+        },
+        {
+          "name": "Le Serre",
+          "src": "https://provence-alpes-cotedazur.com/en/plan-your-stay/restaurants/all-restaurants/le-serre-villefranche-sur-mer-en-2879299"
+        }
+      ]
+    },
+    "fr-provence": {
+      "eat": [
+        {
+          "name": "The Princiere Avignon",
+          "src": "https://provence-alpes-cotedazur.com/sejourner/informations-pratiques/tous-les-services-pratiques/la-princiere-artisan-glacier-et-salon-de-the-avignon-fr-2853264/"
+        },
+        {
+          "name": "Boutique Autrefois",
+          "src": "https://provence-alpes-cotedazur.com/en/plan-your-stay/useful-information/all-practical-services/boutique-autrefois-aix-en-provence-en-2862307/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Village des Bories",
+          "src": "https://www.levillagedesbories.com/informations-pratiques.php"
+        },
+        {
+          "name": "L'Espigaou teaching farm",
+          "src": "https://provence-alpes-cotedazur.com/en/plan-your-stay/useful-information/all-practical-services/ferme-pedagogique-lespigaou-menerbes-en-6215348"
+        },
+        {
+          "name": "Château de Lourmarin",
+          "src": "https://provence-alpes-cotedazur.com/que-faire/culture-et-patrimoine/lieux/chateau-de-lourmarin-lourmarin-fr-2878298/"
+        }
+      ]
+    },
+    "gb-cotswolds": {
+      "eat": [
+        {
+          "name": "Huxleys, Cafe & Brasserie",
+          "src": "https://cafehuxleys.co.uk/"
+        }
+      ]
+    },
+    "gb-edinburgh": {
+      "eat": [
+        {
+          "name": "The Beach House",
+          "src": "https://edinburgh.org/neighbourhoods/portobello/food-and-drink/"
+        },
+        {
+          "name": "Printworks Coffee LEITH",
+          "src": "https://edinburgh.org/neighbourhoods/leith/food-and-drink/"
+        },
+        {
+          "name": "Toast",
+          "src": "https://edinburgh.org/neighbourhoods/leith/food-and-drink/"
+        },
+        {
+          "name": "Pierinos",
+          "src": "https://edinburgh.org/neighbourhoods/leith/food-and-drink/"
+        },
+        {
+          "name": "Origano Cafe & Pizzeria",
+          "src": "https://edinburgh.org/neighbourhoods/leith/food-and-drink/"
+        },
+        {
+          "name": "Vittoria on the Walk",
+          "src": "https://edinburgh.org/neighbourhoods/leith/food-and-drink/"
+        },
+        {
+          "name": "Cutting Chaii",
+          "src": "https://edinburgh.org/neighbourhoods/leith/food-and-drink/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Pilrig Park",
+          "src": "https://www.edinburgh.gov.uk/directory-record/1099218/pilrig-park-"
+        },
+        {
+          "name": "St Margaret's Park",
+          "src": "https://www.edinburgh.gov.uk/directory-record/1099239/st-margaret-s-park"
+        },
+        {
+          "name": "Victoria Park",
+          "src": "https://www.edinburgh.gov.uk/directory-record/1099248/victoria-park-"
+        },
+        {
+          "name": "Easter Drylaw Park",
+          "src": "https://www.edinburgh.gov.uk/directory-record/1099145/easter-drylaw-park"
+        },
+        {
+          "name": "Central Children's Library",
+          "src": "https://www.edinburgh.gov.uk/directory-record/1229172/central-children-s-library"
+        }
+      ]
+    },
+    "ie-ireland": {
+      "eat": [
+        {
+          "name": "Killruddery",
+          "src": "https://www.irishtimes.com/special-reports/2025/06/19/eight-great-places-to-eat-out-with-all-the-family-this-summer"
+        },
+        {
+          "name": "Octopussy's Seafood Tapas",
+          "src": "https://www.theirishroadtrip.com/?p=27518"
+        },
+        {
+          "name": "Mamó Restaurant",
+          "src": "https://www.theirishroadtrip.com/?p=27518"
+        },
+        {
+          "name": "The Pier House Restaurant Howth",
+          "src": "https://www.theirishroadtrip.com/?p=27518"
+        }
+      ],
+      "do": [
+        {
+          "name": "Jeanie Johnston Tall Ship",
+          "src": "https://www.discoverireland.ie/dublin/fun-family-things-to-do-dublin"
+        },
+        {
+          "name": "St Patrick's Cathedral",
+          "src": "https://www.discoverireland.ie/dublin/fun-family-things-to-do-dublin"
+        }
+      ]
+    },
+    "it-dolomites": {
+      "eat": [
+        {
+          "name": "Restaurant L'Fana Pizzeria",
+          "src": "https://www.lfana.com/en/restaurant-pizzeria-la-villa-alta-badia"
+        }
+      ]
+    },
+    "it-venice": {
+      "eat": [
+        {
+          "name": "Orient Experience",
+          "src": "https://www.timeout.com/city-guides/the-best-venice-restaurants"
+        },
+        {
+          "name": "OKE Zattere",
+          "src": "https://www.timeout.com/city-guides/the-best-venice-restaurants"
+        }
+      ]
+    },
+    "de-hamburg": {
+      "do": [
+        {
+          "name": "Drachenthal playground",
+          "src": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bukea/themen/hamburgs-gruen/spielplaetze/drachenthal-279064"
+        }
+      ]
+    },
+    "de-heidelberg": {
+      "do": [
+        {
+          "name": "Fire brigade playground",
+          "src": "https://heidelberg.de/1048144.html"
+        },
+        {
+          "name": "Baden-Badener Straße playground",
+          "src": "https://www.heidelberg.de/HD/Presse/04_08_2026+sanierter+kinderspielplatz+baden-badener+strasse+wiedereroeffnet.html"
+        },
+        {
+          "name": "Kuchenblech playground",
+          "src": "https://www.heidelberg.de/HD/Presse/05_09_2025+neues+spielgeraet+und+sonnensegel+auf+dem+spielplatz+kuchenblech.html"
+        }
+      ]
+    },
+    "gb-york": {
+      "do": [
+        {
+          "name": "Beetle Bank Open Farm",
+          "src": "https://www.beetlebankopenfarm.co.uk/"
+        },
+        {
+          "name": "Stockeld Park",
+          "src": "https://stockeldpark.co.uk/"
+        },
+        {
+          "name": "Dreamery Gardens",
+          "src": "https://dreamerygardens.co.uk/"
+        }
+      ]
+    },
+    "p-disney-paris": {
+      "do": [
+        {
+          "name": "Louis Braille Museum",
+          "src": "https://museelouisbraille.com/en/informations-pratiques"
+        },
+        {
+          "name": "Marne et Gondoire aquatic centre",
+          "src": "https://www.centreaquatique-camg.fr/"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "refused by the rules or by the checks": [
+      "Café Rotkehlchen (café with branches (Ehrenfeld, Bayenthal, Südstadt))",
+      "Fairytale Farm (already in the library)",
+      "Westonbirt Arboretum (already in the library)",
+      "Civerinos Slice (pizzeria with branches (Civerinos))",
+      "Al Covo (upscale restaurant)",
+      "Antiche Carampane (upscale seafood restaurant)",
+      "Taverna La Fenice (upscale restaurant)",
+      "Entdeckertour für Kinder durch die Speicherstadt (a guided tour, a programme)",
+      "Davenford Stow (tea room with branches (Stow and Burford))",
+      "King Sitric Restaurant (upscale seafood restaurant)",
+      "The Laundromat Café (café with branches)",
+      "Kaffedepartementet (coffee shop with branches)",
+      "Jump Zone (trampoline parks with branches)",
+      "Il Paradiso Perduto (Maps: temporarily closed)",
+      "Between rice fields and reed beds on the Pont de Rousty trail (a description, no Maps page for the trail)",
+      "Wolf’s Cove (no Maps page of its own (inside Snowshill Manor))",
+      "Newark Park (Maps opened no single place page)",
+      "Ristorante Panorama (Maps: temporarily closed)",
+      "Golden Bite (Maps: permanently closed)",
+      "The Forgotten Giants (several sculptures, no single Maps page)",
+      "Holthusenbad (Maps: temporarily closed)",
+      "Lulu et Dame Nature (Maps: temporarily closed)",
+      "Moulin de Moidrey (Maps: temporarily closed)",
+      "Le Sushi et La Pizze (Maps: temporarily closed)",
+      "Soleileïs (Maps: temporarily closed)",
+      "Glaces de Provence RAVI (Maps: temporarily closed)",
+      "Zollhofgarten (not found on Maps)",
+      "Buvette Du Square Agricol Perdiguier (no Maps page of its own)",
+      "La Manchevrette Goat Farm (about 50 km from Mont-Saint-Michel)",
+      "Kinderbibliothek der Hamburger Bücherhallen (inside the Zentralbibliothek at Hühnerposten, already in the library)",
+      "The Priory Burford (a café with rooms (an inn))",
+      "The Brass Monkey (restaurant and wine bar)",
+      "La Ferme de Grémi (already in the library)"
+    ]
+  }
+}

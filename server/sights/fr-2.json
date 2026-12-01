@@ -7310,6 +7310,127 @@
           "q": "Musée 1900, 15 Chemin du Moulin, Arpaillargues-et-Aureillac, France",
           "ok": "2026-11",
           "src": "https://avignon-tourisme.com/en/offres/musee-1900-et-ses-jouets-arpaillargues-et-aureillac-en-4183411/"
+        },
+        {
+          "name": {
+            "en": "Village des Bories",
+            "th": "หมู่บ้านบอรี"
+          },
+          "kind": "oldtown",
+          "area": {
+            "en": "Gordes",
+            "th": "กอร์ด"
+          },
+          "what": {
+            "en": "A hamlet of old dry-stone huts with paths to walk, on the slopes above Gordes",
+            "th": "หมู่บ้านกระท่อมหินเก่าแก่ที่ก่อโดยไม่ใช้ปูน มีทางเดินชม อยู่บนเนินเหนือกอร์ด"
+          },
+          "why": {
+            "en": "Children can climb and explore among the stone huts, and the site is at a human scale",
+            "th": "เด็ก ๆ ได้ปีนและสำรวจรอบกระท่อมหิน พื้นที่ไม่ใหญ่เกินไป"
+          },
+          "tip": {
+            "en": "Open 10:00–17:00 in December, closed 25 December and 1 January; bring a baby carrier, as the paths do not suit a pram",
+            "th": "เดือนธันวาคมเปิด 10:00–17:00 ปิด 25 ธันวาคมและ 1 มกราคม พกเป้อุ้มเด็กไป ทางเดินไม่เหมาะกับรถเข็น"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "≈ €8 adults · €4 ages 12–17 · under 12 free",
+            "th": "≈ €8 ผู้ใหญ่ · €4 อายุ 12–17 ปี · ต่ำกว่า 12 ปีฟรี"
+          },
+          "book": "none",
+          "q": "Village des Bories, 1570 Chemin du Village des Bories, Gordes, France",
+          "ok": "2026-11",
+          "src": "https://www.levillagedesbories.com/informations-pratiques.php"
+        },
+        {
+          "name": {
+            "en": "L'Espigaou teaching farm",
+            "th": "ฟาร์มเรียนรู้เลสปิกาอู"
+          },
+          "local": "Ferme pédagogique L'Espigaou",
+          "kind": "farm",
+          "area": {
+            "en": "Les Hermas, Ménerbes",
+            "th": "เลแอร์มาส์ เมแนร์บ"
+          },
+          "what": {
+            "en": "A teaching farm in Ménerbes where families meet the farm animals",
+            "th": "ฟาร์มเพื่อการเรียนรู้ในเมแนร์บ ให้ครอบครัวได้รู้จักสัตว์ในฟาร์ม"
+          },
+          "why": {
+            "en": "Children get up close to the animals and learn while having fun",
+            "th": "เด็ก ๆ ได้ใกล้ชิดสัตว์และได้เรียนรู้ไปพร้อมความสนุก"
+          },
+          "tip": {
+            "en": "Open Wednesday and Thursday, 09:00–14:00",
+            "th": "เปิดวันพุธและพฤหัสบดี 09:00–14:00"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "L'Espigaou, Quartier des Hermas, Ménerbes, France",
+          "ok": "2026-11",
+          "src": "https://provence-alpes-cotedazur.com/en/plan-your-stay/useful-information/all-practical-services/ferme-pedagogique-lespigaou-menerbes-en-6215348"
+        },
+        {
+          "name": {
+            "en": "Château de Lourmarin",
+            "th": "ปราสาทลูร์มาแร็ง"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Lourmarin, Luberon",
+            "th": "ลูร์มาแร็ง ลูเบอรง"
+          },
+          "what": {
+            "en": "A medieval-to-Renaissance castle in the village of Lourmarin, with an art exhibition running into 2027",
+            "th": "ปราสาทยุคกลางถึงเรอเนซองส์ในหมู่บ้านลูร์มาแร็ง มีนิทรรศการศิลปะจัดถึงปี 2027"
+          },
+          "why": {
+            "en": "Lively, playful visits are made for young visitors",
+            "th": "มีรอบชมแบบสนุกและมีกิจกรรมสำหรับผู้ชมรุ่นเยาว์"
+          },
+          "tip": {
+            "en": "The exhibition Un siècle d'art runs to 31 March 2027",
+            "th": "นิทรรศการ Un siècle d'art จัดถึง 31 มีนาคม 2027"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Château de Lourmarin, 2 Avenue Laurent Vibert, Lourmarin, France",
+          "ok": "2026-11",
+          "src": "https://provence-alpes-cotedazur.com/que-faire/culture-et-patrimoine/lieux/chateau-de-lourmarin-lourmarin-fr-2878298/"
         }
       ]
     },
@@ -9395,6 +9516,88 @@
           "q": "Parc Hi Han, 34 Av. Joseph Bodin de Boismortier, 77680 Roissy-en-Brie, France",
           "ok": "2026-11",
           "src": "https://www.sortiraparis.com/en/what-to-visit-in-paris/walks/articles/291715-bon-plan-families-hi-han-le-parc-animalier-a-tout-petit-prix-de-roissy-en-brie-77"
+        },
+        {
+          "name": {
+            "en": "Louis Braille Museum",
+            "th": "พิพิธภัณฑ์หลุยส์ เบรลล์"
+          },
+          "local": "Musée Louis Braille",
+          "kind": "museum",
+          "area": {
+            "en": "Coupvray",
+            "th": "กูฟเร"
+          },
+          "what": {
+            "en": "A one-hour guided tour of Louis Braille's birthplace, with a garden of the five senses outside",
+            "th": "ทัวร์นำชมหนึ่งชั่วโมงในบ้านเกิดของหลุยส์ เบรลล์ มีสวนประสาทสัมผัสทั้งห้าอยู่ด้านนอก"
+          },
+          "why": {
+            "en": "A short guided visit, free for children under eight",
+            "th": "ชมพร้อมไกด์ไม่นาน เด็กต่ำกว่า 8 ปีเข้าฟรี"
+          },
+          "tip": {
+            "en": "Closed Monday and Tuesday; in winter tours only at 14:00, 15:00 and 16:00",
+            "th": "ปิดวันจันทร์และอังคาร หน้าหนาวมีรอบนำชมเฉพาะ 14:00, 15:00 และ 16:00"
+          },
+          "ages": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €7 · under 8 free",
+            "th": "≈ €7 · เด็กต่ำกว่า 8 ปีฟรี"
+          },
+          "book": "req",
+          "q": "Louis Braille Museum, 13 Rue Louis Braille, Coupvray, France",
+          "ok": "2026-11",
+          "src": "https://museelouisbraille.com/en/informations-pratiques"
+        },
+        {
+          "name": {
+            "en": "Marne et Gondoire aquatic centre",
+            "th": "ศูนย์สระว่ายน้ำมาร์นเอกงดัวร์"
+          },
+          "local": "Centre aquatique de Marne et Gondoire",
+          "kind": "play",
+          "area": {
+            "en": "Lagny-sur-Marne",
+            "th": "ลาญี-ซูร์-มาร์น"
+          },
+          "what": {
+            "en": "An indoor and outdoor swimming centre for sport and leisure, on the edge of the forest",
+            "th": "ศูนย์สระว่ายน้ำทั้งในร่มและกลางแจ้ง สำหรับว่ายออกกำลังและเล่นน้ำ อยู่ริมป่า"
+          },
+          "why": {
+            "en": "Open all year, seven days a week, so it works in any season after a day in the parks",
+            "th": "เปิดทุกวันตลอดปี มาได้ทุกฤดูหลังเที่ยวสวนสนุก"
+          },
+          "tip": {
+            "en": "Children under 15 must be with an adult",
+            "th": "เด็กอายุต่ำกว่า 15 ปีต้องมีผู้ใหญ่มาด้วย"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Centre aquatique de Marne et Gondoire, 35-43 Rue Jean Mermoz, Lagny-sur-Marne, France",
+          "ok": "2026-11",
+          "src": "https://www.centreaquatique-camg.fr/"
         }
       ]
     }
