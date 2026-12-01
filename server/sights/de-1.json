@@ -9257,6 +9257,47 @@
           "book": "none",
           "q": "Feuerwehrmuseum Schloss Waldmannshofen, Waldmannshofen 1, Creglingen, Germany",
           "src": "https://www.creglingen.de/fileadmin/Dateien/Cross7/Root/de/Tourismus_%26_Freizeit/Sommerferienprogramm_2026/Ferienprogramm_2026.pdf"
+        },
+        {
+          "name": {
+            "en": "Graphics Museum in the Dürer House",
+            "th": "พิพิธภัณฑ์ภาพพิมพ์ในบ้านดือเรอร์"
+          },
+          "local": "Grafikmuseum im Dürerhaus",
+          "kind": "museum",
+          "area": {
+            "en": "Georgengasse, old town",
+            "th": "ถนนเกออร์เกินกัสเซอ เมืองเก่า"
+          },
+          "what": {
+            "en": "Etchings from the 16th century by Dürer and van Leyden, with Rembrandt, Goya, Munch, Renoir and today's artists",
+            "th": "ภาพพิมพ์กัดกรดตั้งแต่ศตวรรษที่ 16 ของดือเรอร์และฟาน ไลเดิน รวมถึงเรมบรันต์ โกยา มุงก์ เรอนัวร์ และศิลปินร่วมสมัย"
+          },
+          "why": {
+            "en": "Children can try their hand at a printing workshop",
+            "th": "เด็กๆ ลองทำภาพพิมพ์เองได้ในเวิร์กช็อป"
+          },
+          "tip": {
+            "en": "Allow about an hour; ask about the printing workshop when you arrive",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง ถามเรื่องเวิร์กช็อปภาพพิมพ์ตอนไปถึง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Grafikmuseum im Dürerhaus, Georgengasse 15, Rothenburg ob der Tauber, Germany",
+          "ok": "2026-11",
+          "src": "https://www.rothenburg.de/en/entdecken/museen/grafikmuseum"
         }
       ]
     },
