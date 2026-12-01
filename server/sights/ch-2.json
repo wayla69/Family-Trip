@@ -701,6 +701,168 @@
           },
           "q": "Niesen Kulm",
           "ok": "2026-11"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Funpark Spiez",
+            "th": "ฟันพาร์กชปีซ"
+          },
+          "kind": "play",
+          "area": {
+            "en": "BEO Center, Simmentalstrasse 50, Spiez, on Lake Thun",
+            "th": "BEO Center, Simmentalstrasse 50 ชปีซ ริมทะเลสาบทูน"
+          },
+          "what": {
+            "en": "Indoor play park with separate play areas for toddlers up to 16-year-olds, and a self-service restaurant in the building",
+            "th": "สวนเล่นในร่ม แยกโซนสำหรับเด็กวัยหัดเดินถึงอายุ 16 ปี และมีร้านอาหารบริการตนเองในอาคาร"
+          },
+          "why": {
+            "en": "Varied and well-designed play areas for every age group, with plenty of natural daylight",
+            "th": "โซนเล่นหลากหลายและออกแบบดี เหมาะกับทุกวัย และมีแสงธรรมชาติมาก"
+          },
+          "tip": {
+            "en": "Opening times vary, especially in fine weather; check www.funpark-spiez.ch before you go",
+            "th": "เวลาเปิดไม่แน่นอน โดยเฉพาะวันอากาศดี เช็ก www.funpark-spiez.ch ก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "q": "Funpark Spiez, BEO Center, Simmentalstrasse 50, Spiez, Switzerland",
+          "src": "https://www.interlaken.swiss/en/experiences/poi/spiez-funpark"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Trauffer World of Experiences",
+            "th": "เทราฟเฟอร์ เวิลด์ ออฟ เอ็กซ์พีเรียนซ์"
+          },
+          "local": "Trauffer Erlebniswelt",
+          "kind": "museum",
+          "area": {
+            "en": "Holzkuhplatz 1, Hofstetten bei Brienz",
+            "th": "Holzkuhplatz 1 ฮอฟชเต็ตเทน ไบ บรีนซ์"
+          },
+          "what": {
+            "en": "Woodcarving history and traditional craft, shown on individual tours, open daily",
+            "th": "ประวัติการแกะสลักไม้และงานฝีมือดั้งเดิม พาชมเป็นรอบ เปิดทุกวัน"
+          },
+          "why": {
+            "en": "Paint your own cow, also suitable for small children (not included in admission)",
+            "th": "ได้ระบายสีวัวไม้ของตัวเอง เด็กเล็กก็ทำได้ (ไม่รวมในค่าเข้า)"
+          },
+          "tip": {
+            "en": "Carving your own wooden cow is from age 12 (not included in the admission fee)",
+            "th": "การแกะวัวไม้เองทำได้ตั้งแต่อายุ 12 ปี (ไม่รวมในค่าเข้า)"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "q": "Trauffer Erlebniswelt, Holzkuhplatz 1, Hofstetten bei Brienz, Switzerland",
+          "src": "https://www.interlaken.swiss/en/experiences/poi/trauffer-world-of-experiences"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Spiez Toy Museum",
+            "th": "พิพิธภัณฑ์ของเล่นชปีซ"
+          },
+          "local": "Spielzeugmuseum Spiez",
+          "kind": "museumkid",
+          "area": {
+            "en": "Obere Bahnhofstrasse 60, Spiez",
+            "th": "Obere Bahnhofstrasse 60 ชปีซ"
+          },
+          "what": {
+            "en": "A collection of toys from the 19th century to the modern era, with dolls, teddy bears and railways, plus special exhibitions",
+            "th": "ของสะสมของเล่นตั้งแต่ศตวรรษที่ 19 ถึงยุคใหม่ มีตุ๊กตา หมีเท็ดดี้ และรถไฟจำลอง พร้อมนิทรรศการพิเศษ"
+          },
+          "why": {
+            "en": "Dolls, teddy bears and railways, from the early 19th century to today",
+            "th": "ตุ๊กตา หมีเท็ดดี้ และรถไฟจำลอง ตั้งแต่ต้นศตวรรษที่ 19 จนถึงปัจจุบัน"
+          },
+          "tip": {
+            "en": "Special exhibitions take place regularly; check the museum's own opening times",
+            "th": "มีนิทรรศการพิเศษเป็นระยะ เช็กเวลาเปิดของพิพิธภัณฑ์เองก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "q": "Spielzeugmuseum Spiez, Obere Bahnhofstrasse 60, Spiez, Switzerland",
+          "src": "https://www.interlaken.swiss/en/experiences/poi/spiez-toy-museum"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Bernatone Alphornbau",
+            "th": "แบร์นาโทน อัลป์ฮอร์นเบา"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Im Holz, Habkern, in the hills above Interlaken",
+            "th": "Im Holz ฮับเคิร์น บนเนินเขาเหนืออินเทอร์ลาเคน"
+          },
+          "what": {
+            "en": "A workshop tour where you watch an alphorn maker work on an instrument, from tree trunk to finished instrument",
+            "th": "ทัวร์เวิร์กช็อปที่ได้ดูช่างทำอัลป์ฮอร์นทำงาน ตั้งแต่ท่อนไม้จนเป็นเครื่องดนตรีสำเร็จ"
+          },
+          "why": {
+            "en": "Listen to the wonderful sound produced by an alphorn",
+            "th": "ได้ฟังเสียงไพเราะของอัลป์ฮอร์น"
+          },
+          "tip": {
+            "en": "A craftsman's workshop, so arrange a visit with the maker before you go",
+            "th": "เป็นเวิร์กช็อปของช่างฝีมือ ควรนัดเวลากับช่างก่อนไป"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "q": "Bernatone Alphornbau, Im Holz, Habkern, Switzerland",
+          "src": "https://www.interlaken.swiss/en/experiences/poi/bernatone-alphornbau-alphorn-construction"
         }
       ]
     }

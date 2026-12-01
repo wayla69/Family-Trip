@@ -383,6 +383,86 @@
           "pram": "yes",
           "q": "Kinderspielplatz im Kurpark, Kurparkstraße, Bad Goisern am Hallstättersee, Austria",
           "src": "https://dachstein.salzkammergut.at/informieren/unser-welterbe/oesterreich-poi/detail/430014275/kinderspielplatz-im-kurpark.html"
+        },
+        {
+          "book": "rec",
+          "price": {
+            "en": "Children € 10.00",
+            "th": "เด็ก € 10.00"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Kaiservilla",
+            "th": "ไกเซอร์วิลลา"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Jainzen 38, Bad Ischl (about 20 km from Hallstatt)",
+            "th": "Jainzen 38 บาดอิชล์ (ห่างฮัลล์ชตัทท์ราว 20 กม.)"
+          },
+          "what": {
+            "en": "The imperial villa of Emperor Franz Joseph and Empress Elisabeth, visited by guided tour",
+            "th": "วิลล่าของจักรพรรดิฟรันซ์ โยเซฟและจักรพรรดินีเอลิซาเบธ เข้าชมแบบมีไกด์นำเท่านั้น"
+          },
+          "why": {
+            "en": "The stories of the emperor and empress, and the park around it invites longer walks",
+            "th": "เรื่องราวของจักรพรรดิและจักรพรรดินี และสวนรอบวิลล่าน่าเดินเล่นนานๆ"
+          },
+          "tip": {
+            "en": "Visits are by guided tour only, so book ahead",
+            "th": "เข้าชมได้เฉพาะแบบมีไกด์นำ ควรจองล่วงหน้า"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "q": "Kaiservilla, Jainzen 38, Bad Ischl, Austria",
+          "src": "https://www.salzkammergut.at/en/oesterreich-poi/detail/430002121/kaiservilla.html"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Sissi-Park",
+            "th": "ซิสซี-พาร์ก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Bad Ischl (about 20 km from Hallstatt)",
+            "th": "บาดอิชล์ (ห่างฮัลล์ชตัทท์ราว 20 กม.)"
+          },
+          "what": {
+            "en": "A park with two playgrounds and a water playground, redesigned for the 2015 garden show",
+            "th": "สวนสาธารณะมีสนามเด็กเล่นสองแห่งและสนามเล่นน้ำ ปรับโฉมใหม่สำหรับงานแสดงสวนปี 2015"
+          },
+          "why": {
+            "en": "Two playgrounds that provide variety, plus a water playground",
+            "th": "มีสนามเด็กเล่นสองแบบให้เปลี่ยนบรรยากาศ และมีสนามเล่นน้ำด้วย"
+          },
+          "tip": {
+            "en": "An outdoor park, so best on a dry day; allow about an hour and a half",
+            "th": "เป็นสวนกลางแจ้ง เหมาะกับวันที่อากาศแจ่มใส เผื่อเวลาราวชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "yes",
+          "q": "Sissi-Park, Bad Ischl, Austria",
+          "src": "https://badischl.salzkammergut.at/en/welcome-to-bad-ischl/tips-for-families-and-children.html"
         }
     ]
     },

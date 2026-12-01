@@ -1,0 +1,232 @@
+{
+  "town": "eu (Europe round 25: places to eat in Geneva, Lucerne, Interlaken, Zermatt, Hallstatt, Vienna and Neuschwanstein; things to do in Interlaken, Geneva, Hallstatt and Zermatt)",
+  "kind": "added",
+  "checked": "2026-12-01",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs (rows the checker could not read checked against the agent's saved copy) -> every place opened on Google Maps on 1 Dec 2026 by checker agents, kept only when open, the same name and in the town -> Thai and English by writer agents to docs/STYLE.md. Pages carrying affiliate links refused (owner's rule, round 23).",
+  "towns": {
+    "at-hallstatt": {
+      "eat": [
+        {
+          "name": "Gasthaus Koppenrast",
+          "src": "https://dachstein.salzkammergut.at/oesterreich-gastronomie/detail/103929/gasthaus-koppenrast.html"
+        }
+      ],
+      "do": [
+        {
+          "name": "Kaiservilla",
+          "src": "https://www.salzkammergut.at/en/oesterreich-poi/detail/430002121/kaiservilla.html"
+        },
+        {
+          "name": "Sissi-Park",
+          "src": "https://badischl.salzkammergut.at/en/welcome-to-bad-ischl/tips-for-families-and-children.html"
+        }
+      ]
+    },
+    "at-vienna": {
+      "eat": [
+        {
+          "name": "Gundis Café & Restaurant",
+          "src": "https://www.gundis.at/"
+        }
+      ]
+    },
+    "ch-geneva": {
+      "eat": [
+        {
+          "name": "Café Papon",
+          "src": "https://www.geneve.com/en/eat-drink/restaurants/local-food"
+        },
+        {
+          "name": "Le Bistroquet",
+          "src": "https://www.geneve.com/en/eat-drink/restaurants/local-food"
+        },
+        {
+          "name": "Café des Négociants",
+          "src": "https://www.geneve.com/en/eat-drink/restaurants/local-food"
+        },
+        {
+          "name": "Susuru",
+          "src": "https://www.geneve.com/en/eat-drink/restaurants/streetfood"
+        },
+        {
+          "name": "Baoti",
+          "src": "https://www.geneve.com/en/eat-drink/restaurants/streetfood"
+        },
+        {
+          "name": "Le Bánh Mì",
+          "src": "https://www.geneve.com/en/eat-drink/restaurants/streetfood"
+        },
+        {
+          "name": "Soï",
+          "src": "https://www.geneve.com/en/eat-drink/restaurants/streetfood"
+        },
+        {
+          "name": "Bischero Focacceria",
+          "src": "https://www.geneve.com/en/eat-drink/restaurants/streetfood"
+        },
+        {
+          "name": "Filomena",
+          "src": "https://www.geneve.com/en/eat-drink/restaurants/breakfast-or-brunch"
+        }
+      ],
+      "do": [
+        {
+          "name": "Parc Malagnou playground",
+          "src": "https://www.geneve.ch/place-jeux-parc-malagnou"
+        },
+        {
+          "name": "Portail des Nations",
+          "src": "https://www.geneve.com/en/see-do/attractions/geneva-family-activities"
+        },
+        {
+          "name": "Geneva Puppet Theatre",
+          "src": "https://www.marionnettes.ch/"
+        }
+      ]
+    },
+    "ch-interlaken": {
+      "eat": [
+        {
+          "name": "La Bonne Fourchette",
+          "src": "https://www.interlaken.ch/en/gastro/restaurant-la-bonne-fourchette-interlaken"
+        },
+        {
+          "name": "Yoummi 3a",
+          "src": "https://www.interlaken.swiss/en/gastro/restaurant-3a"
+        },
+        {
+          "name": "Luna Piccante",
+          "src": "https://www.interlaken.swiss/en/gastro/ristorante-pizzeria-luna-piccante"
+        }
+      ],
+      "do": [
+        {
+          "name": "Funpark Spiez",
+          "src": "https://www.interlaken.swiss/en/experiences/poi/spiez-funpark"
+        },
+        {
+          "name": "Trauffer World of Experiences",
+          "src": "https://www.interlaken.swiss/en/experiences/poi/trauffer-world-of-experiences"
+        },
+        {
+          "name": "Spiez Toy Museum",
+          "src": "https://www.interlaken.swiss/en/experiences/poi/spiez-toy-museum"
+        },
+        {
+          "name": "Bernatone Alphornbau",
+          "src": "https://www.interlaken.swiss/en/experiences/poi/bernatone-alphornbau-alphorn-construction"
+        }
+      ]
+    },
+    "ch-lucerne": {
+      "eat": [
+        {
+          "name": "mis Obermättli Philipp Neri",
+          "src": "https://www.luzern.com/en/gastro/philipp-neri"
+        },
+        {
+          "name": "BACiO della Mamma",
+          "src": "https://www.luzern.com/en/gastro/bacio-della-mamma"
+        },
+        {
+          "name": "Restaurant Geissmättli",
+          "src": "https://www.luzern.com/en/gastro/geissmaettli-restaurant"
+        },
+        {
+          "name": "Grill-Restaurant BAULÜÜT",
+          "src": "https://www.luzern.com/en/gastro/grill-restaurant-bauluet"
+        },
+        {
+          "name": "Bistro du Théâtre",
+          "src": "https://business.luzern.com/en/gastro/bistro-du-theatre"
+        }
+      ]
+    },
+    "ch-zermatt": {
+      "eat": [
+        {
+          "name": "Restaurant Waldhaus",
+          "src": "https://zermatt.swiss/en/p/waldhaus-01tVj000005DpoDIAS"
+        },
+        {
+          "name": "Pizzeria Roma",
+          "src": "https://zermatt.swiss/en/p/pizzeria-roma-01tVj000005Dpt4IAC"
+        },
+        {
+          "name": "L'Atelier Grandsire",
+          "src": "https://zermatt.swiss/en/p/latelier-grandsire-01tVj000005DmtbIAC"
+        }
+      ],
+      "do": [
+        {
+          "name": "Winkelmatten playground",
+          "src": "https://zermatt.swiss/en/p/winkelmatten-playground-01tVj000005Dpt3IAC"
+        },
+        {
+          "name": "Täsch playground",
+          "src": "https://zermatt.swiss/en/p/taesch-playground-01tVj000005DilGIAS"
+        }
+      ]
+    },
+    "p-neuschwanstein": {
+      "eat": [
+        {
+          "name": "Seehaus Hopfensee",
+          "src": "https://seehaus-hopfensee.de"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "refused by the rules or by the checks": [
+      "Cafe Derbl (temporarily closed on Maps (round 24))",
+      "Trattoria Volare (quote not on page)",
+      "Unter den Linden (quote not on page; summer beer garden)",
+      "Gasthof Rödertor (inn with guest rooms)",
+      "Oberhofen Lido Restaurant (summer only (lido))",
+      "Brienz Lido Restaurant (summer only (lido))",
+      "Glacier Alpine Kitchen (serves the hotel's guests: hotel restaurant)",
+      "Schönbergalm Nature Adventure Park (summer only)",
+      "Kaiserpark (park closed in winter)",
+      "Water playground on the Lake Brienz promenade (open May to October only)",
+      "Cruises on Lake Brienz (steamship runs May to September)",
+      "Winteregg-Mürren (summer playground on a ski slope)",
+      "Schalisee (summer lake with barbecue areas)",
+      "Gasthaus Zur Krone (inn with guest rooms)",
+      "Café de Paris (already in the library (Interlaken))",
+      "Waldcafé Heimwehfluh (already in the library)",
+      "Funky Chocolate Club (already in the library)",
+      "La Bise (permanently closed on Maps)",
+      "Mamma Lisa (permanently closed on Maps)",
+      "Threekids (two branches on Maps)",
+      "Restaurant Brienzerburli (a hotel, temporarily closed on Maps)",
+      "Seerestaurant Löwen (temporarily closed on Maps)",
+      "Grindelwald Indoor Rope Park (temporarily closed on Maps)",
+      "Leos Rumpelkiste (temporarily closed on Maps)",
+      "Rothorn Ristorante Pizzeria (temporarily closed on Maps)",
+      "Restaurant Alm (temporarily closed on Maps)",
+      "Gasthof Hirschen (a hotel on Maps (Hotel - Restaurant Hirschen))",
+      "Restaurant Weisses Kreuz (a hotel on Maps)",
+      "Grizzlybär Adventure Land (on Maps in Forst-Längenbühl, not Interlaken)",
+      "Children's toboggan run (no Maps page of its own)",
+      "playground next to the elementary school (Maps gave another playground)",
+      "Children's playground in Untersee (Maps gave another playground)",
+      "Low Rope Park Bad Goisern (Maps gave only a list)",
+      "Playground Rallye Brienz (no Maps page of its own)",
+      "Sledding Trail Täsch (no Maps page of its own)",
+      "Rotenboden-Riffelberg (No. 6) (no Maps page of its own)",
+      "Rotenboden toboggan run (no Maps page of its own (only the station))",
+      "La Paire (a second-hand clothes shop with a café)",
+      "Randa playground, by the school (Maps gave the Wildi playground, which its page lists as closed)",
+      "Obere Matten playground Ost (Maps gave only a list)",
+      "ICE Pizzeria (Maps gave only a list, at another spot than the page)"
+    ],
+    "pages refused for affiliate links": [
+      "discoverzermatt.com",
+      "lecinqueterre.org",
+      "hallstatt.net (amzn link)",
+      "viaggiapiccoli.com",
+      "unoepiu.ch and restaurant-august.ch (booking.com links)"
+    ]
+  }
+}
