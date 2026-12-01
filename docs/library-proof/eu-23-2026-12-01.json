@@ -1,0 +1,296 @@
+{
+  "town": "eu (Europe round 23: places to eat in Vienna, Bruges, Salzburg, the Amalfi Coast, Sicily, Mont-Saint-Michel, Hamburg, Strasbourg, Zurich; things to do in Florence, the Amalfi Coast, Rothenburg, the French Alps, the Lake District)",
+  "kind": "added",
+  "checked": "2026-12-01",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs (rows the checker could not read checked against the agent's saved copy) -> every place opened on Google Maps on 1 Dec 2026 by checker agents, kept only when open, the same name and in the town -> Thai and English by writer agents to docs/STYLE.md.",
+  "towns": {
+    "at-salzburg": {
+      "eat": [
+        {
+          "name": "Café Classic",
+          "src": "https://www.salzburg.info/en/dining-shopping/coffeehouses/cafe-classic"
+        },
+        {
+          "name": "Bangkok",
+          "src": "https://www.salzburg.info/en/travel-info/infos/bangkok_az_11890"
+        },
+        {
+          "name": "Zum Fidelen Affen",
+          "src": "https://www.salzburg.info/en/travel-info/infos/zum-fidelen-affen_az_12398"
+        },
+        {
+          "name": "Nagano",
+          "src": "https://www.salzburg.info/en/travel-info/infos/japanese-restaurant-nagano_az_9158"
+        },
+        {
+          "name": "Pauli Stubm",
+          "src": "https://www.salzburg.info/en/travel-info/infos/pauli-stubm_az_16947"
+        },
+        {
+          "name": "Zur Einkehr",
+          "src": "https://www.salzburg.info/en/travel-info/infos/zur-einkehr_az_5898"
+        }
+      ]
+    },
+    "at-vienna": {
+      "eat": [
+        {
+          "name": "Babycino Bar",
+          "src": "https://www.falter.at/lokalfuehrer/die-besten-lokale-zum-essen-mit-kindern"
+        },
+        {
+          "name": "Mamalipa Coffee & Babylounge",
+          "src": "https://www.falter.at/lokalfuehrer/die-besten-lokale-zum-essen-mit-kindern"
+        },
+        {
+          "name": "Fiederchen Familiencafé",
+          "src": "https://www.falter.at/lokalfuehrer/die-besten-lokale-zum-essen-mit-kindern"
+        },
+        {
+          "name": "KinderCafé Lauserpause",
+          "src": "https://www.falter.at/lokalfuehrer/die-besten-lokale-zum-essen-mit-kindern"
+        },
+        {
+          "name": "Salonplafond",
+          "src": "https://www.1000thingsmagazine.com/de/a/2116966/gastgaerten-wien-kinderfreundlich-familien/"
+        },
+        {
+          "name": "Meierei Diglas",
+          "src": "https://www.1000thingsmagazine.com/de/a/2116966/gastgaerten-wien-kinderfreundlich-familien/"
+        },
+        {
+          "name": "Klee am Hanslteich",
+          "src": "https://www.1000thingsmagazine.com/de/a/2116966/gastgaerten-wien-kinderfreundlich-familien/"
+        },
+        {
+          "name": "Laus & Maus",
+          "src": "https://www.1000thingsmagazine.com/de/a/2116966/gastgaerten-wien-kinderfreundlich-familien/"
+        },
+        {
+          "name": "Das Gartencafé",
+          "src": "https://www.1000thingsmagazine.com/de/a/2116966/gastgaerten-wien-kinderfreundlich-familien/"
+        }
+      ]
+    },
+    "be-bruges": {
+      "eat": [
+        {
+          "name": "Troostbaar",
+          "src": "https://www.visitbruges.be/en/eat-and-sleep/food-bars-cafes/troostbaar"
+        },
+        {
+          "name": "Matin Midi",
+          "src": "https://www.visitbruges.be/en/eat-and-sleep/food-bars-cafes/matin-midi"
+        },
+        {
+          "name": "Juliette",
+          "src": "https://www.visitbruges.be/en/eat-and-sleep/food-bars-cafes/juliette"
+        },
+        {
+          "name": "Jeannetine",
+          "src": "https://www.visitbruges.be/en/eat-and-sleep/food-bars-cafes/jeannetine"
+        },
+        {
+          "name": "Kottee Kaffee",
+          "src": "https://www.visitbruges.be/en/eat-and-sleep/food-bars-cafes/kottee-kaffee"
+        },
+        {
+          "name": "Coffeebar Adriaan",
+          "src": "https://www.visitbruges.be/en/eat-and-sleep/food-bars-cafes/coffeebar-adriaan"
+        },
+        {
+          "name": "Boho Brunch",
+          "src": "https://www.visitbruges.be/en/eat-and-sleep/food-bars-cafes/boho-brunch"
+        },
+        {
+          "name": "Biscuit Brugge",
+          "src": "https://www.visitbruges.be/en/eat-and-sleep/food-bars-cafes/biscuit-brugge"
+        },
+        {
+          "name": "Tanuki",
+          "src": "https://www.visitbruges.be/en/eat-and-sleep/food-bars-cafes/tanuki"
+        }
+      ]
+    },
+    "ch-zurich": {
+      "eat": [
+        {
+          "name": "fork and bottle",
+          "src": "https://www.familienleben.ch/ausfluege/restaurant/locations-an-denen-sie-mit-ihren-kindern-gemuetlich-brunchen-koennen-5912"
+        }
+      ]
+    },
+    "de-hamburg": {
+      "eat": [
+        {
+          "name": "Café Reinhardt",
+          "src": "https://hamburg-tourism.de/magazin/einfach-lecker-adressen-fuer-wirklich-gute-franzbroetchen"
+        }
+      ]
+    },
+    "fr-montstmichel": {
+      "eat": [
+        {
+          "name": "Le Petit Breton",
+          "src": "https://www.ot-montsaintmichel.com/en/restaurant/le-petit-breton/"
+        },
+        {
+          "name": "Le Garage d'Eugène du Mont Saint-Michel",
+          "src": "https://www.ot-montsaintmichel.com/en/restaurant/le-garage-deugene-du-mont-saint-michel/"
+        },
+        {
+          "name": "Le Triskell",
+          "src": "https://www.ot-montsaintmichel.com/en/restaurant/le-triskell/"
+        }
+      ]
+    },
+    "fr-strasbourg": {
+      "eat": [
+        {
+          "name": "Coffee Stub",
+          "src": "https://www.lonelyplanet.fr/article/11-coffee-shops-et-cafes-incontournables-strasbourg"
+        }
+      ]
+    },
+    "it-sicily": {
+      "eat": [
+        {
+          "name": "Pizzeria Playground",
+          "src": "https://www.italia.it/en/sicilia/cefal-/where-to-eat/pizzeria-bar-playground"
+        },
+        {
+          "name": "Antica Corte dei Bottari",
+          "src": "https://www.italia.it/en/sicilia/siracusa/where-to-eat/antica-corte-dei-bottari"
+        },
+        {
+          "name": "La Romana",
+          "src": "https://www.italia.it/en/sicilia/taormina/where-to-eat/la-romana"
+        }
+      ]
+    },
+    "de-rothenburg": {
+      "do": [
+        {
+          "name": "Graphics Museum in the Dürer House",
+          "src": "https://www.rothenburg.de/en/entdecken/museen/grafikmuseum"
+        }
+      ]
+    },
+    "fr-alps": {
+      "do": [
+        {
+          "name": "Brévent cable car",
+          "src": "https://en.chamonix.com/activities/practical-information-about-the-lifts/brevent-cable-car"
+        }
+      ]
+    },
+    "gb-lakes": {
+      "do": [
+        {
+          "name": "Brantwood",
+          "src": "https://www.brantwood.org.uk/visit/"
+        }
+      ]
+    },
+    "it-amalfi": {
+      "do": [
+        {
+          "name": "Vallone dei Mulini, Sorrento",
+          "src": "https://www.pianetamamma.it/il-bambino/trasporto-e-viaggi/sorrento-con-i-bambini-il-canyon-nascosto-in-citta-che-sembra-un-libro-davventure.html"
+        },
+        {
+          "name": "Marina di Praia",
+          "src": "https://www.pianetamamma.it/il-bambino/trasporto-e-viaggi/costiera-amalfitana-con-i-bambini-i-borghi-tra-fiordi-e-murales-da-scoprire-in-famiglia.html"
+        },
+        {
+          "name": "Torre dello Ziro",
+          "src": "https://www.pianetamamma.it/il-bambino/trasporto-e-viaggi/costiera-amalfitana-con-i-bambini-alla-scoperta-di-scala-tra-cascate-e-antiche-torri.html"
+        }
+      ]
+    },
+    "it-florence": {
+      "do": [
+        {
+          "name": "Giardino Bardini",
+          "src": "https://www.villabardini.it/il-giardino/"
+        },
+        {
+          "name": "Giardino dei Semplici botanical garden",
+          "src": "https://www.feelflorence.it/en/node/12301"
+        },
+        {
+          "name": "La Carrozza di Hans play centre",
+          "src": "https://educazione.comune.firenze.it/system/files/2026-04/Programma%20Carrozza%20maggio2026_compressed.pdf"
+        },
+        {
+          "name": "L'Albero di Alice play centre",
+          "src": "https://educazione.comune.firenze.it/system/files/2026-03/Albero%20di%20Alice%20Aprile%202026.pdf%20%282%29.pdf"
+        },
+        {
+          "name": "La Prua play centre",
+          "src": "https://educazione.comune.firenze.it/istruzione/system/files/2026-06/La%20Prua%20luglio%202026.pdf"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "refused by the rules or by the checks": [
+      "Teddys Rothenburg (a shop)",
+      "Stott Park Bobbin Mill (guided tours only, closed in winter)",
+      "Gasthof Goldgasse (a hotel restaurant)",
+      "La Ferme Marine de Cancale (closed in winter)",
+      "Musée des Arts et Traditions Populaires (summer only)",
+      "Quattro Passi (tasting menu, has rooms)",
+      "Bagni Delfino (beach club, summer only)",
+      "Franz & Friends Hauptbahnhof (a chain (branch at the station))",
+      "Centre for Fine Arts (Bozar) (the row is a one-off family event)",
+      "Maison des Arts (the row is a family workshop event)",
+      "Josephat Park (the row is a summer programme)",
+      "Wiels (the row is a one-off family event)",
+      "Nomad (two shops (branches))",
+      "Les Remparts (temporarily closed on Maps)",
+      "L’hippocampe (temporarily closed on Maps, inside a hotel)",
+      "Cathédraloscope (temporarily closed on Maps)",
+      "Il Cortile di Archimede (temporarily closed on Maps)",
+      "Restaurant de la Poste (not on Maps)",
+      "Restaurant L’Ermitage Mont Saint-Michel (a hotel restaurant)",
+      "Bäckerei Körner (a bakery with about 7 branches)",
+      "Bäckerei Backecht (a bakery with 3 branches)",
+      "Wastlwirt (an inn with rooms)",
+      "Hartlwirt (a hotel restaurant)",
+      "Timeless, Café.Bar.Lounge (inside a hotel)",
+      "La Cour des Grands (a bar, about 45 km away)",
+      "Café Pavillon Schönbrunn (temporarily closed on Maps)",
+      "Coolinary – hier isst Zürich (not on Maps; the address is a hotel)",
+      "La granita è una cosa seria (a slogan, not a place name on Maps)",
+      "Thierry Mulhaupt (two shops)",
+      "Abate Zanetti Glass School (a school; courses only)",
+      "Café Bretelles (two branches)",
+      "SkyMini at Skymax Park (no Maps page of its own (part of Skymax Park))",
+      "Storico 8 Focacceria (temporarily closed on Maps)",
+      "Cuoppo d’Amalfi (permanently closed on Maps)",
+      "Euroconca (temporarily closed on Maps)",
+      "Cotswold Country Park and Beach (temporarily closed on Maps)",
+      "Over Farm’s Countryside Adventure (temporarily closed on Maps)",
+      "Woodchester Mansion (temporarily closed on Maps (closed in winter))",
+      "Mont-Blanc Fermes Péda (the Maps place is in Vallorcine at another address)",
+      "Piazza della Vittoria (not found on Maps)",
+      "Museo della pesca e della colatura (no Maps page of its own (inside the Cetara tower))",
+      "Voie Verte (source is an affiliate guide site)",
+      "Cleeve Hill (already in the library)",
+      "Semola Pasta Bar (source carries affiliate links (mamalovesitaly))",
+      "Nalu Trattoria Italiana (source carries affiliate links (mamalovesitaly))",
+      "Trattoria dei Mori (source carries affiliate links (mamalovesitaly))",
+      "Nduli Osteria di Mare (source carries affiliate links (mamalovesitaly))",
+      "Chiostro di San Francesco (source carries affiliate links (viaggiapiccoli))",
+      "Giardino Papadopoli (source carries affiliate links (viaggiapiccoli))",
+      "Murano (source carries affiliate links (viaggiapiccoli))",
+      "Torcello (source carries affiliate links (viaggiapiccoli))",
+      "Serra dei Giardini Greenhouse (source carries affiliate links (marcieinmommyland))",
+      "Archaeological Museum (basement) (source carries affiliate links (kidsareatrip))",
+      "Museum of Decorative Arts (source carries affiliate links (kidsareatrip))",
+      "European Parliament (source carries affiliate links (kidsareatrip))",
+      "Pointe de la Roche-Thorin (source carries affiliate links (enfant-en-voyage))"
+    ]
+  }
+}

@@ -1317,6 +1317,127 @@
           "book": "none",
           "q": "Villa Comunale Vietri sul Mare, Via Enrico de Marinis, 84019 Vietri sul Mare SA, Italy",
           "src": "https://www.viaggiapiccoli.com/cosa-vedere-a-vietri-sul-mare-con-i-bambini/"
+        },
+        {
+          "name": {
+            "en": "Vallone dei Mulini, Sorrento",
+            "th": "วัลโลเนเดย์มูลีนี ซอร์เรนโต"
+          },
+          "local": "Vallone dei Mulini",
+          "kind": "views",
+          "area": {
+            "en": "Via Fuorimura, Sorrento",
+            "th": "ถนน Via Fuorimura ซอร์เรนโต"
+          },
+          "what": {
+            "en": "A deep green gorge in the middle of Sorrento, with the ruins of old mills and a sawmill under the plants",
+            "th": "หุบเหวสีเขียวลึกกลางเมืองซอร์เรนโต มีซากโรงสีและโรงเลื่อยเก่าซ่อนอยู่ใต้ต้นไม้"
+          },
+          "why": {
+            "en": "Children look down into a hidden green gorge and can make up stories about explorers",
+            "th": "เด็กๆ ได้มองลงไปในหุบเหวลับและแต่งเรื่องนักสำรวจกันเอง"
+          },
+          "tip": {
+            "en": "Look from the railing only: it is not open to the public; early morning or sunset has the best light",
+            "th": "ดูจากราวกั้นเท่านั้น เพราะไม่เปิดให้ลงไป ช่วงเช้าหรือตอนพระอาทิตย์ตกแสงสวยที่สุด"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 0.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Vallone dei Mulini, Via Fuorimura, Sorrento, Italy",
+          "ok": "2026-11",
+          "src": "https://www.pianetamamma.it/il-bambino/trasporto-e-viaggi/sorrento-con-i-bambini-il-canyon-nascosto-in-citta-che-sembra-un-libro-davventure.html"
+        },
+        {
+          "name": {
+            "en": "Marina di Praia",
+            "th": "มารีนาดีปราเอีย"
+          },
+          "kind": "beach",
+          "area": {
+            "en": "Praiano, the small harbour below the town",
+            "th": "ปราเอียโน ท่าเรือเล็กใต้ตัวเมือง"
+          },
+          "what": {
+            "en": "A small natural harbour with a beach, reached by a steep road, where boats come and go",
+            "th": "ท่าเรือธรรมชาติเล็กๆ มีชายหาด ลงไปทางถนนชัน มีเรือเข้าออกตลอด"
+          },
+          "why": {
+            "en": "A long family break: lunch, a paddle and the boats going in and out",
+            "th": "พักยาวกันทั้งครอบครัว กินข้าว เล่นน้ำตื้น และดูเรือเข้าออก"
+          },
+          "tip": {
+            "en": "The road down is steep; plan it as a long lunch stop",
+            "th": "ถนนลงไปชัน วางแผนเป็นจุดพักกินมื้อกลางวันยาวๆ"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Marina di Praia, Via Praia, Praiano, Italy",
+          "ok": "2026-11",
+          "src": "https://www.pianetamamma.it/il-bambino/trasporto-e-viaggi/costiera-amalfitana-con-i-bambini-i-borghi-tra-fiordi-e-murales-da-scoprire-in-famiglia.html"
+        },
+        {
+          "name": {
+            "en": "Torre dello Ziro",
+            "th": "ตอร์เรเดลโลซีโร"
+          },
+          "kind": "views",
+          "area": {
+            "en": "Scala, a walk from Pontone",
+            "th": "สกาลา เดินจากปอนโตเน"
+          },
+          "what": {
+            "en": "A walk of under an hour from Pontone to viewpoints over Amalfi and Atrani and the round tower of Scala's castle",
+            "th": "เดินไม่ถึงชั่วโมงจากปอนโตเนไปจุดชมวิวอมาลฟีและอาตรานี และหอคอยกลมของปราสาทสกาลา"
+          },
+          "why": {
+            "en": "Viewpoints for family photos, and a tower to tell children what the coastal towers were for",
+            "th": "มีจุดถ่ายรูปครอบครัว และหอคอยให้เล่าให้เด็กฟังว่าหอริมฝั่งมีไว้ทำอะไร"
+          },
+          "tip": {
+            "en": "Steps and slopes on the way: go with children who walk well, and carry water",
+            "th": "ทางมีบันไดและทางลาดชัน ไปกับเด็กที่เดินเก่ง และพกน้ำไปด้วย"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Torre dello Ziro, Via Valle delle Ferriere, Pontone, Scala, Italy",
+          "ok": "2026-11",
+          "src": "https://www.pianetamamma.it/il-bambino/trasporto-e-viaggi/costiera-amalfitana-con-i-bambini-alla-scoperta-di-scala-tra-cascate-e-antiche-torri.html"
         }
       ]
     },
@@ -4777,6 +4898,210 @@
           "q": "Palazzo Medici Riccardi, Via Cavour 3, Florence, Italy",
           "ok": "2026-11",
           "src": "https://www.pianetamamma.it/il-bambino/trasporto-e-viaggi/firenze-con-i-bambini-nel-palazzo-dei-medici-alla-scoperta-del-passaggio-segreto.html"
+        },
+        {
+          "name": {
+            "en": "Giardino Bardini",
+            "th": "สวนบาร์ดีนี"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Costa San Giorgio",
+            "th": "กอสตาซานจอร์โจ"
+          },
+          "what": {
+            "en": "A large hillside garden above Florence with about two hundred sculptures, fountains, grottoes and a wisteria pergola",
+            "th": "สวนบนเนินเหนือฟลอเรนซ์ มีรูปปั้นราวสองร้อยชิ้น น้ำพุ ถ้ำ และซุ้มดอกวิสทีเรีย"
+          },
+          "why": {
+            "en": "Statues, thirteen fountains and three grottoes for children to find along the way",
+            "th": "มีรูปปั้น น้ำพุสิบสามแห่ง และถ้ำสามแห่งให้เด็กๆ เดินตามหา"
+          },
+          "tip": {
+            "en": "The slopes are steep in places",
+            "th": "ทางลาดชันในบางช่วง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Giardino Bardini, Costa San Giorgio 2, Florence, Italy",
+          "ok": "2026-11",
+          "src": "https://www.villabardini.it/il-giardino/"
+        },
+        {
+          "name": {
+            "en": "Giardino dei Semplici botanical garden",
+            "th": "สวนพฤกษศาสตร์จาร์ดีโนเดย์เซมปลีชี"
+          },
+          "local": "Orto Botanico Giardino dei Semplici",
+          "kind": "park",
+          "area": {
+            "en": "Via Pier Antonio Micheli",
+            "th": "ถนน Via Pier Antonio Micheli"
+          },
+          "what": {
+            "en": "The university botanical garden founded by the Medici in 1545, with tropical greenhouses, edible-plant beds and a Zen garden",
+            "th": "สวนพฤกษศาสตร์ของมหาวิทยาลัยที่ตระกูลเมดีชีตั้งเมื่อ ค.ศ. 1545 มีเรือนกระจกพืชเขตร้อน แปลงพืชกินได้ และสวนเซน"
+          },
+          "why": {
+            "en": "Greenhouses of tropical plants and beds of edible plants to look at, all on one level",
+            "th": "มีเรือนกระจกพืชเขตร้อนและแปลงพืชกินได้ให้ดู ทุกส่วนอยู่บนพื้นระดับเดียว"
+          },
+          "tip": {
+            "en": "Closed on Mondays; 10:00–16:00 from 26 October to 31 March",
+            "th": "ปิดวันจันทร์ ช่วง 26 ต.ค.–31 มี.ค. เปิด 10:00–16:00"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Giardino dei Semplici, Via Pier Antonio Micheli 3, Florence, Italy",
+          "ok": "2026-11",
+          "src": "https://www.feelflorence.it/en/node/12301"
+        },
+        {
+          "name": {
+            "en": "La Carrozza di Hans play centre",
+            "th": "ลูโดเตกาลาการ์รอซซาดีฮันส์"
+          },
+          "local": "Ludoteca La Carrozza di Hans",
+          "kind": "play",
+          "area": {
+            "en": "Via Canova",
+            "th": "ถนน Via Canova"
+          },
+          "what": {
+            "en": "A city-run children's play centre (ludoteca) with games, reading and workshops",
+            "th": "ศูนย์เล่นของเด็กที่เมืองดูแล (ลูโดเตกา) มีของเล่น มุมอ่านหนังสือ และเวิร์กช็อป"
+          },
+          "why": {
+            "en": "Morning sessions for children aged 0–5 and afternoon sessions for ages 3–14",
+            "th": "ช่วงเช้าสำหรับเด็ก 0–5 ขวบ ช่วงบ่ายสำหรับเด็ก 3–14 ปี"
+          },
+          "tip": {
+            "en": "Booking is recommended; ask by phone during opening hours",
+            "th": "ควรจองก่อน โทรถามได้ในเวลาเปิด"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Ludoteca La Carrozza di Hans, Via Antonio Canova 170/B, Florence, Italy",
+          "ok": "2026-11",
+          "src": "https://educazione.comune.firenze.it/system/files/2026-04/Programma%20Carrozza%20maggio2026_compressed.pdf"
+        },
+        {
+          "name": {
+            "en": "L'Albero di Alice play centre",
+            "th": "ลูโดเตกาลัลเบโรดีอาลีเช"
+          },
+          "local": "Ludoteca L'Albero di Alice",
+          "kind": "play",
+          "area": {
+            "en": "Via del Cavallaccio",
+            "th": "ถนน Via del Cavallaccio"
+          },
+          "what": {
+            "en": "A city-run children's play centre (ludoteca) with games, stories and crafts",
+            "th": "ศูนย์เล่นของเด็กที่เมืองดูแล (ลูโดเตกา) มีของเล่น นิทาน และงานประดิษฐ์"
+          },
+          "why": {
+            "en": "Open weekday mornings and afternoons to children aged 0–14 with an adult, no booking needed",
+            "th": "เปิดเช้าและบ่ายวันธรรมดา เด็ก 0–14 ปีมากับผู้ใหญ่ ไม่ต้องจอง"
+          },
+          "tip": {
+            "en": "Mornings 9:30–12:30; shoes off in the play areas, and no food or toys from outside",
+            "th": "ช่วงเช้าเปิด 9:30–12:30 ถอดรองเท้าในมุมเล่น ห้ามนำอาหารหรือของเล่นจากข้างนอกเข้าไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Ludoteca L'Albero di Alice, Via del Cavallaccio 10, Florence, Italy",
+          "ok": "2026-11",
+          "src": "https://educazione.comune.firenze.it/system/files/2026-03/Albero%20di%20Alice%20Aprile%202026.pdf%20%282%29.pdf"
+        },
+        {
+          "name": {
+            "en": "La Prua play centre",
+            "th": "ลูโดเตกาลาปรูอา"
+          },
+          "local": "Ludoteca La Prua",
+          "kind": "play",
+          "area": {
+            "en": "Via della Sala, Le Piagge",
+            "th": "ถนน Via della Sala ย่านเลเปียจเจ"
+          },
+          "what": {
+            "en": "A city-run children's play centre (ludoteca) in Le Piagge, with a corner for babies and toddlers",
+            "th": "ศูนย์เล่นของเด็กที่เมืองดูแล (ลูโดเตกา) ในย่านเลเปียจเจ มีมุมสำหรับเด็กเล็กและเด็กเตาะแตะ"
+          },
+          "why": {
+            "en": "A space for ages 0–3 on Monday and Wednesday mornings, and homework help for school children in the afternoon",
+            "th": "มีพื้นที่สำหรับเด็ก 0–3 ขวบเช้าวันจันทร์และพุธ และช่วงบ่ายช่วยเด็กนักเรียนทำการบ้าน"
+          },
+          "tip": {
+            "en": "Open weekday afternoons, 16:30–19:30",
+            "th": "เปิดบ่ายวันธรรมดา 16:30–19:30"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Ludoteca La Prua, Via della Sala 2, Florence, Italy",
+          "ok": "2026-11",
+          "src": "https://educazione.comune.firenze.it/istruzione/system/files/2026-06/La%20Prua%20luglio%202026.pdf"
         }
     ]
     },

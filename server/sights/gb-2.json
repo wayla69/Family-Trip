@@ -4269,6 +4269,46 @@
           "book": "none",
           "q": "Aira Force, Aira Green, Ullswater, Penrith, UK",
           "src": "https://www.nationaltrust.org.uk/visit/lake-district/aira-force-and-gowbarrow-park/visiting-aira-force-and-gowbarrrow-park-with-family"
+        },
+        {
+          "name": {
+            "en": "Brantwood",
+            "th": "แบรนต์วูด"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Coniston, on the east shore of Coniston Water",
+            "th": "โคนิสตัน ริมฝั่งตะวันออกของทะเลสาบโคนิสตัน"
+          },
+          "what": {
+            "en": "John Ruskin's house and arts centre, with eight gardens, woodland trails and a lake-shore harbour walk",
+            "th": "บ้านและศูนย์ศิลปะของจอห์น รัสกิน มีสวนแปดแห่ง ทางเดินในป่า และทางเดินริมท่าเรือทะเลสาบ"
+          },
+          "why": {
+            "en": "Activities for all ages, with gardens and woodland trails to explore; the lower gardens suit everyone",
+            "th": "มีกิจกรรมทุกวัย สวนและทางเดินในป่าให้สำรวจ สวนชั้นล่างเดินได้ทุกคน"
+          },
+          "tip": {
+            "en": "House 10:30–15:00, gardens to 15:30; daily in summer, Wednesday to Sunday in winter; the upper gardens are steep",
+            "th": "บ้านเปิด 10:30–15:00 สวนถึง 15:30 หน้าร้อนเปิดทุกวัน หน้าหนาวเปิดพุธ–อาทิตย์ สวนชั้นบนชัน ใส่รองเท้าดีๆ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "≈ £16.50 adults · 16 and under free",
+            "th": "≈ £16.50 ผู้ใหญ่ · อายุไม่เกิน 16 ปีฟรี"
+          },
+          "book": "none",
+          "q": "Brantwood, East of Lake, Coniston LA21 8AD, England",
+          "ok": "2026-11",
+          "src": "https://www.brantwood.org.uk/visit/"
         }
       ]
     },

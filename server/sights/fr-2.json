@@ -1245,6 +1245,47 @@
           "book": "req",
           "q": "Les Thermes de Saint-Gervais Mont Blanc, 355 Allée du Dr Lépinay, 74170 Saint-Gervais-les-Bains, France",
           "src": "https://tourism.saintgervais.com/offers/accueil-familles-aux-bains-du-mont-blanc-saint-gervais-les-bains-en-4402867"
+        },
+        {
+          "name": {
+            "en": "Brévent cable car",
+            "th": "กระเช้าเบรอว็อง"
+          },
+          "local": "Téléphérique du Brévent",
+          "kind": "views",
+          "area": {
+            "en": "Chamonix, up to Planpraz and Le Brévent",
+            "th": "ชาโมนี ขึ้นไปพลองพรากับเลอเบรอว็อง"
+          },
+          "what": {
+            "en": "A cable car up to Planpraz and Le Brévent, with a restaurant terrace at the top",
+            "th": "กระเช้าขึ้นไปพลองพราและเลอเบรอว็อง ข้างบนมีร้านอาหารพร้อมระเบียง"
+          },
+          "why": {
+            "en": "A terrace looking over the Mont Blanc range, and paths from Planpraz in summer",
+            "th": "ระเบียงชมวิวเทือกเขามงบล็อง และหน้าร้อนมีทางเดินออกจากพลองพรา"
+          },
+          "tip": {
+            "en": "Opening hours depend on the weather; check the official site before you go",
+            "th": "เวลาเปิดขึ้นกับสภาพอากาศ เช็กเว็บไซต์ทางการก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Téléphérique du Brévent, 29 Route Henriette d'Angeville, Chamonix-Mont-Blanc, France",
+          "ok": "2026-11",
+          "src": "https://en.chamonix.com/activities/practical-information-about-the-lifts/brevent-cable-car"
         }
       ]
     },
