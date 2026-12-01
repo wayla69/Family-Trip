@@ -768,6 +768,128 @@
           "pram": "part",
           "q": "Musée d'histoire des sciences, Rue de Lausanne 128, 1202 Geneva, Switzerland",
           "src": "https://www.geneve.ch/musee-histoire-sciences"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Parc Malagnou playground",
+            "th": "สนามเด็กเล่นปาร์กมาลาญู"
+          },
+          "local": "Place de jeux Parc Malagnou",
+          "kind": "play",
+          "area": {
+            "en": "Chemin de Roches 18, Eaux-Vives, Geneva",
+            "th": "Chemin de Roches 18 โอวีฟ เจนีวา"
+          },
+          "what": {
+            "en": "A children's play area in the Malagnou park, next to the Natural History Museum",
+            "th": "สนามเด็กเล่นในสวนมาลาญู ติดกับพิพิธภัณฑ์ประวัติศาสตร์ธรรมชาติ"
+          },
+          "why": {
+            "en": "A public play area for children, in a park beside the museum",
+            "th": "สนามเด็กเล่นสาธารณะในสวน อยู่ข้างพิพิธภัณฑ์"
+          },
+          "tip": {
+            "en": "Go for the playground only: the Natural History Museum next door is closed for works",
+            "th": "ไปเล่นที่สนามอย่างเดียว เพราะพิพิธภัณฑ์ประวัติศาสตร์ธรรมชาติข้างๆ ปิดปรับปรุง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "q": "Place de jeux Parc Malagnou, Chemin de Roches 18, Geneva, Switzerland",
+          "src": "https://www.geneve.ch/place-jeux-parc-malagnou"
+        },
+        {
+          "book": "rec",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Portail des Nations",
+            "th": "ปอร์เตย์เดแนซียง"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Place des Nations, Geneva",
+            "th": "Place des Nations เจนีวา"
+          },
+          "what": {
+            "en": "An immersive visitor centre on international cooperation at the entrance of the Palais des Nations",
+            "th": "ศูนย์ผู้เยี่ยมชมแบบเข้าถึงประสบการณ์ เรื่องความร่วมมือระหว่างประเทศ ที่ทางเข้าพาเลส์เดแนซียง"
+          },
+          "why": {
+            "en": "Its immersive displays make the work of the United Nations in Geneva easy to see",
+            "th": "นิทรรศการแบบเข้าถึงประสบการณ์ ทำให้เห็นงานขององค์การสหประชาชาติในเจนีวาได้ง่าย"
+          },
+          "tip": {
+            "en": "Booking is recommended; allow about an hour",
+            "th": "แนะนำให้จอง เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "q": "Portail des Nations, Place des Nations, Geneva, Switzerland",
+          "src": "https://www.geneve.com/en/see-do/attractions/geneva-family-activities"
+        },
+        {
+          "book": "rec",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Geneva Puppet Theatre",
+            "th": "โรงละครหุ่นกระบอกเจนีวา"
+          },
+          "local": "Théâtre des Marionnettes de Genève",
+          "kind": "show",
+          "area": {
+            "en": "Rue Rodo 3, Geneva",
+            "th": "Rue Rodo 3 เจนีวา"
+          },
+          "what": {
+            "en": "A puppet theatre with shows for children; its current show, La Chance !, is for ages 4 and up",
+            "th": "โรงละครหุ่นกระบอกสำหรับเด็ก การแสดงตอนนี้ La Chance ! เหมาะกับอายุ 4 ปีขึ้นไป"
+          },
+          "why": {
+            "en": "Puppet shows for young children, with a sign-language performance on 16 December 2026",
+            "th": "การแสดงหุ่นกระบอกสำหรับเด็กเล็ก มีรอบภาษามือวันที่ 16 ธันวาคม 2026"
+          },
+          "tip": {
+            "en": "Check the programme before you go; some dates are sign-language performances",
+            "th": "เช็กโปรแกรมก่อนไป บางวันเป็นรอบภาษามือ"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "q": "Théâtre des Marionnettes de Genève, Rue Rodo 3, Geneva, Switzerland",
+          "src": "https://www.marionnettes.ch/"
         }
       ]
     },
@@ -965,7 +1087,7 @@
           "name": { "en": "Guided village tour of Zermatt", "th": "ทัวร์เดินชมหมู่บ้านเซอร์แมตต์" },
           "kind": "oldtown",
           "area": { "en": "Village centre", "th": "ใจกลางหมู่บ้าน" },
-          "what": { "en": "A guided walk through the car-free village, its history and the Matterhorn story, from the tourist office", "th": "เดินชมหมู่บ้านปลอดรถยนต์พร้อมไกด์ เล่าประวัติและเรื่องแมตเตอร์ฮอร์น เริ่มที่สำนักงานท่องเที่ยว" },
+          "what": { "en": "A guided walk through the car-free village, its history and the Matterhorn story, from the tourist office", "th": "เดินชมหมู่บ้านปลอดรถยนต์พร้อมไกด์ เล่าประวัติและเรื่องแมทเทอร์ฮอร์น เริ่มที่สำนักงานท่องเที่ยว" },
           "why": { "en": "Flat and short, but mostly talk; best for children of six and over", "th": "ทางเรียบและสั้น แต่ส่วนใหญ่เป็นการเล่าเรื่อง เหมาะกับเด็กอายุ 6 ปีขึ้นไป" },
           "tip": { "en": "English tour on Tuesdays at 16:30, about two hours, starting at the tourist office", "th": "ทัวร์ภาษาอังกฤษวันอังคาร 16:30 ราวสองชั่วโมง เริ่มที่สำนักงานท่องเที่ยว" },
           "ages": [0, 1, 2, 2],
@@ -996,10 +1118,10 @@
           "src": "https://www.zermatt.swiss/en/activities/families/playgrounds"
         },
         {
-          "name": { "en": "Zooom the Matterhorn", "th": "ซูมเดอะแมตเตอร์ฮอร์น" },
+          "name": { "en": "Zooom the Matterhorn", "th": "ซูมเดอะแมทเทอร์ฮอร์น" },
           "kind": "museumkid",
           "area": { "en": "Gornergrat", "th": "กอร์เนอร์กรัต" },
-          "what": { "en": "A multimedia adventure world at the top station of the Gornergrat railway about the Matterhorn", "th": "โลกมัลติมีเดียที่สถานีบนสุดของรถไฟกอร์เนอร์กรัต เล่าเรื่องแมตเตอร์ฮอร์น" },
+          "what": { "en": "A multimedia adventure world at the top station of the Gornergrat railway about the Matterhorn", "th": "โลกมัลติมีเดียที่สถานีบนสุดของรถไฟกอร์เนอร์กรัต เล่าเรื่องแมทเทอร์ฮอร์น" },
           "why": { "en": "Screens and effects under cover give children a warm break at 3,100 m", "th": "จอและเอฟเฟกต์ในร่มให้เด็กพักอบอุ่นที่ความสูง 3,100 เมตร" },
           "tip": { "en": "Open daily 9:45–16:15; price not shown on the page, so check with the railway", "th": "เปิดทุกวัน 9:45–16:15 หน้าเว็บไม่แสดงราคา เช็กกับบริษัทรถไฟ" },
           "ages": [0, 1, 2, 2],
@@ -1016,7 +1138,7 @@
           "name": { "en": "Walk of Climb on Bahnhofstrasse", "th": "วอล์กออฟไคลม์ บนถนนบาห์นฮอฟ" },
           "kind": "culture",
           "area": { "en": "Bahnhofstrasse", "th": "บาห์นฮอฟชตราสเซอ" },
-          "what": { "en": "Nine bronze markers along the main street for the first climbers of the Matterhorn in 1865", "th": "เครื่องหมายสัมฤทธิ์เก้าชิ้นตามถนนสายหลักเพื่อระลึกถึงผู้พิชิตแมตเตอร์ฮอร์นกลุ่มแรกในปี 1865" },
+          "what": { "en": "Nine bronze markers along the main street for the first climbers of the Matterhorn in 1865", "th": "เครื่องหมายสัมฤทธิ์เก้าชิ้นตามถนนสายหลักเพื่อระลึกถึงผู้พิชิตแมทเทอร์ฮอร์นกลุ่มแรกในปี 1865" },
           "why": { "en": "A flat treasure-hunt style stroll children can do on their own legs, with shops and cafés on the way", "th": "เดินเล่นแบบตามหาสมบัติบนทางเรียบ เด็กเดินเองได้ มีร้านค้าและคาเฟ่ระหว่างทาง" },
           "tip": { "en": "Starts at Hotel Monte Rosa", "th": "เริ่มที่โรงแรมมอนเตโรซา" },
           "ages": [1, 2, 2, 1],
@@ -1052,7 +1174,7 @@
           },
           "kind": "nature",
           "area": {
-            "th": "บนทางเดินจากฟูรีลงมาหมู่บ้าน แซร์มัท",
+            "th": "บนทางเดินจากฟูรีลงมาหมู่บ้าน เซอร์แมท",
             "en": "on the trail from Furi down to the village, Zermatt"
           },
           "what": {
@@ -1109,6 +1231,87 @@
           "pram": "part",
           "q": "Furi, 3920 Zermatt, Switzerland",
           "src": "https://zermatt.swiss/en/p/hamlet-of-furi-01tVj000005DmVSIA0"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Winkelmatten playground",
+            "th": "สนามเด็กเล่นวิงเคิลแมทเทิน"
+          },
+          "local": "Spielplatz Winkelmatten",
+          "kind": "play",
+          "area": {
+            "en": "Staldenstrasse 112, Winkelmatten, Zermatt",
+            "th": "Staldenstrasse 112 วิงเคิลแมทเทิน เซอร์แมท"
+          },
+          "what": {
+            "en": "Slides, swings, climbing frames, more than 8 play features",
+            "th": "สไลเดอร์ ชิงช้า โครงปีนป่าย มีอุปกรณ์เล่นมากกว่า 8 อย่าง"
+          },
+          "why": {
+            "en": "Quiet zone with a view of the Matterhorn",
+            "th": "โซนเงียบสงบ เห็นวิวแมทเทอร์ฮอร์น"
+          },
+          "tip": {
+            "en": "WC and restaurants nearby; partly shaded. In winter it may lie under snow",
+            "th": "มีห้องน้ำและร้านอาหารใกล้ๆ มีร่มเงาบางส่วน หน้าหนาวอาจมีหิมะปกคลุม"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "yes",
+          "q": "Spielplatz Winkelmatten, Staldenstrasse 112, Zermatt, Switzerland",
+          "src": "https://zermatt.swiss/en/p/winkelmatten-playground-01tVj000005Dpt3IAC"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Täsch playground",
+            "th": "สนามเด็กเล่นเทช"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Weriweg 38, Täsch, where the car-free Zermatt shuttle train starts",
+            "th": "Weriweg 38 เทช จุดขึ้นรถไฟรับส่งไปเซอร์แมทซึ่งไม่มีรถยนต์"
+          },
+          "what": {
+            "en": "A village playground with slides, swings, climbing frames, tables and benches",
+            "th": "สนามเด็กเล่นของหมู่บ้าน มีสไลเดอร์ ชิงช้า โครงปีนป่าย โต๊ะและม้านั่ง"
+          },
+          "why": {
+            "en": "Idyllic location; pushchair-accessible",
+            "th": "ทำเลสงบน่ารัก รถเข็นเด็กเข้าได้"
+          },
+          "tip": {
+            "en": "Partly shaded. In winter it may lie under snow",
+            "th": "มีร่มเงาบางส่วน หน้าหนาวอาจมีหิมะปกคลุม"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            0
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "yes",
+          "q": "Täsch playground, Weriweg 38, Täsch, Switzerland",
+          "src": "https://zermatt.swiss/en/p/taesch-playground-01tVj000005DilGIAS"
         }
       ]
     },
