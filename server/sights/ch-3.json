@@ -687,6 +687,87 @@
           },
           "q": "Pataugeoire du parc des Franchises, Av. de Châtelaine, Genève",
           "ok": "2026-11"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Parc Mon Repos",
+            "th": "ปาร์กมงเรอโป"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Rue de Lausanne, right bank of the lake",
+            "th": "Rue de Lausanne ฝั่งขวาของทะเลสาบ"
+          },
+          "what": {
+            "en": "A park on the right bank of the lake, with views over the harbour and the Jet d'Eau",
+            "th": "สวนสาธารณะฝั่งขวาของทะเลสาบ มองเห็นท่าเรือและน้ำพุเฌอโดว์"
+          },
+          "why": {
+            "en": "Views of the harbour and the Jet d'Eau, with the Alps in the background",
+            "th": "วิวท่าเรือและน้ำพุเฌอโดว์ มีเทือกเขาแอลป์เป็นฉากหลัง"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "q": "Parc Mon Repos, Rue de Lausanne, 1202 Geneva, Switzerland",
+          "src": "https://www.geneve.com/en/see-do/attractions/a-family-weekend-in-geneva"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Musée d'histoire des sciences",
+            "th": "พิพิธภัณฑ์ประวัติศาสตร์วิทยาศาสตร์ เจนีวา"
+          },
+          "local": "Musée d'histoire des sciences",
+          "kind": "museum",
+          "area": {
+            "en": "Villa Bartholoni, Perle du Lac park, Rue de Lausanne 128",
+            "th": "วิลลาบาร์โทโลนี สวนแปร์ลดูแลก Rue de Lausanne 128"
+          },
+          "what": {
+            "en": "Old scientific instruments from the cabinets of Geneva scholars of the 17th to 19th centuries",
+            "th": "เครื่องมือวิทยาศาสตร์เก่าจากห้องสะสมของนักวิชาการเจนีวาศตวรรษที่ 17 ถึง 19"
+          },
+          "why": {
+            "en": "It sits in a 19th-century villa inside the Perle du Lac park",
+            "th": "ตั้งอยู่ในวิลลาศตวรรษที่ 19 ภายในสวนแปร์ลดูแลก"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "q": "Musée d'histoire des sciences, Rue de Lausanne 128, 1202 Geneva, Switzerland",
+          "src": "https://www.geneve.ch/musee-histoire-sciences"
         }
       ]
     },
@@ -988,6 +1069,46 @@
           },
           "q": "Gornerschlucht, Zermatt",
           "ok": "2026-11"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Furi hamlet",
+            "th": "หมู่บ้านฟูรี"
+          },
+          "kind": "oldtown",
+          "area": {
+            "en": "Furi, above Zermatt (1,867 m), reached by cable car",
+            "th": "ฟูรี เหนือเซอร์แมท (1,867 เมตร) ขึ้นกระเช้าไป"
+          },
+          "what": {
+            "en": "A former summer-pasture hamlet with old Walser mountain houses, barns and granaries",
+            "th": "หมู่บ้านทุ่งหญ้าฤดูร้อนเดิม มีบ้านภูเขาแบบวอลเซอร์ โรงนา และยุ้งฉางเก่า"
+          },
+          "why": {
+            "en": "Today it has developed into an adventure world for the whole family, with restaurants and a hotel to linger in",
+            "th": "ปัจจุบันเป็นโลกผจญภัยสำหรับทั้งครอบครัว มีร้านอาหารและโรงแรมให้แวะพัก"
+          },
+          "tip": {
+            "en": "Reached by cable car; in winter it is in the ski area. Entry is free, though some things may need a ticket",
+            "th": "ขึ้นกระเช้าไป ฤดูหนาวอยู่ในเขตสกี เข้าชมฟรี แต่บางอย่างอาจต้องมีตั๋ว"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "q": "Furi, 3920 Zermatt, Switzerland",
+          "src": "https://zermatt.swiss/en/p/hamlet-of-furi-01tVj000005DmVSIA0"
         }
       ]
     },

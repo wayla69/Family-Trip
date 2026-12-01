@@ -301,6 +301,88 @@
           },
           "q": "Waldbachstrub wasserfall, Echerntalweg, Hallstatt",
           "ok": "2026-11"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Gosauer Kinderspielplatz",
+            "th": "สนามเด็กเล่นโกเซา"
+          },
+          "local": "Gosauer Kinderspielplatz",
+          "kind": "play",
+          "area": {
+            "en": "Vordertalstraße 30, Gosau",
+            "th": "Vordertalstraße 30 โกเซา"
+          },
+          "what": {
+            "en": "A free playground in Gosau with swings, slides and seesaws, and a volleyball and football pitch nearby",
+            "th": "สนามเด็กเล่นฟรีในโกเซา มีชิงช้า สไลเดอร์ และกระดานหกกับสนามวอลเลย์บอลและฟุตบอลใกล้ๆ"
+          },
+          "why": {
+            "en": "The page says it suits children of every age group",
+            "th": "เว็บไซต์ระบุว่าเหมาะกับเด็กทุกช่วงวัย"
+          },
+          "tip": {
+            "en": "Open daily, depending on the weather",
+            "th": "เปิดทุกวัน ขึ้นอยู่กับสภาพอากาศ"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "yes",
+          "q": "Gosauer Kinderspielplatz, Vordertalstraße 30, Gosau, Austria",
+          "src": "https://www.salzkammergut.at/oesterreich-poi/detail/430014274/gosauer-kinderspielplatz.html"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Kinderspielplatz im Kurpark",
+            "th": "สนามเด็กเล่นในคูร์พาร์ค บาดโกอิเซิร์น"
+          },
+          "local": "Kinderspielplatz im Kurpark",
+          "kind": "play",
+          "area": {
+            "en": "Kurparkstraße, Bad Goisern am Hallstättersee",
+            "th": "Kurparkstraße บาดโกอิเซิร์น"
+          },
+          "what": {
+            "en": "A playground in the centre of Bad Goisern with a climbing frame, a swing, a slide and a 20 m plate swing, and a low ropes course with ten stations",
+            "th": "สนามเด็กเล่นกลางบาดโกอิเซิร์น มีโครงปีน ชิงช้า สไลเดอร์ ชิงช้าแผ่นยาว 20 เมตร และทางเชือกต่ำสิบจุด"
+          },
+          "why": {
+            "en": "Parking near the playground is free, and it is a relaxed spot in the middle of town",
+            "th": "ที่จอดรถใกล้สนามเด็กเล่นฟรี และเป็นที่ผ่อนคลายกลางเมือง"
+          },
+          "tip": {
+            "en": "Can be used all year round, depending on the weather",
+            "th": "ใช้ได้ตลอดปี ขึ้นอยู่กับสภาพอากาศ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "yes",
+          "q": "Kinderspielplatz im Kurpark, Kurparkstraße, Bad Goisern am Hallstättersee, Austria",
+          "src": "https://dachstein.salzkammergut.at/informieren/unser-welterbe/oesterreich-poi/detail/430014275/kinderspielplatz-im-kurpark.html"
         }
     ]
     },
@@ -858,6 +940,290 @@
           },
           "q": "Spielplatz Franz-Josef-Kai, Salzburg",
           "ok": "2026-11"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Kletterhalle Salzburg",
+            "th": "คลีตเตอร์ฮัลเลอ ซัลซ์บูร์ก"
+          },
+          "local": "Kletter- und Boulderhalle Salzburg",
+          "kind": "play",
+          "area": {
+            "en": "Wasserfeldstraße 23, Salzburg",
+            "th": "Wasserfeldstraße 23 ซัลซ์บูร์ก"
+          },
+          "what": {
+            "en": "A climbing centre with 2,500 m2 of climbing and bouldering space and a climbing shop",
+            "th": "ศูนย์ปีนผาในร่มพื้นที่ปีนและโบลเดอริ่ง 2,500 ตารางเมตร พร้อมร้านอุปกรณ์ปีนผา"
+          },
+          "why": {
+            "en": "A special children's area with handholds made mainly of animal shapes",
+            "th": "มีโซนเด็กโดยเฉพาะ จุดเกาะส่วนใหญ่เป็นรูปสัตว์"
+          },
+          "tip": {
+            "en": "No need to register in advance",
+            "th": "ไม่ต้องลงทะเบียนล่วงหน้า"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "q": "Kletterhalle Salzburg, Wasserfeldstraße 23, Salzburg, Austria",
+          "src": "https://www.salzburg.info/PDF/01_Salzburg/Familie/salzburg_for_children_and_teens.pdf"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Sport-Oase Salzburg",
+            "th": "สปอร์ต-โอเอเซอ ซัลซ์บูร์ก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Münchner Bundesstraße 114c, Salzburg",
+            "th": "Münchner Bundesstraße 114c ซัลซ์บูร์ก"
+          },
+          "what": {
+            "en": "An indoor playground with a large climbing tower, slides, a trampoline, a small electric go-kart track and a toddler area, plus bowling and minigolf",
+            "th": "สนามเด็กเล่นในร่ม มีหอปีนใหญ่ สไลเดอร์ แทรมโปลีน สนามโกคาร์ตไฟฟ้าเล็ก และมุมเด็กเล็ก พร้อมโบว์ลิ่งและมินิกอล์ฟ"
+          },
+          "why": {
+            "en": "Its own playground for the little ones, a space to run in on a rainy day",
+            "th": "มีสนามเล่นสำหรับเด็กเล็ก เป็นที่วิ่งเล่นในวันฝนตก"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "q": "Sport-Oase Salzburg, Münchner Bundesstraße 114c, Salzburg, Austria",
+          "src": "https://www.salzburg.info/PDF/01_Salzburg/Familie/salzburg_for_children_and_teens.pdf"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Müllner Schanze playground and climbing course",
+            "th": "สนามเด็กเล่นและทางปีนมึลเนอร์ชานเซอ"
+          },
+          "local": "Kletterparcours Müllner Schanze",
+          "kind": "play",
+          "area": {
+            "en": "Am Mönchsberg 26, above Mülln Church",
+            "th": "Am Mönchsberg 26 เหนือโบสถ์มึลน์"
+          },
+          "what": {
+            "en": "A natural rock-climbing wall over 10 m high with 12 routes, plus a rope course with two slacklines and four connected rope devices",
+            "th": "กำแพงหินธรรมชาติสูงกว่า 10 เมตร 12 เส้นทาง และทางเชือกที่มีสแลกไลน์สองเส้นกับอุปกรณ์เชือกเชื่อมกันสี่ชิ้น"
+          },
+          "why": {
+            "en": "Climbing, shimmying and balancing is the name of the game on the rope course",
+            "th": "ทางเชือกให้ปีน เลื้อย และทรงตัว"
+          },
+          "tip": {
+            "en": "Bring your own rope, climbing shoes, harness and helmet",
+            "th": "เตรียมเชือก รองเท้าปีนผา สายรัดตัว และหมวกกันกระแทกมาเอง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "q": "Müllner Schanze, Am Mönchsberg 26, Salzburg, Austria",
+          "src": "https://www.salzburg.info/PDF/01_Salzburg/Familie/salzburg_for_children_and_teens.pdf"
+        },
+        {
+          "book": "req",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Kartworld Salzburg",
+            "th": "คาร์ตเวิลด์ ซัลซ์บูร์ก"
+          },
+          "kind": "ride",
+          "area": {
+            "en": "Anton-Graf-Straße 7, Salzburg",
+            "th": "Anton-Graf-Straße 7 ซัลซ์บูร์ก"
+          },
+          "what": {
+            "en": "An indoor go-karting centre for all ages, with a separate kids' go-kart school for children from 110 cm",
+            "th": "ศูนย์โกคาร์ตในร่มสำหรับทุกวัย มีโรงเรียนโกคาร์ตเด็กแยกต่างหากสำหรับเด็กสูงตั้งแต่ 110 ซม."
+          },
+          "why": {
+            "en": "A separate kids' go-kart school for smaller children",
+            "th": "มีโรงเรียนโกคาร์ตเด็กแยกสำหรับเด็กตัวเล็ก"
+          },
+          "tip": {
+            "en": "Telephone reservation required",
+            "th": "ต้องจองทางโทรศัพท์"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "no",
+          "q": "Kartworld Salzburg, Anton-Graf-Straße 7, Salzburg, Austria",
+          "src": "https://www.salzburg.info/PDF/01_Salzburg/Familie/salzburg_for_children_and_teens.pdf"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Scavenger Salzburg",
+            "th": "สกาเวนเจอร์ ซัลซ์บูร์ก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Sterneckstraße 19, Salzburg",
+            "th": "Sterneckstraße 19 ซัลซ์บูร์ก"
+          },
+          "what": {
+            "en": "Escape-room games for all ages, each room with its own motto and difficulty, played as a team within one hour",
+            "th": "เกมห้องปริศนาสำหรับทุกวัย แต่ละห้องมีธีมและระดับความยากของตัวเอง เล่นเป็นทีมภายในหนึ่งชั่วโมง"
+          },
+          "why": {
+            "en": "Puzzles that use the senses and skills of every player",
+            "th": "ปริศนาที่ใช้ประสาทสัมผัสและทักษะของผู้เล่นทุกคน"
+          },
+          "tip": {
+            "en": "Children from 6 pay admission; up to 14 need an adult companion",
+            "th": "เด็กอายุ 6 ปีขึ้นไปต้องซื้อบัตร และอายุไม่เกิน 14 ปีต้องมีผู้ใหญ่ไปด้วย"
+          },
+          "ages": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "no",
+          "q": "Scavenger, Sterneckstraße 19, Salzburg, Austria",
+          "src": "https://www.salzburg.info/PDF/01_Salzburg/Familie/salzburg_for_children_and_teens.pdf"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Eisarena Salzburg",
+            "th": "ไอซ์อารีนา ซัลซ์บูร์ก"
+          },
+          "local": "Eisarena im Volksgarten",
+          "kind": "play",
+          "area": {
+            "en": "Hermann-Bahr-Promenade 2, Salzburg",
+            "th": "Hermann-Bahr-Promenade 2 ซัลซ์บูร์ก"
+          },
+          "what": {
+            "en": "Two artificial ice rinks, one indoor and one covered outdoor, with skate rental and blade sharpening",
+            "th": "ลานสเก็ตน้ำแข็งเทียมสองลาน ในร่มหนึ่ง กลางแจ้งมีหลังคาหนึ่ง มีเช่ารองเท้าสเก็ตและลับใบมีด"
+          },
+          "why": {
+            "en": "Skating to lively background music, whatever the weather",
+            "th": "สเก็ตไปกับเพลงสนุกๆ ไม่ว่าอากาศแบบไหน"
+          },
+          "tip": {
+            "en": "Open 1 October to mid-March; open-air skating from mid-December to end of February",
+            "th": "เปิดตั้งแต่ 1 ตุลาคมถึงกลางมีนาคม สเก็ตกลางแจ้งตั้งแต่กลางธันวาคมถึงปลายกุมภาพันธ์"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "no",
+          "q": "Eisarena Salzburg, Hermann-Bahr-Promenade 2, Salzburg, Austria",
+          "src": "https://www.salzburg.info/PDF/01_Salzburg/Familie/salzburg_for_children_and_teens.pdf"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Salzburg Christmas Museum",
+            "th": "พิพิธภัณฑ์คริสต์มาสซัลซ์บูร์ก"
+          },
+          "local": "Salzburger Weihnachtsmuseum",
+          "kind": "museumkid",
+          "area": {
+            "en": "Mozartplatz 2, Salzburg",
+            "th": "Mozartplatz 2 ซัลซ์บูร์ก"
+          },
+          "what": {
+            "en": "A museum of Christmas traditions with nostalgic ornaments and toys from a hundred years ago",
+            "th": "พิพิธภัณฑ์ประเพณีคริสต์มาส มีเครื่องประดับและของเล่นเก่าจากเมื่อร้อยปีก่อน"
+          },
+          "why": {
+            "en": "Children explore festive traditions through playful discovery",
+            "th": "เด็กๆ ได้สำรวจประเพณีเทศกาลผ่านการเล่นและค้นหา"
+          },
+          "tip": {
+            "en": "Next to the Mozart monument and the Christmas market",
+            "th": "อยู่ข้างอนุสาวรีย์โมสาร์ทและตลาดคริสต์มาส"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "q": "Salzburger Weihnachtsmuseum, Mozartplatz 2, Salzburg, Austria",
+          "src": "https://www.salzburg.info/PDF/01_Salzburg/Familie/salzburg_for_children_and_teens.pdf"
         }
     ]
     },
@@ -1312,6 +1678,248 @@
           },
           "q": "Monki Park, Millennium City, Wien",
           "ok": "2026-11"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Prater-Ranch Jesuitenwiese playground",
+            "th": "สนามเด็กเล่นปราเตอร์-แรนช์ เยซูอิเทนวีเซอ"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Rustenschacherallee 42, Prater, Vienna",
+            "th": "Rustenschacherallee 42 ปราเตอร์ เวียนนา"
+          },
+          "what": {
+            "en": "A Wild West-style playground on the Jesuitenwiese meadow in the Prater, with a castle, a slide and a cable-car seat ride",
+            "th": "สนามเด็กเล่นสไตล์คาวบอยบนทุ่งเยซูอิเทนวีเซอในปราเตอร์ มีปราสาท สไลเดอร์ และที่นั่งกระเช้าไต่ข้ามทุ่ง"
+          },
+          "why": {
+            "en": "Children climb the castle, speed down a 30-metre slide and ride the cable-car seats; a nine-metre pendulum swing too",
+            "th": "เด็กๆ ปีนปราสาท ไถลสไลเดอร์ยาว 30 เมตร นั่งกระเช้า และมีชิงช้าลูกตุ้มสูงเก้าเมตร"
+          },
+          "tip": {
+            "en": "In winter a snow cannon makes the hill into a toboggan run",
+            "th": "ฤดูหนาวมีปืนทำหิมะทำให้เนินเป็นทางเลื่อนหิมะ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "q": "Prater-Ranch Jesuitenwiese, Rustenschacherallee 42, Prater, Vienna, Austria",
+          "src": "https://www.wien.info/en/all-of-vienna/families/outdoor/playgrounds-355404"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Waldspielplatz Cobenzl",
+            "th": "สนามเด็กเล่นในป่าโคเบนเซิล"
+          },
+          "local": "Waldspielplatz Cobenzl",
+          "kind": "play",
+          "area": {
+            "en": "Am Cobenzl, 1190 Vienna",
+            "th": "Am Cobenzl 1190 เวียนนา"
+          },
+          "what": {
+            "en": "A forest playground on the Cobenzl hill with balancing stations, a climbing tower and wooden seesaws",
+            "th": "สนามเด็กเล่นในป่าบนเนินโคเบนเซิล มีจุดทรงตัว หอปีน และกระดานหกไม้"
+          },
+          "why": {
+            "en": "An organ that plays the sounds of the forest, a climbing tower, wooden seesaws, and a view over Vienna",
+            "th": "มีออร์แกนที่เล่นเสียงป่า หอปีน กระดานหกไม้ และวิวเมืองเวียนนา"
+          },
+          "tip": {
+            "en": "Check the opening times before you go",
+            "th": "เช็กเวลาเปิดก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "q": "Waldspielplatz Cobenzl, Am Cobenzl, 1190 Vienna, Austria",
+          "src": "https://www.wien.info/en/all-of-vienna/families/outdoor/playgrounds-355404"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Kurpark Oberlaa",
+            "th": "คูร์พาร์ค โอเบอร์ลา"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Kurbadstraße 10, next to Therme Wien",
+            "th": "Kurbadstraße 10 ข้างเทอร์เม เวียน"
+          },
+          "what": {
+            "en": "A 100-hectare spa park with a petting zoo, two playgrounds and an extensive climbing garden",
+            "th": "สวนสปาขนาด 100 เฮกตาร์ มีสวนสัตว์เปิดให้ลูบ สนามเด็กเล่นสองแห่ง และสวนปีนกว้างขวาง"
+          },
+          "why": {
+            "en": "The petting zoo animals, a bouncy castle and tree houses in the playgrounds",
+            "th": "มีสัตว์ให้ลูบ ปราสาทเด้ง และบ้านต้นไม้ในสนามเด็กเล่น"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "q": "Kurpark Oberlaa, Kurbadstraße 10, 1100 Vienna, Austria",
+          "src": "https://www.wien.info/en/all-of-vienna/families/outdoor/playgrounds-355404"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Rathauspark playground",
+            "th": "สนามเด็กเล่นราทเฮาส์พาร์ค"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Rathausplatz, 1010 Vienna",
+            "th": "Rathausplatz 1010 เวียนนา"
+          },
+          "what": {
+            "en": "A playground in the Rathauspark with numerous play zones, including a wet sand area, in a green setting",
+            "th": "สนามเด็กเล่นในราทเฮาส์พาร์ค มีโซนเล่นหลายแบบ รวมถึงมุมทรายเปียก ท่ามกลางสีเขียว"
+          },
+          "why": {
+            "en": "Numerous play zones including a wet sand area in the lush greenery",
+            "th": "มีโซนเล่นหลายแบบ รวมถึงมุมทรายเปียก ท่ามกลางต้นไม้"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            2,
+            2,
+            1,
+            0
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "q": "Spielplatz am Rathausplatz, Rathauspark, 1010 Vienna, Austria",
+          "src": "https://www.wien.info/en/all-of-vienna/families/outdoor/playgrounds-355404"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Liechtensteinpark playground",
+            "th": "สนามเด็กเล่นลิกเตนชไตน์พาร์ค"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Liechtensteinstraße 48, 1090 Vienna",
+            "th": "Liechtensteinstraße 48 1090 เวียนนา"
+          },
+          "what": {
+            "en": "A large playground in the Liechtensteinpark with many different types of play equipment and a volleyball court",
+            "th": "สนามเด็กเล่นใหญ่ในลิกเตนชไตน์พาร์ค มีเครื่องเล่นหลายแบบและสนามวอลเลย์บอล"
+          },
+          "why": {
+            "en": "Many different types of play equipment on a large playground",
+            "th": "เครื่องเล่นหลายแบบในสนามกว้าง"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "q": "Spielplatz Liechtensteinpark, Liechtensteinstraße 48, 1090 Vienna, Austria",
+          "src": "https://www.wien.info/en/all-of-vienna/families/outdoor/playgrounds-355404"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Landgut Wien Cobenzl children's farm",
+            "th": "ฟาร์มเด็กลันด์กุทเวียน โคเบนเซิล"
+          },
+          "local": "Landgut Wien Cobenzl",
+          "kind": "farm",
+          "area": {
+            "en": "Am Cobenzl 96a, 1190 Vienna",
+            "th": "Am Cobenzl 96a 1190 เวียนนา"
+          },
+          "what": {
+            "en": "Vienna's first city farm, an organic demonstration farm with stalls for each kind of animal and a nature trail",
+            "th": "ฟาร์มในเมืองแห่งแรกของเวียนนา เป็นฟาร์มอินทรีย์ตัวอย่าง มีคอกสัตว์แต่ละชนิดและเส้นทางธรรมชาติ"
+          },
+          "why": {
+            "en": "Children see farm animals up close, go on stall tours, see a beehive and walk the nature trail with aroma stations and a snack bush",
+            "th": "เด็กๆ ดูสัตว์ฟาร์มใกล้ๆ เดินชมคอก ดูรังผึ้ง และเดินเส้นทางธรรมชาติที่มีจุดดมกลิ่นกับพุ่มขนม"
+          },
+          "tip": {
+            "en": "The nature trail is open from spring to autumn",
+            "th": "เส้นทางธรรมชาติเปิดตั้งแต่ฤดูใบไม้ผลิถึงใบไม้ร่วง"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "q": "Landgut Wien Cobenzl, Am Cobenzl 96a, 1190 Vienna, Austria",
+          "src": "https://www.wien.info/en/see-do/families/outdoor/childrens-farm-342588"
         }
     ]
     }
