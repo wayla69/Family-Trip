@@ -1,5 +1,5 @@
 {
-  "town": "eu (Europe round 23: places to eat in Vienna, Bruges, Salzburg, the Amalfi Coast, Sicily, Mont-Saint-Michel, Hamburg, Strasbourg, Zurich; things to do in Florence, Venice, the Amalfi Coast, Strasbourg, Rothenburg, the French Alps, Mont-Saint-Michel, the Lake District)",
+  "town": "eu (Europe round 23: places to eat in Vienna, Bruges, Salzburg, the Amalfi Coast, Sicily, Mont-Saint-Michel, Hamburg, Strasbourg, Zurich; things to do in Florence, the Amalfi Coast, Rothenburg, the French Alps, the Lake District)",
   "kind": "added",
   "checked": "2026-12-01",
   "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs (rows the checker could not read checked against the agent's saved copy) -> every place opened on Google Maps on 1 Dec 2026 by checker agents, kept only when open, the same name and in the town -> Thai and English by writer agents to docs/STYLE.md.",
@@ -142,12 +142,6 @@
           "name": "Le Triskell",
           "src": "https://www.ot-montsaintmichel.com/en/restaurant/le-triskell/"
         }
-      ],
-      "do": [
-        {
-          "name": "Pointe de Roche Torin",
-          "src": "https://www.enfant-en-voyage.com/mont-saint-michel-en-famille/"
-        }
       ]
     },
     "fr-strasbourg": {
@@ -155,58 +149,6 @@
         {
           "name": "Coffee Stub",
           "src": "https://www.lonelyplanet.fr/article/11-coffee-shops-et-cafes-incontournables-strasbourg"
-        }
-      ],
-      "do": [
-        {
-          "name": "Archaeological Museum, Palais Rohan",
-          "src": "https://kidsareatrip.com/things-to-do-in-strasbourg-with-kids/"
-        },
-        {
-          "name": "Museum of Decorative Arts, Palais Rohan",
-          "src": "https://kidsareatrip.com/things-to-do-in-strasbourg-with-kids/"
-        },
-        {
-          "name": "European Parliament",
-          "src": "https://kidsareatrip.com/things-to-do-in-strasbourg-with-kids/"
-        }
-      ]
-    },
-    "it-amalfi": {
-      "eat": [
-        {
-          "name": "Semola Pasta Bar",
-          "src": "https://mamalovesitaly.com/sorrento-with-kids/"
-        },
-        {
-          "name": "Nalù Trattoria Italiana",
-          "src": "https://mamalovesitaly.com/sorrento-with-kids/"
-        },
-        {
-          "name": "Trattoria dei Mori",
-          "src": "https://mamalovesitaly.com/sorrento-with-kids/"
-        },
-        {
-          "name": "Ndulì Osteria di Mare",
-          "src": "https://mamalovesitaly.com/sorrento-with-kids/"
-        }
-      ],
-      "do": [
-        {
-          "name": "Vallone dei Mulini, Sorrento",
-          "src": "https://www.pianetamamma.it/il-bambino/trasporto-e-viaggi/sorrento-con-i-bambini-il-canyon-nascosto-in-citta-che-sembra-un-libro-davventure.html"
-        },
-        {
-          "name": "Cloister of San Francesco, Sorrento",
-          "src": "https://www.viaggiapiccoli.com/sorrento-con-i-bambini/"
-        },
-        {
-          "name": "Marina di Praia",
-          "src": "https://www.pianetamamma.it/il-bambino/trasporto-e-viaggi/costiera-amalfitana-con-i-bambini-i-borghi-tra-fiordi-e-murales-da-scoprire-in-famiglia.html"
-        },
-        {
-          "name": "Torre dello Ziro",
-          "src": "https://www.pianetamamma.it/il-bambino/trasporto-e-viaggi/costiera-amalfitana-con-i-bambini-alla-scoperta-di-scala-tra-cascate-e-antiche-torri.html"
         }
       ]
     },
@@ -250,6 +192,22 @@
         }
       ]
     },
+    "it-amalfi": {
+      "do": [
+        {
+          "name": "Vallone dei Mulini, Sorrento",
+          "src": "https://www.pianetamamma.it/il-bambino/trasporto-e-viaggi/sorrento-con-i-bambini-il-canyon-nascosto-in-citta-che-sembra-un-libro-davventure.html"
+        },
+        {
+          "name": "Marina di Praia",
+          "src": "https://www.pianetamamma.it/il-bambino/trasporto-e-viaggi/costiera-amalfitana-con-i-bambini-i-borghi-tra-fiordi-e-murales-da-scoprire-in-famiglia.html"
+        },
+        {
+          "name": "Torre dello Ziro",
+          "src": "https://www.pianetamamma.it/il-bambino/trasporto-e-viaggi/costiera-amalfitana-con-i-bambini-alla-scoperta-di-scala-tra-cascate-e-antiche-torri.html"
+        }
+      ]
+    },
     "it-florence": {
       "do": [
         {
@@ -271,26 +229,6 @@
         {
           "name": "La Prua play centre",
           "src": "https://educazione.comune.firenze.it/istruzione/system/files/2026-06/La%20Prua%20luglio%202026.pdf"
-        }
-      ]
-    },
-    "it-venice": {
-      "do": [
-        {
-          "name": "Giardino Papadopoli",
-          "src": "https://www.viaggiapiccoli.com/?p=91012"
-        },
-        {
-          "name": "Serra dei Giardini greenhouse",
-          "src": "https://www.marcieinmommyland.com/things-to-do-in-venice-with-kids/"
-        },
-        {
-          "name": "Murano island",
-          "src": "https://www.viaggiapiccoli.com/en/murano-burano-torcello-with-kids/"
-        },
-        {
-          "name": "Torcello island",
-          "src": "https://www.viaggiapiccoli.com/en/murano-burano-torcello-with-kids/"
         }
       ]
     }
@@ -339,7 +277,20 @@
       "Piazza della Vittoria (not found on Maps)",
       "Museo della pesca e della colatura (no Maps page of its own (inside the Cetara tower))",
       "Voie Verte (source is an affiliate guide site)",
-      "Cleeve Hill (already in the library)"
+      "Cleeve Hill (already in the library)",
+      "Semola Pasta Bar (source carries affiliate links (mamalovesitaly))",
+      "Nalu Trattoria Italiana (source carries affiliate links (mamalovesitaly))",
+      "Trattoria dei Mori (source carries affiliate links (mamalovesitaly))",
+      "Nduli Osteria di Mare (source carries affiliate links (mamalovesitaly))",
+      "Chiostro di San Francesco (source carries affiliate links (viaggiapiccoli))",
+      "Giardino Papadopoli (source carries affiliate links (viaggiapiccoli))",
+      "Murano (source carries affiliate links (viaggiapiccoli))",
+      "Torcello (source carries affiliate links (viaggiapiccoli))",
+      "Serra dei Giardini Greenhouse (source carries affiliate links (marcieinmommyland))",
+      "Archaeological Museum (basement) (source carries affiliate links (kidsareatrip))",
+      "Museum of Decorative Arts (source carries affiliate links (kidsareatrip))",
+      "European Parliament (source carries affiliate links (kidsareatrip))",
+      "Pointe de la Roche-Thorin (source carries affiliate links (enfant-en-voyage))"
     ]
   }
 }
