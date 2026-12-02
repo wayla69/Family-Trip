@@ -1204,6 +1204,47 @@
           "book": "none",
           "q": "Utvrda Fortica, Otočac",
           "src": "https://discover-otocac.com/en/discover/fortica-fortress"
+        },
+        {
+          "name": {
+            "en": "Deer Valley Ranch (Ranč Dolina Jelena)",
+            "th": "ดีร์แวลลีย์แรนช์ (รานช์ โดลินา เยเลนา)"
+          },
+          "local": "Ranč Dolina Jelena",
+          "kind": "farm",
+          "area": {
+            "en": "Drežnik Grad, near Rastoke and the Plitvice lakes",
+            "th": "เดรจนิกกราด ใกล้ราสโตเกะและทะเลสาบปลิตวิเซ"
+          },
+          "what": {
+            "en": "An outdoor ranch of about 15 hectares with over 100 wild animals, where roe deer, does and moose eat from the hand",
+            "th": "ฟาร์มกลางแจ้งราว 15 เฮกตาร์ มีสัตว์ป่ากว่า 100 ตัว กวางโรและกวางมูสกินอาหารจากมือได้"
+          },
+          "why": {
+            "en": "Children can feed the deer by hand; the family pays special attention to children with developmental difficulties",
+            "th": "เด็ก ๆ ป้อนอาหารกวางด้วยมือได้ และเจ้าของใส่ใจเป็นพิเศษกับเด็กที่มีความท้าทายด้านพัฒนาการ"
+          },
+          "tip": {
+            "en": "Closed on Mondays; book several days ahead by email or phone; the tour lasts about an hour and a half",
+            "th": "ปิดวันจันทร์ จองล่วงหน้าหลายวันทางอีเมลหรือโทรศัพท์ ทัวร์ใช้เวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "req",
+          "q": "Ranch Valley Jelena / Deer Valley Ranch, D217 137, 47246 Drežnik Grad, Croatia",
+          "ok": "2026-12",
+          "src": "https://visitkarlovaccounty.hr/en/details/ranch-dolina-jelena,174.html"
         }
       ]
     }

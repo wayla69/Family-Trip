@@ -638,6 +638,88 @@
           "book": "none",
           "q": "Muzeum Etnograficzne Dom Esterki, Krakowska 46, Kraków, Poland",
           "src": "https://etnomuzeum.eu/"
+        },
+        {
+          "name": {
+            "en": "GOkidz! Amusement Park",
+            "th": "โกคิดซ์! สวนสนุกในร่ม"
+          },
+          "local": "GOkidz! Park Rozrywki",
+          "kind": "play",
+          "area": {
+            "en": "Rzemieślnicza, Kraków",
+            "th": "เชมเยชลนิชา คราคูฟ"
+          },
+          "what": {
+            "en": "An indoor amusement park of more than 2,500 m² with dozens of attractions; the youngest have soft blocks, a ball pool and low obstacles",
+            "th": "สวนสนุกในร่มกว้างกว่า 2,500 ตร.ม. มีเครื่องเล่นหลายสิบอย่าง เด็กเล็กมีบล็อกนุ่ม บ่อบอล และสิ่งกีดขวางเตี้ย ๆ"
+          },
+          "why": {
+            "en": "Climbing walls, a ninja-warrior track and big slides for older children",
+            "th": "มีกำแพงปีนเขา ลู่นินจาวอร์ริเออร์ และสไลเดอร์ใหญ่สำหรับเด็กโต"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "GOkidz! Park Rozrywki, Rzemieślnicza 20G, 30-363 Kraków, Poland",
+          "ok": "2026-12",
+          "src": "https://hopsa.io/en/blog/post/atrakcje-dla-dzieci,rodzinne-przygody-7-najlepszych-miejsc-dla-dzieci-w-krakowie-i-okolicach"
+        },
+        {
+          "name": {
+            "en": "Jagiellonian University Botanical Garden",
+            "th": "สวนพฤกษศาสตร์มหาวิทยาลัยยาไกลโลเนียน"
+          },
+          "local": "Ogród Botaniczny Uniwersytetu Jagiellońskiego",
+          "kind": "nature",
+          "area": {
+            "en": "Mikołaja Kopernika, Kraków city centre",
+            "th": "ใจกลางเมืองคราคูฟ ถนนมิโกวายา โคแปร์นีกา"
+          },
+          "what": {
+            "en": "Founded in 1783, the oldest garden of its kind in Poland, with over 5,000 species and varieties of plants",
+            "th": "ก่อตั้งปี 1783 เป็นสวนพฤกษศาสตร์ที่เก่าแก่ที่สุดในโปแลนด์ มีพืชกว่า 5,000 ชนิดและพันธุ์"
+          },
+          "why": {
+            "en": "Children can be close to nature and learn in a fun, interactive way; a calm stop in a busy city",
+            "th": "เด็ก ๆ ได้อยู่ใกล้ธรรมชาติและเรียนรู้อย่างสนุก เป็นที่พักใจที่สงบกลางเมืองวุ่นวาย"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Ogród Botaniczny Uniwersytetu Jagiellońskiego, Mikołaja Kopernika 27, 31-501 Kraków, Poland",
+          "ok": "2026-12",
+          "src": "https://hopsa.io/en/blog/post/atrakcje-dla-dzieci,rodzinne-przygody-7-najlepszych-miejsc-dla-dzieci-w-krakowie-i-okolicach"
         }
       ]
     }

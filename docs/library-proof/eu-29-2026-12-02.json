@@ -1,0 +1,226 @@
+{
+  "town": "eu (Europe round 29: places to eat in Luxembourg, Hallstatt, Tromsø, Český Krumlov, Lapland, Neuschwanstein and Plitvice; things to do in Zermatt, Český Krumlov, Tromsø, Kraków, Plitvice and Porto)",
+  "kind": "added",
+  "checked": "2026-12-02",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs (rows the checker could not read checked against the agent's saved copy) -> every place opened on Google Maps on 2 Dec 2026 by checker agents, kept only when open (status line read), the same name and in the town -> Thai and English by writer agents to docs/STYLE.md. Pages carrying affiliate links refused (owner's rule, round 23).",
+  "towns": {
+    "at-hallstatt": {
+      "eat": [
+        {
+          "name": "k.u.k. Hofwirt zu Ischl",
+          "src": "https://badischl.salzkammergut.at/en/oesterreich-gastronomie/detail/430003872/k-u-k-hofwirt-zu-ischl.html"
+        },
+        {
+          "name": "Gasthaus Kirchenwirt",
+          "src": "https://www.salzkammergut.at/en/oesterreich-gastronomie/detail/102312/gasthaus-kirchenwirt-bad-goisern.html"
+        },
+        {
+          "name": "Café Ramsauer",
+          "src": "https://www.salzkammergut.at/en/oesterreich-gastronomie/detail/100123/cafe-ramsauer.html"
+        }
+      ]
+    },
+    "cz-krumlov": {
+      "eat": [
+        {
+          "name": "Kavárna Linecká",
+          "src": "https://www.ckrumlov.info/en/gastronomy-435-cafe-linecka/"
+        },
+        {
+          "name": "Lanna cafe",
+          "src": "https://www.kavarna-lanna.cz/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Zoo Hluboká",
+          "src": "https://www.zoohluboka.cz/en/opening-hours"
+        },
+        {
+          "name": "BezBot Indoor Playground",
+          "src": "https://www.bezbot.cz/"
+        },
+        {
+          "name": "Dubík Hill",
+          "src": "https://www.ckrumlov.info/cz/trasy-121-na-dubik-s-navratem-pres-plesivecke-predmesti/"
+        }
+      ]
+    },
+    "hr-plitvice": {
+      "eat": [
+        {
+          "name": "Restoran Petro",
+          "src": "https://hr.gaultmillau.com/en/restaurants/petro-rastoke"
+        }
+      ],
+      "do": [
+        {
+          "name": "Deer Valley Ranch (Ranč Dolina Jelena)",
+          "src": "https://visitkarlovaccounty.hr/en/details/ranch-dolina-jelena,174.html"
+        }
+      ]
+    },
+    "lu-luxembourg": {
+      "eat": [
+        {
+          "name": "Open Crumb",
+          "src": "https://en.paperjam.lu/article/food-news-for-october"
+        },
+        {
+          "name": "Taqueria Casita",
+          "src": "https://en.paperjam.lu/article/food-news-for-october"
+        },
+        {
+          "name": "YANJI Korean food",
+          "src": "https://en.paperjam.lu/article/food-news-for-october"
+        },
+        {
+          "name": "Wild Stuff",
+          "src": "https://en.paperjam.lu/article/food-news-for-october"
+        },
+        {
+          "name": "nōde coffee & kitchen",
+          "src": "https://en.paperjam.lu/article/food-news-for-october"
+        },
+        {
+          "name": "Brasserie S",
+          "src": "https://en.paperjam.lu/article/food-news-for-february"
+        },
+        {
+          "name": "Fino Luxembourg",
+          "src": "https://en.paperjam.lu/article/food-news-for-may"
+        },
+        {
+          "name": "Public House",
+          "src": "https://en.paperjam.lu/article/food-news-for-april"
+        },
+        {
+          "name": "Gyros the original",
+          "src": "https://en.paperjam.lu/article/food-news-for-april"
+        },
+        {
+          "name": "The Waffle Atelier",
+          "src": "https://en.paperjam.lu/article/food-news-for-april"
+        }
+      ]
+    },
+    "no-tromso": {
+      "eat": [
+        {
+          "name": "Wedeb's Restaurant",
+          "src": "https://wedebsrestaurant.no/"
+        },
+        {
+          "name": "Emmas Dream Kitchen",
+          "src": "https://www.emmasdrommekjokken.no/"
+        },
+        {
+          "name": "CASA INFERNO",
+          "src": "https://casainferno.no/en/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Aurora Kino Fokus",
+          "src": "https://www.visittromso.no/no/aurora-kino-fokus"
+        },
+        {
+          "name": "Buldreterminalen Climbing Centre",
+          "src": "https://www.visittromso.no/no/buldreterminalen"
+        },
+        {
+          "name": "Blåst Glassblowing Workshop",
+          "src": "https://www.visittromso.no/no/glasshytta-blast"
+        }
+      ]
+    },
+    "p-lapland": {
+      "eat": [
+        {
+          "name": "Arktikum Café",
+          "src": "https://arktikum.fi/?p=3036"
+        }
+      ]
+    },
+    "ch-zermatt": {
+      "do": [
+        {
+          "name": "Matterland Indoor Golf",
+          "src": "https://zermatt.swiss/en/p/matterland-indoor-golf-01tVj000005DonPIAS"
+        },
+        {
+          "name": "Vernissage Cinema",
+          "src": "https://zermatt.swiss/en/p/kino-vernissage-01tVj000005Dkf0IAC"
+        },
+        {
+          "name": "Mountain Guides Museum, St. Niklaus",
+          "src": "https://www.valais.ch/en/destinations/graechen-st-niklaus/st-niklaus"
+        },
+        {
+          "name": "Randa Rockslide Exhibition",
+          "src": "https://zermatt.swiss/en/p/exhibition-rockslide-randa-01tVj000005EuqkIAC"
+        }
+      ]
+    },
+    "pl-krakow": {
+      "do": [
+        {
+          "name": "GOkidz! Amusement Park",
+          "src": "https://hopsa.io/en/blog/post/atrakcje-dla-dzieci,rodzinne-przygody-7-najlepszych-miejsc-dla-dzieci-w-krakowie-i-okolicach"
+        },
+        {
+          "name": "Jagiellonian University Botanical Garden",
+          "src": "https://hopsa.io/en/blog/post/atrakcje-dla-dzieci,rodzinne-przygody-7-najlepszych-miejsc-dla-dzieci-w-krakowie-i-okolicach"
+        }
+      ]
+    },
+    "pt-porto": {
+      "do": [
+        {
+          "name": "Porto Puppet Museum",
+          "src": "https://visitporto.travel/en-GB/poi/5cd04b54f979e000012c99f5"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "refused by the rules or by the checks": [
+      "Restaurant Café Kainz (already in the library)",
+      "Hopsárium České Budějovice (chain (several Hopsárium play centres))",
+      "Educational recreational hiking trail Čorkova valley (21 km, about 7 hours: not for young children)",
+      "Zur Post Inn (a Gasthof with rooms)",
+      "Café Koti (the café of a hostel)",
+      "Santa's Cuisine Restaurant (no Maps page of its own (only a result list), in a holiday village)",
+      "Hildr (a gastro bar)",
+      "RUDA (outside the centre and likely upscale)",
+      "Ice rink (a winter-only set-up)",
+      "Caffe Rapajinka (a café bar open only some days in winter)",
+      "Café Bröd (already in the library)",
+      "Christmas House Restaurant & Coffee Bar (already in the library (as Joulutalo))",
+      "Dorfwirt (already in the library)",
+      "Taverne beim Olivenbauer (only on a menu directory)",
+      "Kraków Arcade Museum, MICET (only on a hotel-booking site)",
+      "Muzeum Żywych Motyli (only on a ticket seller)",
+      "Blinkender Hirsch (Gosau), Tante Paula (Hopfensee), Bistro Hladovina, Bistro Vučnica, Restaurant Korana (Plitvice) (temporarily closed on Maps, the season)",
+      "Funny City Park, Gaia (permanently closed on Maps)",
+      "Rovaniemi Theatre Cafe and Restaurant, Buusti Lounge & Deli, Adventure Minigolf (Tromsø), the climbing hall at Triftbachhalle (Zermatt) (no Maps page of their own)",
+      "Medveđak, Mrsinj and Plitvica hiking trails (no Maps page of their own)"
+    ],
+    "sources refused": [
+      "triverna.pl (a hotel-booking site)",
+      "ebilet.pl (a ticket seller)",
+      "speisekarte.de (a menu directory)",
+      "budejce.cz (booking.com hotel block on every page)",
+      "loudavymkrokem.cz (affiliate links)",
+      "levnocestovani.cz (affiliate links)",
+      "portoalities.com (affiliate links)",
+      "tromsotrip.com (affiliate links)",
+      "tromso-trip.com (tour-seller links)",
+      "bookiscout (booking.com widgets)",
+      "Time Out Porto family pages (affiliate_partner attributes)",
+      "inyourpocket Kraków and Český Krumlov pages (affiliate links, or 2019)",
+      "paulinaontheroad.com (affiliate links)",
+      "paperjam.lu kids-friendly list (2024), delano.lu (2019): too old"
+    ]
+  }
+}
