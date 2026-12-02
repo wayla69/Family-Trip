@@ -582,6 +582,208 @@
           },
           "q": "Zlatorog Fairy Trail, Ukanc, Bohinj",
           "ok": "2026-11"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Bled Sports Hall ice skating",
+            "th": "ลานสเก็ตน้ำแข็งสปอร์ตฮอลล์เบลด"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Bled, Ljubljanska cesta",
+            "th": "เบลด ถนนลูบลิยานสกา"
+          },
+          "what": {
+            "en": "The ice hall in the centre of Bled, where recreational skaters can borrow skates",
+            "th": "ลานน้ำแข็งในร่มใจกลางเบลด นักสเก็ตทั่วไปยืมรองเท้าสเก็ตได้"
+          },
+          "why": {
+            "en": "Some Fridays are disco skating with light shows and dance music",
+            "th": "บางคืนวันศุกร์มีสเก็ตดิสโก้ พร้อมไฟและเพลงเต้นรำ"
+          },
+          "tip": {
+            "en": "Skating is in set times from October to March; check the day before you go",
+            "th": "เล่นสเก็ตได้เป็นรอบ ตุลาคมถึงมีนาคม เช็กรอบก่อนวันไป"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Sports Hall Bled, Ljubljanska cesta 5, Bled, Slovenia",
+          "src": "https://www.bled.si/en/what-to-see-do/activities/36"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Iron Forging Museum",
+            "th": "พิพิธภัณฑ์การตีเหล็ก"
+          },
+          "local": "Kovaški muzej",
+          "kind": "museumkid",
+          "area": {
+            "en": "Kropa, about 20 km from Bled",
+            "th": "โครปา ห่างจากเบลดราว 20 กม."
+          },
+          "what": {
+            "en": "A museum of iron forging in Kropa, a village beneath the Jelovica plateau",
+            "th": "พิพิธภัณฑ์การตีเหล็กในหมู่บ้านโครปา ใต้ที่ราบสูงเยโลวิตซา"
+          },
+          "why": {
+            "en": "The history of iron forging comes to life through numerous models set in motion for visitors",
+            "th": "ประวัติการตีเหล็กมีชีวิตขึ้นด้วยแบบจำลองมากมายที่เคลื่อนไหวให้ชม"
+          },
+          "tip": {
+            "en": "Open September to December, Tuesday to Saturday 10:00–15:00",
+            "th": "เปิดกันยายนถึงธันวาคม อังคาร–เสาร์ 10:00–15:00"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €5 adults · €3 children · family ticket €10",
+            "th": "≈ €5 ผู้ใหญ่ · €3 เด็ก · ตั๋วครอบครัว €10"
+          },
+          "book": "none",
+          "q": "Kovaški muzej, Kropa 10, Kropa, Slovenia",
+          "src": "https://www.radolca.si/en/attractions/museums-and-galleries/iron-forging-museum"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Lectar Workshop and Museum",
+            "th": "โรงงานและพิพิธภัณฑ์เลกตาร์"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Linhart Square, Radovljica, about 6 km from Bled",
+            "th": "จัตุรัสลินฮาร์ต ราดอฟลีตซา ห่างจากเบลดราว 6 กม."
+          },
+          "what": {
+            "en": "A workshop full of delicious smells of honeybread, with honey-bread products on display",
+            "th": "โรงทำขนมปังน้ำผึ้งที่หอมน่ากิน มีผลิตภัณฑ์ขนมปังน้ำผึ้งจัดแสดง"
+          },
+          "why": {
+            "en": "Your name can be written on a honeybread heart, and old baking tools are on show",
+            "th": "เขียนชื่อลงบนขนมปังน้ำผึ้งรูปหัวใจได้ และมีเครื่องมืออบขนมเก่าให้ชม"
+          },
+          "tip": {
+            "en": "The workshop can be visited whenever the inn is open",
+            "th": "เข้าชมโรงงานได้ทุกเวลาที่โรงแรมเล็กเปิด"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Muzej Lectar, Linhartov trg 2, Radovljica, Slovenia",
+          "src": "https://radolca.si/en/attractions/museums-and-galleries/lectar-honeybread-workshop"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Linhart Square",
+            "th": "จัตุรัสลินฮาร์ต"
+          },
+          "kind": "oldtown",
+          "area": {
+            "en": "Radovljica old town, about 6 km from Bled",
+            "th": "เมืองเก่าราดอฟลีตซา ห่างจากเบลดราว 6 กม."
+          },
+          "what": {
+            "en": "The heart of Radovljica, a square of preserved architecture",
+            "th": "หัวใจของราดอฟลีตซา จัตุรัสที่รักษาสถาปัตยกรรมเดิมไว้"
+          },
+          "why": {
+            "en": "A guided walk round the old town centre runs every Tuesday morning",
+            "th": "มีทัวร์เดินชมใจกลางเมืองเก่าทุกเช้าวันอังคาร"
+          },
+          "tip": {
+            "en": "Guided tour of the old town every Tuesday at 10:00",
+            "th": "ทัวร์เมืองเก่าทุกวันอังคาร 10:00"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Linhartov trg, Radovljica, Slovenia",
+          "src": "https://radolca.si/en/attractions/museums-and-galleries/lectar-honeybread-workshop"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Enchanted forest (Kids forest park)",
+            "th": "ป่าเวทมนตร์ (สวนป่าสำหรับเด็ก)"
+          },
+          "local": "Začaran gozd",
+          "kind": "nature",
+          "area": {
+            "en": "Rebr, Hom hill above Zasip, near Bled",
+            "th": "เรบร เนินโฮม เหนือซาซิป ใกล้เบลด"
+          },
+          "what": {
+            "en": "A 2.2 km path that turns and twists across the forest of the Hom hill above the village of Zasip",
+            "th": "เส้นทางยาว 2.2 กม. คดเคี้ยวผ่านป่าบนเนินโฮมเหนือหมู่บ้านซาซิป"
+          },
+          "why": {
+            "en": "The forest is home to wild animals and magical creatures",
+            "th": "ป่านี้เป็นบ้านของสัตว์ป่าและสิ่งมีชีวิตวิเศษ"
+          },
+          "tip": {
+            "en": "Ask at the Triglavska roža Bled info centre",
+            "th": "สอบถามที่ศูนย์ข้อมูลทริกลัฟสกา โรชา เบลด"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Začaran gozd Kids forest park, Rebr, Bled, Slovenia",
+          "src": "https://www.bled.si/en/what-to-see-do/amusement/2021030412245936/enchanted-forest"
         }
       ]
     }

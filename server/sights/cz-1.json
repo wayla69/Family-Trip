@@ -1179,6 +1179,371 @@
           },
           "q": "Dětský ostrov, Praha 5",
           "ok": "2026-11"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Mozart Interactive Museum",
+            "th": "พิพิธภัณฑ์โมซาร์ทแบบอินเทอร์แอคทีฟ"
+          },
+          "kind": "museumkid",
+          "area": {
+            "en": "Old Town Square, Old Town",
+            "th": "จัตุรัสเมืองเก่า สตาเรเมสโต"
+          },
+          "what": {
+            "en": "A hands-on interactive exhibition on Mozart's life, his work and his time, with dozens of animated installations",
+            "th": "นิทรรศการเชิงโต้ตอบเกี่ยวกับชีวิตและผลงานของโมซาร์ท มีชิ้นงานเคลื่อนไหวหลายสิบชิ้น"
+          },
+          "why": {
+            "en": "Hands on and built to be played with, so it suits older children who like to press and try",
+            "th": "ให้จับให้ลองเล่นได้ เหมาะกับเด็กโตที่ชอบกดชอบลอง"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Mozart Interactive Museum, Staroměstské náměstí 24, Prague",
+          "src": "https://prague.eu/en/objevujte/mozart-interactive-museum/"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Folimanka Park",
+            "th": "สวนโฟลีมันกา"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Folimanka, Prague 2",
+            "th": "โฟลีมันกา ปราก 2"
+          },
+          "what": {
+            "en": "A small quiet park under a big bridge, bordered by the old city walls, with the Botič river running alongside",
+            "th": "สวนเล็กเงียบสงบใต้สะพานใหญ่ ติดกำแพงเมืองเก่า มีแม่น้ำโบติชไหลผ่าน"
+          },
+          "why": {
+            "en": "Two playgrounds and free sports courts, so children can run about and play ball",
+            "th": "มีสนามเด็กเล่นสองแห่งและสนามกีฬาฟรี เด็กวิ่งเล่นเตะบอลได้"
+          },
+          "tip": {
+            "en": "Bring a ball for the free courts",
+            "th": "พกลูกบอลไปเล่นที่สนามฟรี"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Park Folimanka, Folimanka, Prague 2",
+          "src": "https://prague.eu/en/objevujte/folimanka-park/"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Franciscan Garden",
+            "th": "สวนฟรานซิสกัน"
+          },
+          "local": "Františkánská zahrada",
+          "kind": "park",
+          "area": {
+            "en": "Nové Město, off Wenceslas Square",
+            "th": "โนเวเมสโต ใกล้จัตุรัสเวนเซสลัส"
+          },
+          "what": {
+            "en": "A small garden of benches, lawns, sculptures, fountains and roses in the city centre, beside the Church of Our Lady of the Snows",
+            "th": "สวนเล็กกลางเมือง มีม้านั่ง สนามหญ้า ประติมากรรม น้ำพุ และกุหลาบ ข้างโบสถ์แม่พระแห่งหิมะ"
+          },
+          "why": {
+            "en": "A playground, fruit trees and herb beds make a calm green stop among the shops",
+            "th": "มีสนามเด็กเล่น ต้นไม้ผลและแปลงสมุนไพร เป็นที่พักเงียบๆ ท่ามกลางร้านค้า"
+          },
+          "tip": {
+            "en": "A quick stop between sights; allow about an hour",
+            "th": "แวะระหว่างทางเที่ยว เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Franciscan Gardens, Vodičkova, Nové Město, Prague",
+          "src": "https://prague.eu/en/objevujte/franciscan-garden-frantiskanska-zahrada/"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Gutovka sports centre",
+            "th": "ศูนย์กีฬากูทอฟกา"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Strašnice, Prague 10",
+            "th": "สตราชนิตเซ ปราก 10"
+          },
+          "what": {
+            "en": "A sports and relaxation centre at a primary school with a skate park, climbing wall, sports courts and minigolf",
+            "th": "ศูนย์กีฬาและพักผ่อนข้างโรงเรียนประถม มีสเก็ตพาร์ก กำแพงปีนเขา สนามกีฬา และมินิกอล์ฟ"
+          },
+          "why": {
+            "en": "A water world for the youngest visitors and a children's playground",
+            "th": "มีโซนน้ำสำหรับผู้เยี่ยมชมตัวเล็กและสนามเด็กเล่น"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Gutovka, Gutova 39, Prague 10",
+          "src": "https://prague.eu/en/objevujte/gutovka/"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Havlíček Gardens (Grébovka)",
+            "th": "สวนฮัฟลีเชก (เกรบอฟกา)"
+          },
+          "local": "Havlíčkovy sady",
+          "kind": "park",
+          "area": {
+            "en": "Vinohrady, Prague 2",
+            "th": "วินอห์ราดี ปราก 2"
+          },
+          "what": {
+            "en": "A park inspired by the Italian Renaissance, with fountains, water cascades, lakes, pavilions, a grotto and a garden cafe",
+            "th": "สวนแรงบันดาลใจจากเรอเนสซองส์อิตาลี มีน้ำพุ น้ำตกเทียม ทะเลสาบ ศาลา ถ้ำจำลอง และคาเฟ่ในสวน"
+          },
+          "why": {
+            "en": "Fountains and water cascades give children water to watch",
+            "th": "มีน้ำพุและน้ำตกเทียมให้เด็กๆ ดูเพลิน"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Havlíčkovy sady, Praha 2-Vinohrady, Prague",
+          "src": "https://prague.eu/en/objevujte/havlicek-gardens-grebovka-havlickovy-sady/"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Max van der Stoel Park",
+            "th": "สวนแมกซ์ ฟัน เดอร์ ชตูล"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Hradčany, near Prague Castle",
+            "th": "ฮราดชานี ใกล้ปราสาทปราก"
+          },
+          "what": {
+            "en": "A 2.5-hectare park near Prague Castle with a long linear water feature, balance blocks, a rope pyramid and a barefoot trail",
+            "th": "สวนขนาด 2.5 เฮกตาร์ใกล้ปราสาทปราก มีทางน้ำยาว บล็อกทรงตัว พีระมิดเชือก และทางเดินเท้าเปล่า"
+          },
+          "why": {
+            "en": "The water feature is interactive and a real delight for little ones, and there are balance blocks and a rope pyramid to climb",
+            "th": "ทางน้ำโต้ตอบได้ เด็กเล็กชอบมาก และมีบล็อกทรงตัวกับพีระมิดเชือกให้ปีน"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Max Van Der Stoel Park, Hradčany, Prague 6",
+          "src": "https://prague.eu/en/objevujte/max-van-der-stoel-park/"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "National Museum of Agriculture",
+            "th": "พิพิธภัณฑ์เกษตรกรรมแห่งชาติ"
+          },
+          "local": "Národní zemědělské muzeum",
+          "kind": "museumkid",
+          "area": {
+            "en": "Letná, next to the National Technical Museum",
+            "th": "เลตนา ติดพิพิธภัณฑ์เทคนิคแห่งชาติ"
+          },
+          "what": {
+            "en": "A Czech Functionalism building with exhibitions on agriculture and related topics, with a lookout terrace on the roof",
+            "th": "อาคารสไตล์ฟังก์ชันนัลลิสต์ของเช็ก มีนิทรรศการเรื่องเกษตรกรรม และมีระเบียงชมวิวบนหลังคา"
+          },
+          "why": {
+            "en": "Listed as suitable for children, and right next to the National Technical Museum",
+            "th": "ระบุว่าเหมาะกับเด็ก และอยู่ติดพิพิธภัณฑ์เทคนิคแห่งชาติ"
+          },
+          "tip": {
+            "en": "Combine it with the National Technical Museum next door",
+            "th": "แวะคู่กับพิพิธภัณฑ์เทคนิคแห่งชาติที่อยู่ติดกัน"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "National Museum of Agriculture, Kostelní 44, Prague 7",
+          "src": "https://prague.eu/en/objevujte/national-museum-of-agriculture-narodni-zemedelske-muzeum/"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Museum of Prague Ghosts and Legends",
+            "th": "พิพิธภัณฑ์ตำนานและผีแห่งปราก"
+          },
+          "local": "Muzeum pražských pověstí a strašidel",
+          "kind": "museum",
+          "area": {
+            "en": "Malá Strana, by the Charles Bridge",
+            "th": "มาลาสตรานา ติดสะพานชาร์ลส"
+          },
+          "what": {
+            "en": "An exhibition of known and lesser-known Prague legends, with a walk through old nooks and crannies and an underground spirit alley",
+            "th": "นิทรรศการตำนานของปรากทั้งที่คนรู้จักและไม่ค่อยรู้ เดินผ่านซอกมุมเก่าและทางใต้ดินเรื่องวิญญาณ"
+          },
+          "why": {
+            "en": "Listed as suitable for children and adults, but the ghost tour is more for older children",
+            "th": "ระบุว่าเหมาะกับทั้งเด็กและผู้ใหญ่ แต่ทัวร์ผีเหมาะกับเด็กโตมากกว่า"
+          },
+          "tip": {
+            "en": "Ghosts are shown face to face, so go with younger children only if they like spooky stories",
+            "th": "มีการแสดงผีแบบใกล้ชิด พาเด็กเล็กไปเมื่อชอบเรื่องผีเท่านั้น"
+          },
+          "ages": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Prague Ghosts Legends Museum, Mostecká 18, Malá Strana, Prague",
+          "src": "https://prague.eu/en/objevujte/museum-of-prague-ghosts-and-legends-muzeum-prazskych-povesti-a-strasidel/"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Kinsky Garden",
+            "th": "สวนคินสกี"
+          },
+          "local": "Zahrada Kinských",
+          "kind": "park",
+          "area": {
+            "en": "Petřín, southern slope",
+            "th": "เปตชีน เนินด้านใต้"
+          },
+          "what": {
+            "en": "A 22-hectare garden on the southern and south-eastern slope of Petřín, separated from the other Petřín gardens by the Hunger Wall",
+            "th": "สวนขนาด 22 เฮกตาร์บนเนินด้านใต้และตะวันออกเฉียงใต้ของเปตชีน แยกจากสวนอื่นด้วยกำแพงความหิว"
+          },
+          "why": {
+            "en": "A big open garden on a hillside, with room to walk and look at the view",
+            "th": "สวนโล่งกว้างบนเนินเขา มีที่เดินเล่นและชมวิว"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Kinský Garden, Petřín, Prague 5",
+          "src": "https://prague.eu/en/objevujte/kinsky-garden-zahrada-kinskych/"
         }
       ]
     }

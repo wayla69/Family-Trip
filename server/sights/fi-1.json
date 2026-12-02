@@ -580,6 +580,126 @@
           },
           "q": "Leo's Espoo Suomenoja, Finnoonlaaksontie 9, Espoo",
           "ok": "2026-11"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Sandis indoor sand play",
+            "th": "แซนดิส สนามเล่นทรายในร่ม"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Espoonlahti, Espoo, about 20 km from Helsinki",
+            "th": "เอสโปลาห์ติ เอสโป ห่างจากเฮลซิงกิราว 20 กม."
+          },
+          "what": {
+            "en": "An indoor sand play area for small children, in the Lippulaiva shopping centre in Espoo",
+            "th": "พื้นที่เล่นทรายในร่มสำหรับเด็กเล็ก ในศูนย์การค้าลิปปูไลวา เมืองเอสโป"
+          },
+          "why": {
+            "en": "Three large sandpits and a huge selection of sand toys keep children busy",
+            "th": "มีบ่อทรายใหญ่สามบ่อและของเล่นทรายหลากหลาย เด็กๆ เล่นได้เพลิน"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Sandis, Espoonlahdenkatu 8, Espoo, Finland",
+          "src": "https://www.timeout.com/helsinki/kids/things-to-do-with-kids-helsinki"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Children's Cultural Centre Pessi",
+            "th": "ศูนย์วัฒนธรรมเด็กเปสซี"
+          },
+          "kind": "museumkid",
+          "area": {
+            "en": "Vernissakatu, Vantaa, about 15 km from Helsinki",
+            "th": "เวอร์นิสซากาตู วันตา ห่างจากเฮลซิงกิราว 15 กม."
+          },
+          "what": {
+            "en": "One of Vantaa's three children's cultural centres, with exhibitions and events for children and families",
+            "th": "หนึ่งในศูนย์วัฒนธรรมเด็กสามแห่งของวันตา มีนิทรรศการและกิจกรรมสำหรับเด็กและครอบครัว"
+          },
+          "why": {
+            "en": "The Synttärit! exhibition is open every Tuesday and Friday, and anniversary programmes run through the autumn",
+            "th": "นิทรรศการ Synttärit! เปิดทุกวันอังคารและวันศุกร์ และมีรายการวันครบรอบตลอดฤดูใบไม้ร่วง"
+          },
+          "tip": {
+            "en": "The Synttärit! exhibition is open every Tuesday and every Friday",
+            "th": "นิทรรศการ Synttärit! เปิดทุกวันอังคารและทุกวันศุกร์"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Children's Cultural Centre Pessi, Vernissakatu 4, Vantaa, Finland",
+          "src": "https://www.vantaa.fi/en/node/14371"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Dudesons Activity Park",
+            "th": "ดูดเซินส์ แอกทิวิตี พาร์ก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Piispansilta, Espoo, about 15 km from Helsinki",
+            "th": "พีสปันซิลตา เอสโป ห่างจากเฮลซิงกิราว 15 กม."
+          },
+          "what": {
+            "en": "An indoor activity park listed by Visit Espoo for families, sold as a day ticket",
+            "th": "สวนกิจกรรมในร่มที่ Visit Espoo แนะนำสำหรับครอบครัว ขายเป็นตั๋วทั้งวัน"
+          },
+          "why": {
+            "en": "The day ticket is valid all day, so the family can come and go",
+            "th": "ตั๋วใช้ได้ทั้งวัน ครอบครัวเข้าออกได้ตามสะดวก"
+          },
+          "tip": {
+            "en": "Allow a few hours",
+            "th": "เผื่อเวลาราวสองสามชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "The Dudesons Activity Park, Piispansilta 11, Espoo, Finland",
+          "src": "https://www.visitespoo.fi/en/products/childrens-attraction"
         }
       ]
     },
