@@ -517,6 +517,127 @@
           },
           "q": "Live Bagel Museum, Paderewskiego 4, Kraków",
           "ok": "2026-11"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Ojców National Park",
+            "th": "อุทยานแห่งชาติออยจูฟ"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Prądnik Valley, Ojców, about 25 km north of Kraków",
+            "th": "หุบเขาปราดนิก ออยจูฟ ทางเหนือของกรากุฟราว 25 กม."
+          },
+          "what": {
+            "en": "The smallest national park in Poland, with limestone rocks, a castle ruin and about 700 caves, two open to visitors: King Łokietek Cave and the Dark Cave",
+            "th": "อุทยานแห่งชาติที่เล็กที่สุดของโปแลนด์ มีหินปูน ซากปราสาท และถ้ำราว 700 แห่ง เปิดให้เข้าชมสองแห่งคือถ้ำกษัตริย์วอคีเยแตกและถ้ำมืด"
+          },
+          "why": {
+            "en": "The Łokietek Cave is linked to a legend about a king hiding in it, and the valley walk passes rocks of strange shapes and the castle ruin",
+            "th": "ถ้ำวอคีเยแตกมีตำนานเรื่องกษัตริย์หลบซ่อน และทางเดินในหุบเขาผ่านหินรูปร่างแปลกตากับซากปราสาท"
+          },
+          "tip": {
+            "en": "The Dark Cave is reached by a steep path from the ticket office, so it suits older children; check the cave ticket times and prices before going",
+            "th": "ถ้ำมืดต้องเดินทางชันจากจุดขายตั๋ว เหมาะกับเด็กโต เช็กเวลาและราคาตั๋วถ้ำก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Ojcowski National Park, Ojców 9, Sułoszowa, Poland",
+          "src": "https://opn.gov.pl/ojcow-national-park"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Muzeum Elektroniki",
+            "th": "พิพิธภัณฑ์อิเล็กทรอนิกส์กรากุฟ"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Wrocławska, north of the centre",
+            "th": "ถนนวรอตสวาฟสกา ทางเหนือของใจกลางเมือง"
+          },
+          "what": {
+            "en": "A collection of Polish electronics and home computers and classic consoles, with the famous games of past decades to play",
+            "th": "คอลเลกชันอิเล็กทรอนิกส์ของโปแลนด์ คอมพิวเตอร์ที่บ้านและเครื่องเกมรุ่นคลาสสิก มีเกมดังในอดีตให้เล่น"
+          },
+          "why": {
+            "en": "Most of the exhibits are set out with no glass or barriers, so children can touch them and try the old games",
+            "th": "ส่วนใหญ่จัดแสดงโดยไม่มีกระจกกั้น เด็กๆ จับและลองเล่นเกมเก่าได้"
+          },
+          "tip": {
+            "en": "Check the current hours on the museum's site before going",
+            "th": "เช็กเวลาเปิดล่าสุดบนเว็บไซต์ของพิพิธภัณฑ์ก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Muzeum Elektroniki Kraków Gry Konsole Komputery, Wrocławska 8, Kraków, Poland",
+          "src": "https://muzeumelektroniki.pl/"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Ethnographic Museum, Dom Esterki",
+            "th": "พิพิธภัณฑ์ชาติพันธุ์วิทยา บ้านเอสเตอร์กี"
+          },
+          "local": "Muzeum Etnograficzne im. Seweryna Udzieli – Dom Esterki",
+          "kind": "museum",
+          "area": {
+            "en": "Kazimierz, Krakowska",
+            "th": "คาซีมีร์ซ ถนนกราคอฟสกา"
+          },
+          "what": {
+            "en": "The ethnographic museum of Kraków, with folk-life collections, exhibitions and workshops",
+            "th": "พิพิธภัณฑ์ชาติพันธุ์วิทยาของกรากุฟ มีของสะสมวิถีชีวิตชาวบ้าน นิทรรศการ และเวิร์กช็อป"
+          },
+          "why": {
+            "en": "It runs family workshops, such as a December workshop where families build Christmas houses from around the world",
+            "th": "มีเวิร์กช็อปสำหรับครอบครัว เช่นเวิร์กช็อปเดือนธันวาคมที่ให้ทำบ้านคริสต์มาสจากทั่วโลก"
+          },
+          "tip": {
+            "en": "Check the December family workshop dates and the price on the museum's site before going",
+            "th": "เช็กวันและราคาเวิร์กช็อปครอบครัวเดือนธันวาคมบนเว็บไซต์ก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Muzeum Etnograficzne Dom Esterki, Krakowska 46, Kraków, Poland",
+          "src": "https://etnomuzeum.eu/"
         }
       ]
     }

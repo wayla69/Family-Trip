@@ -655,6 +655,87 @@
           },
           "q": "Promenada Lapad, Dubrovnik",
           "ok": "2026-11"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Museum of Modern Art Dubrovnik",
+            "th": "พิพิธภัณฑ์ศิลปะสมัยใหม่ดูบรอฟนิก"
+          },
+          "local": "Umjetnička galerija Dubrovnik",
+          "kind": "museum",
+          "area": {
+            "en": "Frana Supila, outside the Old Town",
+            "th": "ถนนฟรานา ซูพิลา นอกเมืองเก่า"
+          },
+          "what": {
+            "en": "The city's modern and contemporary art museum, with changing exhibitions in a building outside the Old Town",
+            "th": "พิพิธภัณฑ์ศิลปะสมัยใหม่ของเมือง มีนิทรรศการหมุนเวียนในอาคารนอกเมืองเก่า"
+          },
+          "why": {
+            "en": "Indoors and open until 20:00, a rainy-day stop",
+            "th": "อยู่ในร่ม เปิดถึง 20:00 เหมาะเป็นที่หลบฝน"
+          },
+          "tip": {
+            "en": "Closed on Mondays; the city page lists 09:00–20:00 for visitors",
+            "th": "ปิดวันจันทร์ หน้าเว็บของเมืองระบุ 09:00–20:00"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "MOMAD Museum of Modern Art Dubrovnik, Frana Supila 23, Dubrovnik",
+          "src": "https://ugdubrovnik.hr/en/index.php"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Archaeological Museum",
+            "th": "พิพิธภัณฑ์โบราณคดีดูบรอฟนิก"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Revelin Fort, Svetog Dominika",
+            "th": "ป้อมเรเวลิน ถนนสเวตอก โดมินิกา"
+          },
+          "what": {
+            "en": "Early medieval stone sculpture from Dubrovnik and its surroundings, plus the exhibition 'Flower in Stone', shown in Revelin Fort",
+            "th": "ประติมากรรมหินยุคกลางตอนต้นจากดูบรอฟนิกและพื้นที่รอบๆ พร้อมนิทรรศการ 'ดอกไม้ในหิน' ที่ป้อมเรเวลิน"
+          },
+          "why": {
+            "en": "Indoors and a short visit, with carved stone to look at",
+            "th": "อยู่ในร่ม แวะสั้นๆ ได้ มีหินแกะสลักให้ชม"
+          },
+          "tip": {
+            "en": "Winter hours 09:00–16:00, closed on Wednesdays; closed on Christmas and New Year",
+            "th": "เวลาหน้าหนาว 09:00–16:00 ปิดวันพุธ และปิดวันคริสต์มาสกับวันปีใหม่"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Archaeological Museum, Revelin Fort, Svetog Dominika, Dubrovnik",
+          "src": "https://dumus.hr/en/archaeological-museum/opening-hours"
         }
       ]
     },

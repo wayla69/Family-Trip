@@ -1177,6 +1177,86 @@
           },
           "q": "Ornos Beach, Mykonos",
           "ok": "2026-11"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Collection of Icons and Ecclesiastical Heirlooms, Pyrgos",
+            "th": "คอลเลกชันไอคอนและของล้ำค่าของโบสถ์ ที่ปีร์โกส"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Pyrgos, about 7 km from Fira",
+            "th": "ปีร์โกส ห่างจากฟีราราว 7 กม."
+          },
+          "what": {
+            "en": "A collection of icons and church relics from Pyrgos on Thera",
+            "th": "คอลเลกชันไอคอนและของล้ำค่าของโบสถ์จากปีร์โกสบนเกาะเธรา"
+          },
+          "why": {
+            "en": "Indoors and short, so it is a stop out of the sun",
+            "th": "อยู่ในร่มและแวะสั้นๆ ได้ เป็นที่หลบแดด"
+          },
+          "tip": {
+            "en": "Hours on the ministry's page: 09:30–15:30",
+            "th": "เวลาเปิดตามหน้าของกระทรวง 09:30–15:30"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €5 · reduced €3",
+            "th": "≈ €5 · ลดราคา €3"
+          },
+          "book": "none",
+          "q": "Collection of Icons and Ecclesiastical Heirlooms of Agia Triada, Pyrgos Kallistis, Santorini",
+          "src": "https://cyclades.culture.gov.gr/en/hours-prices/"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Perivolos Beach",
+            "th": "หาดเปริโวลอส"
+          },
+          "kind": "beach",
+          "area": {
+            "en": "Perivolos, south coast",
+            "th": "เปริโวลอส ชายฝั่งใต้"
+          },
+          "what": {
+            "en": "A long stretch of black volcanic sand beside Perissa and Agios Georgios, with clear water",
+            "th": "หาดทรายภูเขาไฟสีดำยาวต่อเนื่องกับหาดเปริสซาและอาจิออส จอร์จิออส น้ำใส"
+          },
+          "why": {
+            "en": "In winter it is a quiet walk on black sand, with space for children to run",
+            "th": "หน้าหนาวเป็นที่เดินเล่นเงียบๆ บนทรายสีดำ เด็กมีที่วิ่งเล่น"
+          },
+          "tip": {
+            "en": "Come for a walk rather than a swim in winter; wrap up against the wind",
+            "th": "หน้าหนาวมาเดินเล่นแทนการว่ายน้ำ แต่งตัวกันลม"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Perivolos Beach, Santorini",
+          "src": "https://www.islands.com/1894615/best-sandy-santorini-greece-beach-family-friendly-greek-clear-calm-water/"
         }
       ]
     }
