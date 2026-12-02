@@ -1090,6 +1090,166 @@
           },
           "q": "SnowGlow Winterpark, Rovaniemi",
           "ok": "2026-11"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Ounasvaara Ski Resort",
+            "th": "รีสอร์ทสกีอูนาสวาอารา"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Ounasvaara, Rovaniemi",
+            "th": "อูนาสวาอารา โรวาเนียมิ"
+          },
+          "what": {
+            "en": "A family ski resort close to Rovaniemi at the Arctic Circle, with downhill slopes and several maintained cross-country tracks",
+            "th": "รีสอร์ทสกีสำหรับครอบครัวใกล้โรวาเนียมิ ที่เส้นอาร์กติกเซอร์เคิล มีทั้งลานสกีลงเขาและเส้นทางสกีครอสคันทรีหลายเส้น"
+          },
+          "why": {
+            "en": "Besides the downhill slopes there are cross-country tracks, so the family can choose a gentler pace",
+            "th": "นอกจากลานสกีลงเขายังมีเส้นทางครอสคันทรี ครอบครัวเลือกจังหวะที่เบากว่าได้"
+          },
+          "tip": {
+            "en": "Book through the resort's online store",
+            "th": "จองผ่านร้านค้าออนไลน์ของรีสอร์ท"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 4,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Ounasvaara Ski Oy, Taunontie 14, 96600 Rovaniemi, Finland",
+          "src": "https://www.visitrovaniemi.fi/attraction/ounasvaara-ski-resort/"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Mystical Lapland Forest",
+            "th": "มิสติคัล แลปแลนด์ ฟอเรสต์"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Ounasjoen itäpuolentie 828, outside Rovaniemi centre",
+            "th": "ถนนอูนาสโจเอินอิทาปูโอเลนตี 828 นอกใจกลางโรวาเนียมิ"
+          },
+          "what": {
+            "en": "A two-hour winter walk away from the city, on a route through a snowy forest lit by soft lights",
+            "th": "เดินเล่นในป่าหิมะที่ประดับไฟนุ่มๆ ห่างจากตัวเมือง ใช้เวลาราว 2 ชั่วโมง"
+          },
+          "why": {
+            "en": "A calm walk in the forest, with the lights along the route and quiet spots to stop and breathe",
+            "th": "เดินสบายๆ ในป่า มีไฟตลอดเส้นทางและจุดเงียบๆ ให้หยุดพัก"
+          },
+          "tip": {
+            "en": "A winter route; the walk takes 2 hours",
+            "th": "เป็นเส้นทางฤดูหนาว ใช้เวลาเดิน 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Mystical Lapland Forest, Ounasjoen itäpuolentie 828, 96900 Rovaniemi, Finland",
+          "src": "https://www.visitrovaniemi.fi/attraction/rovaniemi-mystical-forest-of-lapland-entry-ticket/"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Santasport bowling alley",
+            "th": "โบว์ลิ่งซานตาสปอร์ต"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Santasport, Hiihtomajantie 2, Rovaniemi",
+            "th": "ซานตาสปอร์ต ฮีห์โตมาจันตี 2 โรวาเนียมิ"
+          },
+          "what": {
+            "en": "A 12-lane bowling alley with an automated scoring system, and a deli for snacks and drinks",
+            "th": "โบว์ลิ่ง 12 เลน มีระบบนับคะแนนอัตโนมัติ และเดลิขายของว่างและเครื่องดื่ม"
+          },
+          "why": {
+            "en": "The automated scoring means nobody has to keep score, so small bowlers can just roll",
+            "th": "นับคะแนนอัตโนมัติ ไม่ต้องจดเอง เด็กเล็กเล่นกลิ้งลูกได้เลย"
+          },
+          "tip": {
+            "en": "Cosmic bowling with dimmed lights on Wednesdays, Fridays and Saturdays",
+            "th": "มีคอสมิกโบว์ลิ่งหรี่ไฟวันพุธ ศุกร์ และเสาร์"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Santasport Bowling Alley, Hiihtomajantie 2, 96400 Rovaniemi, Finland",
+          "src": "https://www.visitrovaniemi.fi/attraction/bowling-alley/"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Ounasvaara year-round winter trail",
+            "th": "เส้นทางเดินอูนาสวาอาราตลอดปี"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Ounasvaara, 1.6 km east of Rovaniemi centre",
+            "th": "อูนาสวาอารา ห่างใจกลางโรวาเนียมิไปทางตะวันออก 1.6 กม."
+          },
+          "what": {
+            "en": "Marked and maintained trails on the Ounasvaara hill, with several viewpoints over the town",
+            "th": "เส้นทางเดินที่มีป้ายและดูแลอย่างดีบนเนินอูนาสวาอารา มีจุดชมวิวเมืองหลายแห่ง"
+          },
+          "why": {
+            "en": "Close enough to walk from the city centre, with lookouts to stop at along the way",
+            "th": "อยู่ใกล้พอจะเดินจากใจกลางเมือง มีจุดชมวิวให้แวะระหว่างทาง"
+          },
+          "tip": {
+            "en": "Open year-round; the nearest point is 1.6 km east of the city centre",
+            "th": "เปิดตลอดปี จุดที่ใกล้ที่สุดอยู่ห่างใจกลางเมืองไปทางตะวันออก 1.6 กม."
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Ounasvaara Winter Trail, 96200 Rovaniemi, Finland",
+          "src": "https://www.visitrovaniemi.fi/rovaniemi-with-kids/"
         }
       ]
     }

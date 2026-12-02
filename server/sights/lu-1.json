@@ -523,6 +523,247 @@
           },
           "q": "Larochette Castle, Montée du Château, Larochette",
           "ok": "2026-11"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Mudam Luxembourg (contemporary art museum)",
+            "th": "มูดัม ลักเซมเบิร์ก (พิพิธภัณฑ์ศิลปะร่วมสมัย)"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Park Dräi Eechelen, Clausen",
+            "th": "สวนเดรไอเชเลน เคลาเซิน"
+          },
+          "what": {
+            "en": "Mudam is the contemporary art museum of Luxembourg, open Tuesday, Thursday to Sunday 10:00–18:00 and Wednesday until 21:00",
+            "th": "มูดัมคือพิพิธภัณฑ์ศิลปะร่วมสมัยของลักเซมเบิร์ก เปิดวันอังคาร พฤหัสบดี–อาทิตย์ 10:00–18:00 และวันพุธถึง 21:00"
+          },
+          "why": {
+            "en": "Fairy Tale Tours bring selected artworks to life with stories, and families get guided tours and workshops",
+            "th": "ทัวร์นิทานนำผลงานบางชิ้นมาเล่าเป็นเรื่อง และครอบครัวมีทัวร์นำชมและเวิร์กช็อป"
+          },
+          "tip": {
+            "en": "Open until 21:00 on Wednesdays; closed on 25 December",
+            "th": "วันพุธเปิดถึง 21:00 ปิดวันที่ 25 ธันวาคม"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Mudam, 3 Park Drai Eechelen, 1499 Clausen, Luxembourg",
+          "src": "https://www.mudam.com/kids-families"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Kockelscheuer Ice Rink",
+            "th": "ลานสเก็ตน้ำแข็งค็อคเคิลชอยเออร์"
+          },
+          "local": "Patinoire Kockelscheuer",
+          "kind": "play",
+          "area": {
+            "en": "Kockelscheuer, Rue de Bettembourg, Luxembourg City",
+            "th": "ค็อคเคิลชอยเออร์ ถนนรูเดอเบตต็องบูร์ก เมืองลักเซมเบิร์ก"
+          },
+          "what": {
+            "en": "An indoor ice rink where skates can be rented on site and beginners are welcome",
+            "th": "ลานสเก็ตน้ำแข็งในร่ม เช่ารองเท้าสเก็ตที่ลานได้ มือใหม่เล่นได้"
+          },
+          "why": {
+            "en": "Skating lessons for children and Family Afternoons during holidays and weekends",
+            "th": "มีสอนสเก็ตสำหรับเด็ก และบ่ายสำหรับครอบครัวช่วงวันหยุดและสุดสัปดาห์"
+          },
+          "tip": {
+            "en": "Open 15 September to 15 April",
+            "th": "เปิด 15 กันยายนถึง 15 เมษายน"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Kockelscheuer Ice Rink, 42 Rue de Bettembourg, 1899 Luxembourg",
+          "src": "https://www.luxembourg-city.com/en/place/cityadventures/kockelscheuer-ice-rink"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Spilly Mini-City",
+            "th": "สปิลลี่ มินิซิตี้"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Route de Longwy, Bertrange (about 5 km from the centre)",
+            "th": "รูทเดอลองวี แบร์ทร็องจ์ (ห่างใจกลางเมืองราว 5 กม.)"
+          },
+          "what": {
+            "en": "An indoor mini city where children aged 0–11 play firefighter, teacher or doctor through real-life role play",
+            "th": "เมืองจำลองในร่ม เด็กอายุ 0–11 ปีเล่นบทบาทสมมติเป็นนักดับเพลิง ครู หรือหมอ"
+          },
+          "why": {
+            "en": "Baby and mums activities and creative workshops as well as the mini city",
+            "th": "นอกจากเมืองจำลองยังมีกิจกรรมสำหรับทารกกับคุณแม่และเวิร์กช็อปสร้างสรรค์"
+          },
+          "tip": {
+            "en": "Opening hours are subject to change; check them before the visit",
+            "th": "เวลาเปิดอาจเปลี่ยน เช็กก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Spilly Mini-City, 80 Route de Longwy, 8080 Bertrange, Luxembourg",
+          "src": "https://www.visitluxembourg.com/place/spilly"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Fun City Pétange",
+            "th": "ฟันซิตี้ เปตองจ์"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Rue Robert Krieps, Pétange (about 18 km from the centre)",
+            "th": "รูโรแบร์ครีปส์ เปตองจ์ (ห่างใจกลางเมืองราว 18 กม.)"
+          },
+          "what": {
+            "en": "An indoor leisure centre with bowling, pool tables, a diner and a play area called Goldrush",
+            "th": "ศูนย์สันทนาการในร่ม มีโบว์ลิ่ง โต๊ะพูล ไดเนอร์ และโซนเล่นชื่อโกลด์รัช"
+          },
+          "why": {
+            "en": "The Goldrush play area has one section for 0–3 year-olds and another for 4–14 year-olds, with a play tower, a castle and climbing",
+            "th": "โซนโกลด์รัชแยกส่วนสำหรับอายุ 0–3 ปี และ 4–14 ปี มีหอเล่น ปราสาท และปีนป่าย"
+          },
+          "tip": {
+            "en": "Check the opening hours before you go",
+            "th": "เช็กเวลาเปิดก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Fun-City.lu, 33 Rue Robert Krieps, 4702 Pétange, Luxembourg",
+          "src": "https://www.visitluxembourg.com/place/fun-city"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Escher Déierepark (Esch animal park)",
+            "th": "เอสเชอร์ เดียเรอพาร์ก (สวนสัตว์เอสช์)"
+          },
+          "kind": "zoo",
+          "area": {
+            "en": "Gaalgebierg, Esch-sur-Alzette (about 15 km from the centre)",
+            "th": "กาลเกอเบียร์ก เอสช์-ซูร์-อัลเซ็ตต์ (ห่างใจกลางเมืองราว 15 กม.)"
+          },
+          "what": {
+            "en": "Deer, goats, rabbits and many other species share an area of 2 ha: 150 animals of 25 species",
+            "th": "กวาง แพะ กระต่าย และสัตว์อื่นๆ อยู่ร่วมกันบนพื้นที่ 2 เฮกตาร์ รวม 150 ตัว 25 ชนิด"
+          },
+          "why": {
+            "en": "Two playgrounds among the animals, and the park is free and always open",
+            "th": "มีสนามเด็กเล่น 2 แห่งท่ามกลางสัตว์ และสวนเข้าฟรีเปิดตลอด"
+          },
+          "tip": {
+            "en": "Winter weekend events on 5–6 and 12–13 December",
+            "th": "มีกิจกรรมสุดสัปดาห์ฤดูหนาว 5–6 และ 12–13 ธันวาคม"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Escher Tier Park, 64 Gaalgebierg, L-4142 Esch-sur-Alzette, Luxembourg",
+          "src": "https://deierepark.esch.lu/en/"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Kojump trampoline and ninja park",
+            "th": "โคจัมป์ สวนแทรมโปลีนและนินจา"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Rue de l'Industrie, Foetz (about 15 km from the centre)",
+            "th": "รูเดอแลงดูสตรี เฟิตส์ (ห่างใจกลางเมืองราว 15 กม.)"
+          },
+          "what": {
+            "en": "A trampoline and ninja park in Foetz",
+            "th": "สวนแทรมโปลีนและสนามนินจาที่เฟิตส์"
+          },
+          "why": {
+            "en": "Action and fun for young and old",
+            "th": "สนุกมันสำหรับทุกวัย"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "KOJUMP, 2 Rue de l'Industrie, 3895 Foetz, Luxembourg",
+          "src": "https://www.visitluxembourg.com/experience-luxembourg/activities-with-children"
         }
       ]
     }
