@@ -770,6 +770,167 @@
           },
           "q": "Small Stuff Miniatūru māja, Maija iela 18, Riga",
           "ok": "2026-11"
+        },
+        {
+          "name": {
+            "en": "Puppet Theatre Museum",
+            "th": "พิพิธภัณฑ์หุ่นกระบอกทาลลินน์"
+          },
+          "local": "Nukuteatri muuseum",
+          "kind": "museumkid",
+          "area": {
+            "en": "Lai and Nunne streets, Old Town",
+            "th": "ถนน Lai และ Nunne เมืองเก่า"
+          },
+          "what": {
+            "en": "A museum of puppets and the Estonian puppet theatre's 70 years, with puppets to try out by hand",
+            "th": "พิพิธภัณฑ์หุ่นกระบอกและ 70 ปีของโรงละครหุ่นเอสโตเนีย มีหุ่นให้ลองเล่นด้วยมือ"
+          },
+          "why": {
+            "en": "For children, each decade's story is presented playfully through thematic games",
+            "th": "สำหรับเด็ก เรื่องราวของแต่ละทศวรรษนำเสนออย่างสนุกผ่านเกมตามธีม"
+          },
+          "tip": {
+            "en": "Open all year round, Tuesday to Sunday 10:00 to 18:00",
+            "th": "เปิดตลอดปี วันอังคารถึงอาทิตย์ 10:00 ถึง 18:00"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Estonian Theatre for Young Audiences, Lai 1, Nunne 4, 10133 Tallinn, Estonia",
+          "ok": "2026-12",
+          "src": "https://visitestonia.com/en/puppet-theatre-museum"
+        },
+        {
+          "name": {
+            "en": "Atlantis H2O Aquapark",
+            "th": "แอตแลนติส เอชทูโอ อควาปาร์ก"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Haabneeme, Viimsi, about 10 km from the city centre",
+            "th": "ฮาบเนเม วีมซี ห่างใจกลางเมืองราว 10 กม."
+          },
+          "what": {
+            "en": "A large water park with slides, a wave pool and a lazy river",
+            "th": "สวนน้ำขนาดใหญ่ มีสไลเดอร์ สระคลื่น และสายน้ำไหลเอื่อย"
+          },
+          "why": {
+            "en": "The water park has six slides, two of which you can slide down in a tube",
+            "th": "สวนน้ำมีสไลเดอร์หกอัน สองอันนั่งห่วงยางลงได้"
+          },
+          "tip": {
+            "en": "A large water park about 10 km out of the city centre, so allow travel time",
+            "th": "สวนน้ำขนาดใหญ่ห่างใจกลางเมืองราว 10 กม. เผื่อเวลาเดินทาง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Atlantis H2O Aquapark, Ravi tee 1, Haabneeme, Viimsi, Estonia",
+          "ok": "2026-12",
+          "src": "https://www.visittallinn.ee/eng/visitor/ideas-tips/tips-and-guides/tallinn-with-children-water-and-adventure-parks"
+        },
+        {
+          "name": {
+            "en": "Ring Spa & Saunas",
+            "th": "ริงสปา แอนด์ ซาวน่า"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Õismäe tee 130, Haabersti",
+            "th": "Õismäe tee 130 ฮาเบอร์สตี"
+          },
+          "what": {
+            "en": "A spa in Haabersti with a range of pools and more than ten saunas",
+            "th": "สปาในฮาเบอร์สตีที่มีสระหลายแบบและซาวน่ากว่าสิบห้อง"
+          },
+          "why": {
+            "en": "The spa has a separate children's pool where kids can swim and play",
+            "th": "สปามีสระเด็กแยกต่างหากให้เด็กว่ายและเล่นน้ำ"
+          },
+          "tip": {
+            "en": "Check the current hours and prices before you go",
+            "th": "เช็กเวลาเปิดและราคาปัจจุบันก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Ring Spa & Saunas, Õismäe tee 130, Haabersti, Tallinn, Estonia",
+          "ok": "2026-12",
+          "src": "https://www.visittallinn.ee/eng/visitor/ideas-tips/tips-and-guides/tallinn-with-children-water-and-adventure-parks"
+        },
+        {
+          "name": {
+            "en": "Skywheel of Tallinn",
+            "th": "สกายวีลแห่งทาลลินน์"
+          },
+          "kind": "views",
+          "area": {
+            "en": "T1 Mall of Tallinn, Peterburi tee 2",
+            "th": "ที1 มอลล์ ออฟ ทาลลินน์ ถนน Peterburi tee 2"
+          },
+          "what": {
+            "en": "A wheel at the T1 Mall of Tallinn, one of the highest places to see the city from",
+            "th": "ชิงช้าสวรรค์ที่ ที1 มอลล์ ออฟ ทาลลินน์ เป็นหนึ่งในจุดที่สูงที่สุดสำหรับมองเมือง"
+          },
+          "why": {
+            "en": "A high view over the city on a clear day, a short outing at the mall",
+            "th": "ได้วิวเมืองจากที่สูงในวันที่ฟ้าโปร่ง ใช้เวลาไม่นาน"
+          },
+          "tip": {
+            "en": "Check the price and hours before you go",
+            "th": "เช็กราคาและเวลาเปิดก่อนไป"
+          },
+          "ages": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Skywheel of Tallinn, Peterburi tee 2, 11415 Tallinn, Estonia",
+          "ok": "2026-12",
+          "src": "https://www.visittallinn.ee/eng/visitor/ideas-tips/tips-and-guides/tallinn-with-children-water-and-adventure-parks"
         }
       ]
     }

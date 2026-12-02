@@ -1,0 +1,309 @@
+{
+  "town": "eu (Europe round 28: places to eat in Reykjavík, Tallinn, Prague, Dubrovnik and Athens; things to do in Reykjavík, Lisbon, Bratislava, Athens, Tallinn and Budapest)",
+  "kind": "added",
+  "checked": "2026-12-02",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs (rows the checker could not read checked against the agent's saved copy) -> every place opened on Google Maps on 2 Dec 2026 by checker agents, kept only when open (status line read), the same name and in the town -> Thai and English by writer agents to docs/STYLE.md. Pages carrying affiliate links refused (owner's rule, round 23).",
+  "towns": {
+    "cz-prague": {
+      "eat": [
+        {
+          "name": "Choco Café",
+          "src": "https://prague.eu/cs/objevujte/choco-cafe-liliova/"
+        },
+        {
+          "name": "Bistro Café - Vypečená matka",
+          "src": "https://prague.eu/cs/objevujte/vypecena-matka/"
+        },
+        {
+          "name": "Cukrárna U knoflíčků",
+          "src": "https://prague.eu/cs/objevujte/u-knoflicku/"
+        },
+        {
+          "name": "Erhartova cukrárna - Vinohrady",
+          "src": "https://prague.eu/cs/objevujte/erhartova-cukrarna-vinohrady/"
+        },
+        {
+          "name": "Pavilon Grébovka",
+          "src": "https://prague.eu/cs/objevujte/grebovka-havlickovy-sady/"
+        }
+      ]
+    },
+    "ee-tallinn": {
+      "eat": [
+        {
+          "name": "Allee Restoran",
+          "src": "https://visitestonia.com/en/allee-restaurant"
+        },
+        {
+          "name": "SNOOB RESTO",
+          "src": "https://visitestonia.com/en/restaurant-snoob"
+        },
+        {
+          "name": "HÜGGE Resto",
+          "src": "https://visitestonia.com/en/hugge-resto"
+        },
+        {
+          "name": "Lucca Restaurant",
+          "src": "https://visitestonia.com/en/restaurant-lucca"
+        },
+        {
+          "name": "MuSu resto",
+          "src": "https://visitestonia.com/en/restaurant-musu"
+        }
+      ],
+      "do": [
+        {
+          "name": "Puppet Theatre Museum",
+          "src": "https://visitestonia.com/en/puppet-theatre-museum"
+        },
+        {
+          "name": "Atlantis H2O Aquapark",
+          "src": "https://www.visittallinn.ee/eng/visitor/ideas-tips/tips-and-guides/tallinn-with-children-water-and-adventure-parks"
+        },
+        {
+          "name": "Ring Spa & Saunas",
+          "src": "https://www.visittallinn.ee/eng/visitor/ideas-tips/tips-and-guides/tallinn-with-children-water-and-adventure-parks"
+        },
+        {
+          "name": "Skywheel of Tallinn",
+          "src": "https://www.visittallinn.ee/eng/visitor/ideas-tips/tips-and-guides/tallinn-with-children-water-and-adventure-parks"
+        }
+      ]
+    },
+    "gr-athens": {
+      "eat": [
+        {
+          "name": "Cupola",
+          "src": "https://www.thisisathens.org/kid-family-friendly-restaurants"
+        }
+      ],
+      "do": [
+        {
+          "name": "Eugenides Foundation New Digital Planetarium",
+          "src": "https://www.thisisathens.org/events/fun-and-learning-athens-planetarium"
+        },
+        {
+          "name": "Hellenic Motor Museum",
+          "src": "https://en.politis.com.cy/life/1025437/athens-with-kids-family-friendly-activities-to-try-on-your-next-trip-to-athens"
+        },
+        {
+          "name": "Aesthetic Forest of Hymettus",
+          "src": "https://en.politis.com.cy/life/1025437/athens-with-kids-family-friendly-activities-to-try-on-your-next-trip-to-athens"
+        },
+        {
+          "name": "Hellenic Cosmos",
+          "src": "https://www.hellenic-cosmos.gr/en/kuriakatika"
+        },
+        {
+          "name": "Queen's Tower (Pyrgos Vasilissis)",
+          "src": "https://www.thisisathens.org/events/fun-and-learning-athens-planetarium"
+        },
+        {
+          "name": "Anafiotika",
+          "src": "https://en.politis.com.cy/life/1025437/athens-with-kids-family-friendly-activities-to-try-on-your-next-trip-to-athens"
+        }
+      ]
+    },
+    "hr-dubrovnik": {
+      "eat": [
+        {
+          "name": "Azzurro Restaurant",
+          "src": "https://www.timeout.com/croatia/restaurants/the-38-best-dubrovnik-restaurants"
+        },
+        {
+          "name": "Bistro 49",
+          "src": "https://hr.gaultmillau.com/en/restaurants/bistro-49"
+        },
+        {
+          "name": "Kamenice",
+          "src": "https://hr.gaultmillau.com/en/restaurants/kamenice"
+        }
+      ]
+    },
+    "is-reykjavik": {
+      "eat": [
+        {
+          "name": "Brasserie Askur",
+          "src": "https://visitreykjavik.is/service/brasserie-askur"
+        },
+        {
+          "name": "Potturinn og Pannan",
+          "src": "https://visitreykjavik.is/service/potturinn-og-pannan"
+        },
+        {
+          "name": "Grái kötturinn",
+          "src": "https://visitreykjavik.is/service/grai-kotturinn"
+        },
+        {
+          "name": "Ráðagerði Veitingahús",
+          "src": "https://visitreykjavik.is/service/radagerdi"
+        },
+        {
+          "name": "Jómfrúin - Scandinavian Kitchen",
+          "src": "https://visitreykjavik.is/service/jomfruin"
+        },
+        {
+          "name": "Krónikan",
+          "src": "https://visitreykjavik.is/service/kronikan"
+        },
+        {
+          "name": "NO.17",
+          "src": "https://visitreykjavik.is/service/no17"
+        },
+        {
+          "name": "Reykjavik Bistro",
+          "src": "https://visitreykjavik.is/service/reykjavik-bistro"
+        },
+        {
+          "name": "Perlan Restaurant & Café",
+          "src": "https://visitreykjavik.is/service/perlan-restaurant"
+        }
+      ],
+      "do": [
+        {
+          "name": "Reykjavík Maritime Museum",
+          "src": "https://reykjavik.is/en/maritime-museum"
+        },
+        {
+          "name": "Natural History Museum of Kópavogur",
+          "src": "https://visitreykjavik.is/service/nature-museum-kopavogur"
+        },
+        {
+          "name": "Kópavogslaug pool",
+          "src": "https://visitreykjavik.is/service/kopavogslaug-pool"
+        },
+        {
+          "name": "Salalaug pool",
+          "src": "https://visitreykjavik.is/service/salalaug-pool"
+        },
+        {
+          "name": "Grafarvogslaug pool",
+          "src": "https://visitreykjavik.is/service/grafarvogslaug-pool"
+        },
+        {
+          "name": "Suðurbæjarlaug pool",
+          "src": "https://visitreykjavik.is/service/sudurbaejarlaug-pool"
+        },
+        {
+          "name": "Varmárlaug pool",
+          "src": "https://visitreykjavik.is/service/varmarlaug-pool"
+        },
+        {
+          "name": "Garðabær swimming pool (Ásgarðslaug)",
+          "src": "https://visitreykjavik.is/service/asgardslaug-pool"
+        },
+        {
+          "name": "Lágafellslaug pool",
+          "src": "https://visitreykjavik.is/service/lagafellslaug-pool"
+        }
+      ]
+    },
+    "hu-budapest": {
+      "do": [
+        {
+          "name": "Royal Palace of Gödöllő",
+          "src": "https://kiralyikastely.hu/playtime.html"
+        }
+      ]
+    },
+    "pt-lisbon": {
+      "do": [
+        {
+          "name": "Quinta Pedagógica dos Olivais",
+          "src": "https://www.timeout.pt/lisboa/pt/miudos/julho-na-quinta-pedagogica"
+        },
+        {
+          "name": "Lisbon Botanical Garden",
+          "src": "https://museus.ulisboa.pt/jardim-botanico-de-lisboa"
+        },
+        {
+          "name": "Tropical Botanical Garden",
+          "src": "https://museus.ulisboa.pt/jardim-botanico-tropical"
+        },
+        {
+          "name": "Quinta do Pisão",
+          "src": "https://www.timeout.pt/lisboa/pt/miudos/quintas-pedagogicas-lisboa"
+        },
+        {
+          "name": "Quinta do Zé Pinto",
+          "src": "https://www.timeout.pt/lisboa/pt/miudos/quintas-pedagogicas-lisboa"
+        },
+        {
+          "name": "Quintinha de Monserrate",
+          "src": "https://www.timeout.pt/lisboa/pt/miudos/quintas-pedagogicas-lisboa"
+        },
+        {
+          "name": "National Museum of Natural History and Science",
+          "src": "https://museus.ulisboa.pt/criancas-e-familias"
+        }
+      ]
+    },
+    "sk-bratislava": {
+      "do": [
+        {
+          "name": "BIBIANA, the international house of art for children",
+          "src": "https://bibiana.sk/en/bibiana/information-for-visitors"
+        },
+        {
+          "name": "Danubiana Meulensteen Art Museum",
+          "src": "https://www.visitbratislava.com/places/danubiana-meulensteen-art-museum/"
+        },
+        {
+          "name": "Horský park",
+          "src": "https://www.visitbratislava.com/places/horsky-park"
+        },
+        {
+          "name": "Pajštún Castle ruins",
+          "src": "https://www.visitbratislava.com/sights-attractions/pajstun-castle-ruins/"
+        },
+        {
+          "name": "Devínska Kobyla",
+          "src": "https://www.visitbratislava.com/sights-attractions/devinska-kobyla/"
+        },
+        {
+          "name": "Medical Garden",
+          "src": "https://www.visitbratislava.com/sights-attractions/medical-garden/"
+        },
+        {
+          "name": "Multium – Space and Mirror Gallery",
+          "src": "https://www.visitbratislava.com/sights-attractions/multium-space-and-mirror-gallery/"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "refused by the rules or by the checks": [
+      "Grillmarkaðurinn (upscale (tasting menus))",
+      "Mängu Saar (several branches (a chain of play centres))",
+      "Kalev Spa Water Park (part of a hotel (Kalev Spa Hotel))",
+      "Bafi Refuge (a mountain refuge with beds, about 30 km out)",
+      "Bura Bistro & Bar (bistro and bar)",
+      "Banje Beach Restaurant (a beach club (lounge bar, summer))",
+      "Chairlift Železná studienka – Kamzík (runs seasonally, on certain days only)",
+      "Praia da Torre (a summer bathing beach)",
+      "Praia das Avencas (a summer bathing beach)",
+      "Piscina Oceânica do Tamariz (ocean pool, open in summer only)",
+      "Piscina Oceânica Alberto Romano (ocean pool, open in summer only)",
+      "Angelato Újezd (chain (several Prague branches))",
+      "Crème de la Crème (chain of ice-cream shops)",
+      "Pancake Café Kooker in Kadriorg (chain (several Kooker cafés))",
+      "Fotografiska Café (no Maps page of its own (only the museum))",
+      "Žofín Garden (temporarily closed on Maps)",
+      "Azur, Proto Fish Restaurant, Restaurant Porat (Dubrovnik: temporarily closed on Maps)",
+      "Avocado, Athens (permanently closed on Maps)",
+      "Nõmme Adventure Park (temporarily closed on Maps)",
+      "Hafnarfjörður Museum (Maps gave another place)",
+      "Six Thresholds Playground, Selepitsari Park, Bratislava Forest Park, Museum of Folk Music Instruments (no Maps page of their own, or the status could not be read)"
+    ],
+    "sources refused": [
+      "athenstourism.org (affiliate disclosure and paid links)",
+      "kidslovegreece.com (a tour seller's blog)",
+      "houseofattractions.club (affiliate widget)",
+      "hungaryunlocked.com, budapest-trip.com, budapestbylocals.com, itimaker.com, nickkembel.com, miniversum.hu (affiliate links)",
+      "Time Out pages carrying get_your_guide / affiliate_partner attributes",
+      "Frommer's (Tiqets affiliate link)",
+      "kalevspa.ee (booking widget)",
+      "krakow.pl family page (2021), welovebudapest.com (2023), visitmalta.com food pages (2021), Time Out Dubrovnik pages (2018–2019): too old"
+    ]
+  }
+}
