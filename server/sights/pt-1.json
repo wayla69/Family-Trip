@@ -1561,6 +1561,47 @@
           "book": "none",
           "q": "Parque infantil Associação de Moradores do Campo Alegre, R. João Martins Branco, 4150-431 Porto, Portugal",
           "src": "https://portosecreto.co/atividades-gratuitas-para-criancas-grande-porto/"
+        },
+        {
+          "name": {
+            "en": "Porto Puppet Museum",
+            "th": "พิพิธภัณฑ์หุ่นกระบอกปอร์โต"
+          },
+          "local": "Museu das Marionetas do Porto",
+          "kind": "museum",
+          "area": {
+            "en": "Rua de Belomonte, Porto",
+            "th": "รัว เด เบโลมอนเต ปอร์โต"
+          },
+          "what": {
+            "en": "A museum of the Porto puppet theatre company, with puppets, props and other objects from its performances on show",
+            "th": "พิพิธภัณฑ์ของคณะละครหุ่นกระบอกปอร์โต จัดแสดงหุ่น อุปกรณ์ประกอบฉาก และข้าวของจากการแสดง"
+          },
+          "why": {
+            "en": "Puppets and props from the theatre's stage shows are on display, a quiet indoor visit",
+            "th": "ได้ดูหุ่นและอุปกรณ์จากการแสดงบนเวที เป็นการเที่ยวในร่มที่เงียบสงบ"
+          },
+          "tip": {
+            "en": "Open on Sunday 14:00–18:00; closed Mondays and Tuesdays",
+            "th": "วันอาทิตย์เปิด 14:00–18:00 ปิดวันจันทร์และวันอังคาร"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €3.50 adults",
+            "th": "≈ €3.50 ผู้ใหญ่"
+          },
+          "book": "none",
+          "q": "Porto Puppet Museum, Rua de Belomonte 61, 4050-097 Porto, Portugal",
+          "ok": "2026-12",
+          "src": "https://visitporto.travel/en-GB/poi/5cd04b54f979e000012c99f5"
         }
       ]
     }

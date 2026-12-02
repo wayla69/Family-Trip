@@ -1312,6 +1312,170 @@
           "pram": "yes",
           "q": "Täsch playground, Weriweg 38, Täsch, Switzerland",
           "src": "https://zermatt.swiss/en/p/taesch-playground-01tVj000005DilGIAS"
+        },
+        {
+          "name": {
+            "en": "Matterland Indoor Golf",
+            "th": "แมทเทอร์แลนด์ อินดอร์กอล์ฟ"
+          },
+          "local": "Matterland INDOOR-GOLF",
+          "kind": "play",
+          "area": {
+            "en": "Hofmattstrasse, Zermatt",
+            "th": "ฮอฟแมตต์ชตราสเซอ เซอร์แมท"
+          },
+          "what": {
+            "en": "Indoor golf on two simulator systems with a canvas screen, one to four players per system, each playing in turn",
+            "th": "กอล์ฟในร่มบนเครื่องจำลองสองระบบ ฉายบนจอผ้าใบ เล่นได้ 1–4 คนต่อระบบ สลับกันตี"
+          },
+          "why": {
+            "en": "Children over four can play with an adult; clubs and balls are provided",
+            "th": "เด็กอายุเกิน 4 ปีเล่นกับผู้ใหญ่ได้ มีไม้และลูกกอล์ฟให้"
+          },
+          "tip": {
+            "en": "A short introduction is given if needed; no special clothing required",
+            "th": "มีแนะนำสั้น ๆ ให้หากต้องการ ไม่ต้องแต่งตัวพิเศษ"
+          },
+          "ages": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Matterland INDOOR-GOLF, Hofmattstrasse 30, 3920 Zermatt, Switzerland",
+          "ok": "2026-12",
+          "src": "https://zermatt.swiss/en/p/matterland-indoor-golf-01tVj000005DonPIAS"
+        },
+        {
+          "name": {
+            "en": "Vernissage Cinema",
+            "th": "โรงหนังเวอร์นิสซาจ"
+          },
+          "local": "Kino Vernissage",
+          "kind": "show",
+          "area": {
+            "en": "Hofmattstrasse, Zermatt",
+            "th": "ฮอฟแมตต์ชตราสเซอ เซอร์แมท"
+          },
+          "what": {
+            "en": "The cult cinema of Zermatt, running for over 30 years, with the films on the big screen",
+            "th": "โรงหนังขึ้นชื่อของเซอร์แมท เปิดมากว่า 30 ปี ฉายหนังบนจอใหญ่"
+          },
+          "why": {
+            "en": "The early evening programme includes children's films",
+            "th": "โปรแกรมช่วงเย็นตอนต้นมีหนังเด็ก"
+          },
+          "tip": {
+            "en": "Early evening is for children's films; from 8:30 pm the international blockbusters play",
+            "th": "ช่วงเย็นตอนต้นฉายหนังเด็ก ตั้งแต่ 20:30 เป็นหนังบล็อกบัสเตอร์นานาชาติ"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Vernissage Movie Theater, Hofmattstrasse 43, 3920 Zermatt, Switzerland",
+          "ok": "2026-12",
+          "src": "https://zermatt.swiss/en/p/kino-vernissage-01tVj000005Dkf0IAC"
+        },
+        {
+          "name": {
+            "en": "Mountain Guides Museum, St. Niklaus",
+            "th": "พิพิธภัณฑ์ไกด์ภูเขา ซังต์นิคเลาส์"
+          },
+          "local": "Bergführermuseum St. Niklaus",
+          "kind": "museum",
+          "area": {
+            "en": "St. Niklaus, down the valley from Zermatt",
+            "th": "ซังต์นิคเลาส์ อยู่ท้ายหุบเขาลงมาจากเซอร์แมท"
+          },
+          "what": {
+            "en": "A museum in St. Niklaus that presents the history of alpinism",
+            "th": "พิพิธภัณฑ์ในซังต์นิคเลาส์ที่เล่าประวัติศาสตร์การปีนเขา"
+          },
+          "why": {
+            "en": "It shows the history of mountain climbing, a plain indoor option in the valley",
+            "th": "แสดงประวัติการปีนเขา เป็นทางเลือกในร่มง่าย ๆ ในหุบเขา"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Mountain Guides Museum, Dorfstrasse 36, 3924 St. Niklaus, Switzerland",
+          "ok": "2026-12",
+          "src": "https://www.valais.ch/en/destinations/graechen-st-niklaus/st-niklaus"
+        },
+        {
+          "name": {
+            "en": "Randa Rockslide Exhibition",
+            "th": "นิทรรศการดินถล่มรันดา"
+          },
+          "local": "Ausstellung Bergsturz Randa",
+          "kind": "museum",
+          "area": {
+            "en": "Randa, in a converted stable beside the parish church, down the valley from Zermatt",
+            "th": "รันดา ในคอกม้าที่ดัดแปลงข้างโบสถ์ประจำตำบล อยู่ท้ายหุบเขาลงมาจากเซอร์แมท"
+          },
+          "what": {
+            "en": "A picture gallery on the 1991 rockslides that came down into the valley above Randa",
+            "th": "แกลเลอรีภาพเรื่องดินถล่มปี 1991 ที่ไหลลงสู่หุบเขาเหนือรันดา"
+          },
+          "why": {
+            "en": "It tells how the rockslides destroyed roads and railway tracks and blocked the river, a true local story",
+            "th": "เล่าว่าดินถล่มทำลายถนนและรางรถไฟ และกั้นแม่น้ำอย่างไร เป็นเรื่องจริงของท้องถิ่น"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "Ausstellung Bergsturz Randa, Kirchplatz, 3928 Randa, Switzerland",
+          "ok": "2026-12",
+          "src": "https://zermatt.swiss/en/p/exhibition-rockslide-randa-01tVj000005EuqkIAC"
         }
       ]
     },

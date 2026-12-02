@@ -705,6 +705,129 @@
           "book": "none",
           "q": "Northern Norwegian Art Museum, Sjøgata 1, 9008 Tromsø, Norway",
           "src": "https://www.visittromso.no/northern-norwegian-art-museum"
+        },
+        {
+          "name": {
+            "en": "Aurora Kino Fokus",
+            "th": "ออโรร่า คิโน โฟกัส"
+          },
+          "local": "Aurora kino Fokus",
+          "kind": "show",
+          "area": {
+            "en": "Grønnegata, Tromsø city centre",
+            "th": "กรุนเนอกาตา ใจกลางเมืองทรอมโซ"
+          },
+          "what": {
+            "en": "A cinema with six screens showing big films, Norwegian films and family films all year round",
+            "th": "โรงหนังหกโรง ฉายทั้งหนังใหญ่ หนังนอร์เวย์ และหนังครอบครัวตลอดปี"
+          },
+          "why": {
+            "en": "Family films are on the programme all year, a warm indoor choice on a cold day",
+            "th": "มีหนังครอบครัวฉายตลอดปี เป็นทางเลือกในร่มอุ่น ๆ ในวันหนาว"
+          },
+          "tip": {
+            "en": "Check the programme and showtimes before you go",
+            "th": "เช็กโปรแกรมและรอบฉายก่อนไป"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Aurora Kino Fokus, Grønnegata 100, 9008 Tromsø, Norway",
+          "ok": "2026-12",
+          "src": "https://www.visittromso.no/no/aurora-kino-fokus"
+        },
+        {
+          "name": {
+            "en": "Buldreterminalen Climbing Centre",
+            "th": "ศูนย์ปีนผา บุลเดรเทอร์มินาเลน"
+          },
+          "local": "Buldreterminalen",
+          "kind": "play",
+          "area": {
+            "en": "Kvaløya, Tromsø",
+            "th": "ควาเลยา ทรอมโซ"
+          },
+          "what": {
+            "en": "An indoor bouldering hall with a café and a shop for climbing gear",
+            "th": "ห้องปีนผาบูลเดอริ่งในร่ม มีคาเฟ่และร้านขายอุปกรณ์ปีนผา"
+          },
+          "why": {
+            "en": "An easy way in to climbing that challenges the whole family",
+            "th": "เป็นกิจกรรมเริ่มต้นง่าย ๆ ที่ท้าทายทั้งครอบครัว"
+          },
+          "tip": {
+            "en": "Open on Monday 09:00–22:00; check other days before you go",
+            "th": "วันจันทร์เปิด 09:00–22:00 วันอื่นเช็กเวลาก่อนไป"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ NOK 147 adults · ≈ NOK 110 children 3–15",
+            "th": "≈ NOK 147 ผู้ใหญ่ · ≈ NOK 110 เด็ก 3–15 ปี"
+          },
+          "book": "none",
+          "q": "Buldreterminalen AS, Kvaløyvegen 329, 9016 Tromsø, Norway",
+          "ok": "2026-12",
+          "src": "https://www.visittromso.no/no/buldreterminalen"
+        },
+        {
+          "name": {
+            "en": "Blåst Glassblowing Workshop",
+            "th": "เวิร์กชอปเป่าแก้วบลอสต์"
+          },
+          "local": "Glasshytta Blåst",
+          "kind": "culture",
+          "area": {
+            "en": "Strandvegen, Tromsø",
+            "th": "สตรันด์เวเกน ทรอมโซ"
+          },
+          "what": {
+            "en": "A glass studio where visitors can watch traditional glassblowers shape hot glass by hand",
+            "th": "สตูดิโอแก้วที่ผู้มาเยือนดูช่างเป่าแก้วแบบดั้งเดิมขึ้นรูปแก้วร้อนด้วยมือ"
+          },
+          "why": {
+            "en": "Watching glass being formed by hand is something children can follow up close",
+            "th": "เด็ก ๆ ดูการขึ้นรูปแก้วด้วยมืออย่างใกล้ชิดได้"
+          },
+          "tip": {
+            "en": "Open Mon–Wed and Fri–Sat 10:00–17:00; check before you go",
+            "th": "เปิดจันทร์–พุธ และศุกร์–เสาร์ 10:00–17:00 เช็กก่อนไป"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Blown Glass Factory in Tromsø AS, Strandvegen 6, 9007 Tromsø, Norway",
+          "ok": "2026-12",
+          "src": "https://www.visittromso.no/no/glasshytta-blast"
         }
       ]
     }

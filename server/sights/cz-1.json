@@ -607,6 +607,129 @@
           "book": "none",
           "q": "Holašovice, 373 84 Jankov-Dubné, South Bohemia, Czechia (about 20 km from Český Krumlov)",
           "src": "https://en.czech-unesco.org/holasovice/"
+        },
+        {
+          "name": {
+            "en": "Zoo Hluboká",
+            "th": "สวนสัตว์ฮลูโบกา"
+          },
+          "local": "Zoo Hluboká",
+          "kind": "zoo",
+          "area": {
+            "en": "Hluboká nad Vltavou, about 25 km from Český Krumlov",
+            "th": "ฮลูโบกานัดวลตาโวว ห่างเชสกีครุมลอฟราว 25 กม."
+          },
+          "what": {
+            "en": "A zoo open every day of the year, with its own restaurant and parking for cars and buses",
+            "th": "สวนสัตว์เปิดทุกวันตลอดปี มีร้านอาหารและที่จอดรถในสวน"
+          },
+          "why": {
+            "en": "Open 365 days a year, so even a grey winter day still has an outing",
+            "th": "เปิดครบ 365 วัน วันหม่นในหน้าหนาวก็ยังมีที่ไปเที่ยว"
+          },
+          "tip": {
+            "en": "Jan–Feb open 8:30–16:00 (times change by month); parking ≈ 80 CZK a car a day",
+            "th": "ม.ค.–ก.พ. เปิด 8:30–16:00 (เวลาเปลี่ยนตามเดือน) ที่จอดรถ ≈ 80 CZK ต่อคันต่อวัน"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "hrs": 4,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Zoo Hluboká, Ohrada 417, 373 41 Hluboká nad Vltavou, Czechia",
+          "ok": "2026-12",
+          "src": "https://www.zoohluboka.cz/en/opening-hours"
+        },
+        {
+          "name": {
+            "en": "BezBot Indoor Playground",
+            "th": "เบซบอต สนามเด็กเล่นในร่ม"
+          },
+          "local": "Hřiště BezBot",
+          "kind": "play",
+          "area": {
+            "en": "České Budějovice, about 25 km from Český Krumlov",
+            "th": "เชสเกบุดเยยอวิตเซ ห่างเชสกีครุมลอฟราว 25 กม."
+          },
+          "what": {
+            "en": "Indoor play park over four floors with tunnels, slides, a rope bridge, a trampoline and a ball pool, plus a café",
+            "th": "สวนเล่นในร่ม 4 ชั้น มีอุโมงค์ สไลเดอร์ สะพานเชือก แทรมโพลีน บ่อบอล และคาเฟ่"
+          },
+          "why": {
+            "en": "A children's corner for the smallest with a play area, Lego and a baby-changing room",
+            "th": "มีมุมเด็กเล็กพร้อมพื้นที่เล่น เลโก้ และห้องเปลี่ยนผ้าอ้อม"
+          },
+          "tip": {
+            "en": "Open daily 9:00–19:00; socks needed on the play area",
+            "th": "เปิดทุกวัน 9:00–19:00 ต้องใส่ถุงเท้าในโซนเล่น"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 3,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "BezBot, Lhenická 611, 370 05 České Budějovice, Czechia",
+          "ok": "2026-12",
+          "src": "https://www.bezbot.cz/"
+        },
+        {
+          "name": {
+            "en": "Dubík Hill",
+            "th": "เนินดูบิก"
+          },
+          "local": "Dubík",
+          "kind": "nature",
+          "area": {
+            "en": "Dubík hill, a few km from the old town, Český Krumlov",
+            "th": "เนินดูบิก ห่างเมืองเก่าไม่กี่กิโลเมตร เชสกีครุมลอฟ"
+          },
+          "what": {
+            "en": "A forest hill just outside the centre, with a nature trail of interactive stops, a pond and a children's playground",
+            "th": "เนินป่านอกเมืองไม่ไกล มีเส้นทางธรรมชาติที่มีจุดเล่นเรียนรู้ บ่อน้ำ และสนามเด็กเล่น"
+          },
+          "why": {
+            "en": "The trail suits children who like to learn about the world with all their senses; there is an outdoor gym too",
+            "th": "เส้นทางเหมาะกับเด็กที่ชอบเรียนรู้โลกด้วยประสาทสัมผัสทุกด้าน และมีฟิตเนสกลางแจ้งด้วย"
+          },
+          "tip": {
+            "en": "Half a day is enough for the trail and the playground",
+            "th": "ครึ่งวันก็พอสำหรับเส้นทางและสนามเด็กเล่น"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 4,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Dubík, Český Krumlov, Czechia",
+          "ok": "2026-12",
+          "src": "https://www.ckrumlov.info/cz/trasy-121-na-dubik-s-navratem-pres-plesivecke-predmesti/"
         }
       ]
     },
