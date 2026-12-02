@@ -717,6 +717,247 @@
           },
           "q": "Spathario Shadow Puppet Theater Museum, Marousi",
           "ok": "2026-11"
+        },
+        {
+          "name": {
+            "en": "Eugenides Foundation New Digital Planetarium",
+            "th": "ท้องฟ้าจำลองดิจิทัลมูลนิธิยูเจนิเดส"
+          },
+          "kind": "museumkid",
+          "area": {
+            "en": "Syngrou Avenue, Palaio Faliro",
+            "th": "ถนน Syngrou ปาไลโอ ฟาลิโร"
+          },
+          "what": {
+            "en": "A digital planetarium with a dome theatre showing science and space films, plus a science and technology exhibition with 57 interactive exhibits",
+            "th": "ท้องฟ้าจำลองดิจิทัลที่ฉายภาพยนตร์วิทยาศาสตร์และอวกาศใต้โดม พร้อมนิทรรศการวิทยาศาสตร์และเทคโนโลยีที่มีสิ่งให้ลองเล่น 57 อย่าง"
+          },
+          "why": {
+            "en": "Shows and exhibitions described as a fun and educational outing for little ones",
+            "th": "การแสดงและนิทรรศการที่เหมาะกับเด็กเล็ก ทั้งสนุกและได้เรียนรู้"
+          },
+          "tip": {
+            "en": "Allow about two hours for a show and the exhibition",
+            "th": "เผื่อเวลาราว 2 ชั่วโมงสำหรับรอบฉายและนิทรรศการ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €7 · €5",
+            "th": "≈ €7 · €5"
+          },
+          "book": "none",
+          "q": "Eugenides Foundation New Digital Planetarium, 387 Syngrou Avenue, Palaio Faliro, Athens, Greece",
+          "ok": "2026-12",
+          "src": "https://www.thisisathens.org/events/fun-and-learning-athens-planetarium"
+        },
+        {
+          "name": {
+            "en": "Hellenic Motor Museum",
+            "th": "พิพิธภัณฑ์รถยนต์เฮลเลนิก"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Ioulianou 33, Athens",
+            "th": "ถนน Ioulianou เอเธนส์"
+          },
+          "what": {
+            "en": "More than 100 vintage cars across three floors, with a Formula One simulator",
+            "th": "รถยนต์วินเทจกว่า 100 คันบนสามชั้น พร้อมเครื่องจำลองการแข่งฟอร์มูลาวัน"
+          },
+          "why": {
+            "en": "Vintage cars and a Formula One simulator to try",
+            "th": "มีรถวินเทจให้ดูและเครื่องจำลองฟอร์มูลาวันให้ลอง"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Hellenic Motor Museum, Ioulianou 33, Athens, Greece",
+          "ok": "2026-12",
+          "src": "https://en.politis.com.cy/life/1025437/athens-with-kids-family-friendly-activities-to-try-on-your-next-trip-to-athens"
+        },
+        {
+          "name": {
+            "en": "Aesthetic Forest of Hymettus",
+            "th": "ป่าไฮเมตตัสแห่งไกซาเรียนี"
+          },
+          "kind": "nature",
+          "area": {
+            "en": "Kaisariani, Hymettus",
+            "th": "ไกซาเรียนี ภูเขาไฮเมตตัส"
+          },
+          "what": {
+            "en": "A reforested forest with shaded paths and picnic spots around the historic Kaisariani Monastery",
+            "th": "ป่าที่ปลูกขึ้นใหม่ มีทางเดินร่มรื่นและมุมปิกนิกรอบอารามไกซาเรียนีอันเก่าแก่"
+          },
+          "why": {
+            "en": "Gentle family walks in shade, with picnic-friendly paths",
+            "th": "เดินเล่นเบา ๆ ในร่มไม้ได้ทั้งครอบครัว มีทางที่เหมาะกับการปิกนิก"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Hymettus Kesariani and Vyronas Aesthetic Forest, Dervenakion 92, Vironas, Athens, Greece",
+          "ok": "2026-12",
+          "src": "https://en.politis.com.cy/life/1025437/athens-with-kids-family-friendly-activities-to-try-on-your-next-trip-to-athens"
+        },
+        {
+          "name": {
+            "en": "Hellenic Cosmos",
+            "th": "เฮลเลนิก คอสมอส"
+          },
+          "kind": "show",
+          "area": {
+            "en": "Pireos 254, Tavros",
+            "th": "ถนน Pireos 254 ทัฟรอส"
+          },
+          "what": {
+            "en": "The Tholos, where films are screened, with Sunday children's sessions of experiments and activities",
+            "th": "โธลอสที่ฉายภาพยนตร์ และมีกิจกรรมเด็กวันอาทิตย์ที่เล่นการทดลองและทำกิจกรรม"
+          },
+          "why": {
+            "en": "Sunday sessions with experiments and a film, which need booking ahead",
+            "th": "กิจกรรมวันอาทิตย์มีการทดลองและภาพยนตร์ ต้องจองล่วงหน้า"
+          },
+          "tip": {
+            "en": "The Sunday children's sessions are for ages 8–12 and need booking",
+            "th": "กิจกรรมเด็กวันอาทิตย์สำหรับอายุ 8–12 ปี และต้องจองล่วงหน้า"
+          },
+          "ages": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €20",
+            "th": "≈ €20"
+          },
+          "book": "req",
+          "q": "Hellenic Cosmos, Pireos 254, Tavros, Athens, Greece",
+          "ok": "2026-12",
+          "src": "https://www.hellenic-cosmos.gr/en/kuriakatika"
+        },
+        {
+          "name": {
+            "en": "Queen's Tower (Pyrgos Vasilissis)",
+            "th": "หอคอยราชินี (Pyrgos Vasilissis)"
+          },
+          "local": "Πύργος Βασιλίσσης",
+          "kind": "farm",
+          "area": {
+            "en": "Leof. Dimokratias 67, Ilion",
+            "th": "ถนน Dimokratias 67 อีลีออน"
+          },
+          "what": {
+            "en": "A 19th-century neo-Gothic tower built for Queen Amalia, with guided tours, vineyards and farm animals",
+            "th": "หอคอยนีโอกอทิกศตวรรษที่ 19 ที่สร้างให้ราชินีอามาเลีย มีทัวร์นำชม ไร่องุ่น และสัตว์ในฟาร์ม"
+          },
+          "why": {
+            "en": "Guided tours of the tower, vineyards and farm animals to see",
+            "th": "มีทัวร์นำชมหอคอย ไร่องุ่น และสัตว์ในฟาร์มให้ดู"
+          },
+          "tip": {
+            "en": "Ilion is a suburb on the north-west side of Athens, so allow travel time; allow about two hours",
+            "th": "อีลีออนเป็นย่านรอบนอกทางตะวันตกเฉียงเหนือของเอเธนส์ เผื่อเวลาเดินทาง และเผื่อเวลาเที่ยวราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Queen's Tower, Leof. Dimokratias 67, Ilion, Athens, Greece",
+          "ok": "2026-12",
+          "src": "https://en.politis.com.cy/life/1025437/athens-with-kids-family-friendly-activities-to-try-on-your-next-trip-to-athens"
+        },
+        {
+          "name": {
+            "en": "Anafiotika",
+            "th": "อานาฟิโอติกา"
+          },
+          "kind": "oldtown",
+          "area": {
+            "en": "Plaka, beneath the Acropolis",
+            "th": "พลากา ใต้อะโครโพลิส"
+          },
+          "what": {
+            "en": "A tiny whitewashed neighbourhood tucked beneath the Acropolis, with narrow alleys and stone steps",
+            "th": "ย่านเล็กสีขาวใต้อะโครโพลิส มีตรอกแคบและบันไดหิน"
+          },
+          "why": {
+            "en": "Narrow, car-free alleys and stone steps are ideal for children to explore freely",
+            "th": "ตรอกแคบที่ไม่มีรถและบันไดหิน เด็กเดินสำรวจได้อย่างอิสระ"
+          },
+          "tip": {
+            "en": "Allow about an hour; the steps are not for prams",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง บันไดไม่เหมาะกับรถเข็นเด็ก"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Anafiotika, Plaka, Athens, Greece",
+          "ok": "2026-12",
+          "src": "https://en.politis.com.cy/life/1025437/athens-with-kids-family-friendly-activities-to-try-on-your-next-trip-to-athens"
         }
       ]
     },

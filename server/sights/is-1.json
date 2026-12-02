@@ -914,6 +914,375 @@
           },
           "q": "Nordic House, Sæmundargata 11, Reykjavík",
           "ok": "2026-11"
+        },
+        {
+          "name": {
+            "en": "Reykjavík Maritime Museum",
+            "th": "พิพิธภัณฑ์การเดินเรือเรคยาวิก"
+          },
+          "local": "Sjóminjasafnið í Reykjavík",
+          "kind": "museumkid",
+          "area": {
+            "en": "Grandagarður 8, old harbour",
+            "th": "ถนน Grandagarður 8 ท่าเรือเก่า"
+          },
+          "what": {
+            "en": "A maritime museum by the harbour, with tours on board the Coast Guard ship Óðinn and a rowboat, Sæfari, for dressing up as a fisherman",
+            "th": "พิพิธภัณฑ์การเดินเรือริมท่าเรือ มีทัวร์บนเรือยามฝั่งโอดินน์ และเรือพายแซฟารีให้แต่งตัวเป็นชาวประมง"
+          },
+          "why": {
+            "en": "Children can explore the coast guard ship and dress up as traditional fishermen in the rowboat",
+            "th": "เด็กสำรวจเรือยามฝั่งและแต่งตัวเป็นชาวประมงแบบดั้งเดิมบนเรือพายได้"
+          },
+          "tip": {
+            "en": "Ship tours run March to November only, at 1 p.m., 2 p.m. and 3 p.m.; check the museum's own site before you go",
+            "th": "ทัวร์บนเรือมีเฉพาะมีนาคมถึงพฤศจิกายน รอบ 13:00, 14:00 และ 15:00 ควรเช็กเว็บไซต์ของพิพิธภัณฑ์ก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Reykjavík Maritime Museum, Grandagarður 8, 101 Reykjavík, Iceland",
+          "ok": "2026-12",
+          "src": "https://reykjavik.is/en/maritime-museum"
+        },
+        {
+          "name": {
+            "en": "Natural History Museum of Kópavogur",
+            "th": "พิพิธภัณฑ์ธรรมชาติวิทยาโคปาโวเกอร์"
+          },
+          "local": "Náttúrufræðistofa Kópavogs",
+          "kind": "museum",
+          "area": {
+            "en": "Hamraborg, Kópavogur, just south of Reykjavík",
+            "th": "ฮามราบอร์ก โคปาโวเกอร์ ทางใต้ของเรคยาวิก"
+          },
+          "what": {
+            "en": "A free museum on the ground floor of the Kópavogur Cultural Houses, with around 30 bird species, mounted fish, and rocks and fossils",
+            "th": "พิพิธภัณฑ์เข้าฟรีที่ชั้นล่างของอาคารวัฒนธรรมโคปาโวเกอร์ มีนกราว 30 ชนิด ปลาสตัฟฟ์ หิน และฟอสซิล"
+          },
+          "why": {
+            "en": "Mounted birds and fish to look at up close, plus a rock collection, and free admission",
+            "th": "ดูนกและปลาสตัฟฟ์ใกล้ ๆ ได้ มีคอลเลกชันหิน และเข้าฟรี"
+          },
+          "tip": {
+            "en": "Open Monday to Friday 8:00 to 18:00 and Saturday 11:00 to 17:00; closed on Sundays",
+            "th": "เปิดวันจันทร์ถึงศุกร์ 8:00 ถึง 18:00 และวันเสาร์ 11:00 ถึง 17:00 ปิดวันอาทิตย์"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Náttúrufræðistofa Kópavogs, Hamraborg 6a, 200 Kópavogur, Iceland",
+          "ok": "2026-12",
+          "src": "https://visitreykjavik.is/service/nature-museum-kopavogur"
+        },
+        {
+          "name": {
+            "en": "Kópavogslaug pool",
+            "th": "สระว่ายน้ำโคปาโวกส์เลาก"
+          },
+          "local": "Kópavogslaug",
+          "kind": "onsen",
+          "area": {
+            "en": "Borgarholtsbraut 17, Kópavogur, just south of Reykjavík",
+            "th": "Borgarholtsbraut 17 โคปาโวเกอร์ ทางใต้ของเรคยาวิก"
+          },
+          "what": {
+            "en": "One of Iceland's most popular pool complexes, with three main pools, a smaller pool beside the water slides and seven hot tubs",
+            "th": "หนึ่งในสระว่ายน้ำรวมยอดนิยมของไอซ์แลนด์ มีสระหลักสามสระ สระเล็กข้างสไลเดอร์น้ำ และอ่างน้ำร้อนเจ็ดอ่าง"
+          },
+          "why": {
+            "en": "Families use it for the water slides and a dedicated children's hot tub",
+            "th": "ครอบครัวมาเล่นสไลเดอร์น้ำและอ่างน้ำร้อนสำหรับเด็กโดยเฉพาะ"
+          },
+          "tip": {
+            "en": "Check the operator's hours and entry price before you go",
+            "th": "เช็กเวลาเปิดและราคาเข้าของผู้ให้บริการก่อนไป"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Kópavogslaug, Borgarholtsbraut 17, 200 Kópavogur, Iceland",
+          "ok": "2026-12",
+          "src": "https://visitreykjavik.is/service/kopavogslaug-pool"
+        },
+        {
+          "name": {
+            "en": "Salalaug pool",
+            "th": "สระว่ายน้ำซาลาเลาก"
+          },
+          "local": "Salalaug",
+          "kind": "onsen",
+          "area": {
+            "en": "Versalir 3, Kópavogur, just south of Reykjavík",
+            "th": "Versalir 3 โคปาโวเกอร์ ทางใต้ของเรคยาวิก"
+          },
+          "what": {
+            "en": "A geothermal pool complex with a shallow children's pool at 33 to 34 °C, a massage pool and a river-style water slide",
+            "th": "สระน้ำพุร้อนใต้พิภพ มีสระเด็กน้ำตื้นอุณหภูมิ 33 ถึง 34 °C สระนวด และสไลเดอร์น้ำแบบสายน้ำ"
+          },
+          "why": {
+            "en": "The small pool is shallow and warm, so it suits toddlers, and the river-style slide runs from a small warm lagoon",
+            "th": "สระเล็กน้ำตื้นและอุ่น เหมาะกับเด็กวัยหัดเดิน และสไลเดอร์แบบสายน้ำไหลมาจากลากูนอุ่นเล็ก ๆ"
+          },
+          "tip": {
+            "en": "Changing tables are there; check the hours before you go",
+            "th": "มีโต๊ะเปลี่ยนผ้าอ้อม ควรเช็กเวลาเปิดก่อนไป"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Salalaug, Versalir 3, 201 Kópavogur, Iceland",
+          "ok": "2026-12",
+          "src": "https://visitreykjavik.is/service/salalaug-pool"
+        },
+        {
+          "name": {
+            "en": "Grafarvogslaug pool",
+            "th": "สระว่ายน้ำกราฟาร์โวกส์เลาก"
+          },
+          "local": "Grafarvogslaug",
+          "kind": "onsen",
+          "area": {
+            "en": "Dalhús 2, Grafarvogur, Reykjavík",
+            "th": "Dalhús 2 กราฟาร์โวเกอร์ เรคยาวิก"
+          },
+          "what": {
+            "en": "A pool complex with indoor and outdoor pools, a wading pool, a play pool and several hot tubs",
+            "th": "สระว่ายน้ำรวมที่มีสระในร่มและกลางแจ้ง สระเล่นน้ำตื้น สระเล่น และอ่างน้ำร้อนหลายอ่าง"
+          },
+          "why": {
+            "en": "A main water slide and a smaller slide for children, so families use it",
+            "th": "มีสไลเดอร์น้ำใหญ่และสไลเดอร์เล็กสำหรับเด็ก ครอบครัวจึงนิยมมา"
+          },
+          "tip": {
+            "en": "Weekday hours 6:30 to 22:00; weekends 9:00 to 21:00",
+            "th": "วันธรรมดาเปิด 6:30 ถึง 22:00 วันหยุดสุดสัปดาห์ 9:00 ถึง 21:00"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Grafarvogslaug, Dalhús 2, 112 Reykjavík, Iceland",
+          "ok": "2026-12",
+          "src": "https://visitreykjavik.is/service/grafarvogslaug-pool"
+        },
+        {
+          "name": {
+            "en": "Suðurbæjarlaug pool",
+            "th": "สระว่ายน้ำซูเดอร์บาเยอร์เลาก"
+          },
+          "local": "Suðurbæjarlaug",
+          "kind": "onsen",
+          "area": {
+            "en": "Hringbraut 77, Hafnarfjörður, about 10 km from Reykjavík",
+            "th": "Hringbraut 77 ฮัฟนาร์ฟยอร์ดูร์ ห่างเรคยาวิกราว 10 กม."
+          },
+          "what": {
+            "en": "An outdoor pool connected to an indoor pool, with three hot tubs, a steam bath, a children's pool and two water slides",
+            "th": "สระกลางแจ้งที่เชื่อมกับสระในร่ม มีอ่างน้ำร้อนสามอ่าง ห้องอบไอน้ำ สระเด็ก และสไลเดอร์น้ำสองอัน"
+          },
+          "why": {
+            "en": "A children's pool and two water slides, and a walking path round the pool area",
+            "th": "มีสระเด็ก สไลเดอร์น้ำสองอัน และทางเดินรอบบริเวณสระ"
+          },
+          "tip": {
+            "en": "Weekday hours 6:30 to 22:00, Friday until 20:00; Saturday 8:00 to 18:00",
+            "th": "วันธรรมดาเปิด 6:30 ถึง 22:00 วันศุกร์ปิด 20:00 วันเสาร์ 8:00 ถึง 18:00"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Suðurbæjarlaug, Hringbraut 77, 220 Hafnarfjörður, Iceland",
+          "ok": "2026-12",
+          "src": "https://visitreykjavik.is/service/sudurbaejarlaug-pool"
+        },
+        {
+          "name": {
+            "en": "Varmárlaug pool",
+            "th": "สระว่ายน้ำวาร์เมาร์เลาก"
+          },
+          "local": "Varmárlaug",
+          "kind": "onsen",
+          "area": {
+            "en": "Skólabraut 2-4, Mosfellsbær, about 15 km from Reykjavík",
+            "th": "Skólabraut 2-4 มอสเฟลส์แบร์ ห่างเรคยาวิกราว 15 กม."
+          },
+          "what": {
+            "en": "A pool with a swimming pool, a children's pool, a sauna, two hot tubs and an infrared booth",
+            "th": "สระที่มีสระว่ายน้ำ สระเด็ก ซาวน่า อ่างน้ำร้อนสองอ่าง และห้องอินฟราเรด"
+          },
+          "why": {
+            "en": "A play area for the children, plus a children's pool",
+            "th": "มีพื้นที่เล่นสำหรับเด็กและสระเด็ก"
+          },
+          "tip": {
+            "en": "Weekday hours 6:30 to 21:30; Saturday 8:00 to 17:00; Sunday 8:00 to 16:00",
+            "th": "วันธรรมดาเปิด 6:30 ถึง 21:30 วันเสาร์ 8:00 ถึง 17:00 วันอาทิตย์ 8:00 ถึง 16:00"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Varmárlaug, Skólabraut 2-4, 270 Mosfellsbær, Iceland",
+          "ok": "2026-12",
+          "src": "https://visitreykjavik.is/service/varmarlaug-pool"
+        },
+        {
+          "name": {
+            "en": "Garðabær swimming pool (Ásgarðslaug)",
+            "th": "สระว่ายน้ำการ์ดาแบร์ (เอาส์การ์ดส์เลาก)"
+          },
+          "local": "Ásgarðslaug",
+          "kind": "onsen",
+          "area": {
+            "en": "Ásgarður, Garðabær, about 10 km from Reykjavík",
+            "th": "Ásgarður การ์ดาแบร์ ห่างเรคยาวิกราว 10 กม."
+          },
+          "what": {
+            "en": "An outdoor pool with hot tubs, a children's pool with a small water slide, and a cold plunge pool",
+            "th": "สระกลางแจ้งที่มีอ่างน้ำร้อน สระเด็กที่มีสไลเดอร์น้ำเล็ก และสระน้ำเย็นจัด"
+          },
+          "why": {
+            "en": "A small water slide for younger visitors in the children's pool",
+            "th": "สระเด็กมีสไลเดอร์น้ำเล็กสำหรับผู้เข้าใช้วัยเล็ก"
+          },
+          "tip": {
+            "en": "Weekday hours 6:30 to 22:00; weekends 8:00 to 18:00",
+            "th": "วันธรรมดาเปิด 6:30 ถึง 22:00 วันหยุดสุดสัปดาห์ 8:00 ถึง 18:00"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Garðabær Swimming Pool, Ásgarður, 210 Garðabær, Iceland",
+          "ok": "2026-12",
+          "src": "https://visitreykjavik.is/service/asgardslaug-pool"
+        },
+        {
+          "name": {
+            "en": "Lágafellslaug pool",
+            "th": "สระว่ายน้ำเลาคาเฟลส์เลาก"
+          },
+          "local": "Lágafellslaug",
+          "kind": "onsen",
+          "area": {
+            "en": "Lækjarhlíð 1a, Mosfellsbær, about 15 km from Reykjavík",
+            "th": "Lækjarhlíð 1a มอสเฟลส์แบร์ ห่างเรคยาวิกราว 15 กม."
+          },
+          "what": {
+            "en": "A 25-metre outdoor pool with three hot tubs and a shallow children's pool",
+            "th": "สระกลางแจ้งยาว 25 เมตร มีอ่างน้ำร้อนสามอ่าง และสระเด็กน้ำตื้น"
+          },
+          "why": {
+            "en": "Three water slides and a shallow children's pool suit families",
+            "th": "มีสไลเดอร์น้ำสามอันและสระเด็กน้ำตื้น เหมาะกับครอบครัว"
+          },
+          "tip": {
+            "en": "Weekday hours 6:30 to 22:00; weekends 8:00 to 19:00",
+            "th": "วันธรรมดาเปิด 6:30 ถึง 22:00 วันหยุดสุดสัปดาห์ 8:00 ถึง 19:00"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Lágafellslaug, Lækjarhlíð 1a, 270 Mosfellsbær, Iceland",
+          "ok": "2026-12",
+          "src": "https://visitreykjavik.is/service/lagafellslaug-pool"
         }
       ]
     }

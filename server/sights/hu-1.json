@@ -361,6 +361,47 @@
           },
           "q": "Csillaghegyi Strandfürdő, Budapest",
           "ok": "2026-11"
+        },
+        {
+          "name": {
+            "en": "Royal Palace of Gödöllő",
+            "th": "พระราชวังเกอเดอเลอ"
+          },
+          "local": "Gödöllői Királyi Kastély",
+          "kind": "culture",
+          "area": {
+            "en": "Gödöllő, about 30 km from Budapest",
+            "th": "เกอเดอเลอ ห่างบูดาเปสต์ราว 30 กม."
+          },
+          "what": {
+            "en": "A royal palace with a permanent exhibition, a playful children's route through the rooms and a palace park, open daily 10:00–18:00",
+            "th": "พระราชวังที่มีนิทรรศการถาวร เส้นทางเล่นสนุกสำหรับเด็กผ่านห้องต่าง ๆ และสวนพระราชวัง เปิดทุกวัน 10:00–18:00"
+          },
+          "why": {
+            "en": "At the entrance to the exhibition, children get a play card to discover the secrets of the mouse holes in the royal suites",
+            "th": "ที่ทางเข้านิทรรศการเด็กจะได้รับการ์ดเล่นเพื่อค้นหาความลับของรูหนูในห้องชุดของราชวงศ์"
+          },
+          "tip": {
+            "en": "Ticket office closes at 17:00; the exhibition cannot be visited with a stroller, so bring a carrier for small children",
+            "th": "ห้องจำหน่ายตั๋วปิด 17:00 เข้าชมนิทรรศการด้วยรถเข็นเด็กไม่ได้ ควรนำเป้อุ้มเด็กไปสำหรับเด็กเล็ก"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Royal Palace of Gödöllő, Grassalkovich-kastély 5852, 2100 Gödöllő, Hungary",
+          "ok": "2026-12",
+          "src": "https://kiralyikastely.hu/playtime.html"
         }
     ]
     }

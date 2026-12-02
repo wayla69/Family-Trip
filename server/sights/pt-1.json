@@ -598,6 +598,293 @@
           },
           "q": "Museu das Comunicações, Rua do Instituto Industrial, Lisbon",
           "ok": "2026-11"
+        },
+        {
+          "name": {
+            "en": "Quinta Pedagógica dos Olivais",
+            "th": "กินตา เปดาโกจิกา ดุช โอลีไวช์"
+          },
+          "local": "Quinta Pedagógica dos Olivais",
+          "kind": "farm",
+          "area": {
+            "en": "Olivais, Lisbon",
+            "th": "โอลีไวช์ ลิสบอน"
+          },
+          "what": {
+            "en": "A city farm where children meet animals, plants and rural work, with free weekend workshops",
+            "th": "ฟาร์มในเมืองที่เด็กได้พบสัตว์ พืช และงานชนบท มีเวิร์กชอปฟรีช่วงสุดสัปดาห์"
+          },
+          "why": {
+            "en": "Hands-on sessions such as meeting a sheep and making jam with fruit",
+            "th": "มีกิจกรรมลงมือทำ เช่น ทำความรู้จักแกะและทำแยมผลไม้"
+          },
+          "tip": {
+            "en": "Register by email from 09:00 on the Monday before each session; Saturday sessions run 11:00–13:00 and 15:00–17:00",
+            "th": "ลงทะเบียนทางอีเมลตั้งแต่ 09:00 วันจันทร์ก่อนแต่ละรอบ รอบวันเสาร์ 11:00–13:00 และ 15:00–17:00"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free, by registration",
+            "th": "ฟรี ต้องลงทะเบียน"
+          },
+          "book": "rec",
+          "q": "Quinta Pedagógica dos Olivais, Rua Cidade de Lobito, Lisbon, Portugal",
+          "ok": "2026-12",
+          "src": "https://www.timeout.pt/lisboa/pt/miudos/julho-na-quinta-pedagogica"
+        },
+        {
+          "name": {
+            "en": "Lisbon Botanical Garden",
+            "th": "สวนพฤกษศาสตร์ลิสบอน"
+          },
+          "local": "Jardim Botânico de Lisboa",
+          "kind": "park",
+          "area": {
+            "en": "Escola Politécnica, Lisbon",
+            "th": "เอสโกลา โปลีเตกนิกา ลิสบอน"
+          },
+          "what": {
+            "en": "A scientific botanical garden designed in the mid-19th century and part of the natural history museum",
+            "th": "สวนพฤกษศาสตร์เชิงวิทยาศาสตร์ที่ออกแบบกลางศตวรรษที่ 19 และเป็นส่วนหนึ่งของพิพิธภัณฑ์ธรรมชาติวิทยา"
+          },
+          "why": {
+            "en": "A garden to walk and wander in, linked to the museum next door",
+            "th": "สวนสำหรับเดินเล่น และเชื่อมกับพิพิธภัณฑ์ที่อยู่ข้างกัน"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Botanical Garden of Lisbon, Rua da Escola Politécnica 58, Lisbon, Portugal",
+          "ok": "2026-12",
+          "src": "https://museus.ulisboa.pt/jardim-botanico-de-lisboa"
+        },
+        {
+          "name": {
+            "en": "Tropical Botanical Garden",
+            "th": "สวนพฤกษศาสตร์เขตร้อน"
+          },
+          "local": "Jardim Botânico Tropical",
+          "kind": "park",
+          "area": {
+            "en": "Belém, beside the Jerónimos Monastery",
+            "th": "เบเล็ม ข้างอารามเจโรนิโมส"
+          },
+          "what": {
+            "en": "A tropical botanical garden of about seven hectares, five of them open to the public",
+            "th": "สวนพฤกษศาสตร์เขตร้อนราวเจ็ดเฮกตาร์ เปิดให้เข้าชมห้าเฮกตาร์"
+          },
+          "why": {
+            "en": "Tropical plants to walk among; the main greenhouse is an iron building from 1914",
+            "th": "เดินชมพืชเขตร้อนได้ และเรือนกระจกหลักเป็นอาคารเหล็กสร้างปี 1914"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Tropical Botanical Garden, Largo dos Jerónimos, Belém, Lisbon, Portugal",
+          "ok": "2026-12",
+          "src": "https://museus.ulisboa.pt/jardim-botanico-tropical"
+        },
+        {
+          "name": {
+            "en": "Quinta do Pisão",
+            "th": "กินตา ดู ปิเซา"
+          },
+          "local": "Quinta do Pisão",
+          "kind": "farm",
+          "area": {
+            "en": "Sintra-Cascais Natural Park, Alcabideche, Cascais, about 30 km from Lisbon",
+            "th": "อุทยานธรรมชาติซินทรา-กัชไกช์ อัลกาบีเดเช กัชไกช์ ห่างลิสบอนราว 30 กม."
+          },
+          "what": {
+            "en": "A farm inside the Sintra-Cascais natural park with horses, sheep, donkeys, rabbits and partridges",
+            "th": "ฟาร์มในอุทยานธรรมชาติซินทรา-กัชไกช์ มีม้า แกะ ลา กระต่าย และนกกระทา"
+          },
+          "why": {
+            "en": "Children can pick food straight from the land and learn about the local plants",
+            "th": "เด็กเก็บอาหารจากผืนดินได้เองและเรียนรู้เรื่องพืชท้องถิ่น"
+          },
+          "tip": {
+            "en": "It is out of town, so allow travel time; allow about two hours",
+            "th": "อยู่นอกเมือง เผื่อเวลาเดินทาง และเผื่อเวลาเที่ยวราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Quinta do Pisão, Estrada da Serra, Alcabideche, Cascais, Portugal",
+          "ok": "2026-12",
+          "src": "https://www.timeout.pt/lisboa/pt/miudos/quintas-pedagogicas-lisboa"
+        },
+        {
+          "name": {
+            "en": "Quinta do Zé Pinto",
+            "th": "กินตา ดู เซ ปินโต"
+          },
+          "local": "Quinta Pedagógica Zé Pinto",
+          "kind": "farm",
+          "area": {
+            "en": "Rua de Campolide, Campolide, Lisbon",
+            "th": "ถนน Rua de Campolide กัมโปลีเด ลิสบอน"
+          },
+          "what": {
+            "en": "A farm with two hectares of wheat, barley and vegetables, and a kitchen garden",
+            "th": "ฟาร์มที่มีข้าวสาลี ข้าวบาร์เลย์ และผักสองเฮกตาร์ รวมทั้งสวนผักครัว"
+          },
+          "why": {
+            "en": "Children see how seeds become bread, look at the farm machines and push their hands into the soil",
+            "th": "เด็กได้เห็นว่าเมล็ดพืชกลายเป็นขนมปังได้อย่างไร ดูเครื่องจักรฟาร์ม และเอามือจับดิน"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Quinta do Zé Pinto, Rua de Campolide, Lisbon, Portugal",
+          "ok": "2026-12",
+          "src": "https://www.timeout.pt/lisboa/pt/miudos/quintas-pedagogicas-lisboa"
+        },
+        {
+          "name": {
+            "en": "Quintinha de Monserrate",
+            "th": "กินตินยา ดี มอนเซราเต"
+          },
+          "local": "Quintinha Pedagógica de Monserrate",
+          "kind": "farm",
+          "area": {
+            "en": "Monserrate, Sintra, about 30 km from Lisbon",
+            "th": "มอนเซราเต ซินทรา ห่างลิสบอนราว 30 กม."
+          },
+          "what": {
+            "en": "A children's farm that recreates the rural life of the Sintra region, a short walk from Sintra's old centre",
+            "th": "ฟาร์มสำหรับเด็กที่จำลองชีวิตชนบทของแถบซินทรา เดินจากใจกลางเมืองเก่าซินทราไม่ไกล"
+          },
+          "why": {
+            "en": "Children play at being farmers, and birthday parties can be held there",
+            "th": "เด็กได้เล่นเป็นชาวไร่ และจัดงานวันเกิดที่นี่ได้"
+          },
+          "tip": {
+            "en": "Visits happen only within the programme on offer",
+            "th": "เข้าชมได้เฉพาะตามกิจกรรมที่เปิดให้บริการ"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "req",
+          "q": "Quintinha de Monserrate, Rua Barbosa du Bocage, Sintra, Portugal",
+          "ok": "2026-12",
+          "src": "https://www.timeout.pt/lisboa/pt/miudos/quintas-pedagogicas-lisboa"
+        },
+        {
+          "name": {
+            "en": "National Museum of Natural History and Science",
+            "th": "พิพิธภัณฑ์แห่งชาติประวัติศาสตร์ธรรมชาติและวิทยาศาสตร์"
+          },
+          "local": "Museu Nacional de História Natural e da Ciência",
+          "kind": "museumkid",
+          "area": {
+            "en": "Rua da Escola Politécnica 56, Lisbon",
+            "th": "ถนน Rua da Escola Politécnica 56 ลิสบอน"
+          },
+          "what": {
+            "en": "A natural history and science museum with family programmes, some of them held in the botanical garden",
+            "th": "พิพิธภัณฑ์ธรรมชาติวิทยาและวิทยาศาสตร์ มีกิจกรรมสำหรับครอบครัว บางกิจกรรมจัดในสวนพฤกษศาสตร์"
+          },
+          "why": {
+            "en": "Family programmes such as a garden expedition to draw a field notebook",
+            "th": "มีกิจกรรมครอบครัว เช่น ออกสำรวจสวนเพื่อวาดสมุดบันทึกภาคสนาม"
+          },
+          "tip": {
+            "en": "Book up to five working days ahead for the family programmes; groups of 10 to 20 people",
+            "th": "กิจกรรมครอบครัวจองล่วงหน้าได้ถึงห้าวันทำการ กลุ่มละ 10 ถึง 20 คน"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "rec",
+          "q": "National Museum of Natural History and Science, Rua da Escola Politécnica 56, Lisbon, Portugal",
+          "ok": "2026-12",
+          "src": "https://museus.ulisboa.pt/criancas-e-familias"
         }
     ]
     },
