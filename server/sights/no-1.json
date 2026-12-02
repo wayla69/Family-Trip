@@ -664,6 +664,47 @@
           },
           "q": "Arctic Cathedral, Hans Nilsens veg 41, Tromsdalen",
           "ok": "2026-11"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Northern Norwegian Art Museum",
+            "th": "พิพิธภัณฑ์ศิลปะนอร์เวย์เหนือ"
+          },
+          "local": "Nordnorsk Kunstmuseum",
+          "kind": "museum",
+          "area": {
+            "en": "Sjøgata 1, Tromsø",
+            "th": "ถนนชอกาตา 1 ทรอมโซ"
+          },
+          "what": {
+            "en": "An art museum with Norwegian and international art, focused on contemporary northern and Sámi art and crafts",
+            "th": "พิพิธภัณฑ์ศิลปะนอร์เวย์และนานาชาติ เน้นศิลปะร่วมสมัยของภาคเหนือและงานศิลป์งานฝีมือซามิ"
+          },
+          "why": {
+            "en": "A SKAPE workshop for visitors of all ages with drawing, painting and weaving; under 18s go free",
+            "th": "มีเวิร์กช็อป SKAPE สำหรับทุกวัย วาดภาพ ระบายสี ทอผ้า ต่ำกว่า 18 ปีเข้าฟรี"
+          },
+          "tip": {
+            "en": "Open Tuesday to Sunday 11:00–17:00; closed on Mondays",
+            "th": "เปิดวันอังคาร–อาทิตย์ 11:00–17:00 ปิดวันจันทร์"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "yes",
+          "price": {
+            "en": "≈ NOK 110 adults · under 18 free",
+            "th": "≈ NOK 110 ผู้ใหญ่ · ต่ำกว่า 18 ปีฟรี"
+          },
+          "book": "none",
+          "q": "Northern Norwegian Art Museum, Sjøgata 1, 9008 Tromsø, Norway",
+          "src": "https://www.visittromso.no/northern-norwegian-art-museum"
         }
       ]
     }

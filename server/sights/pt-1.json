@@ -1113,6 +1113,167 @@
           },
           "q": "Parque Biológico de Gaia, R. Cunha, Avintes",
           "ok": "2026-11"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Quinta do Covelo (Parque do Covelo)",
+            "th": "กินตา ดู โกเวโล (ปาร์เก ดู โกเวโล)"
+          },
+          "kind": "park",
+          "area": {
+            "en": "Rua de Bolama, Porto",
+            "th": "รูอาเดโบลามา ปอร์โต"
+          },
+          "what": {
+            "en": "An 8-hectare green space with a children's playground that has slides, a sandpit and other play areas, plus an environmental education centre",
+            "th": "พื้นที่สีเขียว 8 เฮกตาร์ มีสนามเด็กเล่นที่มีสไลเดอร์ บ่อทราย และโซนเล่นอื่นๆ รวมทั้งศูนย์การศึกษาสิ่งแวดล้อม"
+          },
+          "why": {
+            "en": "Playground with slides and sand for children, and a dog park and sports equipment nearby",
+            "th": "สนามเด็กเล่นมีสไลเดอร์และทราย ใกล้ๆ มีสวนสุนัขและอุปกรณ์ออกกำลังกาย"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Quinta do Covelo, R. de Bolama, 4200-042 Porto, Portugal",
+          "src": "https://portosecreto.co/atividades-gratuitas-para-criancas-grande-porto/"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Volta ao Mundo em 80 Dias play park",
+            "th": "สวนเด็กเล่นวอลตา อาว มุนดู เอง โอยเตนตา ดิอัส"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Parque da Lavandeira, Vila Nova de Gaia (across the river from Porto)",
+            "th": "ปาร์เก ดา ลาวันเดรา วีลาโนวาเดไกอา (อีกฝั่งแม่น้ำจากปอร์โต)"
+          },
+          "what": {
+            "en": "A free themed play park at the entrance of Parque da Lavandeira in Gaia, with play and sculpture pieces that recall the Jules Verne novel",
+            "th": "สวนเด็กเล่นธีมฟรีที่ทางเข้าสวนลาวันเดราในไกา มีอุปกรณ์เล่นและประติมากรรมที่นึกถึงนวนิยายของจูลส์ เวิร์น"
+          },
+          "why": {
+            "en": "Free play pieces for children to explore, built around a story they can know",
+            "th": "อุปกรณ์เล่นฟรีให้เด็กสำรวจ สร้างจากเรื่องราวที่เด็กอาจรู้จัก"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Parque Infantil Volta ao Mundo em 80 dias, Parque da Lavandeira, Vila Nova de Gaia, Portugal",
+          "src": "https://portosecreto.co/atividades-gratuitas-para-criancas-grande-porto/"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Parque Infantil do Pinóquio (Soares dos Reis)",
+            "th": "ปาร์เก อินฟันตีล ดู ปีโนกีอู (โซอาริช ดูช เรย์ช)"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Soares dos Reis Garden, Vila Nova de Gaia (across the river from Porto)",
+            "th": "สวนโซอาริช ดูช เรย์ช วีลาโนวาเดไกอา (อีกฝั่งแม่น้ำจากปอร์โต)"
+          },
+          "what": {
+            "en": "A free themed play park in Gaia about the Pinocchio story, with climbing, sliding and a lookout platform",
+            "th": "สวนเด็กเล่นธีมฟรีในไกาเกี่ยวกับเรื่องพิน็อกคิโอ มีปีนป่าย สไลด์ และแท่นชมวิว"
+          },
+          "why": {
+            "en": "Children can climb, slide and reach a lookout platform",
+            "th": "เด็กปีน สไลด์ และขึ้นไปยังแท่นชมวิวได้"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Parque Infantil do Pinóquio, Largo de Soares dos Reis, 4430-999 Vila Nova de Gaia, Portugal",
+          "src": "https://portosecreto.co/atividades-gratuitas-para-criancas-grande-porto/"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Campo Alegre residents' children's park",
+            "th": "สวนเด็กเล่นสมาคมผู้อยู่อาศัยกัมปูอาเลเกร"
+          },
+          "local": "Parque infantil Associação de Moradores do Campo Alegre",
+          "kind": "play",
+          "area": {
+            "en": "Campo Alegre, Rua João Martins Branco, Porto",
+            "th": "กัมปูอาเลเกร รูอาจูเอามาร์ตินช์บรังกู ปอร์โต"
+          },
+          "what": {
+            "en": "A free children's playground in the Campo Alegre district",
+            "th": "สนามเด็กเล่นฟรีในย่านกัมปูอาเลเกร"
+          },
+          "why": {
+            "en": "A free playground in the Campo Alegre district for a short play break",
+            "th": "สนามเด็กเล่นฟรีในย่านกัมปูอาเลเกร แวะเล่นสั้นๆ ได้"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Parque infantil Associação de Moradores do Campo Alegre, R. João Martins Branco, 4150-431 Porto, Portugal",
+          "src": "https://portosecreto.co/atividades-gratuitas-para-criancas-grande-porto/"
         }
       ]
     }

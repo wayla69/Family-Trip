@@ -485,6 +485,128 @@
           },
           "q": "Přírodní areál Dětský ráj, Údolí 99, Loket",
           "ok": "2026-11"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Kleť observation tower and observatory",
+            "th": "หอชมวิวและหอดูดาวเคลต"
+          },
+          "local": "Rozhledna Kleť",
+          "kind": "views",
+          "area": {
+            "en": "Kleť (Chlum, Křemže), outside Český Krumlov",
+            "th": "เคลต (ชลุม เครมเชอ) นอกเมืองเชสกี้ครุมลอฟ"
+          },
+          "what": {
+            "en": "The oldest stone lookout tower in Bohemia, with a view over much of South Bohemia, and an observatory with the largest telescope in the Czech Republic",
+            "th": "หอชมวิวหินที่เก่าแก่ที่สุดในโบฮีเมีย เห็นวิวกว้างของโบฮีเมียใต้ และมีหอดูดาวที่มีกล้องโทรทรรศน์ใหญ่ที่สุดในเช็ก"
+          },
+          "why": {
+            "en": "Reached by chairlift from Krásetín or on educational walking trails through the nature reserve; a favourite with families all year",
+            "th": "ขึ้นได้ด้วยเก้าอี้ลิฟต์จากครัเซติน หรือเดินตามเส้นทางให้ความรู้ในเขตอนุรักษ์ เป็นที่นิยมของครอบครัวตลอดปี"
+          },
+          "tip": {
+            "en": "In the summer months visitors can enter the observatory",
+            "th": "ช่วงฤดูร้อนเข้าชมหอดูดาวได้"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Kleť observation tower, Chlum 1043, Křemže, Czechia (about 15 km from Český Krumlov)",
+          "src": "https://opravdova-laska.jiznicechy.cz/true-love/tipy-na-rodinnou-dovolenou/na-rozhledny/lookout-tower-and-observatory-on-klet-mountain"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Fox Park Lipno",
+            "th": "ฟ็อกซ์ ปาร์ก ลิพโน"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Lipno nad Vltavou (ski area, outside Český Krumlov)",
+            "th": "ลิพโนนัดวลตาวู (พื้นที่สกี นอกเมืองเชสกี้ครุมลอฟ)"
+          },
+          "what": {
+            "en": "A teaching slope with four lanes for beginner skiers",
+            "th": "ลานสอนสกีสำหรับมือใหม่ มี 4 ลู่"
+          },
+          "why": {
+            "en": "The guide says it suits small children",
+            "th": "คู่มือระบุว่าเหมาะกับเด็กเล็ก"
+          },
+          "tip": {
+            "en": "Winter season only",
+            "th": "เปิดเฉพาะฤดูหนาว"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Fox Park Lipno, Lipno nad Vltavou 307, Czechia (about 25 km from Český Krumlov)",
+          "src": "https://www.svylety.cz/lipensko-a-loucovice-zimni-raj-pro-rodiny-s-detmi/"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Holašovice",
+            "th": "โฮลาโชวิตเซ"
+          },
+          "local": "Holašovice",
+          "kind": "culture",
+          "area": {
+            "en": "Holašovice village (Jankov), outside Český Krumlov",
+            "th": "หมู่บ้านโฮลาโชวิตเซ (ยันคอฟ) นอกเมืองเชสกี้ครุมลอฟ"
+          },
+          "what": {
+            "en": "A village of 18th and 19th-century houses in South Bohemian Folk Baroque style, laid out on a medieval plan",
+            "th": "หมู่บ้านบ้านเรือนศตวรรษที่ 18–19 สไตล์โฟล์กบาโรกของโบฮีเมียใต้ ผังแบบยุคกลาง"
+          },
+          "why": {
+            "en": "A whole village of preserved old houses in one place, a short outing from the town",
+            "th": "หมู่บ้านบ้านเก่าที่รักษาไว้ครบทั้งหมู่บ้าน ไปเที่ยวจากตัวเมืองได้ไม่ไกล"
+          },
+          "tip": {
+            "en": "Allow about an hour for a walk round the village",
+            "th": "เผื่อเวลาเดินชมหมู่บ้านราว 1 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Holašovice, 373 84 Jankov-Dubné, South Bohemia, Czechia (about 20 km from Český Krumlov)",
+          "src": "https://en.czech-unesco.org/holasovice/"
         }
       ]
     },
