@@ -2179,6 +2179,47 @@
           "ok": "2026-11"
         },
         {
+          "local": "부산현대미술관",
+          "ages": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "th": "ฟรี",
+            "en": "Free"
+          },
+          "book": "none",
+          "src": "https://www.yugacrew.com/crewletter/busan-indoor-places",
+          "name": {
+            "th": "พิพิธภัณฑ์ศิลปะร่วมสมัยปูซาน",
+            "en": "Museum of Contemporary Art Busan"
+          },
+          "kind": "museum",
+          "area": {
+            "th": "เกาะอึลซุกโด ซาฮา ปูซาน",
+            "en": "Eulsukdo, Saha-gu, Busan"
+          },
+          "what": {
+            "th": "พิพิธภัณฑ์ศิลปะร่วมสมัยบนเกาะอึลซุกโด",
+            "en": "A contemporary art museum on Eulsukdo island"
+          },
+          "why": {
+            "th": "ห้องจัดแสดงในร่ม เข้าฟรี",
+            "en": "Indoor galleries, free to enter"
+          },
+          "tip": {
+            "th": "ปิดวันจันทร์ เปิด 10:00–18:00 เข้าได้ถึง 17:30",
+            "en": "Closed on Mondays; 10:00–18:00, last entry 17:30"
+          },
+          "q": "부산현대미술관, 낙동남로 1191, 부산",
+          "ok": "2026-12"
+        },
+        {
           "local": "부산시청 열린도서관 들락날락",
           "ages": [
             1,

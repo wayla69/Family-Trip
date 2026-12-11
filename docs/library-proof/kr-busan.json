@@ -130,6 +130,13 @@
       "src": "https://busan.breaknews.com/42356",
       "date": "2026-02",
       "map": "Kakao Map '당신처럼 애지중지 키즈카페' (시민공원로 73), open, newest review 21 Nov 2026"
+    },
+    {
+      "name": "Museum of Contemporary Art Busan",
+      "page_name": "부산현대미술관",
+      "src": "https://www.yugacrew.com/crewletter/busan-indoor-places",
+      "date": "2026-10",
+      "map": "Kakao Map '부산현대미술관' (낙동남로 1191), open until 18:00, last entry 17:30, no closure shown (new exhibitions from 11 Dec 2026), checked 11 Dec 2026; reviews turned off by the venue, newest blog review 7 Dec 2026"
     }
   ],
   "left_out": [
@@ -164,10 +171,6 @@
     {
       "name": "Busan Creative Convergence Education Center",
       "why": "Kakao Map: closed 10 Aug 2026 – 28 Feb 2027"
-    },
-    {
-      "name": "Museum of Contemporary Art Busan",
-      "why": "Kakao Map: closed 2 Nov – 10 Dec 2026"
     },
     {
       "name": "부산광역시교육청창의융합교육원",
@@ -351,10 +354,6 @@
         {
           "name": "Busan Creative Convergence Education Center",
           "why": "Kakao Map: closed 10 Aug 2026 – 28 Feb 2027"
-        },
-        {
-          "name": "Museum of Contemporary Art Busan",
-          "why": "Kakao Map: closed 2 Nov – 10 Dec 2026"
         },
         {
           "name": "부산광역시교육청창의융합교육원",
