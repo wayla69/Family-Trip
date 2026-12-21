@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
 import { todayLost } from './today-lost.mjs';
+import { BEFORE, fixedDay } from './fixed-day.mjs';
 
 const BASE = process.env.BASE, CODE = process.env.CODE;
 const OUT = process.env.SHOTS || fs.mkdtempSync(path.join(os.tmpdir(), 'mb-shots-'));   // a folder of our own when none is given (CodeQL: no fixed path in /tmp)
@@ -21,9 +22,10 @@ const jpg = (i, w = 1800, h = 1200) => sharp({ create: { width: w, height: h, ch
   ok(/script-src 'self';/.test(csp) && /frame-ancestors 'none'/.test(csp), 'Content-Security-Policy: own scripts only, no framing');
 }
 const browser = await chromium.launch({ executablePath: exe, args: ['--no-sandbox'] });
-async function session(name, { width = 390, height = 844, scheme = 'light', logall = true, motion = false } = {}) {
+async function session(name, { width = 390, height = 844, scheme = 'light', logall = true, motion = false, day = BEFORE } = {}) {
   const ctx = await browser.newContext({ viewport: { width, height }, deviceScaleFactor: 2, colorScheme: scheme, reducedMotion: motion ? 'no-preference' : 'reduce' });   // stable screenshots
   if (logall) await ctx.addInitScript(() => localStorage.setItem('mbs_logall', '1'));   // the record page's "more" fold stays open (the parents' own "keep open" switch), so every box is on the page for the checks below
+  if (day) await fixedDay(ctx, day);   // see test/fixed-day.mjs; day: null keeps the real day (for a session where the server dates something "today")
   const page = await ctx.newPage();
   const errs = [];
   page.on('pageerror', (e) => errs.push(e.message));
@@ -492,7 +494,7 @@ const T = 'hk-macau-2026';
   // where we are (a typed name, kept for today), four big actions, photos placed by their own position or by "now around", "we're home".
   // Its own browser session: the phone session's later kid-mode checks read the colouring page right after a tap and must not inherit this one's state
   {
-    const s = await session('snaplive'); const { page } = s; await login(page);
+    const s = await session('snaplive', { day: null });   /* the server dates the book "today": the real day */ const { page } = s; await login(page);
     await page.goto(`${BASE}/#/snap`); await page.waitForSelector('.snapmode');
     await page.click('.snapmode .tpo[data-v="live"]'); await page.click('[data-a="snaplive"]');
     await page.waitForSelector('.snapacts', { timeout: 10000 });
@@ -1856,12 +1858,16 @@ const T = 'hk-macau-2026';
   ok(/1 (รีวิว|review)/.test(await page.textContent('a.nbcard[href="#/notebook"]')), 'shelf: travel notebook card counts the review');
   // backup: never done on this phone → the card nags; one tap downloads the full zip, then it reads up to date
   ok(await page.locator('.nbcard.backup.warn').count() === 1 && /ยังไม่เคย|Never backed up/.test(await page.textContent('.nbcard.backup')), 'shelf: backup card warns that this phone never backed up');
+  // the card compares the phone's "backed up at" with the times the server stamped on each item, and the server is on the real clock:
+  // on the trip day this page is fixed to, every item would look newer than the backup once the real date has passed it
+  await page.clock.setFixedTime(new Date());
   const [dl] = await Promise.all([page.waitForEvent('download'), page.click('.nbcard.backup')]);
   const dlPath = await dl.path();
   ok(/^memory-bookshelf-\d{4}-\d{2}-\d{2}\.zip$/.test(dl.suggestedFilename()) && fs.readFileSync(dlPath).subarray(0, 2).toString() === 'PK', 'backup: one tap downloads the full zip');
   await page.waitForSelector('.nbcard.backup:not(.warn)');
   ok(/ครบแล้ว|up to date/.test(await page.textContent('.nbcard.backup')) && await page.locator('.shelf').count() === 1, 'backup: the card reads up to date and the shelf stays open');
   await s.shot('15b-shelf-backup', false);
+  await page.clock.setFixedTime(new Date('2026-12-06T12:00:00+08:00'));   // back to the trip day this page was on
   await page.click('a.nbcard[href="#/notebook"]'); await page.waitForSelector('.nblist');
   ok(await page.locator('.nbrow').count() === 1 && (await page.textContent('.nbrow')).includes('★★★★☆') && /เด็กนอนดี|kids slept well/.test(await page.textContent('.nbsum')), 'notebook page: the stay with its stars; "what worked" lists the tag');
   ok(await s.noHScroll(), 'notebook page fits the phone');
