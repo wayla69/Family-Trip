@@ -49,7 +49,7 @@ jobs:
       # the Debian packages (Chromium's libraries, poppler, ffmpeg) and the browser are kept between runs: apt then reads them from
       # disk instead of the mirror; a new runner image or a new Playwright makes a fresh cache
       - name: Restore the downloaded packages and the browser
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: |
             ~/apt-debs
@@ -68,8 +68,7 @@ jobs:
         run: mkdir -p ~/apt-debs && cp /var/cache/apt/archives/*.deb ~/apt-debs/ 2>/dev/null || true
       - name: S3 emulator for the bucket adapter
         run: |
-          mkdir -p "$RUNNER_TEMP/s3"
-          npx s3rver -d "$RUNNER_TEMP/s3" -p 4569 --configure-bucket mb-test --silent &
+          node test/s3-emulator.mjs &
           for i in $(seq 1 20); do curl -s -o /dev/null localhost:4569 && break; sleep 0.5; done
       - name: End-to-end + infra tests (${{ matrix.part.name }})
         timeout-minutes: 20
@@ -79,8 +78,6 @@ jobs:
           SHOTS: ${{ runner.temp }}/mb-shots
           TEST_DATABASE_URL: postgres://postgres:pg@localhost:5432/postgres
           TEST_S3_ENDPOINT: http://localhost:4569
-          TEST_S3_KEY: S3RVER
-          TEST_S3_SECRET: S3RVER
       - name: Upload screenshots on failure
         if: failure()
         uses: actions/upload-artifact@v7
