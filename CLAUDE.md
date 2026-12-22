@@ -13,7 +13,7 @@ docker run -d --name pg -p 5432:5432 -e POSTGRES_PASSWORD=pg postgres:16-alpine 
 npm run s3 &                                                                        # optional S3 emulator on :4569
 TEST_DATABASE_URL=postgres://postgres:pg@localhost:5432/postgres npm test           # all suites (each group gets a temp DB)
 TEST_ONLY=ui TEST_DATABASE_URL=… npm test                                           # one group: infra | bookshelf | ui — or a list: TEST_ONLY=story,offline
-# + TEST_S3_ENDPOINT=http://localhost:4569 TEST_S3_KEY=S3RVER TEST_S3_SECRET=S3RVER to also test the bucket adapter (CI does)
+# + TEST_S3_ENDPOINT=http://localhost:4569 to also test the bucket adapter (CI does)
 DATABASE_URL=postgres://postgres:pg@localhost:5432/mb FAMILY_CODE=hop2027 VIEW_TOKEN=grandma npm start   # http://localhost:3000
 npm run check:migrations            # CI "migrations-journaled"
 BASE=https://<domain> CODE=<code> VIEW_TOKEN=<token> node test/verify-prod.mjs   # smoke checks against a deploy (THROTTLE=1 locks your IP 10 min)
@@ -156,11 +156,11 @@ UI screenshots go to `$SHOTS` (default: a fresh `mb-shots-*` folder under the OS
 - test/infra.mjs "every data-a has a handler" finds an action only as `name(` at the start of a line (or `'name':`): a one-line `Object.assign(A, { name() {…} })` fails it — one action per line.
 - **The branch after a squash-merge**: `origin/<branch>` still holds the merged commits, so a push of a branch reset to `main` is refused and a force-push is blocked here — `git merge -s ours origin/<branch>` (no content change), then a plain push; the PR's squash keeps `main` clean.
 - Read-aloud voices (kid.js `voiceFor`): iPadOS lists novelty/robot voices (Bad News, Trinoids, Zarvox, Eddy/Rocko/Grandpa…) — `VOICE_NO` drops them, `VOICE_NICE` + Enhanced/Premium rank first; default rate .92, pitch 1.2 (the bedtime player keeps its calm .8/1.05).
-- Cloud sessions: `.claude/hooks/session-start.sh` runs **async** (npm install, Postgres :5432, s3rver :4569, `TEST_*` env). Before the first `npm test`, wait for it: `until [ -f /tmp/mb-session-ready ]; do sleep 1; done`.
+- Cloud sessions: `.claude/hooks/session-start.sh` runs **async** (npm install, Postgres :5432, S3 stand-in :4569, `TEST_*` env). Before the first `npm test`, wait for it: `until [ -f /tmp/mb-session-ready ]; do sleep 1; done`.
 - Don't `pkill -f`/grep-kill node servers in a shell that runs tests — kill by PID.
 - `FAMILY_CODE` unset ⇒ nobody can log in (server only warns).
 - Headless Chromium reports `en-US`, so tests see the English UI unless they toggle.
-- Docker Hub `minio/minio` is not pullable here; tests use `s3rver` (devDependency) as the S3 emulator.
+- Docker Hub `minio/minio` is not pullable here; tests use `test/s3-emulator.mjs` (only the S3 calls `server/storage.js` makes; a new call there needs adding here, it answers 501 until then).
 - Seeds use a mixed hand layout (pretty objects, one-line rows): edit them surgically (replace only the changed lines/keys, then `assert json.loads(new) == expected`) — `json.dump` of the whole file rewrites ~30k lines.
 - Escape first, decorate never: a regex run over `esc()` output matches inside entities (`Cook's` → `&#39;` → "39" got highlighted). Match the raw text, escape each piece.
 - `.pocket h5` (and other page-level rules) set `--display`, which is serif in HK — a component's own heading rule needs enough specificity (`.tale .scenes h5`).
