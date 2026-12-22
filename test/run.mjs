@@ -9,6 +9,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
+import { serverDown, serverUp } from './server-up.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 if (!process.env.TEST_DATABASE_URL) { console.error('TEST_DATABASE_URL is required (Postgres) — see CLAUDE.md'); process.exit(1); }
@@ -32,22 +33,16 @@ async function group(suites) {
   const { chromium } = createRequire(import.meta.url)('playwright-core');
   if (!env.CHROMIUM_PATH && !fs.existsSync(chromium.executablePath())) env.CHROMIUM_PATH = process.env.CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome';
   const server = spawn(process.execPath, ['server/index.js'], { cwd: root, env, stdio: ['ignore', 'inherit', 'inherit'] });
-  let exited = false; server.on('exit', () => { exited = true; });
   const base = `http://localhost:${port}`;
   let code = 0;
   try {
-    for (let i = 0; i < 80; i++) {
-      if (exited) throw new Error('server exited early');
-      try { if ((await fetch(base + '/healthz')).ok) break; } catch (_) {}
-      await new Promise((r) => setTimeout(r, 250));
-    }
+    await serverUp(base, server);
     for (const f of suites) {
       code = await new Promise((res) => spawn(process.execPath, [f], { cwd: root, env: { ...env, BASE: base, CODE: '271205' }, stdio: 'inherit' }).on('exit', (c) => res(c || 0)));
       if (code) break;
     }
   } catch (e) { console.error(e.message); code = 1; }
-  server.kill();
-  await new Promise((r) => (exited ? r() : server.on('exit', r)));
+  await serverDown(server);
   fs.rmSync(data, { recursive: true, force: true });
   await admin.query(`DROP DATABASE IF EXISTS ${dbName} WITH (FORCE)`);
   return code;

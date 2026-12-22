@@ -12,6 +12,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import { chromium } from './browser.mjs';
+import { serverUp } from './server-up.mjs';
 const require = createRequire(import.meta.url);
 const sharp = require('sharp');
 const { Client } = require('pg');
@@ -34,8 +35,7 @@ const BASE = `http://localhost:${port}`;
 let srv = null;
 async function up() {
   srv = spawn(process.execPath, ['server/index.js'], { cwd: root, env, stdio: ['ignore', 'ignore', 'inherit'] });
-  for (let i = 0; i < 80; i++) { try { if ((await fetch(BASE + '/healthz')).ok) return; } catch (_) {} await new Promise((r) => setTimeout(r, 250)); }
-  throw new Error('server did not start');
+  await serverUp(BASE, srv);
 }
 async function down() { if (!srv) return; const s = srv; srv = null; s.kill(); await new Promise((r) => (s.exitCode !== null ? r() : s.on('exit', r))); }
 const jpg = (c) => sharp({ create: { width: 1600, height: 1200, channels: 3, background: c } }).jpeg().toBuffer();

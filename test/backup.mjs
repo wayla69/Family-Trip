@@ -7,6 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import yauzl from 'yauzl';
+import { serverDown, serverUp } from './server-up.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const { BASE, CODE, BACKUP_TOKEN } = process.env;
@@ -78,7 +79,7 @@ const data = fs.mkdtempSync(path.join(os.tmpdir(), 'mb-restore-'));
 const srv = spawn(process.execPath, ['server/index.js'], { cwd: root, env: { ...process.env, PORT: String(port), DATA_DIR: data, DATABASE_URL: u.toString(), VIEW_TOKEN: 'grandma2' }, stdio: ['ignore', 'ignore', 'inherit'] });
 const B2 = `http://localhost:${port}`;
 try {
-  for (let i = 0; i < 80; i++) { try { if ((await fetch(B2 + '/healthz')).ok) break; } catch (_) {} await new Promise((r) => setTimeout(r, 250)); }
+  await serverUp(B2, srv);
   const ck2 = await login(B2);
   const v2 = (await fetch(B2 + '/v/grandma2', { redirect: 'manual' })).headers.get('set-cookie').split(';')[0];
   ok((await fetch(B2 + '/api/import', { method: 'POST', headers: { 'x-mb': '1', cookie: v2 }, body: zip })).status === 403, 'viewer cannot import (403)');
@@ -122,7 +123,7 @@ try {
   ok(bad.status === 400 && (await fetch(B2 + '/healthz')).ok, 'garbage upload → 400, server still up');
   ok(!fs.existsSync(path.join(data, 'tmp')) || fs.readdirSync(path.join(data, 'tmp')).length === 0, 'temp upload files cleaned up');
 } finally {
-  srv.kill(); await new Promise((r) => srv.on('exit', r));
+  await serverDown(srv);
   fs.rmSync(data, { recursive: true, force: true });
   await admin.query(`DROP DATABASE IF EXISTS ${dbName} WITH (FORCE)`); await admin.end();
 }

@@ -10,6 +10,7 @@ import { chromium } from './browser.mjs';
 import { fixedDay } from './fixed-day.mjs';
 import yauzl from 'yauzl';
 import { todayLost } from './today-lost.mjs';
+import { serverDown, serverUp } from './server-up.mjs';
 
 const { CODE } = process.env;
 let failures = 0;
@@ -139,7 +140,7 @@ const srv = spawn(process.execPath, ['server/index.js'], { cwd: process.cwd(), s
   env: { ...process.env, PORT: String(port), DATA_DIR: data, DATABASE_URL: u.toString(), ANTHROPIC_API_KEY: 'test-key', ANTHROPIC_BASE_URL: `http://localhost:${mockPort}`, OPENAI_API_KEY: 'test-openai', OPENAI_BASE_URL: `http://localhost:${mockPort}`, STORY_DAILY: '18', PLANNER_MONTHLY: '1', EATS_STARTER: '0', PHOTO_AI: '1', ART_RUNS: '2', BACKUP_TOKEN: 'story-backup-token-0123456789' } });
 const BASE = `http://localhost:${port}`;
 try {
-  for (let i = 0; i < 80; i++) { try { if ((await fetch(BASE + '/healthz')).ok) break; } catch (_) {} await new Promise((r) => setTimeout(r, 250)); }
+  await serverUp(BASE, srv);
   const ck = (await fetch(BASE + '/api/login', { method: 'POST', headers: { 'x-mb': '1', 'content-type': 'application/json' }, body: JSON.stringify({ code: CODE, name: 'แม่' }) })).headers.get('set-cookie').split(';')[0];
   const H = { 'x-mb': '1', cookie: ck, 'content-type': 'application/json' };
   const T = 'hk-macau-2026';
@@ -1115,7 +1116,7 @@ try {
     await pc.close(); }
   await browser.close();
 } finally {
-  srv.kill(); await new Promise((r) => srv.on('exit', r)); mock.close();
+  await serverDown(srv); mock.close();
   fs.rmSync(data, { recursive: true, force: true });
   await admin.query(`DROP DATABASE IF EXISTS ${dbName} WITH (FORCE)`); await admin.end();
 }
