@@ -49,7 +49,7 @@ jobs:
       # the Debian packages (Chromium's libraries, poppler, ffmpeg) and the browser are kept between runs: apt then reads them from
       # disk instead of the mirror; a new runner image or a new Playwright makes a fresh cache
       - name: Restore the downloaded packages and the browser
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: |
             ~/apt-debs
