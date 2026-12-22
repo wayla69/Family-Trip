@@ -14,11 +14,16 @@ const ok = (c, m) => { if (!c) { failures++; console.log('  FAIL', m); } else co
 console.log('live forecast');
 const freePort = () => new Promise((res) => { const s = net.createServer().listen(0, () => { const p = s.address().port; s.close(() => res(p)); }); });
 
+// One fixed "today" for the mock, the server and the browser: two weeks before the Hong Kong book. The shipped books have fixed dates,
+// so on the real clock these checks passed only until 10 December 2026, when that trip ended and the server (rightly) stopped asking.
+const NOW = '2026-11-20T03:00:00Z';
+process.env.WX_NOW = NOW;
+
 // ---- mock Open-Meteo: answers the requested horizon from today, remembers what was asked
 const calls = [];
 const mock = http.createServer((req, res) => {
   const u = new URL(req.url, 'http://x'); calls.push(Object.fromEntries(u.searchParams));
-  const n = +u.searchParams.get('forecast_days') || 16, t0 = Date.now();
+  const n = +u.searchParams.get('forecast_days') || 16, t0 = Date.parse(NOW);
   const time = [], tmax = [], tmin = [], pop = [], code = [];
   for (let i = 0; i < n; i++) { const d = new Date(t0 + i * 864e5); time.push(d.toISOString().slice(0, 10)); tmax.push(22 + (i % 3)); tmin.push(15 + (i % 2)); pop.push(10 * (i % 5)); code.push([0, 2, 3, 61, 80][i % 5]); }
   res.setHeader('content-type', 'application/json');
@@ -32,7 +37,7 @@ process.env.WX_BASE_URL = `http://localhost:${mockPort}`;
 const far = await WX.forecast([{ date: '2031-01-01', ll: [22.35, 114.06] }, { date: '2031-01-02', ll: null }], 'Asia/Hong_Kong');
 ok(far.every((x) => x === null) && calls.length === 0, 'a trip beyond the 16-day horizon asks nothing and gets nulls');
 process.env.WX_BASE_URL = 'http://127.0.0.1:9'; WX._cache.clear();
-const dead = await WX.forecast([{ date: new Date().toISOString().slice(0, 10), ll: [22.35, 114.06] }], 'Asia/Hong_Kong');
+const dead = await WX.forecast([{ date: NOW.slice(0, 10), ll: [22.35, 114.06] }], 'Asia/Hong_Kong');
 ok(dead.length === 1 && dead[0] === null, 'a service that does not answer → null, no throw');
 process.env.WX_BASE_URL = `http://localhost:${mockPort}`; WX._cache.clear();
 
@@ -65,6 +70,7 @@ try {
   const exe = process.env.CHROME || (fs.existsSync(chromium.executablePath()) ? undefined : '/opt/pw-browsers/chromium-1194/chrome-linux/chrome');
   const browser = await chromium.launch({ executablePath: exe, args: ['--no-sandbox'] });
   const page = await (await browser.newContext({ viewport: { width: 390, height: 844 } })).newPage();
+  await page.clock.setFixedTime(new Date(NOW));
   const errs = []; page.on('pageerror', (e) => errs.push(e.message));
   await page.goto(BASE + '/'); await page.fill('#lcode', CODE); await page.keyboard.press('Enter'); await page.waitForSelector('.shelf');
   await page.goto(`${BASE}/#/t/hk-macau-2026/today/1`); await page.waitForSelector('.wxlive', { timeout: 10000 });
