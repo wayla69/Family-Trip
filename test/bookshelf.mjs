@@ -560,7 +560,7 @@ ok(!(await state()).comments.some((c) => c.media === 'ph-test-0001'), 'a photo d
   await fetch(`${BASE}/api/b/media/ph-conf-0001`, { method: 'DELETE', headers: H });
   await fetch(`${BASE}/api/b/entries/${T}.q.conflict`, { method: 'DELETE', headers: H }); await fetch(`${BASE}/api/b/entries/${T}.tick.conflict.mimi`, { method: 'DELETE', headers: H }); }   // out of the way of the counts below
 // ---- photos from the relatives (server/inbox.js, migration 0031): they wait apart until a parent puts one in or turns it away
-{ const pic = await sharp({ create: { width: 1200, height: 900, channels: 3, background: '#7a9' } }).jpeg().withExif({ IFD0: { Make: 'PhoneCo', Model: 'X1' }, GPS: { GPSLatitudeRef: 'N', GPSLatitude: '13/1 45/1 0/1', GPSLongitudeRef: 'E', GPSLongitude: '100/1 30/1 0/1' } }).toBuffer();
+{ const pic = await sharp({ create: { width: 1200, height: 900, channels: 3, background: '#7a9' } }).jpeg().withExif({ IFD0: { Make: 'PhoneCo', Model: 'X1' }, IFD3: { GPSLatitudeRef: 'N', GPSLatitude: '13/1 45/1 0/1', GPSLongitudeRef: 'E', GPSLongitude: '100/1 30/1 0/1' } }).toBuffer();
   const send = (id, c, q = `trip=${T}&day=1&from=${encodeURIComponent('ยาย')}`) => fetch(`${BASE}/api/b/inbox/${id}?${q}`, { method: 'PUT', headers: { 'x-mb': '1', cookie: c, 'content-type': 'image/jpeg' }, body: pic });
   const a = await send('ib-test-0001', vck), b2 = await send('ib-test-0002', vck), noname = await send('ib-test-0003', vck, `trip=${T}&day=1`);
   const st0 = await state(), mineV = (await (await fetch(BASE + '/api/b/inbox', { headers: { cookie: vck } })).json()).items, allE = (await (await fetch(BASE + '/api/b/inbox', { headers: { cookie: ck } })).json()).items;
