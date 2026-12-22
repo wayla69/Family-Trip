@@ -1,7 +1,7 @@
 // Passkeys (server/passkey.js, migration 0037): a parent adds this phone on #/devices, then signs in with it — Face ID or a fingerprint,
 // played here by Chromium's virtual authenticator — without the family code; the server keeps only the public key; removing it closes
 // that way in. Its own group (no other suite changes the family code under it).
-import { chromium } from 'playwright';
+import { chromium } from './browser.mjs';
 import fs from 'node:fs';
 const { BASE, CODE } = process.env;
 const exe = process.env.CHROME || (fs.existsSync(chromium.executablePath()) ? undefined : '/opt/pw-browsers/chromium-1194/chrome-linux/chrome');

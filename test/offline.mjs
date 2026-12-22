@@ -11,7 +11,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
-import { chromium } from 'playwright';
+import { chromium } from './browser.mjs';
 const require = createRequire(import.meta.url);
 const sharp = require('sharp');
 const { Client } = require('pg');

@@ -1,5 +1,5 @@
 // End-to-end UI test (Playwright) for the bookshelf PWA. Run via `npm test`. Screenshots → $SHOTS (default: a fresh folder of our own under the OS temp dir, printed at the start).
-import { chromium } from 'playwright';
+import { chromium } from './browser.mjs';
 import sharp from 'sharp';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -2507,7 +2507,7 @@ const T = 'hk-macau-2026';
       const kfLum = () => [...document.querySelectorAll('.tp.one .gcard b.kf')].map((b) => { const c = getComputedStyle(b).color, n = (c.match(/\d*\.?\d+/g) || []).map(Number); const v = n.slice(0, 3).map((x) => (x > 1 ? x / 255 : x)); return { c, l: n.length >= 3 ? +(0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2]).toFixed(2) : null }; });
       await page.waitForFunction(`(${kfLum})().length > 0 && (${kfLum})().every((x) => x.l !== null)`, null, { timeout: 8000 }).catch(() => {});
       const kf = await page.evaluate(kfLum), lum = kf.map((x) => x.l);
-      await page.emulateMedia({ colorScheme: null });
+      await page.emulateMedia({ colorScheme: 'light' });   // the session's own; null would take the computer's theme
       ok(lum.length && lum.every((l) => l !== null) && Math.min(...lum) >= 0.4, `dark mode: every coloured key fact in a learn card is light enough to read (${lum.slice(0, 8).join(' ')}${lum.every((l) => l !== null) ? '' : ' · ' + kf.slice(0, 3).map((x) => JSON.stringify(x.c)).join(' ')})`);
     await page.goto(`${BASE}/#/t/${T}/sos`); await page.waitForSelector('.glg');
     const sosLinks = await page.$$eval('.glg a.glc', (as) => as.map((a) => a.getAttribute('href').replace(/^#\/t\//, '')));
