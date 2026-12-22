@@ -7,6 +7,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { chromium } from './browser.mjs';
+import { serverUp } from './server-up.mjs';
 
 const { CODE } = process.env;
 let failures = 0;
@@ -51,7 +52,7 @@ const srv = spawn(process.execPath, ['server/index.js'], { cwd: process.cwd(), s
   env: { ...process.env, PORT: String(port), DATA_DIR: data, DATABASE_URL: u.toString(), WX_BASE_URL: `http://localhost:${mockPort}`, WX_HORIZON_DAYS: '400' } });
 const BASE = `http://localhost:${port}`;
 try {
-  for (let i = 0; i < 80; i++) { try { if ((await fetch(BASE + '/healthz')).ok) break; } catch (_) {} await new Promise((r) => setTimeout(r, 250)); }
+  await serverUp(BASE, srv);
   ok((await fetch(BASE + '/api/b/wx/hk-macau-2026')).status === 401, 'forecast needs a signed-in user');
   const ck = (await fetch(BASE + '/api/login', { method: 'POST', headers: { 'x-mb': '1', 'content-type': 'application/json' }, body: JSON.stringify({ code: CODE, name: 'แม่' }) })).headers.get('set-cookie').split(';')[0];
   const H = { cookie: ck };
