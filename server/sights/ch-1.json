@@ -491,6 +491,410 @@
           },
           "q": "Globis Alpenspielplatz, Ristis, Engelberg",
           "ok": "2026-11"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Rotsee playground",
+            "th": "สนามเด็กเล่นร็อทเซ"
+          },
+          "local": "Spielplatz Rotsee",
+          "kind": "play",
+          "area": {
+            "en": "Rotseeweg, Ebikon, on the lake by the rowing centre",
+            "th": "Rotseeweg เอบิคอน ริมทะเลสาบข้างศูนย์พาย"
+          },
+          "what": {
+            "en": "A playground right by the lake: a big lawn for ball games, tube and small slides, sandpit, rocking horses, swings and a turning climbing tree",
+            "th": "สนามเด็กเล่นริมทะเลสาบ มีสนามหญ้ากว้างเล่นบอล สไลเดอร์ท่อและสไลเดอร์เล็ก บ่อทราย ม้าโยก ชิงช้า และต้นไม้ปีนที่หมุนได้"
+          },
+          "why": {
+            "en": "Lots of room to run, a sandpit and swings, and the lake and rowing centre next door",
+            "th": "มีที่วิ่งเล่นกว้าง บ่อทราย ชิงช้า และทะเลสาบกับศูนย์พายอยู่ข้างๆ"
+          },
+          "tip": {
+            "en": "A public toilet is by the rowing centre",
+            "th": "มีห้องน้ำสาธารณะข้างศูนย์พาย"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            0
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "q": "Spielplatz Rotsee, Rotseeweg, 6030 Ebikon, Switzerland",
+          "src": "https://www.luzern.com/de/poi/spielplatz-rotsee-luzern"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Bleichergärtli playground",
+            "th": "สนามเด็กเล่นไบลเชอร์แกร์ทลี"
+          },
+          "local": "Spielplatz Bleichergärtli",
+          "kind": "play",
+          "area": {
+            "en": "Bleicherstrasse 17, in the city centre",
+            "th": "Bleicherstrasse 17 กลางเมืองลูเซิร์น"
+          },
+          "what": {
+            "en": "A shady playground in the middle of the city with a climbing tower, a slide and a basket swing, plus a big square for bikes, scooters and pavement chalk",
+            "th": "สนามเด็กเล่นร่มรื่นกลางเมือง มีหอปีน สไลเดอร์ ชิงช้าตะกร้า และลานกว้างสำหรับจักรยาน สกูตเตอร์ และชอล์กวาดพื้น"
+          },
+          "why": {
+            "en": "Shade in the city centre, a climbing tower and room for scooters and chalk drawing",
+            "th": "มีร่มเงากลางเมือง หอปีน และที่เล่นสกูตเตอร์กับวาดชอล์ก"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            0
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "q": "Spielplatz Bleichergärtli, Bleicherstrasse 17, 6003 Luzern, Switzerland",
+          "src": "https://www.luzern.com/de/poi/spielplatz-bleicheranlage-luzern"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Alter Friedhof park playground",
+            "th": "สนามเด็กเล่นสวนอัลเทอร์ฟรีดฮอฟ"
+          },
+          "local": "Spielplatz Alter Friedhof",
+          "kind": "play",
+          "area": {
+            "en": "Alter Friedhofweg, the old cemetery park",
+            "th": "Alter Friedhofweg สวนสุสานเก่า ลูเซิร์น"
+          },
+          "what": {
+            "en": "Old trees and room to play, with a rope swing, a balance plate, chime bars, a sandpit and a hornbeam labyrinth",
+            "th": "ต้นไม้เก่าแก่และที่เล่น มีชิงช้าเชือก แผ่นทรงตัว แท่งระฆัง บ่อทราย และเขาวงกตต้นฮอร์นบีม"
+          },
+          "why": {
+            "en": "A green oasis in the city with a rope swing, a sandpit and a hedge maze to find your way through",
+            "th": "โอเอซิสสีเขียวในเมือง มีชิงช้าเชือก บ่อทราย และเขาวงกตพุ่มไม้ให้หาทางออก"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            0
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "q": "Alter Friedhof Park, Alter Friedhofweg, 6006 Luzern, Switzerland",
+          "src": "https://www.luzern.com/de/poi/spielplatz-alter-friedhof-luzern"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Vögeligärtli",
+            "th": "เฟอเกลีแกร์ทลี"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Frankenstrasse 12, next to Luzern station",
+            "th": "Frankenstrasse 12 ข้างสถานีลูเซิร์น"
+          },
+          "what": {
+            "en": "A park with a playground where children climb, a picnic lawn and a chess tournament",
+            "th": "สวนที่มีสนามเด็กเล่นให้ปีน สนามหญ้าสำหรับปิกนิก และการแข่งหมากรุก"
+          },
+          "why": {
+            "en": "Next to the station, with a playground and a picnic lawn",
+            "th": "อยู่ข้างสถานี มีสนามเด็กเล่นและสนามหญ้าปิกนิก"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            0
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "yes",
+          "q": "Vögeligärtli, Frankenstrasse 12, 6003 Luzern, Switzerland",
+          "src": "https://www.luzern.com/de/poi/voegeligaertli"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Eiszentrum Luzern",
+            "th": "ไอส์เซนทรุมลูเซิร์น"
+          },
+          "kind": "play",
+          "area": {
+            "en": "Eisfeldstrasse 2, Luzern",
+            "th": "Eisfeldstrasse 2 ลูเซิร์น"
+          },
+          "what": {
+            "en": "An indoor ice rink for skating, hockey and curling, with skates for hire on the spot",
+            "th": "ลานน้ำแข็งในร่มสำหรับสเก็ต ฮอกกี้ และเคิร์ลลิง มีเช่ารองเท้าสเก็ตในที่"
+          },
+          "why": {
+            "en": "Family skating, and on Family Sunday the ice has a child-friendly programme",
+            "th": "เหมาะสเก็ตกับครอบครัว และวัน Family Sunday มีโปรแกรมสำหรับเด็ก"
+          },
+          "tip": {
+            "en": "Family Sunday has a programme for the little skaters; skates can be hired on site",
+            "th": "Family Sunday มีโปรแกรมสำหรับนักสเก็ตตัวน้อย และเช่ารองเท้าสเก็ตได้ในที่"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "no",
+          "q": "Eiszentrum Luzern, Eisfeldstrasse 2, 6005 Luzern, Switzerland",
+          "src": "https://www.luzern.com/de/poi/eiszentrum-luzern"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Kunstmuseum Luzern",
+            "th": "พิพิธภัณฑ์ศิลปะลูเซิร์น"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Europaplatz 1, Luzern",
+            "th": "Europaplatz 1 ลูเซิร์น"
+          },
+          "what": {
+            "en": "An art museum with international temporary exhibitions and a collection of Swiss art from the Renaissance to today",
+            "th": "พิพิธภัณฑ์ศิลปะที่มีนิทรรศการหมุนเวียนระดับนานาชาติและศิลปะสวิสตั้งแต่เรอเนซองส์ถึงปัจจุบัน"
+          },
+          "why": {
+            "en": "The museum offers guided tours for families through its current exhibitions",
+            "th": "มีทัวร์นำชมสำหรับครอบครัวในนิทรรศการที่จัดอยู่"
+          },
+          "tip": {
+            "en": "Allow about two hours",
+            "th": "เผื่อเวลาราว 2 ชั่วโมง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "q": "Kunstmuseum Luzern, Europaplatz 1, 6002 Luzern, Switzerland",
+          "src": "https://www.luzern.com/de/poi/kunstmuseum-luzern"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Hirschpark Luzern",
+            "th": "ฮีร์ชพาร์คลูเซิร์น"
+          },
+          "kind": "zoo",
+          "area": {
+            "en": "Reussport 12, Luzern",
+            "th": "Reussport 12 ลูเซิร์น"
+          },
+          "what": {
+            "en": "A deer park with about two dozen red deer, once a gift of wild animals from visiting envoys",
+            "th": "สวนกวางที่มีกวางแดงราวสองโหล เดิมมาจากสัตว์ป่าที่ทูตมอบให้"
+          },
+          "why": {
+            "en": "Red deer to see up close in a park in the city",
+            "th": "ดูกวางแดงใกล้ๆ ในสวนกลางเมือง"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "q": "Hirschpark Luzern, Reussport 12, 6004 Luzern, Switzerland",
+          "src": "https://www.luzern.com/de/poi/hirschpark-luzern"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Kulturhof Hinter Musegg",
+            "th": "คูลทัวร์ฮอฟ ฮินเทอร์มูเซ็ก"
+          },
+          "kind": "farm",
+          "area": {
+            "en": "Diebold-Schilling-Strasse 13, Luzern",
+            "th": "Diebold-Schilling-Strasse 13 ลูเซิร์น"
+          },
+          "what": {
+            "en": "A farm yard run as an organic farm, with alpacas and Highland cattle to watch",
+            "th": "ลานฟาร์มที่ทำเกษตรอินทรีย์ มีอัลปากาและวัวไฮแลนด์ให้ชม"
+          },
+          "why": {
+            "en": "Alpacas watch the passers-by, and Highland cattle graze on the grass",
+            "th": "อัลปากามองคนที่เดินผ่าน และวัวไฮแลนด์แทะเล็มหญ้า"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "q": "Kulturhof Hinter Musegg, Diebold-Schilling-Strasse 13, Luzern, Switzerland",
+          "src": "https://www.luzern.com/de/poi/hinter-musegg-der-kulturhof"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Glasi Hergiswil",
+            "th": "กลาซี แฮร์กิสวิล"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Seestrasse 12, Hergiswil, by Lake Lucerne",
+            "th": "Seestrasse 12 แฮร์กิสวิล ริมทะเลสาบลูเซิร์น"
+          },
+          "what": {
+            "en": "A glass museum with the exhibition Vom Feuer geformt, and glassblowers at work by the furnace",
+            "th": "พิพิธภัณฑ์แก้ว มีนิทรรศการ Vom Feuer geformt และช่างเป่าแก้วทำงานข้างเตาหลอม"
+          },
+          "why": {
+            "en": "Watch the glassblowers work at the furnace after the museum",
+            "th": "ชมช่างเป่าแก้วทำงานข้างเตาหลอมหลังชมพิพิธภัณฑ์"
+          },
+          "tip": {
+            "en": "Allow about an hour and a half",
+            "th": "เผื่อเวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "part",
+          "q": "Glasi Hergiswil, Seestrasse 12, 6052 Hergiswil, Switzerland",
+          "src": "https://www.luzern.com/de/poi/glasi-hergiswil"
+        },
+        {
+          "book": "none",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "ok": "2026-12",
+          "name": {
+            "en": "Glasi Park playground",
+            "th": "สนามเด็กเล่นกลาซีพาร์ค"
+          },
+          "local": "Spielplatz Glasi-Park",
+          "kind": "play",
+          "area": {
+            "en": "Seestrasse 14-16, Hergiswil",
+            "th": "Seestrasse 14-16 แฮร์กิสวิล"
+          },
+          "what": {
+            "en": "A playground with a glass dragon called Leandra to climb, set in 120 tonnes of quartz sand",
+            "th": "สนามเด็กเล่นที่มีมังกรแก้วชื่อเลอันดราให้ปีน อยู่ในทรายควอตซ์ 120 ตัน"
+          },
+          "why": {
+            "en": "A dragon to climb on, with the tame glass dragon Leandra and sand to play in",
+            "th": "มีมังกรให้ปีน คือมังกรแก้วใจดีเลอันดรา และทรายให้เล่น"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            0
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "q": "Glasi Park, Seestrasse 14-16, 6052 Hergiswil, Switzerland",
+          "src": "https://www.luzern.com/de/poi/spielplatz-glasi-park-hegiswil"
         }
       ]
     }

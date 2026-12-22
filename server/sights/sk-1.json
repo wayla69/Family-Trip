@@ -531,6 +531,292 @@
           },
           "q": "Belianska jaskyňa, Tatranská Kotlina",
           "ok": "2026-11"
+        },
+        {
+          "name": {
+            "en": "BIBIANA, the international house of art for children",
+            "th": "บิเบียนา บ้านศิลปะนานาชาติสำหรับเด็ก"
+          },
+          "local": "BIBIANA",
+          "kind": "museumkid",
+          "area": {
+            "en": "Panská 41, Old Town",
+            "th": "ถนน Panská 41 เมืองเก่า"
+          },
+          "what": {
+            "en": "An international house of art for children, with exhibitions and programmes for young visitors",
+            "th": "บ้านศิลปะนานาชาติสำหรับเด็ก มีนิทรรศการและกิจกรรมสำหรับผู้เข้าชมวัยเด็ก"
+          },
+          "why": {
+            "en": "Exhibitions and programmes are for children from three years old, and children must stay with an adult the whole visit",
+            "th": "นิทรรศการและกิจกรรมเหมาะกับเด็กตั้งแต่ 3 ขวบ และเด็กต้องอยู่กับผู้ใหญ่ตลอดการเข้าชม"
+          },
+          "tip": {
+            "en": "Prams are not allowed in the exhibition areas but can be left in the cloakroom; no food or drink inside",
+            "th": "ไม่อนุญาตให้นำรถเข็นเด็กเข้าห้องนิทรรศการ แต่ฝากไว้ที่ห้องฝากของได้ และห้ามนำอาหารเครื่องดื่มเข้าไป"
+          },
+          "ages": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "BIBIANA, Panská 41, Bratislava, Slovakia",
+          "ok": "2026-12",
+          "src": "https://bibiana.sk/en/bibiana/information-for-visitors"
+        },
+        {
+          "name": {
+            "en": "Danubiana Meulensteen Art Museum",
+            "th": "พิพิธภัณฑ์ศิลปะดานูเบียนา เมอเลนสไตน์"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Čunovo, Danube peninsula, about 15 km from the Old Town",
+            "th": "ชูโนโว คาบสมุทรริมแม่น้ำดานูบ ห่างเมืองเก่าราว 15 กม."
+          },
+          "what": {
+            "en": "A modern art museum at the tip of a Danube peninsula, with changing exhibitions, a sculpture park and a rooftop garden over the river",
+            "th": "พิพิธภัณฑ์ศิลปะสมัยใหม่ที่ปลายคาบสมุทรริมแม่น้ำดานูบ มีนิทรรศการหมุนเวียน สวนประติมากรรม และสวนบนดาดฟ้าที่มองเห็นแม่น้ำ"
+          },
+          "why": {
+            "en": "A sculpture park with around 60 sculptures to walk round, and a café for a break between the galleries and the park",
+            "th": "สวนประติมากรรมที่มีผลงานราว 60 ชิ้นให้เดินชม และมีคาเฟ่ไว้พักระหว่างห้องแสดงงานกับสวน"
+          },
+          "tip": {
+            "en": "Allow a couple of hours for the exhibitions and the park",
+            "th": "เผื่อเวลาสองสามชั่วโมงสำหรับนิทรรศการและสวน"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Danubiana Meulensteen Art Museum, Vodné dielo, Čunovo, Bratislava, Slovakia",
+          "ok": "2026-12",
+          "src": "https://www.visitbratislava.com/places/danubiana-meulensteen-art-museum/"
+        },
+        {
+          "name": {
+            "en": "Horský park",
+            "th": "ฮอร์สกี ปาร์ก"
+          },
+          "local": "Horský park",
+          "kind": "park",
+          "area": {
+            "en": "Below Slavín, a 15-minute walk from the Old Town",
+            "th": "ใต้อนุสรณ์สถานสลาวิน เดินจากเมืองเก่าราว 15 นาที"
+          },
+          "what": {
+            "en": "An old woodland park with a café, a mini-zoo and sculptures in the forester's lodge area",
+            "th": "สวนป่าเก่าแก่ มีคาเฟ่ สวนสัตว์เล็ก และประติมากรรมแถวบ้านพักผู้ดูแลป่า"
+          },
+          "why": {
+            "en": "Goats, rabbits and other small animals next to the lodge, and a children's playground in the lodge garden",
+            "th": "มีแพะ กระต่าย และสัตว์เล็กอื่น ๆ ข้างบ้านพัก และสนามเด็กเล่นในสวนของบ้านพัก"
+          },
+          "tip": {
+            "en": "The paths are steep in places and some sections are stairs only",
+            "th": "ทางเดินชันเป็นบางช่วง และบางส่วนมีแต่บันได"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Horský park, Bratislava, Slovakia",
+          "ok": "2026-12",
+          "src": "https://www.visitbratislava.com/places/horsky-park"
+        },
+        {
+          "name": {
+            "en": "Pajštún Castle ruins",
+            "th": "ซากปราสาทไปชทูน"
+          },
+          "local": "Hrad Pajštún",
+          "kind": "culture",
+          "area": {
+            "en": "Near Borinka and Stupava, Little Carpathians, about 20 km from Bratislava",
+            "th": "ใกล้โบรินกาและชตูปาวา เทือกเขาลิตเทิลคาร์เพเทียน ห่างบราติสลาวาราว 20 กม."
+          },
+          "what": {
+            "en": "Ruins of a 13th-century border castle, reached on foot from the village of Borinka",
+            "th": "ซากปราสาทชายแดนศตวรรษที่ 13 เดินขึ้นไปจากหมู่บ้านโบรินกา"
+          },
+          "why": {
+            "en": "The walk is easily done in half a day, and the ruin is open at all times",
+            "th": "เดินไปกลับได้ในครึ่งวัน และซากปราสาทเปิดให้เข้าชมได้ตลอดเวลา"
+          },
+          "tip": {
+            "en": "The quickest route is the red-marked trail from Borinka, 30 to 60 minutes uphill and steep near the top",
+            "th": "เส้นทางที่เร็วที่สุดคือทางเดินป้ายสีแดงจากโบรินกา ขึ้นเขา 30 ถึง 60 นาที และชันใกล้ยอด"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 3,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Free",
+            "th": "ฟรี"
+          },
+          "book": "none",
+          "q": "Pajštún Castle, Stupava, Bratislava region, Slovakia",
+          "ok": "2026-12",
+          "src": "https://www.visitbratislava.com/sights-attractions/pajstun-castle-ruins/"
+        },
+        {
+          "name": {
+            "en": "Devínska Kobyla",
+            "th": "เดวีนสกา โคบีลา"
+          },
+          "local": "Devínska Kobyla",
+          "kind": "nature",
+          "area": {
+            "en": "Devín, Bratislava",
+            "th": "เดวีน บราติสลาวา"
+          },
+          "what": {
+            "en": "The highest hill in Bratislava, with forest trails, spring meadows and a lookout tower facing Austria, Hungary, Czechia and the Alps",
+            "th": "เนินเขาสูงที่สุดในบราติสลาวา มีเส้นทางเดินป่า ทุ่งหญ้าฤดูใบไม้ผลิ และหอชมวิวที่มองไปทางออสเตรีย ฮังการี เช็กเกีย และเทือกเขาแอลป์"
+          },
+          "why": {
+            "en": "Forest trails and a lookout tower on the hill; Devín Castle sits at the foot of it",
+            "th": "มีเส้นทางเดินป่าและหอชมวิวบนเนิน และปราสาทเดวีนอยู่ที่เชิงเขา"
+          },
+          "tip": {
+            "en": "There are no shops on the hill, so bring water; stay on the marked trails",
+            "th": "บนเนินไม่มีร้านค้า ควรเตรียมน้ำไป และเดินตามเส้นทางที่มีป้าย"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "out",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Devínska Kobyla, Devín, Bratislava, Slovakia",
+          "ok": "2026-12",
+          "src": "https://www.visitbratislava.com/sights-attractions/devinska-kobyla/"
+        },
+        {
+          "name": {
+            "en": "Medical Garden",
+            "th": "สวนเมดิคัล (Medická záhrada)"
+          },
+          "local": "Medická záhrada",
+          "kind": "park",
+          "area": {
+            "en": "Špitálska, Old Town",
+            "th": "ถนน Špitálska เมืองเก่า"
+          },
+          "what": {
+            "en": "A historic garden in the Old Town with shaded paths, a fountain, a café and a playground",
+            "th": "สวนเก่าแก่ในเมืองเก่า มีทางเดินร่มรื่น น้ำพุ คาเฟ่ และสนามเด็กเล่น"
+          },
+          "why": {
+            "en": "Shaded paths and a playground in the middle of the Old Town, a relaxing oasis",
+            "th": "มีทางเดินร่มรื่นและสนามเด็กเล่นกลางเมืองเก่า เป็นที่พักผ่อนที่สงบ"
+          },
+          "tip": {
+            "en": "Allow about an hour",
+            "th": "เผื่อเวลาราว 1 ชั่วโมง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Medická záhrada, Špitálska, Old Town, Bratislava, Slovakia",
+          "ok": "2026-12",
+          "src": "https://www.visitbratislava.com/sights-attractions/medical-garden/"
+        },
+        {
+          "name": {
+            "en": "Multium – Space and Mirror Gallery",
+            "th": "มัลเทียม แกลเลอรีกระจกและแสง"
+          },
+          "local": "Multium",
+          "kind": "museumkid",
+          "area": {
+            "en": "Zámocká, at the foot of the castle hill",
+            "th": "ถนน Zámocká เชิงเนินปราสาท"
+          },
+          "what": {
+            "en": "Six rooms of mirrors and light below Bratislava Castle, where mirrored floors and ceilings turn each space into an endless reflection",
+            "th": "ห้องกระจกและแสงหกห้องใต้ปราสาทบราติสลาวา พื้นและเพดานกระจกทำให้แต่ละห้องสะท้อนไม่รู้จบ"
+          },
+          "why": {
+            "en": "A playful stop that works for children and adults, and a favourite for photographs",
+            "th": "จุดแวะที่สนุกทั้งเด็กและผู้ใหญ่ และเป็นที่ถ่ายรูปยอดนิยม"
+          },
+          "tip": {
+            "en": "Visits are self-guided and take about 15 to 20 minutes; admission is paid",
+            "th": "เดินชมได้เองและใช้เวลาราว 15 ถึง 20 นาที มีค่าเข้าชม"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 0.5,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Gallery Multium, Zámocká 26, Bratislava, Slovakia",
+          "ok": "2026-12",
+          "src": "https://www.visitbratislava.com/sights-attractions/multium-space-and-mirror-gallery/"
         }
       ]
     }

@@ -1,0 +1,366 @@
+{
+  "town": "eu (Europe round 24: places to eat in Zermatt, Hallstatt, Lucerne, Interlaken, Geneva, Cinque Terre, Rothenburg, the Cotswolds, the French Alps, the Lake District; things to do in Zermatt, Hallstatt, Lucerne, Geneva, Cinque Terre, Vienna, Salzburg)",
+  "kind": "added",
+  "checked": "2026-12-01",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs (rows the checker could not read checked against the agent's saved copy) -> every place opened on Google Maps on 1 Dec 2026 by checker agents, kept only when open, the same name and in the town -> Thai and English by writer agents to docs/STYLE.md. Pages carrying affiliate links refused (owner's rule, round 23).",
+  "towns": {
+    "at-hallstatt": {
+      "eat": [
+        {
+          "name": "Salz Stüberl",
+          "src": "https://dachstein.salzkammergut.at/en/oesterreich-gastronomie/detail/430010378/salz-stueberl.html"
+        },
+        {
+          "name": "Gasthof Gosauschmied",
+          "src": "https://dachstein.salzkammergut.at/oesterreich-gastronomie/detail/430004116/gasthof-gosauschmied.html"
+        },
+        {
+          "name": "Kurti's Café & Bakery in the Tree House",
+          "src": "https://www.salzkammergut.at/oesterreich-poi/detail/102536/baeckerei-und-kurti-s-cafe-im-baumhaus.html?type=2026"
+        }
+      ],
+      "do": [
+        {
+          "name": "Gosauer Kinderspielplatz",
+          "src": "https://www.salzkammergut.at/oesterreich-poi/detail/430014274/gosauer-kinderspielplatz.html"
+        },
+        {
+          "name": "Kinderspielplatz im Kurpark",
+          "src": "https://www.salzkammergut.at/oesterreich-poi/detail/430014274/gosauer-kinderspielplatz.html"
+        }
+      ]
+    },
+    "ch-geneva": {
+      "eat": [
+        {
+          "name": "Madame",
+          "src": "https://www.geneve.com/fr/boire-manger/restaurants/petit-dejeuner-ou-brunch"
+        }
+      ],
+      "do": [
+        {
+          "name": "Parc Mon Repos",
+          "src": "https://www.geneve.com/en/see-do/attractions/a-family-weekend-in-geneva"
+        },
+        {
+          "name": "Musée d'histoire des sciences",
+          "src": "https://www.geneve.ch/musee-histoire-sciences"
+        }
+      ]
+    },
+    "ch-interlaken": {
+      "eat": [
+        {
+          "name": "Layaly Beirut",
+          "src": "https://www.interlaken.swiss/en/gastro/layaly-beirut-interlaken"
+        },
+        {
+          "name": "Mohler Bäckerei Konditorei",
+          "src": "https://www.interlaken.swiss/planen/restaurants/gastro/baeckerei-konditorei-mohler"
+        },
+        {
+          "name": "Rosa's Bistro & Bäckerei",
+          "src": "https://www.interlaken.swiss/planen/restaurants/gastro/rosas-bistro-baeckerei-trauffer-erlebniswelt-hofstetten"
+        },
+        {
+          "name": "Restaurant Winteregg",
+          "src": "https://www.jungfrau.ch/de-ch/ausflugsziele/winteregg-muerren/restaurant-winteregg/"
+        }
+      ]
+    },
+    "ch-lucerne": {
+      "eat": [
+        {
+          "name": "Café Dahinden",
+          "src": "https://www.luzern.com/en/gastro/cafe-dahinden"
+        },
+        {
+          "name": "Cuckoo Ice Cream Luzern",
+          "src": "https://cuckoo.ch/?page_id=2576&lang=en"
+        }
+      ],
+      "do": [
+        {
+          "name": "Rotsee playground",
+          "src": "https://www.luzern.com/de/poi/spielplatz-rotsee-luzern"
+        },
+        {
+          "name": "Bleichergärtli playground",
+          "src": "https://www.luzern.com/de/poi/spielplatz-bleicheranlage-luzern"
+        },
+        {
+          "name": "Alter Friedhof park playground",
+          "src": "https://www.luzern.com/de/poi/spielplatz-alter-friedhof-luzern"
+        },
+        {
+          "name": "Vögeligärtli",
+          "src": "https://www.luzern.com/de/poi/voegeligaertli"
+        },
+        {
+          "name": "Eiszentrum Luzern",
+          "src": "https://www.luzern.com/de/poi/eiszentrum-luzern"
+        },
+        {
+          "name": "Kunstmuseum Luzern",
+          "src": "https://www.luzern.com/de/poi/kunstmuseum-luzern"
+        },
+        {
+          "name": "Hirschpark Luzern",
+          "src": "https://www.luzern.com/de/poi/hirschpark-luzern"
+        },
+        {
+          "name": "Kulturhof Hinter Musegg",
+          "src": "https://www.luzern.com/de/poi/hinter-musegg-der-kulturhof"
+        },
+        {
+          "name": "Glasi Hergiswil",
+          "src": "https://www.luzern.com/de/poi/glasi-hergiswil"
+        },
+        {
+          "name": "Glasi Park playground",
+          "src": "https://www.luzern.com/de/poi/spielplatz-glasi-park-hegiswil"
+        }
+      ]
+    },
+    "ch-zermatt": {
+      "eat": [
+        {
+          "name": "Pavillon Zermatt",
+          "src": "https://zermatt.swiss/en/p/pavillon-feel-home-01tVj000005DqdtIAC"
+        },
+        {
+          "name": "Adler Hitta",
+          "src": "https://zermatt.swiss/en/p/adler-hitta-01tVj000005DosFIAS"
+        },
+        {
+          "name": "Restaurant Farmerhaus",
+          "src": "https://zermatt.swiss/en/p/farmerhaus-01tVj000005DpUxIAK"
+        }
+      ],
+      "do": [
+        {
+          "name": "Furi hamlet",
+          "src": "https://zermatt.swiss/en/p/hamlet-of-furi-01tVj000005DmVSIA0"
+        }
+      ]
+    },
+    "de-rothenburg": {
+      "eat": [
+        {
+          "name": "China Restaurant Peking",
+          "src": "https://www.rothenburg.de/en/erleben/kulinarik/lokale-nach-kategorie"
+        },
+        {
+          "name": "Delphi",
+          "src": "https://www.rothenburg.de/en/erleben/kulinarik/lokale-nach-kategorie"
+        },
+        {
+          "name": "Restaurant Rhodos",
+          "src": "https://www.rothenburg.de/en/erleben/kulinarik/lokale-nach-kategorie"
+        },
+        {
+          "name": "VITO Restaurant Cafe",
+          "src": "https://vito-rothenburg.de/"
+        },
+        {
+          "name": "Restaurant Alter Keller",
+          "src": "https://www.rothenburg-restaurant.de/"
+        }
+      ]
+    },
+    "fr-alps": {
+      "eat": [
+        {
+          "name": "Le Bar Roux d'Heure",
+          "src": "https://lebarrouxdheure.com/"
+        },
+        {
+          "name": "La Tablée",
+          "src": "https://labelleassiette.fr/meilleures-adresses-chamonix"
+        }
+      ]
+    },
+    "gb-cotswolds": {
+      "eat": [
+        {
+          "name": "Guilt Trip Broadway",
+          "src": "https://www.visit-broadway.co.uk/places-to-eat/tea-rooms.php"
+        }
+      ]
+    },
+    "gb-lakes": {
+      "eat": [
+        {
+          "name": "Trenchers Bowness",
+          "src": "https://www.livingnorth.com/article/award-winning-fish-chips-and-seafood-has-arrived-bowness"
+        },
+        {
+          "name": "Vinegar Jones Fish & Chips",
+          "src": "https://www.vinegarjones.co.uk/"
+        }
+      ]
+    },
+    "it-cinqueterre": {
+      "eat": [
+        {
+          "name": "La Pia Centenaria",
+          "src": "https://italia.it/en/liguria/la-spezia/la-pia"
+        },
+        {
+          "name": "CYBUS – La Focaccia Gourmet",
+          "src": "https://www.italia.it/en/liguria/la-spezia/where-to-eat/cibus---focacceria-gourmet---vinaio"
+        },
+        {
+          "name": "L'Antico Sapore del Pane",
+          "src": "https://www.emiliadelizia.com/the-ultimate-guide-to-the-best-focaccia-in-la-spezia"
+        }
+      ],
+      "do": [
+        {
+          "name": "Chiesa di San Pietro",
+          "src": "https://www.nostrofiglio.it/famiglia/viaggi/portovenere-con-i-bambini-tra-castelli-di-cavalieri-e-grotte-da-piccoli-esploratori"
+        },
+        {
+          "name": "Varignano Roman Villa",
+          "src": "https://www.nostrofiglio.it/famiglia/viaggi/portovenere-con-i-bambini-tra-castelli-di-cavalieri-e-grotte-da-piccoli-esploratori"
+        }
+      ]
+    },
+    "at-salzburg": {
+      "do": [
+        {
+          "name": "Kletterhalle Salzburg",
+          "src": "https://www.salzburg.info/PDF/01_Salzburg/Familie/salzburg_for_children_and_teens.pdf"
+        },
+        {
+          "name": "Sport-Oase Salzburg",
+          "src": "https://www.salzburg.info/PDF/01_Salzburg/Familie/salzburg_for_children_and_teens.pdf"
+        },
+        {
+          "name": "Müllner Schanze playground and climbing course",
+          "src": "https://www.salzburg.info/PDF/01_Salzburg/Familie/salzburg_for_children_and_teens.pdf"
+        },
+        {
+          "name": "Kartworld Salzburg",
+          "src": "https://www.salzburg.info/PDF/01_Salzburg/Familie/salzburg_for_children_and_teens.pdf"
+        },
+        {
+          "name": "Scavenger Salzburg",
+          "src": "https://www.salzburg.info/PDF/01_Salzburg/Familie/salzburg_for_children_and_teens.pdf"
+        },
+        {
+          "name": "Eisarena Salzburg",
+          "src": "https://www.salzburg.info/PDF/01_Salzburg/Familie/salzburg_for_children_and_teens.pdf"
+        },
+        {
+          "name": "Salzburg Christmas Museum",
+          "src": "https://www.salzburg.info/PDF/01_Salzburg/Familie/salzburg_for_children_and_teens.pdf"
+        }
+      ]
+    },
+    "at-vienna": {
+      "do": [
+        {
+          "name": "Prater-Ranch Jesuitenwiese playground",
+          "src": "https://www.wien.info/en/all-of-vienna/families/outdoor/playgrounds-355404"
+        },
+        {
+          "name": "Waldspielplatz Cobenzl",
+          "src": "https://www.wien.info/en/all-of-vienna/families/outdoor/playgrounds-355404"
+        },
+        {
+          "name": "Kurpark Oberlaa",
+          "src": "https://www.wien.info/en/all-of-vienna/families/outdoor/playgrounds-355404"
+        },
+        {
+          "name": "Landgut Wien Cobenzl children's farm",
+          "src": "https://www.wien.info/en/see-do/families/outdoor/childrens-farm-342588"
+        },
+        {
+          "name": "Rathauspark playground",
+          "src": "https://www.wien.info/en/all-of-vienna/families/outdoor/playgrounds-355404"
+        },
+        {
+          "name": "Liechtensteinpark playground",
+          "src": "https://www.wien.info/en/all-of-vienna/families/outdoor/playgrounds-355404"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "refused by the rules or by the checks": [
+      "Bistro at the Distillery (closed April 2026 (Cumbria Crack, The Drinks Business))",
+      "Milton (calls itself a pub (brasserie, pub))",
+      "Le Cap-Horn (refined seafood, upscale)",
+      "Restaurant Atmosphère (upscale, one thin line on the page)",
+      "MARMO Restaurant & Chalet (chalet with rooms)",
+      "Dossen glacier garden (summer only)",
+      "Playground at Dossen glacier garden (summer only)",
+      "Suspension Bridge Trail Furi (No. 50) (summer trail)",
+      "Wolli Wonderland (summer trail (summer family page))",
+      "Forest Fun Park (summer rope park)",
+      "Schalisee (summer hike)",
+      "Grünsee (summer hike, 2,300 m)",
+      "Goldener Anker (hotel restaurant)",
+      "Restaurant La Terrasse Brasserie (hotel restaurant (Höheweg 41))",
+      "Alpine Herb Restaurant Bären (hotel restaurant)",
+      "CHÄRNSMATT – Gasthof & Spielparadies (inn with hotel; quote only in meta)",
+      "Gelateria di Berna (seasonal stand)",
+      "Lido Luzern (summer only)",
+      "Seebad Luzern (summer only)",
+      "Gasthaus Zur Krone (page dated 2024, village)",
+      "Gasthof Rödertor (inn with rooms)",
+      "Zur Rothenburg - Restaurant & Festsaal (event venue)",
+      "Schönbergalm adventure restaurant (open in summer season only)",
+      "\"5fingers\" viewing platform (summer season only)",
+      "Walderlebnispark Gosau (April–November only)",
+      "Water Tower water playground (May–September only)",
+      "Danube Island water playground (May–September only)",
+      "Adventure playground Robinson Island (holiday and term-time openings, closed in winter)",
+      "Chiesa di San Lorenzo (why is a festival night only)",
+      "Place de jeux de la Perle du Lac (thin: no facts beyond name and address)",
+      "Place de jeux du parc Trembley (thin: no facts beyond name and address)",
+      "Place de jeux du parc des Falaises (thin: no facts beyond name and address)",
+      "Place de jeux du parc Bertrand (thin: no facts beyond name and address)",
+      "Place de jeux du parc des Chaumettes (thin: no facts beyond name and address)",
+      "Place de jeux du parc des Cropettes (thin: no facts beyond name and address)",
+      "Eiszauber - Ice-skating at Europark (seasonal set-up in a shopping centre)",
+      "Stadtforscher [City Explorers] - discover Salzburg (a brochure quest, not a place)",
+      "Playground at Franz-Josef-Kai (below the Klausentor) (thin: name only)",
+      "The Yan (bistro of a B&B with rooms)",
+      "The ,,new\" Volksgarten (already in the library (Volksgarten playground))",
+      "Bible World (already in the library)",
+      "DomQuartier Salzburg (already in the library)",
+      "Kulturcafé and Restaurant Maislinger (same business as the library's Bäckerei Konditorei Maislinger (branches))",
+      "Panorama Restaurant Allmendhubel (temporarily closed on Maps)",
+      "Restaurant Allmend (temporarily closed on Maps)",
+      "Bäckerei-Konditorei-Café Ringgenberg (Maps shows another name (Grindelwald Bakery))",
+      "Mysty Land (permanently closed on Maps)",
+      "Virtual Arena Jungfraupark (Maps shows another name (Virtual Arena Etherlaken))",
+      "Restaurant Gerbi (Maps has only the Gerbi hotel)",
+      "Spielplatz Wesemlinrain, Luzern (no Maps page of its own)",
+      "Sushi Bar & Asian Cuisine (Maps shows another name (Hung Anh))",
+      "Lotus Restaurant (hotel restaurant (China Restaurant Hotel Lotus))",
+      "Gelateria am Quai (Confiseur Bachmann's (branches))",
+      "Le Munchie (temporarily closed on Maps)",
+      "Le 3842 Restaurant (temporarily closed on Maps)",
+      "Summit 3842 Café (no Maps page of its own)",
+      "Hibou Deli (not found on Maps)",
+      "Mumma Restaurant (temporarily closed on Maps)",
+      "Le Shack (temporarily closed on Maps)",
+      "Spezialità Focacceria Bistrò (temporarily closed on Maps)",
+      "Home (Maps gave only a list)",
+      "Museum of Natural History (temporarily closed on Maps)",
+      "Kinderspielplatz neben der Volksschule (no Maps page of its own)",
+      "Kinderspielplatz im Strandbad Untersee (no Maps page of its own)",
+      "Niederseilpark Bad Goisern (same Maps page as the Kurpark playground)",
+      "Old Knight - Restaurant Lecso (permanently closed on Maps)",
+      "Playground in the Belvedere Palace Garden (no playground in the palace garden on Maps)",
+      "Buffet Bar Sunnegga (temporarily closed on Maps)",
+      "Blatten (temporarily closed on Maps)",
+      "@Paradise (temporarily closed on Maps)",
+      "Café Derbl (temporarily closed on Maps)",
+      "Café de Paris (already in the library)"
+    ]
+  }
+}

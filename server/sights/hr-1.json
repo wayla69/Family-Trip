@@ -655,6 +655,87 @@
           },
           "q": "Promenada Lapad, Dubrovnik",
           "ok": "2026-11"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Museum of Modern Art Dubrovnik",
+            "th": "พิพิธภัณฑ์ศิลปะสมัยใหม่ดูบรอฟนิก"
+          },
+          "local": "Umjetnička galerija Dubrovnik",
+          "kind": "museum",
+          "area": {
+            "en": "Frana Supila, outside the Old Town",
+            "th": "ถนนฟรานา ซูพิลา นอกเมืองเก่า"
+          },
+          "what": {
+            "en": "The city's modern and contemporary art museum, with changing exhibitions in a building outside the Old Town",
+            "th": "พิพิธภัณฑ์ศิลปะสมัยใหม่ของเมือง มีนิทรรศการหมุนเวียนในอาคารนอกเมืองเก่า"
+          },
+          "why": {
+            "en": "Indoors and open until 20:00, a rainy-day stop",
+            "th": "อยู่ในร่ม เปิดถึง 20:00 เหมาะเป็นที่หลบฝน"
+          },
+          "tip": {
+            "en": "Closed on Mondays; the city page lists 09:00–20:00 for visitors",
+            "th": "ปิดวันจันทร์ หน้าเว็บของเมืองระบุ 09:00–20:00"
+          },
+          "ages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "MOMAD Museum of Modern Art Dubrovnik, Frana Supila 23, Dubrovnik",
+          "src": "https://ugdubrovnik.hr/en/index.php"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Archaeological Museum",
+            "th": "พิพิธภัณฑ์โบราณคดีดูบรอฟนิก"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Revelin Fort, Svetog Dominika",
+            "th": "ป้อมเรเวลิน ถนนสเวตอก โดมินิกา"
+          },
+          "what": {
+            "en": "Early medieval stone sculpture from Dubrovnik and its surroundings, plus the exhibition 'Flower in Stone', shown in Revelin Fort",
+            "th": "ประติมากรรมหินยุคกลางตอนต้นจากดูบรอฟนิกและพื้นที่รอบๆ พร้อมนิทรรศการ 'ดอกไม้ในหิน' ที่ป้อมเรเวลิน"
+          },
+          "why": {
+            "en": "Indoors and a short visit, with carved stone to look at",
+            "th": "อยู่ในร่ม แวะสั้นๆ ได้ มีหินแกะสลักให้ชม"
+          },
+          "tip": {
+            "en": "Winter hours 09:00–16:00, closed on Wednesdays; closed on Christmas and New Year",
+            "th": "เวลาหน้าหนาว 09:00–16:00 ปิดวันพุธ และปิดวันคริสต์มาสกับวันปีใหม่"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "hrs": 1,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Archaeological Museum, Revelin Fort, Svetog Dominika, Dubrovnik",
+          "src": "https://dumus.hr/en/archaeological-museum/opening-hours"
         }
       ]
     },
@@ -1123,6 +1204,47 @@
           "book": "none",
           "q": "Utvrda Fortica, Otočac",
           "src": "https://discover-otocac.com/en/discover/fortica-fortress"
+        },
+        {
+          "name": {
+            "en": "Deer Valley Ranch (Ranč Dolina Jelena)",
+            "th": "ดีร์แวลลีย์แรนช์ (รานช์ โดลินา เยเลนา)"
+          },
+          "local": "Ranč Dolina Jelena",
+          "kind": "farm",
+          "area": {
+            "en": "Drežnik Grad, near Rastoke and the Plitvice lakes",
+            "th": "เดรจนิกกราด ใกล้ราสโตเกะและทะเลสาบปลิตวิเซ"
+          },
+          "what": {
+            "en": "An outdoor ranch of about 15 hectares with over 100 wild animals, where roe deer, does and moose eat from the hand",
+            "th": "ฟาร์มกลางแจ้งราว 15 เฮกตาร์ มีสัตว์ป่ากว่า 100 ตัว กวางโรและกวางมูสกินอาหารจากมือได้"
+          },
+          "why": {
+            "en": "Children can feed the deer by hand; the family pays special attention to children with developmental difficulties",
+            "th": "เด็ก ๆ ป้อนอาหารกวางด้วยมือได้ และเจ้าของใส่ใจเป็นพิเศษกับเด็กที่มีความท้าทายด้านพัฒนาการ"
+          },
+          "tip": {
+            "en": "Closed on Mondays; book several days ahead by email or phone; the tour lasts about an hour and a half",
+            "th": "ปิดวันจันทร์ จองล่วงหน้าหลายวันทางอีเมลหรือโทรศัพท์ ทัวร์ใช้เวลาราว 1 ชั่วโมงครึ่ง"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "out",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "req",
+          "q": "Ranch Valley Jelena / Deer Valley Ranch, D217 137, 47246 Drežnik Grad, Croatia",
+          "ok": "2026-12",
+          "src": "https://visitkarlovaccounty.hr/en/details/ranch-dolina-jelena,174.html"
         }
       ]
     }

@@ -32,7 +32,10 @@ async function daily(lat, lon, tz) {
 
 // days: [{ date: 'YYYY-MM-DD', ll: [lat, lon] | null }] — a day without its own stay (the flight home) sleeps where the night before did.
 // Returns one entry per day: { tmin, tmax, pop, code } or null (too far ahead, trip over, no coordinates, service silent).
-async function forecast(days, tz, now = Date.now()) {
+// WX_NOW (an ISO time) stands in for "today" here, as WX_BASE_URL stands in for the service: the tests ask about the shipped books,
+// whose dates are fixed, so without it they pass only until the first trip is over.
+const NOW = () => Date.parse(process.env.WX_NOW || '') || Date.now();
+async function forecast(days, tz, now = NOW()) {
   const todayUtc = Math.floor(now / 864e5) * 864e5;
   const first = days.length && Date.parse(days[0].date + 'T00:00:00Z'), last = days.length && Date.parse(days[days.length - 1].date + 'T00:00:00Z');
   if (!days.length || (first - todayUtc) / 864e5 > HORIZON() || last < todayUtc - 864e5) return days.map(() => null);

@@ -16,8 +16,6 @@ if [ -n "${CLAUDE_ENV_FILE:-}" ]; then
   cat >> "$CLAUDE_ENV_FILE" <<'ENV'
 export TEST_DATABASE_URL=postgres://postgres:pg@localhost:5432/postgres
 export TEST_S3_ENDPOINT=http://localhost:4569
-export TEST_S3_KEY=S3RVER
-export TEST_S3_SECRET=S3RVER
 export PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1
 ENV
 fi
@@ -33,10 +31,9 @@ su postgres -c "psql -q -c \"ALTER USER postgres PASSWORD 'pg';\"" >/dev/null
 # Chromium comes from /opt/pw-browsers (test/run.mjs falls back to it) — never `playwright install`.
 PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --no-audit --no-fund >/tmp/mb-npm-install.log 2>&1
 
-# S3 emulator for the bucket adapter tests (CI does the same). Needs node_modules, so after npm install.
+# S3 emulator for the bucket adapter tests (CI does the same).
 if ! curl -s -o /dev/null localhost:4569; then
-  mkdir -p /tmp/mb-s3
-  setsid nohup npx s3rver -d /tmp/mb-s3 -p 4569 --configure-bucket mb-test --silent >/tmp/mb-s3.log 2>&1 < /dev/null &
+  setsid nohup node test/s3-emulator.mjs >/tmp/mb-s3.log 2>&1 < /dev/null &
   for i in $(seq 1 20); do curl -s -o /dev/null localhost:4569 && break; sleep 0.5; done
 fi
 

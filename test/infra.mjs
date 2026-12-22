@@ -1,5 +1,5 @@
 // Infrastructure checks: migrations + journal, storage adapters, /healthz with Postgres.
-// Needs DATABASE_URL (a throw-away database — run.mjs creates one). S3 part runs when TEST_S3_ENDPOINT is set (MinIO).
+// Needs DATABASE_URL (a throw-away database — run.mjs creates one). S3 part runs when TEST_S3_ENDPOINT is set (test/s3-emulator.mjs, or MinIO).
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -151,6 +151,11 @@ async function exercise(store, label) {
   const key = `test/${Date.now()}.jpg`, buf = Buffer.from('jpeg-bytes-' + label);
   await store.put(key, buf);
   ok(Buffer.compare(await store.get(key), buf) === 0, `${label}: put/get round trip`);
+  ok((await store.size(key)) === buf.length && (await store.size('test/none.jpg')) === null, `${label}: the size of an object, null when it is not there`);
+  const part = []; for await (const c of await store.stream(key, 2, 5)) part.push(c);
+  ok(Buffer.concat(part).toString() === 'eg-b', `${label}: a byte range reads only that part`);
+  const listed = []; for await (const o of store.list('test/')) listed.push(o);
+  ok(listed.some((o) => o.key === key && o.size === buf.length && Math.abs(Date.now() - o.at) < 600_000), `${label}: the folder listing has the object, its size and its time`);
   await store.del(key);
   ok((await store.get(key)) === null, `${label}: deleted object reads as null`);
   ok(await throws(() => store.put('../escape.jpg', buf), /bad storage key/), `${label}: path traversal key rejected`);
@@ -160,7 +165,7 @@ await exercise(storage.create({ DATA_DIR: dir }), 'fs');
 fs.rmSync(dir, { recursive: true, force: true });
 if (process.env.TEST_S3_ENDPOINT) {
   await exercise(storage.create({ BUCKET: process.env.TEST_S3_BUCKET || 'mb-test', ENDPOINT: process.env.TEST_S3_ENDPOINT, REGION: 'us-east-1', BUCKET_PATH_STYLE: '1',
-    ACCESS_KEY_ID: process.env.TEST_S3_KEY || 'minioadmin', SECRET_ACCESS_KEY: process.env.TEST_S3_SECRET || 'minioadmin' }), 's3');
+    ACCESS_KEY_ID: process.env.TEST_S3_KEY || 'mb-test-key', SECRET_ACCESS_KEY: process.env.TEST_S3_SECRET || 'mb-test-secret' }), 's3');
 } else console.log('  skip  s3 adapter (TEST_S3_ENDPOINT not set)');
 
 // running server: /healthz says ok with Postgres attached; ?full=1 also checks photo storage

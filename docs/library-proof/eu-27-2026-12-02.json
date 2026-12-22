@@ -1,0 +1,306 @@
+{
+  "town": "eu (Europe round 27: places to eat in Luxembourg, Bled, Helsinki, Valletta and Dubrovnik; things to do in Prague, Bled, Helsinki, Kraków, Valletta, Santorini and Dubrovnik)",
+  "kind": "added",
+  "checked": "2026-12-02",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs (rows the checker could not read checked against the agent's saved copy) -> every place opened on Google Maps on 2 Dec 2026 by checker agents, kept only when open, the same name and in the town -> Thai and English by writer agents to docs/STYLE.md. Pages carrying affiliate links refused (owner's rule, round 23). Two Luxembourg City restaurants held from round 26 (Brasserie du Cercle, Lentze Parc; checked on Maps on 2 Dec 2026) added with the town's new quick bites.",
+  "towns": {
+    "fi-helsinki": {
+      "eat": [
+        {
+          "name": "Ravintola Palema",
+          "src": "https://www.timeout.com/helsinki/restaurants/best-lunch-helsinki"
+        },
+        {
+          "name": "Bistro Le Coin",
+          "src": "https://www.timeout.com/helsinki/restaurants/best-lunch-helsinki"
+        },
+        {
+          "name": "OWAN",
+          "src": "https://www.timeout.com/helsinki/restaurants/best-lunch-helsinki"
+        },
+        {
+          "name": "Ravintola Labra",
+          "src": "https://www.timeout.com/helsinki/restaurants/best-lunch-helsinki"
+        },
+        {
+          "name": "99 TopMeal",
+          "src": "https://www.timeout.com/helsinki/restaurants/best-lunch-helsinki"
+        }
+      ],
+      "do": [
+        {
+          "name": "Sandis indoor sand play",
+          "src": "https://www.timeout.com/helsinki/kids/things-to-do-with-kids-helsinki"
+        },
+        {
+          "name": "Children's Cultural Centre Pessi",
+          "src": "https://www.vantaa.fi/en/node/14371"
+        },
+        {
+          "name": "Dudesons Activity Park",
+          "src": "https://www.visitespoo.fi/en/products/childrens-attraction"
+        }
+      ]
+    },
+    "hr-dubrovnik": {
+      "eat": [
+        {
+          "name": "Bugenvila",
+          "src": "https://hr.gaultmillau.com/en/restaurants/bugenvila"
+        },
+        {
+          "name": "Leut",
+          "src": "https://hr.gaultmillau.com/en/restaurants/leut"
+        }
+      ],
+      "do": [
+        {
+          "name": "Museum of Modern Art Dubrovnik",
+          "src": "https://ugdubrovnik.hr/en/index.php"
+        },
+        {
+          "name": "Archaeological Museum",
+          "src": "https://dumus.hr/en/archaeological-museum/opening-hours"
+        }
+      ]
+    },
+    "lu-luxembourg": {
+      "eat": [
+        {
+          "name": "LaMie Sandwicherie",
+          "src": "https://paperjam.lu/article/nos-adresses-pour-manger-un-bon-sandwich"
+        },
+        {
+          "name": "Oné Toast Bar",
+          "src": "https://paperjam.lu/article/nos-adresses-pour-manger-un-bon-sandwich"
+        },
+        {
+          "name": "La Grocerie",
+          "src": "https://paperjam.lu/article/nos-adresses-pour-manger-un-bon-sandwich"
+        },
+        {
+          "name": "Bak Gi Bo",
+          "src": "https://paperjam.lu/article/place-de-paris-trois-adresses-qui-ont-du-gout"
+        },
+        {
+          "name": "The Little Bakeshop",
+          "src": "https://paperjam.lu/article/luxembourg-trois-nouveaux-cafes"
+        },
+        {
+          "name": "Café Bröd",
+          "src": "https://paperjam.lu/article/luxembourg-trois-nouveaux-cafes"
+        },
+        {
+          "name": "Brasserie du Cercle",
+          "src": "https://www.visitluxembourg.com/gastronomy/basserie-du-cercle"
+        },
+        {
+          "name": "Lentze Parc",
+          "src": "https://www.lentzeparc.lu/"
+        }
+      ]
+    },
+    "mt-valletta": {
+      "eat": [
+        {
+          "name": "Zeffie’s Bistro & Pizzeria",
+          "src": "https://ohmymalta.com.mt/2026/07/20/top-restaurants-with-play-areas-for-kids-in-malta/"
+        },
+        {
+          "name": "Trattoria Riccardo",
+          "src": "https://ohmymalta.com.mt/2026/07/20/top-restaurants-with-play-areas-for-kids-in-malta/"
+        },
+        {
+          "name": "Ohana Play Café",
+          "src": "https://ohmymalta.com.mt/2026/07/20/top-restaurants-with-play-areas-for-kids-in-malta/"
+        },
+        {
+          "name": "MOM Brunch and Dine",
+          "src": "https://ohmymalta.com.mt/2026/07/20/top-restaurants-with-play-areas-for-kids-in-malta/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Malta Aviation Museum",
+          "src": "https://www.maltaaviationmuseum.com/"
+        },
+        {
+          "name": "Ta' Qali National Park",
+          "src": "https://ohmymalta.com.mt/2026/02/01/6-brilliant-things-to-do-with-kids-in-malta"
+        },
+        {
+          "name": "Ħal Saflieni Hypogeum",
+          "src": "https://heritagemalta.mt/explore/hal-saflieni-hypogeum/"
+        }
+      ]
+    },
+    "si-bled": {
+      "eat": [
+        {
+          "name": "Gostilna Kurej",
+          "src": "https://www.bled.si/en/what-to-see-do/cuisine/catering-facilities/2022030315363884/kurej-inn/"
+        },
+        {
+          "name": "Pizzerija Matiček",
+          "src": "https://www.radolca.si/en/food-and-wine/restaurants-and-inns/maticek"
+        },
+        {
+          "name": "Restavracija in pizzerija Center",
+          "src": "https://www.radolca.si/en/food-and-wine/restaurants-and-inns/restaurant-center"
+        },
+        {
+          "name": "Gostilna Pr’Tavčar",
+          "src": "https://www.radolca.si/en/food-and-wine/restaurants-and-inns/pr-tavcar-begunje"
+        },
+        {
+          "name": "Restavracija Tabor",
+          "src": "https://www.radolca.si/en/food-and-wine/restaurants-and-inns/restaurant-tabor"
+        },
+        {
+          "name": "Gostilna pri Hrvatu",
+          "src": "https://www.bohinj.si/en/provider/pri-hrvatu-inn/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Bled Sports Hall ice skating",
+          "src": "https://www.bled.si/en/what-to-see-do/activities/36"
+        },
+        {
+          "name": "Iron Forging Museum",
+          "src": "https://www.radolca.si/en/attractions/museums-and-galleries/iron-forging-museum"
+        },
+        {
+          "name": "Lectar Workshop and Museum",
+          "src": "https://radolca.si/en/attractions/museums-and-galleries/lectar-honeybread-workshop"
+        },
+        {
+          "name": "Linhart Square",
+          "src": "https://radolca.si/en/attractions/museums-and-galleries/lectar-honeybread-workshop"
+        },
+        {
+          "name": "Enchanted forest (Kids forest park)",
+          "src": "https://www.bled.si/en/what-to-see-do/amusement/2021030412245936/enchanted-forest"
+        }
+      ]
+    },
+    "cz-prague": {
+      "do": [
+        {
+          "name": "Mozart Interactive Museum",
+          "src": "https://prague.eu/en/objevujte/mozart-interactive-museum/"
+        },
+        {
+          "name": "Folimanka Park",
+          "src": "https://prague.eu/en/objevujte/folimanka-park/"
+        },
+        {
+          "name": "Franciscan Garden",
+          "src": "https://prague.eu/en/objevujte/franciscan-garden-frantiskanska-zahrada/"
+        },
+        {
+          "name": "Gutovka sports centre",
+          "src": "https://prague.eu/en/objevujte/gutovka/"
+        },
+        {
+          "name": "Havlíček Gardens (Grébovka)",
+          "src": "https://prague.eu/en/objevujte/havlicek-gardens-grebovka-havlickovy-sady/"
+        },
+        {
+          "name": "Max van der Stoel Park",
+          "src": "https://prague.eu/en/objevujte/max-van-der-stoel-park/"
+        },
+        {
+          "name": "National Museum of Agriculture",
+          "src": "https://prague.eu/en/objevujte/national-museum-of-agriculture-narodni-zemedelske-muzeum/"
+        },
+        {
+          "name": "Museum of Prague Ghosts and Legends",
+          "src": "https://prague.eu/en/objevujte/museum-of-prague-ghosts-and-legends-muzeum-prazskych-povesti-a-strasidel/"
+        },
+        {
+          "name": "Kinsky Garden",
+          "src": "https://prague.eu/en/objevujte/kinsky-garden-zahrada-kinskych/"
+        }
+      ]
+    },
+    "gr-santorini": {
+      "do": [
+        {
+          "name": "Collection of Icons and Ecclesiastical Heirlooms, Pyrgos",
+          "src": "https://cyclades.culture.gov.gr/en/hours-prices/"
+        },
+        {
+          "name": "Perivolos Beach",
+          "src": "https://www.islands.com/1894615/best-sandy-santorini-greece-beach-family-friendly-greek-clear-calm-water/"
+        }
+      ]
+    },
+    "pl-krakow": {
+      "do": [
+        {
+          "name": "Ojców National Park",
+          "src": "https://opn.gov.pl/ojcow-national-park"
+        },
+        {
+          "name": "Muzeum Elektroniki",
+          "src": "https://muzeumelektroniki.pl/"
+        },
+        {
+          "name": "Ethnographic Museum, Dom Esterki",
+          "src": "https://etnomuzeum.eu/"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "refused by the rules or by the checks": [
+      "Stockmann Herkku (food hall of a department store (a shop))",
+      "Letňany Lagoon (outdoor summer swimming complex)",
+      "Prague motor-coach train (a weekend train ride, not a place)",
+      "Vecchia Napoli (chain (several branches))",
+      "The Point Shopping Mall Food Court (a mall food court, not one place)",
+      "Žal Beach (source kompas.hr, a travel agency selling tours)",
+      "Rat Beach (source kompas.hr, a travel agency selling tours)",
+      "Ključice beach (source kompas.hr, a travel agency selling tours)",
+      "Mount Srđ Hiking Trail (source kompas.hr, a travel agency selling tours)",
+      "Bled Island (already in the library (Pletna boat to Bled Island))",
+      "Verkkokauppa.com rooftop with a MiG jet (the roof of a shop)",
+      "Vila Prešeren (quote not on page)",
+      "Tal-Familja Restaurant (source hubpymalta.com, a directory site)",
+      "The Avenue Restaurant (source hubpymalta.com, a directory site)",
+      "Gululu Restaurant (source hubpymalta.com, a directory site)",
+      "The Point Shopping Mall Food Court (source hubpymalta.com, a directory site)",
+      "Ta' Marija Restaurant (source hubpymalta.com, a directory site)",
+      "Sea Farers Restaurant (source hubpymalta.com, a directory site)",
+      "Mauri Kunnas Exhibition (an exhibition inside the WeeGee centre, no Maps page of its own)",
+      "Bryga Park Deck (no Maps page of its own (Maps gives a bar))",
+      "Café Florence (Maps shows a branch of several)",
+      "Luxorino (Maps shows a branch of several)",
+      "Savica Mountain Hut (a mountain hut with beds (Koča pri Savici))",
+      "Restaurant and Pizzeria Špica (Maps lists it as a bar and restaurant)",
+      "Tukkutorin Kala (a fish shop on Maps)",
+      "The Jungle Restaurant (Maps name unconfirmed (only \"Jungle\", a plus code))",
+      "Krakil (Maps gave another museum)",
+      "Merjasec Alpine Hut (temporarily closed on Maps)",
+      "Ludo More (temporarily closed on Maps)",
+      "Educational beehive, Bled (no Maps page of its own)",
+      "Pokljuka treasure hunt (no Maps page of its own)",
+      "Penelope's Ouzeri, Kantouni, Pentozali, Taverna Giorgaros (Santorini: temporarily closed on Maps for the winter)",
+      "Luzzu, Qawra (permanently closed on Maps)",
+      "Archaeological Museum of Thera (Maps gave only a list)"
+    ],
+    "sources refused": [
+      "hubpymalta.com (a directory: 'View on HubpyMalta')",
+      "kompas.hr (a travel agency's guide pages)",
+      "discovercyclades.gr (Booking.com sponsored banners)",
+      "wildjunket.com, chasingthedonkey.com, santorinisecrets.com, greeka.com (affiliate links)",
+      "tourismattractions.net (affiliate links)",
+      "dubrovnik-online.net (affiliate note)",
+      "luxtoday.lu (affiliate material label)",
+      "houseofattractions.club (affiliate tracking script)",
+      "Time Out Helsinki best-restaurants page (booking.com hotel link)",
+      "timeout.com Dubrovnik pages (2018–2019)"
+    ]
+  }
+}

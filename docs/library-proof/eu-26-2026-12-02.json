@@ -1,0 +1,287 @@
+{
+  "town": "eu (Europe round 26: places to eat in Bratislava, Porto, Lapland, Český Krumlov, Tromsø and Plitvice; things to do in Luxembourg, Lapland, Porto, Český Krumlov and Tromsø)",
+  "kind": "added",
+  "checked": "2026-12-02",
+  "rule": "Haiku research agents with the Europe notes and every source refused so far -> scripts/library-check.cjs (rows the checker could not read checked against the agent's saved copy) -> every place opened on Google Maps on 2 Dec 2026 by checker agents, kept only when open, the same name and in the town -> Thai and English by writer agents to docs/STYLE.md. Pages carrying affiliate links refused (owner's rule, round 23).",
+  "towns": {
+    "cz-krumlov": {
+      "eat": [
+        {
+          "name": "Restaurace ZDROJ",
+          "src": "https://www.ckrumlov.info/en/gastronomy-148-restaurace-zdroj/"
+        },
+        {
+          "name": "Restaurant a Pizzeria Latrán",
+          "src": "https://www.ckrumlov.info/en/gastronomie-206-restaurant-pizzeria-latran/"
+        },
+        {
+          "name": "OMNES CAFFE Arleta",
+          "src": "https://www.ckrumlov.info/en/gastronomy-192-omnes-caffe-arleta/"
+        },
+        {
+          "name": "Authentic cafe",
+          "src": "https://www.ckrumlov.info/en/gastronomy-205-authentic-cafe/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Kleť observation tower and observatory",
+          "src": "https://opravdova-laska.jiznicechy.cz/true-love/tipy-na-rodinnou-dovolenou/na-rozhledny/lookout-tower-and-observatory-on-klet-mountain"
+        },
+        {
+          "name": "Fox Park Lipno",
+          "src": "https://www.svylety.cz/lipensko-a-loucovice-zimni-raj-pro-rodiny-s-detmi/"
+        },
+        {
+          "name": "Holašovice",
+          "src": "https://en.czech-unesco.org/holasovice/"
+        }
+      ]
+    },
+    "hr-plitvice": {
+      "eat": [
+        {
+          "name": "Black River – Steak & Pasta House",
+          "src": "https://np-plitvicka-jezera.hr/en/where-to-eat-at-plitvice-lakes/"
+        },
+        {
+          "name": "Buffet Slap",
+          "src": "https://np-plitvicka-jezera.hr/en/?p=29028"
+        }
+      ]
+    },
+    "no-tromso": {
+      "eat": [
+        {
+          "name": "Bread and wine Tromsø",
+          "src": "https://www.visittromso.no/bread-and-wine"
+        },
+        {
+          "name": "Maskinverkstedet",
+          "src": "https://visittromso.no/maskinverkstedet"
+        },
+        {
+          "name": "Koseverden & Koselig Café",
+          "src": "https://www.visittromso.no/koseverden-koselig-cafe"
+        },
+        {
+          "name": "Svermeri Kafé og Redesign",
+          "src": "https://www.visittromso.no/svermeri-cafe-and-redesign"
+        }
+      ],
+      "do": [
+        {
+          "name": "Northern Norwegian Art Museum",
+          "src": "https://www.visittromso.no/northern-norwegian-art-museum"
+        }
+      ]
+    },
+    "p-lapland": {
+      "eat": [
+        {
+          "name": "Christmas House Restaurant & Coffee Bar",
+          "src": "https://www.visitrovaniemi.fi/eat-and-drink/christmas-house-restaurant-and-coffee-bar/"
+        },
+        {
+          "name": "Restaurant Kotatieva",
+          "src": "https://www.visitrovaniemi.fi/eat-and-drink/kotatieva-restaurant/"
+        },
+        {
+          "name": "Musher’s Tavern",
+          "src": "https://www.visitrovaniemi.fi/eat-and-drink/mushers-tavern/"
+        },
+        {
+          "name": "Naava",
+          "src": "https://www.visitrovaniemi.fi/attraction/naava-cafe/"
+        },
+        {
+          "name": "Coffee House Rovaniemi",
+          "src": "https://www.visitrovaniemi.fi/eat-and-drink/coffee-house-rovaniemi/"
+        }
+      ],
+      "do": [
+        {
+          "name": "Ounasvaara Ski Resort",
+          "src": "https://www.visitrovaniemi.fi/attraction/ounasvaara-ski-resort/"
+        },
+        {
+          "name": "Mystical Lapland Forest",
+          "src": "https://www.visitrovaniemi.fi/attraction/rovaniemi-mystical-forest-of-lapland-entry-ticket/"
+        },
+        {
+          "name": "Santasport bowling alley",
+          "src": "https://www.visitrovaniemi.fi/attraction/bowling-alley/"
+        },
+        {
+          "name": "Ounasvaara year-round winter trail",
+          "src": "https://www.visitrovaniemi.fi/rovaniemi-with-kids/"
+        }
+      ]
+    },
+    "pt-porto": {
+      "eat": [
+        {
+          "name": "A Cozinha do Manel",
+          "src": "https://www.timeout.com/porto/restaurants/the-best-porto-restaurants"
+        },
+        {
+          "name": "Cervejaria Gazela",
+          "src": "https://www.timeout.com/porto/restaurants/the-best-porto-restaurants"
+        },
+        {
+          "name": "Casa dos Presuntos \"Xico\"",
+          "src": "https://www.timeout.com/porto/restaurants/the-best-porto-restaurants"
+        },
+        {
+          "name": "Borboleta",
+          "src": "https://www.timeout.com/porto/restaurants/the-best-porto-restaurants"
+        },
+        {
+          "name": "Mito",
+          "src": "https://www.timeout.com/porto/restaurants/the-best-porto-restaurants"
+        },
+        {
+          "name": "Cafeína",
+          "src": "https://www.timeout.com/porto/restaurants/the-best-porto-restaurants"
+        },
+        {
+          "name": "Oficina dos Rissóis",
+          "src": "https://www.timeout.com/porto/restaurants/the-best-porto-restaurants"
+        },
+        {
+          "name": "Francesinha Café",
+          "src": "https://www.timeout.com/porto/restaurants/the-best-porto-restaurants"
+        }
+      ],
+      "do": [
+        {
+          "name": "Quinta do Covelo (Parque do Covelo)",
+          "src": "https://portosecreto.co/atividades-gratuitas-para-criancas-grande-porto/"
+        },
+        {
+          "name": "Volta ao Mundo em 80 Dias play park",
+          "src": "https://portosecreto.co/atividades-gratuitas-para-criancas-grande-porto/"
+        },
+        {
+          "name": "Parque Infantil do Pinóquio (Soares dos Reis)",
+          "src": "https://portosecreto.co/atividades-gratuitas-para-criancas-grande-porto/"
+        },
+        {
+          "name": "Campo Alegre residents' children's park",
+          "src": "https://portosecreto.co/atividades-gratuitas-para-criancas-grande-porto/"
+        }
+      ]
+    },
+    "sk-bratislava": {
+      "eat": [
+        {
+          "name": "Marketplace Miletičova",
+          "src": "https://www.visitbratislava.com/eat-drink/mileticova-market/"
+        },
+        {
+          "name": "HRADNÁ reštaurácia",
+          "src": "https://www.visitbratislava.com/eat-drink/restaurant-hradna/"
+        },
+        {
+          "name": "Le Miam, Boulangerie & Pâtisserie",
+          "src": "https://www.visitbratislava.com/eat-drink/le-miam/"
+        },
+        {
+          "name": "Pekáreň Háj",
+          "src": "https://www.visitbratislava.com/eat-drink/pekaren-haj/"
+        },
+        {
+          "name": "Subo bakery",
+          "src": "https://www.visitbratislava.com/eat-drink/subo-bakery/"
+        },
+        {
+          "name": "Svet Miriss",
+          "src": "https://www.visitbratislava.com/eat-drink/svet-miriss/"
+        },
+        {
+          "name": "MERCEK Café Coffee Shop & Chocolate",
+          "src": "https://www.visitbratislava.com/eat-drink/mercek-cafe/"
+        },
+        {
+          "name": "Lab.cafe",
+          "src": "https://www.visitbratislava.com/eat-drink/lab-cafe/"
+        }
+      ]
+    },
+    "lu-luxembourg": {
+      "do": [
+        {
+          "name": "Mudam Luxembourg (contemporary art museum)",
+          "src": "https://www.mudam.com/kids-families"
+        },
+        {
+          "name": "Kockelscheuer Ice Rink",
+          "src": "https://www.luxembourg-city.com/en/place/cityadventures/kockelscheuer-ice-rink"
+        },
+        {
+          "name": "Spilly Mini-City",
+          "src": "https://www.visitluxembourg.com/place/spilly"
+        },
+        {
+          "name": "Fun City Pétange",
+          "src": "https://www.visitluxembourg.com/place/fun-city"
+        },
+        {
+          "name": "Escher Déierepark (Esch animal park)",
+          "src": "https://deierepark.esch.lu/en/"
+        },
+        {
+          "name": "Kojump trampoline and ninja park",
+          "src": "https://www.visitluxembourg.com/experience-luxembourg/activities-with-children"
+        }
+      ]
+    }
+  },
+  "left_out": {
+    "refused by the rules or by the checks": [
+      "Kull Bar & Grill (bar in name, grill-bar)",
+      "Veža Restaurant (upscale (fine dining €€€))",
+      "Zlatá Koruna (closed in winter (monastery tours April–October))",
+      "Vítkův Hrádek (closed in winter (seasonal castle ruin))",
+      "walks along the river Slunjčica (a walk, not a place)",
+      "Ice Skating Rinks - City of Rovaniemi (a list of rinks, not one place)",
+      "City Promenade for Kids (a guided tour, not a place)",
+      "City Safari Tour (a guided tour, not a place)",
+      "Treetop Walkway Lipno (source a directory page dated 2019)",
+      "BORJE RESTAURANT (hotel restaurant (Hotel Borje))",
+      "Time Out Market Porto (chain (Time Out Market food halls in several cities))",
+      "Triple Five Roastery (Maps gave another place (cafe 2))",
+      "Café Ensilumi (seasonal (Snowman World café))",
+      "Korkalovaara Sports Field & Ice Rink / Skating Area (Maps shows a ball field, not a rink)",
+      "Cibû (in Leça da Palmeira (Matosinhos), not Porto)",
+      "Sabi Sushi Tromsø (chain)",
+      "Santa Claus City Office (already in the library (Santa Claus Office))",
+      "Delicious Kota Restaurant (no Maps page of its own)",
+      "Rovaniemi Theatre Cafe and Restaurant (no Maps page of its own)",
+      "Buusti Lounge & Deli (no Maps page of its own)",
+      "Restaurant Sieweburen (a hotel on Maps)",
+      "Bistro Hladovina (temporarily closed on Maps)",
+      "Bistro Vučnica (temporarily closed on Maps)",
+      "Slunj city park (no Maps page of its own)",
+      "Slunj old hydro plant (no Maps page of its own)",
+      "Parque da Praia do Homem do Leme (Maps gave only a list)",
+      "Tromsø Alpinpark (temporarily closed on Maps)",
+      "Langvannet and Rundvannet (Rundvannet not on Maps in Tromsø)",
+      "Lysløypa Tromsøya and Tromsdalen (no Maps page of their own)"
+    ],
+    "held for a later round": [
+      "Luxembourg City: Brasserie du Cercle and Lentze Parc (two restaurants would make 14 places with one quick bite; held until quick bites are found)"
+    ],
+    "sources refused": [
+      "Olive Magazine (booking.com affiliate links)",
+      "kidsareatrip.com (affiliate links)",
+      "luxtoday.lu (affiliate)",
+      "Time Out Lisbon/Porto family pages carrying affiliate attributes",
+      "portoalities.com (GetYourGuide links)",
+      "Helena Bradbury blog (GetYourGuide and Booking links)",
+      "inyourpocket (affiliate; 2019–2020)",
+      "tourispo.com (directory, dated 2019)",
+      "Delano 2019 and Paperjam 2024 lists (too old)"
+    ]
+  }
+}

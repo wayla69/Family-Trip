@@ -640,6 +640,126 @@
           },
           "q": "Fond Għadir Beach, Tower Road, Sliema",
           "ok": "2026-11"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Malta Aviation Museum",
+            "th": "พิพิธภัณฑ์การบินมอลตา"
+          },
+          "kind": "museum",
+          "area": {
+            "en": "Ta' Qali, about 10 km from Valletta",
+            "th": "ตาก็อลี ห่างจากวัลเลตตาราว 10 กม."
+          },
+          "what": {
+            "en": "A foundation-run museum with a collection of aircraft, some restored to fly, taxi or stand on display",
+            "th": "พิพิธภัณฑ์ที่ดูแลโดยมูลนิธิ จัดแสดงเครื่องบินหลายลำ บางลำบูรณะจนบินหรือแล่นบนพื้นได้"
+          },
+          "why": {
+            "en": "Real aircraft to look at up close, some restored to fly or taxi",
+            "th": "ดูเครื่องบินจริงใกล้ๆ บางลำบูรณะจนบินหรือแล่นได้"
+          },
+          "tip": {
+            "en": "Open Monday to Saturday 09:00–17:00 and Sunday 09:00–12:00; closed on Christmas Day",
+            "th": "เปิดจันทร์–เสาร์ 09:00–17:00 และอาทิตย์ 09:00–12:00 ปิดวันคริสต์มาส"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 2,
+          "io": "in",
+          "pram": "part",
+          "price": {
+            "en": "≈ €3 children (3–12) · seniors €7",
+            "th": "≈ €3 เด็ก (3–12 ปี) · ผู้สูงอายุ €7"
+          },
+          "book": "none",
+          "q": "Malta Aviation Museum, Ħ'Attard, Ta' Qali, Malta",
+          "src": "https://www.maltaaviationmuseum.com/"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Ta' Qali National Park",
+            "th": "อุทยานแห่งชาติตาก็อลี"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Ta' Qali, about 10 km from Valletta",
+            "th": "ตาก็อลี ห่างจากวัลเลตตาราว 10 กม."
+          },
+          "what": {
+            "en": "An open national park beside the Crafts Village, where glass and pottery are made in view of visitors",
+            "th": "อุทยานแห่งชาติโล่งกว้างข้างหมู่บ้านงานฝีมือ ที่ทำแก้วและเครื่องปั้นดินเผาให้ชมสดๆ"
+          },
+          "why": {
+            "en": "Open spaces to run about in, and an indoor part for when it is wet",
+            "th": "มีพื้นที่โล่งให้วิ่งเล่น และมีส่วนในร่มเผื่อวันฝนตก"
+          },
+          "tip": {
+            "en": "Winter suits it: the open spaces are perfect for running around without the heat",
+            "th": "หน้าหนาวเหมาะที่สุด วิ่งเล่นในที่โล่งได้โดยไม่ร้อน"
+          },
+          "ages": [
+            1,
+            2,
+            2,
+            2
+          ],
+          "hrs": 1.5,
+          "io": "both",
+          "pram": "part",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "none",
+          "q": "Ta' Qali National Park, Ħ'Attard, Malta",
+          "src": "https://ohmymalta.com.mt/2026/02/01/6-brilliant-things-to-do-with-kids-in-malta"
+        },
+        {
+          "ok": "2026-12",
+          "name": {
+            "en": "Ħal Saflieni Hypogeum",
+            "th": "ฮัล ซัฟลีนี ไฮโปเจียม"
+          },
+          "kind": "culture",
+          "area": {
+            "en": "Paola, about 5 km from Valletta",
+            "th": "เปาลา ห่างจากวัลเลตตาราว 5 กม."
+          },
+          "what": {
+            "en": "An underground burial complex of halls, chambers and passages cut from limestone, in use between 4000 BC and 1500 BC",
+            "th": "กลุ่มสุสานใต้ดินที่เจาะจากหินปูน มีห้องโถง ห้องย่อย และทางเดิน ใช้งานระหว่าง 4000 ถึง 1500 ปีก่อนคริสต์ศักราช"
+          },
+          "why": {
+            "en": "Underground halls and passages to walk through, among the first Maltese UNESCO sites",
+            "th": "มีห้องโถงและทางเดินใต้ดินให้เดินชม เป็นหนึ่งในแหล่งมรดกโลกยูเนสโกแห่งแรกๆ ของมอลตา"
+          },
+          "tip": {
+            "en": "Booking is required, so book ahead and check the minimum age before you go",
+            "th": "ต้องจองล่วงหน้า และเช็กอายุขั้นต่ำก่อนไป"
+          },
+          "ages": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "hrs": 1.5,
+          "io": "in",
+          "pram": "no",
+          "price": {
+            "en": "Check the price",
+            "th": "เช็กราคาก่อนไป"
+          },
+          "book": "req",
+          "q": "Ħal Saflieni Hypogeum, Triq ic-Cimiterju, Paola, Malta",
+          "src": "https://heritagemalta.mt/explore/hal-saflieni-hypogeum/"
         }
       ]
     }
