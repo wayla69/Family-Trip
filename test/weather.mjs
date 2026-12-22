@@ -6,7 +6,7 @@ import net from 'node:net';
 import os from 'node:os';
 import path from 'node:path';
 import { createRequire } from 'node:module';
-import { chromium } from 'playwright';
+import { chromium } from './browser.mjs';
 
 const { CODE } = process.env;
 let failures = 0;

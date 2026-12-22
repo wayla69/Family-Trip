@@ -2,7 +2,7 @@
 // can reach (state, guide text, photos, PDF, weather, hearts). Deleting a group signs its phones out; a new link kills the old.
 import fs from 'node:fs';
 import { createRequire } from 'node:module';
-import { chromium } from 'playwright';
+import { chromium } from './browser.mjs';
 const sharp = createRequire(import.meta.url)('sharp');
 const { BASE, CODE } = process.env;
 let failures = 0;

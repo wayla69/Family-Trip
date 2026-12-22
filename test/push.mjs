@@ -142,7 +142,7 @@ ok((await post('/api/b/push/sub', sub)).ok && (await post('/api/b/push/unsub', {
   ok(r3.status === 502 && j3.status === 403 && j3.reason === 'BadJwtToken' && j3.apple === true && !JSON.stringify(j3).includes('QAbcd'), `test push refused by Apple: the phone hears the code and reason, never the endpoint (${JSON.stringify(j3)})`);
   srv.close(); await post('/api/b/push/unsub', { endpoint: apple.endpoint }); }
 // an iPad in Safari calls itself a Mac: the app still recognises it and shows the Home-Screen step instead of a button that cannot work
-{ const fs = require('node:fs'), { chromium } = require('playwright');
+{ const fs = require('node:fs'), { chromium } = await import('./browser.mjs');
   const exe = process.env.CHROME || (fs.existsSync(chromium.executablePath()) ? undefined : '/opt/pw-browsers/chromium');
   const browser = await chromium.launch({ executablePath: exe, args: ['--no-sandbox'] });
   const ctx = await browser.newContext({ viewport: { width: 820, height: 1180 }, hasTouch: true,

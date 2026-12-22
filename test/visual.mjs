@@ -4,7 +4,7 @@
 // differs a little): both pictures are shrunk to a quarter and blurred, then a cell counts as changed when its grey level moved by more
 // than 10 %; a page fails when more than LIMIT of its cells changed. A failing page leaves <name>.now.png and <name>.diff.png in $SHOTS.
 // After an intended change: UPDATE_VISUAL=1 npm test (TEST_ONLY=visual) writes the new pictures; look at them before committing.
-import { chromium } from 'playwright';
+import { chromium } from './browser.mjs';
 import sharp from 'sharp';
 import fs from 'node:fs';
 import path from 'node:path';

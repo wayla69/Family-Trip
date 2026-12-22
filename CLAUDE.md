@@ -156,6 +156,7 @@ UI screenshots go to `$SHOTS` (default: a fresh `mb-shots-*` folder under the OS
 - test/infra.mjs "every data-a has a handler" finds an action only as `name(` at the start of a line (or `'name':`): a one-line `Object.assign(A, { name() {…} })` fails it — one action per line.
 - **The branch after a squash-merge**: `origin/<branch>` still holds the merged commits, so a push of a branch reset to `main` is refused and a force-push is blocked here — `git merge -s ours origin/<branch>` (no content change), then a plain push; the PR's squash keeps `main` clean.
 - Read-aloud voices (kid.js `voiceFor`): iPadOS lists novelty/robot voices (Bad News, Trinoids, Zarvox, Eddy/Rocko/Grandpa…) — `VOICE_NO` drops them, `VOICE_NICE` + Enhanced/Premium rank first; default rate .92, pitch 1.2 (the bedtime player keeps its calm .8/1.05).
+- Browser tests import `chromium` from `test/browser.mjs`, never from `playwright`: it opens every page in English, whatever language the computer is in (the app follows the browser's language and the checks read English words).
 - Cloud sessions: `.claude/hooks/session-start.sh` runs **async** (npm install, Postgres :5432, S3 stand-in :4569, `TEST_*` env). Before the first `npm test`, wait for it: `until [ -f /tmp/mb-session-ready ]; do sleep 1; done`.
 - Don't `pkill -f`/grep-kill node servers in a shell that runs tests — kill by PID.
 - `FAMILY_CODE` unset ⇒ nobody can log in (server only warns).
