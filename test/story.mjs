@@ -7,6 +7,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { chromium } from 'playwright';
+import { fixedDay } from './fixed-day.mjs';
 import yauzl from 'yauzl';
 import { todayLost } from './today-lost.mjs';
 
@@ -263,6 +264,8 @@ try {
   // browser: the button streams the story into the page and saves it
   const exe = process.env.CHROME || (fs.existsSync(chromium.executablePath()) ? undefined : '/opt/pw-browsers/chromium-1194/chrome-linux/chrome');
   const browser = await chromium.launch({ executablePath: exe, args: ['--no-sandbox'] });
+  // every context of this browser opens on the fixed day (test/fixed-day.mjs): the checks below take "before the trip" for granted
+  { const fresh = browser.newContext.bind(browser); browser.newContext = async (o) => { const c = await fresh(o); await fixedDay(c); return c; }; }
   const ctx1 = await browser.newContext({ viewport: { width: 390, height: 844 } }); await ctx1.addInitScript(() => localStorage.setItem('mbs_logall', '1'));   // every record-page box on the page
   const page = await ctx1.newPage();
   const errs = []; page.on('pageerror', (e) => errs.push(e.message));
@@ -403,7 +406,7 @@ try {
     ok(!vck || (await (await fetch(BASE + '/api/b/state', { headers: { cookie: vck.split(';')[0] } })).json()).media.find((m) => m.id === 'ph-ai-0001').tags.includes('kids'), 'photos: relatives see the tags in the book'); }
   { const P = createRequire(import.meta.url)('../server/story.js').parseQuiz;
     ok(P('no json here') === null && P('[{"q":"x","a":[{"t":"a"}],"ok":0}]') === null && P('[{"q":"x","a":[{"t":"a"},{"t":"b"}],"ok":1}]')[0].a.length === 2, 'memory game parser: no JSON or too few answers → nothing kept'); }
-  { const b2 = await chromium.launch({ executablePath: exe, args: ['--no-sandbox'] }); const ctx2 = await b2.newContext({ viewport: { width: 390, height: 844 } }); await ctx2.addInitScript(() => localStorage.setItem('mbs_logall', '1')); const pg2 = await ctx2.newPage();
+  { const b2 = await chromium.launch({ executablePath: exe, args: ['--no-sandbox'] }); const ctx2 = await b2.newContext({ viewport: { width: 390, height: 844 } }); await fixedDay(ctx2); await ctx2.addInitScript(() => localStorage.setItem('mbs_logall', '1')); const pg2 = await ctx2.newPage();
     // the sign-in race (CI flake, Nov 2026): Enter and the pad's own submit 180 ms after the last digit both fire; while the state is slow to load, only one login may go
     let logins = 0; pg2.on('request', (q) => { if (q.url().endsWith('/api/login')) logins++; });
     await pg2.route('**/api/b/state*', async (rt) => { await new Promise((r) => setTimeout(r, 700)); await rt.continue(); });
@@ -753,7 +756,7 @@ try {
       await fetch(BASE + '/api/b/spend/' + id, { method: 'PUT', headers: PH, body: JSON.stringify({ trip: tid, day: 0, amount, cur: 'JPY', cat, note: '' }) });
     const er = await (await pl('/api/b/planner/route', { answers, route: rt })).json(), bg = er.route && er.route.budget || {};
     const food = (bg.lines || []).find((l) => l.k === 'food') || {};
-    ok(tid && food.cur === 'JPY' && food.src === 'past' && food.past === 30000 && bg.unknown.food === 0 && !(bg.lines || []).some((l) => l.k === 'shop') && bg.past && bg.past.trips[0].title.en === 'Tokyo last time',
+    ok(tid && food.cur === 'JPY' && food.src === 'past' && food.past === 30000 && bg.unknown.food === 0 && !(bg.lines || []).some((l) => l.k === 'shop') && bg.past && bg.past.trips.some((x) => x.title.en === 'Tokyo last time'),   // named among the past trips, not as the first: the server is on the real clock, and a shipped book that has ended by now (Hong Kong, from 10 December 2026) is newer
       `planner (budget B2): what we really spent on a book that is over leans the next route's budget — food from our own yen, shopping never counts (${tid} · ${JSON.stringify(bg).slice(0, 400)})`); }
   { const bg = rt.budget || {}, line = (k) => (bg.lines || []).find((l) => l.k === k) || {};
     // the tickets are counted from the library's own price text: a stop with a printed number is priced (from the library, in JPY),
